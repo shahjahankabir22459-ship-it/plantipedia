@@ -2,6 +2,7 @@
 
 Plantipedia is a static botanical encyclopedia covering 107 species—flowering plants, fruit trees, herbs, succulents, palms, and indoor flora. Each species profile includes an overview, scientific classification, quick facts, and links to companion sites such as [Plantipedia Origins](https://shahjahankabir22459-ship-it.github.io/plantipedia-origin/) and [My Garden](https://shahjahankabir22459-ship-it.github.io/my-garden/).
 
+
 ## Run locally
 
 ```bash
