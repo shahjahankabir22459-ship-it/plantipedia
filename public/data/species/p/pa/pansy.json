@@ -1,0 +1,150 @@
+{
+  "schemaVersion": "2.0",
+  "slug": "pansy",
+  "legacyId": 23,
+  "status": "published",
+  "inMyGarden": false,
+  "updatedAt": "2026-12-23",
+  "names": {
+    "common": "Pansy",
+    "scientific": "Viola × wittrockiana",
+    "synonyms": [
+      "Garden Pansy",
+      "Heartsease"
+    ]
+  },
+  "classification": {
+    "Kingdom": "Plantae",
+    "Clade": "Tracheophytes",
+    "Order": "Recorded in full flora",
+    "Family": "Violaceae",
+    "Genus": "Viola",
+    "Species": "Viola × wittrockiana"
+  },
+  "category": "Flowering Plant",
+  "groups": [
+    "flowering-plants"
+  ],
+  "featured": false,
+  "summary": "The garden pansy ( Viola × wittrockiana ) is a popular cool-season ornamental hybrid valued for its large, colourful flowers and compact growth. Its blooms often have contrasting patches or markings that resemble a face.",
+  "theme": {
+    "accent": "#be123c",
+    "surface": "#fff1f3",
+    "ink": "#59081d"
+  },
+  "heroImage": "https://images.pexels.com/photos/23961442/pexels-photo-23961442.jpeg?auto=compress&cs=tinysrgb&w=1200",
+  "quickFacts": {
+    "Family": "Violaceae",
+    "Plant type": "Cool-season garden hybrid",
+    "Native range": "Cultivated hybrid; derived from European Viola species",
+    "Flower colour": "Purple, yellow, blue, white, red and mixed",
+    "Sunlight": "Full sun to partial shade",
+    "Propagation": "Seeds; nursery transplants",
+    "Flowering season": "Cool season; autumn to spring"
+  },
+  "sections": [
+    {
+      "id": "introduction",
+      "heading": "Introduction",
+      "paragraphs": [
+        "The garden pansy ( Viola × wittrockiana ) is a popular cool-season ornamental hybrid valued for its large, colourful flowers and compact growth. Its blooms often have contrasting patches or markings that resemble a face.",
+        "Pansies are widely planted in beds, borders, window boxes and containers. They are especially useful for adding colour during cooler months when many heat-loving annuals are not flowering."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "description",
+      "heading": "Botanical description",
+      "paragraphs": [
+        "Pansies are usually compact, short-lived perennials grown as annuals or biennials. Plants commonly form low clumps with branching stems and rounded to oval leaves with toothed margins.",
+        "Each flower has five petals arranged in a distinctive pattern, often with a broad lower petal and contrasting dark markings. Modern cultivars vary greatly in flower size, colour and pattern."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "classification",
+      "heading": "Scientific classification",
+      "paragraphs": [
+        "Garden pansy belongs to the violet family, Violaceae . It is a cultivated hybrid in the genus Viola . Its broader classification is Kingdom Plantae; Angiosperms; Eudicots; Order Malpighiales; Family Violaceae; Genus Viola ; Hybrid Viola × wittrockiana ."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "habitat",
+      "heading": "Habitat and distribution",
+      "paragraphs": [
+        "Garden pansies are cultivated worldwide and are not a naturally occurring wild species with a single native range. They were developed through hybridisation of several European violet species.",
+        "They perform best in cool, bright conditions. In hot climates, plants are usually grown through the cool season and may decline when temperatures rise."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Atlas",
+        "buttonLabel": "Full Habitat & Distribution guide for Pansy",
+        "url": "https://atlas.plantipedia.org/species/pansy",
+        "live": false,
+        "summary": "Native range maps, climate suitability zones, soil ecology, and global distribution history for Pansy."
+      }
+    },
+    {
+      "id": "ecology",
+      "heading": "Ecology and pollination",
+      "paragraphs": [
+        "Pansy flowers can be visited by bees and other insects, although flower form and weather influence pollinator access. Their nectar and pollen can contribute to resources in ornamental gardens.",
+        "As cultivated hybrids, pansies are maintained mainly through horticultural propagation and seed production rather than as a distinct wild ecological population."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Origins",
+        "buttonLabel": "Explore Evolution & Ecology of Pansy",
+        "url": "https://shahjahankabir22459-ship-it.github.io/plantipedia-origin/",
+        "live": true,
+        "summary": "Pollination relationships, ecological niches, and the deep evolutionary story connecting Pansy to early plant lineages."
+      }
+    },
+    {
+      "id": "uses",
+      "heading": "Uses and importance",
+      "paragraphs": [
+        "Pansies are grown mainly for their colourful flowers and long cool-season display.",
+        "They are suitable for flower beds, edging, hanging baskets, window boxes and patio containers. Some pansy flowers are used as edible decorations, but only flowers positively identified as edible and grown without unsuitable pesticides should be eaten."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Herbal & Uses",
+        "buttonLabel": "Full Uses & Ethnobotany article on Pansy",
+        "url": "https://uses.plantipedia.org/species/pansy",
+        "live": false,
+        "summary": "Cultural history, horticultural roles, documented traditional uses, and practical safety guidance for Pansy."
+      }
+    },
+    {
+      "id": "cultivation",
+      "heading": "Cultivation and care",
+      "paragraphs": [
+        "Plant pansies in fertile, moisture-retentive but well-drained soil. Provide full sun in cool weather and partial shade where afternoons are warm.",
+        "Water consistently without waterlogging. Remove faded flowers to encourage continued blooming, and use a balanced, moderate fertilizer. In Bangladesh, they are best treated as a cool-season ornamental and protected from intense heat."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Grow",
+        "buttonLabel": "Full Cultivation & Care guide for Pansy",
+        "url": "https://grow.plantipedia.org/species/pansy",
+        "live": false,
+        "summary": "Detailed watering cadence, soil recipes, fertilizer schedules, pruning calendars, and propagation methods for Pansy."
+      }
+    },
+    {
+      "id": "facts",
+      "heading": "Interesting facts",
+      "paragraphs": [
+        "The dark markings on many pansy flowers are sometimes called a “face”. The name pansy is linked to a French word associated with thought or remembrance. Garden pansies have been bred into a huge range of colours and patterns."
+      ],
+      "bullets": []
+    }
+  ],
+  "relatedSlugs": [
+    "marigold",
+    "periwinkle",
+    "sunflower"
+  ]
+}

@@ -1,0 +1,164 @@
+{
+  "schemaVersion": "2.0",
+  "slug": "cosmos",
+  "legacyId": 21,
+  "status": "published",
+  "inMyGarden": false,
+  "updatedAt": "2026-12-23",
+  "names": {
+    "common": "Cosmos",
+    "scientific": "Cosmos bipinnatus",
+    "synonyms": [
+      "Garden Cosmos",
+      "Mexican Aster"
+    ]
+  },
+  "classification": {
+    "Kingdom": "Plantae",
+    "Clade": "Eudicots",
+    "Order": "Asterales",
+    "Family": "Asteraceae",
+    "Genus": "Cosmos",
+    "Species": "Cosmos bipinnatus Cav."
+  },
+  "category": "Flowering Plant",
+  "groups": [
+    "flowering-plants"
+  ],
+  "featured": false,
+  "summary": "Cosmos is a graceful annual flowering plant in the daisy family, Asteraceae. It is admired for finely divided foliage and simple, daisy-like flowers carried on slender stems.",
+  "theme": {
+    "accent": "#be123c",
+    "surface": "#fff1f3",
+    "ink": "#59081d"
+  },
+  "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Cosmos_bipinnatus_pink%2C_Burdwan%2C_West_Bengal%2C_India_10_01_2013.jpg/960px-Cosmos_bipinnatus_pink%2C_Burdwan%2C_West_Bengal%2C_India_10_01_2013.jpg",
+  "quickFacts": {
+    "Family": "Asteraceae",
+    "Plant type": "Annual herb",
+    "Native range": "Mexico and Central America",
+    "Flower colour": "Pink, white, magenta and purple",
+    "Sunlight": "Full sun",
+    "Propagation": "Seed",
+    "Flowering season": "Summer to autumn"
+  },
+  "sections": [
+    {
+      "id": "introduction",
+      "heading": "Introduction",
+      "paragraphs": [
+        "Cosmos is a graceful annual flowering plant in the daisy family, Asteraceae. It is admired for finely divided foliage and simple, daisy-like flowers carried on slender stems.",
+        "Cosmos is valued for its distinctive appearance and practical horticultural importance. Its growth habit, flowering pattern and preferred conditions vary with climate and cultivar."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "description",
+      "heading": "Botanical description",
+      "paragraphs": [
+        "Cosmos plants have upright, branching stems and delicate, thread-like divided leaves. Each flower head has a central cluster of yellow disc florets surrounded by broad ray florets, commonly pink, white or magenta in this species.",
+        "Plant size, flower form and foliage characteristics can differ among cultivars and according to growing conditions. For identification, the combination of leaf arrangement, flower structure and growth habit is more useful than flower colour alone."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "classification",
+      "heading": "Scientific classification",
+      "paragraphs": [
+        "Cosmos belongs to the family Asteraceae . Its accepted botanical name is Cosmos bipinnatus ."
+      ],
+      "bullets": [],
+      "note": "Botanical note: Cultivated varieties may differ substantially from wild or ancestral forms."
+    },
+    {
+      "id": "habitat",
+      "heading": "Habitat and distribution",
+      "paragraphs": [
+        "Cosmos bipinnatus is native to Mexico and parts of Central America. It has become naturalised or widely cultivated in many regions and is commonly planted in sunny gardens and meadows.",
+        "In cultivation, the plant performs best when its light, moisture and soil requirements are matched to local conditions. In humid tropical climates, drainage and airflow can be especially important."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Atlas",
+        "buttonLabel": "Full Habitat & Distribution guide for Cosmos",
+        "url": "https://atlas.plantipedia.org/species/cosmos",
+        "live": false,
+        "summary": "Native range maps, climate suitability zones, soil ecology, and global distribution history for Cosmos."
+      }
+    },
+    {
+      "id": "ecology",
+      "heading": "Ecology and pollination",
+      "paragraphs": [
+        "The flowers attract bees, butterflies and other insects. Because plants can flower over a long period, they may provide a continuing source of nectar and pollen in suitable climates.",
+        "Flowering plants can contribute to garden biodiversity by providing food and shelter for insects. Avoid unnecessary pesticide use when flowers are attracting pollinators."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Origins",
+        "buttonLabel": "Explore Evolution & Ecology of Cosmos",
+        "url": "https://shahjahankabir22459-ship-it.github.io/plantipedia-origin/",
+        "live": true,
+        "summary": "Pollination relationships, ecological niches, and the deep evolutionary story connecting Cosmos to early plant lineages."
+      }
+    },
+    {
+      "id": "uses",
+      "heading": "Uses and importance",
+      "paragraphs": [
+        "Cosmos is primarily valued in horticulture, although its uses vary by species and cultivar."
+      ],
+      "bullets": [
+        "Ornamental borders: airy foliage and flowers suit informal and cottage-style gardens.",
+        "Cut flowers: long stems are useful for light, natural-looking arrangements.",
+        "Pollinator planting: flower heads attract bees and butterflies.",
+        "Low-input gardens: cosmos can grow well in relatively poor soil and often self-seeds."
+      ],
+      "topicLink": {
+        "siteName": "Herbal & Uses",
+        "buttonLabel": "Full Uses & Ethnobotany article on Cosmos",
+        "url": "https://uses.plantipedia.org/species/cosmos",
+        "live": false,
+        "summary": "Cultural history, horticultural roles, documented traditional uses, and practical safety guidance for Cosmos."
+      }
+    },
+    {
+      "id": "cultivation",
+      "heading": "Cultivation and care",
+      "paragraphs": [
+        "Successful cultivation depends on choosing a suitable site and avoiding extremes of moisture or temperature."
+      ],
+      "bullets": [
+        "Sunlight: grow in full sun for sturdy stems and abundant flowers.",
+        "Soil: moderately fertile, well-drained soil is suitable; overly rich soil can produce excess foliage.",
+        "Water: water during establishment and prolonged dry spells.",
+        "Support: tall varieties may need support in windy locations.",
+        "Deadheading: remove spent flowers to prolong blooming; leave some heads if seed is desired.",
+        "Propagation: sow seeds directly after frost risk has passed or when warm conditions begin."
+      ],
+      "note": "Growing tip: Observe the plant regularly and adjust watering to the soil's moisture rather than following a rigid daily schedule.",
+      "topicLink": {
+        "siteName": "Plantipedia Grow",
+        "buttonLabel": "Full Cultivation & Care guide for Cosmos",
+        "url": "https://grow.plantipedia.org/species/cosmos",
+        "live": false,
+        "summary": "Detailed watering cadence, soil recipes, fertilizer schedules, pruning calendars, and propagation methods for Cosmos."
+      }
+    },
+    {
+      "id": "facts",
+      "heading": "Interesting facts",
+      "paragraphs": [],
+      "bullets": [
+        "The finely divided leaves give cosmos a light, feathery appearance.",
+        "Cosmos often self-seeds where conditions are favourable.",
+        "The genus name Cosmos comes from a Greek word associated with order and harmony."
+      ]
+    }
+  ],
+  "relatedSlugs": [
+    "marigold",
+    "periwinkle",
+    "sunflower"
+  ]
+}

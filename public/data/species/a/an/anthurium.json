@@ -1,0 +1,139 @@
+{
+  "schemaVersion": "2.0",
+  "slug": "anthurium",
+  "legacyId": 64,
+  "status": "seed",
+  "inMyGarden": false,
+  "updatedAt": "2026-12-23",
+  "names": {
+    "common": "Anthurium",
+    "scientific": "Anthurium andraeanum",
+    "synonyms": [
+      "Flamingo Flower",
+      "Laceleaf"
+    ]
+  },
+  "classification": {
+    "Kingdom": "Plantae",
+    "Clade": "Tracheophytes",
+    "Order": "Recorded in full flora",
+    "Family": "Anthurium lineage",
+    "Genus": "Anthurium",
+    "Species": "Anthurium andraeanum"
+  },
+  "category": "Flowering Plant",
+  "groups": [
+    "flowering-plants"
+  ],
+  "featured": false,
+  "summary": "Anthurium (Anthurium andraeanum) is a flowering plant valued for its distinctive form and presence across gardens, landscapes, and natural ecosystems. A tropical plant with glossy leaves and colourful, heart-shaped flower spathes.",
+  "theme": {
+    "accent": "#be123c",
+    "surface": "#fff1f3",
+    "ink": "#59081d"
+  },
+  "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/AnthuriumAndraenum.jpg/960px-AnthuriumAndraenum.jpg",
+  "quickFacts": {
+    "Category": "Flowering Plant",
+    "Genus": "Anthurium",
+    "Scientific Name": "Anthurium andraeanum",
+    "Known Aliases": "Flamingo Flower, Laceleaf"
+  },
+  "sections": [
+    {
+      "id": "introduction",
+      "heading": "Introduction",
+      "paragraphs": [
+        "Anthurium (Anthurium andraeanum) is a flowering plant valued for its distinctive form and presence across gardens, landscapes, and natural ecosystems. A tropical plant with glossy leaves and colourful, heart-shaped flower spathes.",
+        "Depending on region and tradition, Anthurium is also widely known as Flamingo Flower, Laceleaf."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "description",
+      "heading": "Botanical description",
+      "paragraphs": [
+        "Anthurium exhibits the classic growth habit associated with flowering plant species in the genus Anthurium. Its foliage, stems, and reproductive structures are adapted to thrive under favorable light and moisture conditions.",
+        "Within the broader Plantipedia archive, this primary description establishes clear taxonomic identity and distinguishing traits so readers can reliably recognize Anthurium andraeanum alongside related species."
+      ],
+      "bullets": [
+        "Growth category: Flowering Plant",
+        "Scientific binomial: Anthurium andraeanum",
+        "Genus: Anthurium"
+      ]
+    },
+    {
+      "id": "classification",
+      "heading": "Scientific classification",
+      "paragraphs": [
+        "Anthurium is formally classified under the genus Anthurium in the kingdom Plantae."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "habitat",
+      "heading": "Habitat and distribution",
+      "paragraphs": [
+        "As a flowering plant, Anthurium performs best in environments that match its natural light, temperature, and drainage preferences. Cultivated specimens are now commonly found well beyond their historical ranges in gardens, courtyards, and botanical collections."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Atlas",
+        "buttonLabel": "Full Habitat & Distribution guide for Anthurium",
+        "url": "https://atlas.plantipedia.org/species/anthurium",
+        "live": false,
+        "summary": "Native range maps, climate suitability zones, soil ecology, and global distribution history for Anthurium."
+      }
+    },
+    {
+      "id": "ecology",
+      "heading": "Ecology and reproduction",
+      "paragraphs": [
+        "Anthurium interacts closely with local soils, seasonal rainfall, and beneficial pollinators or wildlife typical of flowering plant habitats. Reproduction may occur through seeds, division, or vegetative propagation depending on the species and climate."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Origins",
+        "buttonLabel": "Explore Evolution & Ecology of Anthurium",
+        "url": "https://shahjahankabir22459-ship-it.github.io/plantipedia-origin/",
+        "live": true,
+        "summary": "Pollination relationships, ecological niches, and the deep evolutionary story connecting Anthurium to early plant lineages."
+      }
+    },
+    {
+      "id": "uses",
+      "heading": "Uses and importance",
+      "paragraphs": [
+        "Anthurium contributes ornamental beauty, ecological support, or practical value wherever it is grown. Many species in the genus Anthurium hold cultural, culinary, medicinal, or landscape significance across regions."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Herbal & Uses",
+        "buttonLabel": "Full Uses & Ethnobotany article on Anthurium",
+        "url": "https://uses.plantipedia.org/species/anthurium",
+        "live": false,
+        "summary": "Cultural history, horticultural roles, documented traditional uses, and practical safety guidance for Anthurium."
+      }
+    },
+    {
+      "id": "cultivation",
+      "heading": "Cultivation and care",
+      "paragraphs": [
+        "Successful cultivation of Anthurium starts with matching its preferred sunlight exposure, well-draining growing medium, and balanced watering rhythm. Avoid waterlogged roots and monitor seasonal growth closely for best vigor."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Grow",
+        "buttonLabel": "Full Cultivation & Care guide for Anthurium",
+        "url": "https://grow.plantipedia.org/species/anthurium",
+        "live": false,
+        "summary": "Detailed watering cadence, soil recipes, fertilizer schedules, pruning calendars, and propagation methods for Anthurium."
+      }
+    }
+  ],
+  "relatedSlugs": [
+    "marigold",
+    "periwinkle",
+    "sunflower"
+  ]
+}

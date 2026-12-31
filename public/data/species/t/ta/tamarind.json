@@ -1,0 +1,140 @@
+{
+  "schemaVersion": "2.0",
+  "slug": "tamarind",
+  "legacyId": 93,
+  "status": "seed",
+  "inMyGarden": false,
+  "updatedAt": "2026-12-23",
+  "names": {
+    "common": "Tamarind",
+    "scientific": "Tamarindus indica",
+    "synonyms": [
+      "Imli",
+      "Tetul"
+    ]
+  },
+  "classification": {
+    "Kingdom": "Plantae",
+    "Clade": "Tracheophytes",
+    "Order": "Recorded in full flora",
+    "Family": "Tamarindus lineage",
+    "Genus": "Tamarindus",
+    "Species": "Tamarindus indica"
+  },
+  "category": "Fruit Tree",
+  "groups": [
+    "fruit-plants",
+    "trees-palms"
+  ],
+  "featured": false,
+  "summary": "Tamarind (Tamarindus indica) is a fruit tree valued for its distinctive form and presence across gardens, landscapes, and natural ecosystems. A long-lived tropical tree producing brown pods with tangy edible pulp.",
+  "theme": {
+    "accent": "#c26b0c",
+    "surface": "#fef5e8",
+    "ink": "#5c2f05"
+  },
+  "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Tamarindus_indica_pods.JPG/960px-Tamarindus_indica_pods.JPG",
+  "quickFacts": {
+    "Category": "Fruit Tree",
+    "Genus": "Tamarindus",
+    "Scientific Name": "Tamarindus indica",
+    "Known Aliases": "Imli, Tetul"
+  },
+  "sections": [
+    {
+      "id": "introduction",
+      "heading": "Introduction",
+      "paragraphs": [
+        "Tamarind (Tamarindus indica) is a fruit tree valued for its distinctive form and presence across gardens, landscapes, and natural ecosystems. A long-lived tropical tree producing brown pods with tangy edible pulp.",
+        "Depending on region and tradition, Tamarind is also widely known as Imli, Tetul."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "description",
+      "heading": "Botanical description",
+      "paragraphs": [
+        "Tamarind exhibits the classic growth habit associated with fruit tree species in the genus Tamarindus. Its foliage, stems, and reproductive structures are adapted to thrive under favorable light and moisture conditions.",
+        "Within the broader Plantipedia archive, this primary description establishes clear taxonomic identity and distinguishing traits so readers can reliably recognize Tamarindus indica alongside related species."
+      ],
+      "bullets": [
+        "Growth category: Fruit Tree",
+        "Scientific binomial: Tamarindus indica",
+        "Genus: Tamarindus"
+      ]
+    },
+    {
+      "id": "classification",
+      "heading": "Scientific classification",
+      "paragraphs": [
+        "Tamarind is formally classified under the genus Tamarindus in the kingdom Plantae."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "habitat",
+      "heading": "Habitat and distribution",
+      "paragraphs": [
+        "As a fruit tree, Tamarind performs best in environments that match its natural light, temperature, and drainage preferences. Cultivated specimens are now commonly found well beyond their historical ranges in gardens, courtyards, and botanical collections."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Atlas",
+        "buttonLabel": "Full Habitat & Distribution guide for Tamarind",
+        "url": "https://atlas.plantipedia.org/species/tamarind",
+        "live": false,
+        "summary": "Native range maps, climate suitability zones, soil ecology, and global distribution history for Tamarind."
+      }
+    },
+    {
+      "id": "ecology",
+      "heading": "Ecology and reproduction",
+      "paragraphs": [
+        "Tamarind interacts closely with local soils, seasonal rainfall, and beneficial pollinators or wildlife typical of fruit tree habitats. Reproduction may occur through seeds, division, or vegetative propagation depending on the species and climate."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Origins",
+        "buttonLabel": "Explore Evolution & Ecology of Tamarind",
+        "url": "https://shahjahankabir22459-ship-it.github.io/plantipedia-origin/",
+        "live": true,
+        "summary": "Pollination relationships, ecological niches, and the deep evolutionary story connecting Tamarind to early plant lineages."
+      }
+    },
+    {
+      "id": "uses",
+      "heading": "Uses and importance",
+      "paragraphs": [
+        "Tamarind contributes ornamental beauty, ecological support, or practical value wherever it is grown. Many species in the genus Tamarindus hold cultural, culinary, medicinal, or landscape significance across regions."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Herbal & Uses",
+        "buttonLabel": "Full Uses & Ethnobotany article on Tamarind",
+        "url": "https://uses.plantipedia.org/species/tamarind",
+        "live": false,
+        "summary": "Cultural history, horticultural roles, documented traditional uses, and practical safety guidance for Tamarind."
+      }
+    },
+    {
+      "id": "cultivation",
+      "heading": "Cultivation and care",
+      "paragraphs": [
+        "Successful cultivation of Tamarind starts with matching its preferred sunlight exposure, well-draining growing medium, and balanced watering rhythm. Avoid waterlogged roots and monitor seasonal growth closely for best vigor."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Grow",
+        "buttonLabel": "Full Cultivation & Care guide for Tamarind",
+        "url": "https://grow.plantipedia.org/species/tamarind",
+        "live": false,
+        "summary": "Detailed watering cadence, soil recipes, fertilizer schedules, pruning calendars, and propagation methods for Tamarind."
+      }
+    }
+  ],
+  "relatedSlugs": [
+    "mango",
+    "jackfruit",
+    "guava"
+  ]
+}

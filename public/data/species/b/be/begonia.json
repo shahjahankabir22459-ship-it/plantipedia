@@ -1,0 +1,139 @@
+{
+  "schemaVersion": "2.0",
+  "slug": "begonia",
+  "legacyId": 44,
+  "status": "seed",
+  "inMyGarden": false,
+  "updatedAt": "2026-12-23",
+  "names": {
+    "common": "Begonia",
+    "scientific": "Begonia semperflorens",
+    "synonyms": [
+      "Wax Begonia",
+      "Fibrous Begonia"
+    ]
+  },
+  "classification": {
+    "Kingdom": "Plantae",
+    "Clade": "Tracheophytes",
+    "Order": "Recorded in full flora",
+    "Family": "Begonia lineage",
+    "Genus": "Begonia",
+    "Species": "Begonia semperflorens"
+  },
+  "category": "Flowering Plant",
+  "groups": [
+    "flowering-plants"
+  ],
+  "featured": false,
+  "summary": "Begonia (Begonia semperflorens) is a flowering plant valued for its distinctive form and presence across gardens, landscapes, and natural ecosystems. A diverse ornamental plant grown for its attractive foliage and colourful flowers.",
+  "theme": {
+    "accent": "#be123c",
+    "surface": "#fff1f3",
+    "ink": "#59081d"
+  },
+  "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Begonia_cucullata_%2817996084090%29.jpg/960px-Begonia_cucullata_%2817996084090%29.jpg",
+  "quickFacts": {
+    "Category": "Flowering Plant",
+    "Genus": "Begonia",
+    "Scientific Name": "Begonia semperflorens",
+    "Known Aliases": "Wax Begonia, Fibrous Begonia"
+  },
+  "sections": [
+    {
+      "id": "introduction",
+      "heading": "Introduction",
+      "paragraphs": [
+        "Begonia (Begonia semperflorens) is a flowering plant valued for its distinctive form and presence across gardens, landscapes, and natural ecosystems. A diverse ornamental plant grown for its attractive foliage and colourful flowers.",
+        "Depending on region and tradition, Begonia is also widely known as Wax Begonia, Fibrous Begonia."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "description",
+      "heading": "Botanical description",
+      "paragraphs": [
+        "Begonia exhibits the classic growth habit associated with flowering plant species in the genus Begonia. Its foliage, stems, and reproductive structures are adapted to thrive under favorable light and moisture conditions.",
+        "Within the broader Plantipedia archive, this primary description establishes clear taxonomic identity and distinguishing traits so readers can reliably recognize Begonia semperflorens alongside related species."
+      ],
+      "bullets": [
+        "Growth category: Flowering Plant",
+        "Scientific binomial: Begonia semperflorens",
+        "Genus: Begonia"
+      ]
+    },
+    {
+      "id": "classification",
+      "heading": "Scientific classification",
+      "paragraphs": [
+        "Begonia is formally classified under the genus Begonia in the kingdom Plantae."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "habitat",
+      "heading": "Habitat and distribution",
+      "paragraphs": [
+        "As a flowering plant, Begonia performs best in environments that match its natural light, temperature, and drainage preferences. Cultivated specimens are now commonly found well beyond their historical ranges in gardens, courtyards, and botanical collections."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Atlas",
+        "buttonLabel": "Full Habitat & Distribution guide for Begonia",
+        "url": "https://atlas.plantipedia.org/species/begonia",
+        "live": false,
+        "summary": "Native range maps, climate suitability zones, soil ecology, and global distribution history for Begonia."
+      }
+    },
+    {
+      "id": "ecology",
+      "heading": "Ecology and reproduction",
+      "paragraphs": [
+        "Begonia interacts closely with local soils, seasonal rainfall, and beneficial pollinators or wildlife typical of flowering plant habitats. Reproduction may occur through seeds, division, or vegetative propagation depending on the species and climate."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Origins",
+        "buttonLabel": "Explore Evolution & Ecology of Begonia",
+        "url": "https://shahjahankabir22459-ship-it.github.io/plantipedia-origin/",
+        "live": true,
+        "summary": "Pollination relationships, ecological niches, and the deep evolutionary story connecting Begonia to early plant lineages."
+      }
+    },
+    {
+      "id": "uses",
+      "heading": "Uses and importance",
+      "paragraphs": [
+        "Begonia contributes ornamental beauty, ecological support, or practical value wherever it is grown. Many species in the genus Begonia hold cultural, culinary, medicinal, or landscape significance across regions."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Herbal & Uses",
+        "buttonLabel": "Full Uses & Ethnobotany article on Begonia",
+        "url": "https://uses.plantipedia.org/species/begonia",
+        "live": false,
+        "summary": "Cultural history, horticultural roles, documented traditional uses, and practical safety guidance for Begonia."
+      }
+    },
+    {
+      "id": "cultivation",
+      "heading": "Cultivation and care",
+      "paragraphs": [
+        "Successful cultivation of Begonia starts with matching its preferred sunlight exposure, well-draining growing medium, and balanced watering rhythm. Avoid waterlogged roots and monitor seasonal growth closely for best vigor."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Grow",
+        "buttonLabel": "Full Cultivation & Care guide for Begonia",
+        "url": "https://grow.plantipedia.org/species/begonia",
+        "live": false,
+        "summary": "Detailed watering cadence, soil recipes, fertilizer schedules, pruning calendars, and propagation methods for Begonia."
+      }
+    }
+  ],
+  "relatedSlugs": [
+    "marigold",
+    "periwinkle",
+    "sunflower"
+  ]
+}

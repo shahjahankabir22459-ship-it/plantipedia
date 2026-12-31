@@ -1,0 +1,175 @@
+{
+  "schemaVersion": "2.0",
+  "slug": "ixora",
+  "legacyId": 1,
+  "status": "published",
+  "inMyGarden": true,
+  "updatedAt": "2026-12-23",
+  "names": {
+    "common": "Ixora",
+    "scientific": "Ixora coccinea",
+    "synonyms": [
+      "jungle geranium",
+      "jungle flame",
+      "flame of the woods",
+      "rangan"
+    ]
+  },
+  "classification": {
+    "Kingdom": "Plantae",
+    "Clade": "Eudicots",
+    "Order": "Gentianales",
+    "Family": "Rubiaceae",
+    "Genus": "Ixora",
+    "Species": "Ixora coccinea"
+  },
+  "category": "Flowering Shrub",
+  "groups": [
+    "flowering-plants",
+    "herbs-shrubs"
+  ],
+  "featured": true,
+  "summary": "Ixora is a genus of tropical flowering plants belonging to the family Rubiaceae . One of its best-known species is Ixora coccinea , commonly called jungle geranium, flame of the woods, or jungle flame.",
+  "theme": {
+    "accent": "#c2362b",
+    "surface": "#fdf1ef",
+    "ink": "#5a1611"
+  },
+  "heroImage": "./src/assets/images/species_ixora_1798024040807.jpg",
+  "quickFacts": {
+    "Family": "Rubiaceae",
+    "Plant type": "Evergreen shrub",
+    "Native range": "Tropical Asia",
+    "Flower colours": "Red, pink, orange, yellow, white",
+    "Sunlight": "Full sun to partial shade",
+    "Propagation": "Stem cuttings"
+  },
+  "sections": [
+    {
+      "id": "introduction",
+      "heading": "Introduction",
+      "paragraphs": [
+        "Ixora is a genus of tropical flowering plants belonging to the family Rubiaceae . One of its best-known species is Ixora coccinea , commonly called jungle geranium, flame of the woods, or jungle flame.",
+        "It is an evergreen shrub widely cultivated in tropical and subtropical gardens. Its most recognizable feature is its dense, rounded clusters of small, brightly coloured flowers. Depending on the cultivar, the flowers may be red, orange, pink, yellow, or white.",
+        "Because of its attractive flowers and ability to grow as a compact shrub, Ixora is commonly used in ornamental gardens, hedges, borders, and landscape designs."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "description",
+      "heading": "Botanical description",
+      "paragraphs": [
+        "Ixora coccinea is an evergreen, much-branched shrub. It generally grows to around 1–3 metres tall, although its size varies with growing conditions and pruning.",
+        "Its leaves are simple, opposite, glossy, and usually elliptic to oblong in shape. The leaves are dark green and have smooth margins.",
+        "The flowers are small and tubular, with four petals. They grow in dense terminal clusters, which create the plant's distinctive rounded flower heads. Flowering may occur throughout much of the year in warm tropical climates.",
+        "The fruit is a small, rounded berry that becomes dark purple to nearly black when mature."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "classification",
+      "heading": "Scientific classification",
+      "paragraphs": [
+        "The commonly cultivated jungle flame, Ixora coccinea , belongs to the coffee family, Rubiaceae."
+      ],
+      "bullets": [],
+      "note": "Taxonomic note: Ixora is a genus containing many species. This article focuses mainly on Ixora coccinea , rather than treating every Ixora species as identical."
+    },
+    {
+      "id": "habitat",
+      "heading": "Habitat and distribution",
+      "paragraphs": [
+        "Ixora coccinea is native to tropical parts of Asia, particularly the Indian subcontinent. It is associated with warm, humid environments and grows well in tropical and subtropical conditions.",
+        "Through ornamental cultivation, Ixora has become widespread in tropical regions around the world, including South and Southeast Asia, parts of Africa, the Caribbean, and Central America.",
+        "In its cultivated form, it is commonly found in home gardens, parks, roadsides, and landscaped public spaces. It generally performs best in warm locations with adequate sunlight and well-drained soil."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Atlas",
+        "buttonLabel": "Full Habitat & Distribution guide for Ixora",
+        "url": "https://atlas.plantipedia.org/species/ixora",
+        "live": false,
+        "summary": "Native range maps, climate suitability zones, soil ecology, and global distribution history for Ixora."
+      }
+    },
+    {
+      "id": "ecology",
+      "heading": "Ecology",
+      "paragraphs": [
+        "The tubular flowers of Ixora provide nectar that can attract butterflies and other nectar-feeding insects. Depending on the location, the flowers may also be visited by birds and other pollinators.",
+        "Its dense branching structure provides cover for small animals and insects. The plant can therefore contribute to the biodiversity of tropical gardens."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Origins",
+        "buttonLabel": "Explore Evolution & Ecology of Ixora",
+        "url": "https://shahjahankabir22459-ship-it.github.io/plantipedia-origin/",
+        "live": true,
+        "summary": "Pollination relationships, ecological niches, and the deep evolutionary story connecting Ixora to early plant lineages."
+      }
+    },
+    {
+      "id": "uses",
+      "heading": "Uses and importance",
+      "paragraphs": [
+        "Ixora is primarily cultivated as an ornamental plant. Its colourful flowers and dense evergreen foliage make it suitable for several landscaping purposes.",
+        "Ixora also has a history of use in traditional medicine in some regions. However, traditional uses should not be considered proof of medical effectiveness or safety."
+      ],
+      "bullets": [
+        "Garden decoration: Grown for its attractive flowers.",
+        "Hedges: Can be pruned into compact flowering hedges.",
+        "Landscape design: Used in parks, gardens, and public spaces.",
+        "Container gardening: Suitable for large pots and containers.",
+        "Pollinator gardens: Its flowers can provide nectar for visiting insects."
+      ],
+      "topicLink": {
+        "siteName": "Herbal & Uses",
+        "buttonLabel": "Full Uses & Ethnobotany article on Ixora",
+        "url": "https://uses.plantipedia.org/species/ixora",
+        "live": false,
+        "summary": "Cultural history, horticultural roles, documented traditional uses, and practical safety guidance for Ixora."
+      }
+    },
+    {
+      "id": "cultivation",
+      "heading": "Cultivation and care",
+      "paragraphs": [
+        "Ixora is relatively easy to grow in suitable tropical conditions. It can be cultivated in gardens or containers. Good sunlight, acidic soil, and proper watering help maintain healthy growth and flowering."
+      ],
+      "bullets": [
+        "Sunlight: Full sun to partial shade. More sunlight generally encourages better flowering.",
+        "Soil: Well-drained, fertile, slightly acidic soil.",
+        "Water: Water regularly, especially during dry periods. Avoid waterlogged soil.",
+        "Temperature: Prefers warm tropical conditions and is sensitive to cold.",
+        "Pruning: Light pruning after flowering helps maintain a compact shape.",
+        "Propagation: Commonly propagated through stem cuttings.",
+        "Fertilizer: Use a suitable fertilizer for acid-loving plants according to its label instructions."
+      ],
+      "note": "Growing tip: Ixora may develop yellow leaves when grown in alkaline soil. Slightly acidic soil can help the plant absorb essential nutrients more effectively.",
+      "topicLink": {
+        "siteName": "Plantipedia Grow",
+        "buttonLabel": "Full Cultivation & Care guide for Ixora",
+        "url": "https://grow.plantipedia.org/species/ixora",
+        "live": false,
+        "summary": "Detailed watering cadence, soil recipes, fertilizer schedules, pruning calendars, and propagation methods for Ixora."
+      }
+    },
+    {
+      "id": "facts",
+      "heading": "Interesting facts",
+      "paragraphs": [],
+      "bullets": [
+        "Ixora belongs to the same botanical family as coffee and gardenia.",
+        "Its flowers grow in dense clusters at the ends of branches.",
+        "Different cultivars produce flowers in several colours.",
+        "It is an evergreen shrub in warm tropical climates.",
+        "Regular pruning can help maintain its compact, bushy form."
+      ]
+    }
+  ],
+  "relatedSlugs": [
+    "rose",
+    "hibiscus",
+    "jasmine"
+  ]
+}

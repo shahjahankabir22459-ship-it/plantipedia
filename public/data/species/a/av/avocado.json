@@ -1,0 +1,151 @@
+{
+  "schemaVersion": "2.0",
+  "slug": "avocado",
+  "legacyId": 106,
+  "status": "published",
+  "inMyGarden": false,
+  "updatedAt": "2026-12-23",
+  "names": {
+    "common": "Avocado",
+    "scientific": "Persea americana",
+    "synonyms": [
+      "Alligator Pear",
+      "Avocado Tree"
+    ]
+  },
+  "classification": {
+    "Kingdom": "Plantae",
+    "Clade": "Tracheophytes",
+    "Order": "Recorded in full flora",
+    "Family": "Lauraceae",
+    "Genus": "Persea",
+    "Species": "Persea americana"
+  },
+  "category": "Fruit Tree",
+  "groups": [
+    "fruit-plants",
+    "trees-palms"
+  ],
+  "featured": false,
+  "summary": "Avocado ( Persea americana ) is an evergreen tree cultivated for its creamy, nutrient-rich fruit. Unlike most familiar sweet fruits, avocado flesh is rich in oils and has a mild, buttery texture.",
+  "theme": {
+    "accent": "#c26b0c",
+    "surface": "#fef5e8",
+    "ink": "#5c2f05"
+  },
+  "heroImage": "https://images.pexels.com/photos/31747250/pexels-photo-31747250.jpeg?auto=compress&cs=tinysrgb&w=1200",
+  "quickFacts": {
+    "Family": "Lauraceae",
+    "Plant type": "Evergreen fruit tree",
+    "Native range": "Central America and southern Mexico",
+    "Fruit / flower colour": "Green to dark purple skin; pale green flesh",
+    "Sunlight": "Full sun",
+    "Propagation": "Grafting; seeds for rootstocks",
+    "Fruit season": "Varies by cultivar and climate"
+  },
+  "sections": [
+    {
+      "id": "introduction",
+      "heading": "Introduction",
+      "paragraphs": [
+        "Avocado ( Persea americana ) is an evergreen tree cultivated for its creamy, nutrient-rich fruit. Unlike most familiar sweet fruits, avocado flesh is rich in oils and has a mild, buttery texture.",
+        "The crop originated in Central America and is now grown in tropical and subtropical regions, with many cultivars adapted to different climates."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "description",
+      "heading": "Botanical description",
+      "paragraphs": [
+        "Avocado trees have broad canopies, leathery evergreen leaves and small greenish-yellow flowers. Trees may become large if left unpruned, although orchard systems maintain more manageable heights.",
+        "The fruit is a large berry with a single seed. Its skin may be smooth or pebbled and green, purple or nearly black, depending on the cultivar. The flesh is pale green to yellow."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "classification",
+      "heading": "Scientific classification",
+      "paragraphs": [
+        "Avocado belongs to the laurel family, Lauraceae , order Laurales. Its scientific name is Persea americana ."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "habitat",
+      "heading": "Habitat and distribution",
+      "paragraphs": [
+        "Avocado originated in southern Mexico and Central America and is cultivated in many warm regions worldwide. Different horticultural races and cultivars have different temperature and humidity requirements.",
+        "The tree grows best in well-drained soil and is particularly sensitive to root damage from waterlogging. Young trees benefit from protection against strong winds and intense heat."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Atlas",
+        "buttonLabel": "Full Habitat & Distribution guide for Avocado",
+        "url": "https://atlas.plantipedia.org/species/avocado",
+        "live": false,
+        "summary": "Native range maps, climate suitability zones, soil ecology, and global distribution history for Avocado."
+      }
+    },
+    {
+      "id": "ecology",
+      "heading": "Ecology and pollination",
+      "paragraphs": [
+        "Avocado flowers have a distinctive flowering sequence in which the female and male phases occur at different times. Some cultivars are grouped into flowering types A and B to improve cross-pollination in orchards.",
+        "Bees and other insects visit the flowers and can transfer pollen. Fruit set is influenced by temperature, cultivar compatibility and pollinator activity."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Origins",
+        "buttonLabel": "Explore Evolution & Ecology of Avocado",
+        "url": "https://shahjahankabir22459-ship-it.github.io/plantipedia-origin/",
+        "live": true,
+        "summary": "Pollination relationships, ecological niches, and the deep evolutionary story connecting Avocado to early plant lineages."
+      }
+    },
+    {
+      "id": "uses",
+      "heading": "Uses and importance",
+      "paragraphs": [
+        "Avocado is eaten fresh and used in salads, spreads, sauces and desserts. Its oil is used in food and personal-care products.",
+        "The crop has become economically important in international fruit markets, although successful production requires careful water and orchard management."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Herbal & Uses",
+        "buttonLabel": "Full Uses & Ethnobotany article on Avocado",
+        "url": "https://uses.plantipedia.org/species/avocado",
+        "live": false,
+        "summary": "Cultural history, horticultural roles, documented traditional uses, and practical safety guidance for Avocado."
+      }
+    },
+    {
+      "id": "cultivation",
+      "heading": "Cultivation and care",
+      "paragraphs": [
+        "Plant grafted trees in a sunny site with excellent drainage. Avoid planting in heavy, waterlogged soil; raised planting areas may help where drainage is poor.",
+        "Water regularly while young, then manage irrigation according to rainfall and soil conditions. Mulch the root zone without piling material against the trunk, and prune to maintain a strong framework."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Grow",
+        "buttonLabel": "Full Cultivation & Care guide for Avocado",
+        "url": "https://grow.plantipedia.org/species/avocado",
+        "live": false,
+        "summary": "Detailed watering cadence, soil recipes, fertilizer schedules, pruning calendars, and propagation methods for Avocado."
+      }
+    },
+    {
+      "id": "facts",
+      "heading": "Interesting facts",
+      "paragraphs": [
+        "Avocado is botanically a berry with one large seed. Its edible flesh contains more fat than most commonly eaten fruits, with much of it being monounsaturated oil."
+      ],
+      "bullets": []
+    }
+  ],
+  "relatedSlugs": [
+    "mango",
+    "jackfruit",
+    "guava"
+  ]
+}

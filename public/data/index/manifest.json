@@ -1,0 +1,82 @@
+{
+  "schemaVersion": "2.0",
+  "mothership": "Plantipedia",
+  "totalSpecies": 107,
+  "updatedAt": "2026-12-23",
+  "featuredSlugs": [
+    "mango",
+    "hibiscus",
+    "lotus",
+    "marigold",
+    "ixora",
+    "rose"
+  ],
+  "shards": [
+    "a",
+    "b",
+    "c",
+    "d",
+    "e",
+    "f",
+    "g",
+    "h",
+    "i",
+    "j",
+    "k",
+    "l",
+    "m",
+    "n",
+    "o",
+    "p",
+    "r",
+    "s",
+    "t",
+    "v",
+    "w",
+    "z"
+  ],
+  "groups": [
+    {
+      "slug": "flowering-plants",
+      "label": "Flowering Plants",
+      "accent": "#be123c",
+      "surface": "#fff1f3",
+      "count": 57
+    },
+    {
+      "slug": "fruit-plants",
+      "label": "Fruit Plants",
+      "accent": "#c26b0c",
+      "surface": "#fef5e8",
+      "count": 18
+    },
+    {
+      "slug": "trees-palms",
+      "label": "Trees & Palms",
+      "accent": "#166534",
+      "surface": "#edf7f0",
+      "count": 20
+    },
+    {
+      "slug": "herbs-shrubs",
+      "label": "Herbs & Shrubs",
+      "accent": "#15803d",
+      "surface": "#eef9f1",
+      "count": 24
+    },
+    {
+      "slug": "succulents-cacti",
+      "label": "Succulents & Cacti",
+      "accent": "#b45309",
+      "surface": "#fdf4eb",
+      "count": 8
+    },
+    {
+      "slug": "indoor-climbers",
+      "label": "Indoor & Climbers",
+      "accent": "#0f766e",
+      "surface": "#effaf8",
+      "count": 17
+    }
+  ]
+}

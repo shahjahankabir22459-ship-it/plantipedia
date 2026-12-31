@@ -1,0 +1,151 @@
+{
+  "schemaVersion": "2.0",
+  "slug": "morning-glory",
+  "legacyId": 25,
+  "status": "published",
+  "inMyGarden": false,
+  "updatedAt": "2026-12-23",
+  "names": {
+    "common": "Morning Glory",
+    "scientific": "Ipomoea purpurea",
+    "synonyms": [
+      "Common Morning Glory",
+      "Purple Morning Glory"
+    ]
+  },
+  "classification": {
+    "Kingdom": "Plantae",
+    "Clade": "Tracheophytes",
+    "Order": "Recorded in full flora",
+    "Family": "Convolvulaceae",
+    "Genus": "Ipomoea",
+    "Species": "Ipomoea purpurea"
+  },
+  "category": "Flowering Climber",
+  "groups": [
+    "flowering-plants",
+    "indoor-climbers"
+  ],
+  "featured": false,
+  "summary": "Common morning glory ( Ipomoea purpurea ) is a fast-growing annual vine known for its trumpet-shaped flowers that commonly open in the morning. It belongs to the morning glory family, Convolvulaceae .",
+  "theme": {
+    "accent": "#be123c",
+    "surface": "#fff1f3",
+    "ink": "#59081d"
+  },
+  "heroImage": "https://images.pexels.com/photos/16690234/pexels-photo-16690234.jpeg?auto=compress&cs=tinysrgb&w=1200",
+  "quickFacts": {
+    "Family": "Convolvulaceae",
+    "Plant type": "Annual twining climber",
+    "Native range": "Tropical America",
+    "Flower colour": "Purple, blue, pink, magenta and white",
+    "Sunlight": "Full sun",
+    "Propagation": "Seeds",
+    "Flowering season": "Warm growing season"
+  },
+  "sections": [
+    {
+      "id": "introduction",
+      "heading": "Introduction",
+      "paragraphs": [
+        "Common morning glory ( Ipomoea purpurea ) is a fast-growing annual vine known for its trumpet-shaped flowers that commonly open in the morning. It belongs to the morning glory family, Convolvulaceae .",
+        "The plant is widely grown on trellises, fences and garden supports. Its rapid growth and colourful flowers make it a familiar ornamental climber in warm regions."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "description",
+      "heading": "Botanical description",
+      "paragraphs": [
+        "The vine has slender twining stems that climb by winding around nearby supports. Leaves are generally heart-shaped, alternate and borne on long stalks.",
+        "Flowers are funnel- or trumpet-shaped, usually purple, blue, pink or white, and are borne singly or in small clusters from the leaf axils. The fruit is a rounded capsule containing dark seeds."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "classification",
+      "heading": "Scientific classification",
+      "paragraphs": [
+        "Morning glory belongs to the family Convolvulaceae . Classification: Kingdom Plantae; Angiosperms; Eudicots; Order Solanales; Family Convolvulaceae; Genus Ipomoea ; Species Ipomoea purpurea ."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "habitat",
+      "heading": "Habitat and distribution",
+      "paragraphs": [
+        "The species is native to tropical America and has been introduced and cultivated in many warm and temperate regions. It can escape cultivation and naturalise in disturbed places.",
+        "It grows in sunny open habitats, along fences and in cultivated gardens. The vine needs a structure to climb and performs best in warm weather."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Atlas",
+        "buttonLabel": "Full Habitat & Distribution guide for Morning Glory",
+        "url": "https://atlas.plantipedia.org/species/morning-glory",
+        "live": false,
+        "summary": "Native range maps, climate suitability zones, soil ecology, and global distribution history for Morning Glory."
+      }
+    },
+    {
+      "id": "ecology",
+      "heading": "Ecology and pollination",
+      "paragraphs": [
+        "The funnel-shaped flowers attract bees, butterflies and other flower-visiting insects. Flower opening and nectar availability can vary with weather and time of day.",
+        "As a vigorous vine, morning glory can cover supports quickly. In some regions it self-seeds readily, so gardeners should prevent unwanted spread where it is considered invasive."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Origins",
+        "buttonLabel": "Explore Evolution & Ecology of Morning Glory",
+        "url": "https://shahjahankabir22459-ship-it.github.io/plantipedia-origin/",
+        "live": true,
+        "summary": "Pollination relationships, ecological niches, and the deep evolutionary story connecting Morning Glory to early plant lineages."
+      }
+    },
+    {
+      "id": "uses",
+      "heading": "Uses and importance",
+      "paragraphs": [
+        "Morning glory is cultivated chiefly as an ornamental climber.",
+        "It is used to cover fences, arches, trellises and unsightly garden structures. Its flowers provide seasonal nectar and pollen resources. Seeds should not be consumed; some morning glory species contain compounds that can be harmful."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Herbal & Uses",
+        "buttonLabel": "Full Uses & Ethnobotany article on Morning Glory",
+        "url": "https://uses.plantipedia.org/species/morning-glory",
+        "live": false,
+        "summary": "Cultural history, horticultural roles, documented traditional uses, and practical safety guidance for Morning Glory."
+      }
+    },
+    {
+      "id": "cultivation",
+      "heading": "Cultivation and care",
+      "paragraphs": [
+        "Sow seeds in a sunny location after soaking or lightly nicking the hard seed coat to improve water uptake. Provide a trellis or other support soon after germination.",
+        "Use moderately fertile, well-drained soil. Water during dry spells, but avoid excessive nitrogen, which can produce abundant foliage with fewer flowers. Trim vines to control their spread and collect seed pods if self-seeding is not wanted."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Grow",
+        "buttonLabel": "Full Cultivation & Care guide for Morning Glory",
+        "url": "https://grow.plantipedia.org/species/morning-glory",
+        "live": false,
+        "summary": "Detailed watering cadence, soil recipes, fertilizer schedules, pruning calendars, and propagation methods for Morning Glory."
+      }
+    },
+    {
+      "id": "facts",
+      "heading": "Interesting facts",
+      "paragraphs": [
+        "Many morning glory flowers open early in the day and may close by afternoon, especially in bright sunlight. The genus Ipomoea includes hundreds of species, including sweet potato ( Ipomoea batatas )."
+      ],
+      "bullets": []
+    }
+  ],
+  "relatedSlugs": [
+    "bougainvillea",
+    "passion-flower",
+    "butterfly-pea"
+  ]
+}

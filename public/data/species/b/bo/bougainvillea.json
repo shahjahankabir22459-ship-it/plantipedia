@@ -1,0 +1,177 @@
+{
+  "schemaVersion": "2.0",
+  "slug": "bougainvillea",
+  "legacyId": 10,
+  "status": "published",
+  "inMyGarden": false,
+  "updatedAt": "2026-12-23",
+  "names": {
+    "common": "Bougainvillea",
+    "scientific": "Bougainvillea glabra",
+    "synonyms": [
+      "bougainvillea flower",
+      "bougainvillea plant",
+      "paper flower",
+      "boganbel"
+    ]
+  },
+  "classification": {
+    "Kingdom": "Plantae",
+    "Clade": "Eudicots",
+    "Order": "Caryophyllales",
+    "Family": "Nyctaginaceae",
+    "Genus": "Bougainvillea",
+    "Species": "Bougainvillea glabra"
+  },
+  "category": "Flowering Climber",
+  "groups": [
+    "flowering-plants",
+    "indoor-climbers"
+  ],
+  "featured": false,
+  "summary": "A woody ornamental climber known for its brilliant and colourful flower-like bracts.",
+  "theme": {
+    "accent": "#be123c",
+    "surface": "#fff1f3",
+    "ink": "#59081d"
+  },
+  "heroImage": "https://images.pexels.com/photos/14817403/pexels-photo-14817403.jpeg?auto=compress&cs=tinysrgb&w=1200",
+  "quickFacts": {
+    "Family": "Nyctaginaceae",
+    "Plant type": "Woody climber or shrub",
+    "Native range": "South America",
+    "Flower colour": "Pink, magenta, purple, red, orange, white and yellow",
+    "Sunlight": "Full sun",
+    "Propagation": "Stem cuttings; layering",
+    "Flowering season": "Warm, sunny periods",
+    "Main value": "Ornamental bracts; hedges and screens"
+  },
+  "sections": [
+    {
+      "id": "introduction",
+      "heading": "Introduction",
+      "paragraphs": [
+        "Bougainvillea ( Bougainvillea glabra ) is a vigorous woody ornamental plant in the four-o'clock family, Nyctaginaceae . It is famous for its brilliant coloured displays, which are produced mainly by papery bracts surrounding small, relatively inconspicuous flowers.",
+        "Native to South America, bougainvillea is now planted in warm regions around the world. It is commonly trained over walls, fences, pergolas and arches, and can also be maintained as a shrub or container plant."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "description",
+      "heading": "Botanical description",
+      "paragraphs": [
+        "Bougainvillea glabra is a woody, scrambling shrub or climber with long branches. Many forms have curved thorns that help the plant hold onto nearby supports as it grows.",
+        "The leaves are simple, alternate and generally ovate, with smooth margins. They are usually green, although leaf colour and plant habit can vary among cultivated selections.",
+        "The true flowers are small and tubular, commonly appearing in groups of three. Each flower is surrounded by three conspicuous papery bracts. These bracts may be magenta, purple, pink, red, orange, white or other colours depending on the species and cultivar.",
+        "The colourful bracts are often mistaken for petals. Their thin, papery texture and long-lasting display make bougainvillea especially noticeable when the plant is in bloom."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "classification",
+      "heading": "Scientific classification",
+      "paragraphs": [
+        "Bougainvillea belongs to the family Nyctaginaceae . Its classification is summarised below."
+      ],
+      "bullets": [],
+      "note": "Botanical fact: The bright pink or purple display is made by bracts; the actual flowers are the small structures at their centre."
+    },
+    {
+      "id": "habitat",
+      "heading": "Habitat and distribution",
+      "paragraphs": [
+        "Species of Bougainvillea originate in South America, where they occur in warm environments. Bougainvillea glabra is associated with Brazil and nearby parts of the region.",
+        "Through ornamental cultivation, bougainvillea has become widespread in tropical and subtropical countries. It is commonly planted in South Asia, Southeast Asia, Africa, the Mediterranean region and warm parts of the Americas.",
+        "It tolerates heat and periods of relatively dry weather once established. In Bangladesh it is frequently grown in gardens, along boundary walls and in large pots in sunny locations."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Atlas",
+        "buttonLabel": "Full Habitat & Distribution guide for Bougainvillea",
+        "url": "https://atlas.plantipedia.org/species/bougainvillea",
+        "live": false,
+        "summary": "Native range maps, climate suitability zones, soil ecology, and global distribution history for Bougainvillea."
+      }
+    },
+    {
+      "id": "ecology",
+      "heading": "Ecology and pollination",
+      "paragraphs": [
+        "The small true flowers can provide nectar to visiting insects. Pollinators may include butterflies, bees and other insects, depending on the local environment.",
+        "The conspicuous bracts function mainly as visual displays around the flowers. After pollination, the plant may produce a small, dry fruit, though fruiting is not a prominent feature of most garden specimens.",
+        "Bougainvillea can provide shelter and structure in gardens, but its thorny branches should be positioned carefully near paths and frequently used spaces."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Origins",
+        "buttonLabel": "Explore Evolution & Ecology of Bougainvillea",
+        "url": "https://shahjahankabir22459-ship-it.github.io/plantipedia-origin/",
+        "live": true,
+        "summary": "Pollination relationships, ecological niches, and the deep evolutionary story connecting Bougainvillea to early plant lineages."
+      }
+    },
+    {
+      "id": "uses",
+      "heading": "Uses and importance",
+      "paragraphs": [
+        "Bougainvillea is valued mainly for its ornamental qualities and its role in gardens, landscapes and horticulture."
+      ],
+      "bullets": [
+        "Ornamental displays: Grown for its colourful bracts in gardens, parks, roadsides and public landscapes.",
+        "Walls and fences: Can be trained over boundary walls, fences, pergolas and arches to create flowering screens.",
+        "Hedges: Its dense, thorny growth can form a protective boundary when regularly trained and pruned.",
+        "Container gardening: Dwarf and compact cultivars can be grown in large pots and trained as shrubs or small standards.",
+        "Landscape design: Used to add strong colour to dry, sunny gardens and other warm-climate landscapes."
+      ],
+      "topicLink": {
+        "siteName": "Herbal & Uses",
+        "buttonLabel": "Full Uses & Ethnobotany article on Bougainvillea",
+        "url": "https://uses.plantipedia.org/species/bougainvillea",
+        "live": false,
+        "summary": "Cultural history, horticultural roles, documented traditional uses, and practical safety guidance for Bougainvillea."
+      }
+    },
+    {
+      "id": "cultivation",
+      "heading": "Cultivation and care",
+      "paragraphs": [
+        "Bougainvillea can be grown successfully when its basic requirements for light, soil, water and seasonal care are met."
+      ],
+      "bullets": [
+        "Sunlight: Requires full sun for the best flowering. Shaded positions often produce more leaves and fewer bracts.",
+        "Soil: Prefers well-drained soil and does not tolerate prolonged waterlogging.",
+        "Water: Water deeply while establishing; once established, allow the soil to dry somewhat between watering.",
+        "Temperature: Thrives in warm conditions and is sensitive to frost.",
+        "Pruning: Prune after a flowering flush to control size and encourage new flowering shoots. Wear gloves because branches may be thorny.",
+        "Fertilizer: Use fertilizer sparingly. Excessive nitrogen can encourage leafy growth at the expense of flowering.",
+        "Propagation: Semi-hardwood cuttings and layering are common methods.",
+        "Support: Provide a strong trellis, fence or other support when growing it as a climber."
+      ],
+      "note": "Growing tip: Match watering and pruning to the plant's growth cycle, and ensure that the roots are not left in waterlogged soil.",
+      "topicLink": {
+        "siteName": "Plantipedia Grow",
+        "buttonLabel": "Full Cultivation & Care guide for Bougainvillea",
+        "url": "https://grow.plantipedia.org/species/bougainvillea",
+        "live": false,
+        "summary": "Detailed watering cadence, soil recipes, fertilizer schedules, pruning calendars, and propagation methods for Bougainvillea."
+      }
+    },
+    {
+      "id": "facts",
+      "heading": "Interesting facts",
+      "paragraphs": [],
+      "bullets": [
+        "The colourful parts commonly called bougainvillea flowers are actually modified leaves known as bracts.",
+        "Each cluster commonly surrounds three small true flowers.",
+        "Bougainvillea was named in honour of the French explorer Louis Antoine de Bougainville.",
+        "Many cultivars are thorny, though thornless or less-thorny selections are also available.",
+        "Strong sunlight and restrained watering often encourage more abundant bract colour."
+      ]
+    }
+  ],
+  "relatedSlugs": [
+    "morning-glory",
+    "passion-flower",
+    "butterfly-pea"
+  ]
+}

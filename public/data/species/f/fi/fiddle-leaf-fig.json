@@ -1,0 +1,139 @@
+{
+  "schemaVersion": "2.0",
+  "slug": "fiddle-leaf-fig",
+  "legacyId": 72,
+  "status": "seed",
+  "inMyGarden": false,
+  "updatedAt": "2026-12-23",
+  "names": {
+    "common": "Fiddle-leaf Fig",
+    "scientific": "Ficus lyrata",
+    "synonyms": [
+      "Banjo Fig",
+      "Fiddle Leaf"
+    ]
+  },
+  "classification": {
+    "Kingdom": "Plantae",
+    "Clade": "Tracheophytes",
+    "Order": "Recorded in full flora",
+    "Family": "Ficus lineage",
+    "Genus": "Ficus",
+    "Species": "Ficus lyrata"
+  },
+  "category": "Indoor Plant",
+  "groups": [
+    "indoor-climbers"
+  ],
+  "featured": false,
+  "summary": "Fiddle-leaf Fig (Ficus lyrata) is a indoor plant valued for its distinctive form and presence across gardens, landscapes, and natural ecosystems. A tropical evergreen tree with large, violin-shaped leaves.",
+  "theme": {
+    "accent": "#047857",
+    "surface": "#ecfaf4",
+    "ink": "#064e3b"
+  },
+  "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Starr_031108-0130_Ficus_lyrata.jpg/960px-Starr_031108-0130_Ficus_lyrata.jpg",
+  "quickFacts": {
+    "Category": "Indoor Plant",
+    "Genus": "Ficus",
+    "Scientific Name": "Ficus lyrata",
+    "Known Aliases": "Banjo Fig, Fiddle Leaf"
+  },
+  "sections": [
+    {
+      "id": "introduction",
+      "heading": "Introduction",
+      "paragraphs": [
+        "Fiddle-leaf Fig (Ficus lyrata) is a indoor plant valued for its distinctive form and presence across gardens, landscapes, and natural ecosystems. A tropical evergreen tree with large, violin-shaped leaves.",
+        "Depending on region and tradition, Fiddle-leaf Fig is also widely known as Banjo Fig, Fiddle Leaf."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "description",
+      "heading": "Botanical description",
+      "paragraphs": [
+        "Fiddle-leaf Fig exhibits the classic growth habit associated with indoor plant species in the genus Ficus. Its foliage, stems, and reproductive structures are adapted to thrive under favorable light and moisture conditions.",
+        "Within the broader Plantipedia archive, this primary description establishes clear taxonomic identity and distinguishing traits so readers can reliably recognize Ficus lyrata alongside related species."
+      ],
+      "bullets": [
+        "Growth category: Indoor Plant",
+        "Scientific binomial: Ficus lyrata",
+        "Genus: Ficus"
+      ]
+    },
+    {
+      "id": "classification",
+      "heading": "Scientific classification",
+      "paragraphs": [
+        "Fiddle-leaf Fig is formally classified under the genus Ficus in the kingdom Plantae."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "habitat",
+      "heading": "Habitat and distribution",
+      "paragraphs": [
+        "As a indoor plant, Fiddle-leaf Fig performs best in environments that match its natural light, temperature, and drainage preferences. Cultivated specimens are now commonly found well beyond their historical ranges in gardens, courtyards, and botanical collections."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Atlas",
+        "buttonLabel": "Full Habitat & Distribution guide for Fiddle-leaf Fig",
+        "url": "https://atlas.plantipedia.org/species/fiddle-leaf-fig",
+        "live": false,
+        "summary": "Native range maps, climate suitability zones, soil ecology, and global distribution history for Fiddle-leaf Fig."
+      }
+    },
+    {
+      "id": "ecology",
+      "heading": "Ecology and reproduction",
+      "paragraphs": [
+        "Fiddle-leaf Fig interacts closely with local soils, seasonal rainfall, and beneficial pollinators or wildlife typical of indoor plant habitats. Reproduction may occur through seeds, division, or vegetative propagation depending on the species and climate."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Origins",
+        "buttonLabel": "Explore Evolution & Ecology of Fiddle-leaf Fig",
+        "url": "https://shahjahankabir22459-ship-it.github.io/plantipedia-origin/",
+        "live": true,
+        "summary": "Pollination relationships, ecological niches, and the deep evolutionary story connecting Fiddle-leaf Fig to early plant lineages."
+      }
+    },
+    {
+      "id": "uses",
+      "heading": "Uses and importance",
+      "paragraphs": [
+        "Fiddle-leaf Fig contributes ornamental beauty, ecological support, or practical value wherever it is grown. Many species in the genus Ficus hold cultural, culinary, medicinal, or landscape significance across regions."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Herbal & Uses",
+        "buttonLabel": "Full Uses & Ethnobotany article on Fiddle-leaf Fig",
+        "url": "https://uses.plantipedia.org/species/fiddle-leaf-fig",
+        "live": false,
+        "summary": "Cultural history, horticultural roles, documented traditional uses, and practical safety guidance for Fiddle-leaf Fig."
+      }
+    },
+    {
+      "id": "cultivation",
+      "heading": "Cultivation and care",
+      "paragraphs": [
+        "Successful cultivation of Fiddle-leaf Fig starts with matching its preferred sunlight exposure, well-draining growing medium, and balanced watering rhythm. Avoid waterlogged roots and monitor seasonal growth closely for best vigor."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Grow",
+        "buttonLabel": "Full Cultivation & Care guide for Fiddle-leaf Fig",
+        "url": "https://grow.plantipedia.org/species/fiddle-leaf-fig",
+        "live": false,
+        "summary": "Detailed watering cadence, soil recipes, fertilizer schedules, pruning calendars, and propagation methods for Fiddle-leaf Fig."
+      }
+    }
+  ],
+  "relatedSlugs": [
+    "peace-lily",
+    "snake-plant",
+    "zz-plant"
+  ]
+}

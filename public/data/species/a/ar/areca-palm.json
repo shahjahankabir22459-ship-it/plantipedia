@@ -1,0 +1,137 @@
+{
+  "schemaVersion": "2.0",
+  "slug": "areca-palm",
+  "legacyId": 70,
+  "status": "seed",
+  "inMyGarden": false,
+  "updatedAt": "2026-12-23",
+  "names": {
+    "common": "Areca Palm",
+    "scientific": "Dypsis lutescens",
+    "synonyms": [
+      "Butterfly Palm",
+      "Golden Cane Palm"
+    ]
+  },
+  "classification": {
+    "Kingdom": "Plantae",
+    "Clade": "Tracheophytes",
+    "Order": "Recorded in full flora",
+    "Family": "Dypsis lineage",
+    "Genus": "Dypsis",
+    "Species": "Dypsis lutescens"
+  },
+  "category": "Palm",
+  "groups": [
+    "trees-palms"
+  ],
+  "featured": false,
+  "summary": "Areca Palm (Dypsis lutescens) is a palm valued for its distinctive form and presence across gardens, landscapes, and natural ecosystems. A tropical palm with graceful feather-like fronds, widely grown as an ornamental plant.",
+  "theme": {
+    "accent": "#166534",
+    "surface": "#edf7f0",
+    "ink": "#0c391d"
+  },
+  "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/%E6%95%A3%E5%B0%BE%E8%91%B5Dypsis_lutescens_20210511145013_05.jpg/960px-%E6%95%A3%E5%B0%BE%E8%91%B5Dypsis_lutescens_20210511145013_05.jpg",
+  "quickFacts": {
+    "Category": "Palm",
+    "Genus": "Dypsis",
+    "Scientific Name": "Dypsis lutescens",
+    "Known Aliases": "Butterfly Palm, Golden Cane Palm"
+  },
+  "sections": [
+    {
+      "id": "introduction",
+      "heading": "Introduction",
+      "paragraphs": [
+        "Areca Palm (Dypsis lutescens) is a palm valued for its distinctive form and presence across gardens, landscapes, and natural ecosystems. A tropical palm with graceful feather-like fronds, widely grown as an ornamental plant.",
+        "Depending on region and tradition, Areca Palm is also widely known as Butterfly Palm, Golden Cane Palm."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "description",
+      "heading": "Botanical description",
+      "paragraphs": [
+        "Areca Palm exhibits the classic growth habit associated with palm species in the genus Dypsis. Its foliage, stems, and reproductive structures are adapted to thrive under favorable light and moisture conditions.",
+        "Within the broader Plantipedia archive, this primary description establishes clear taxonomic identity and distinguishing traits so readers can reliably recognize Dypsis lutescens alongside related species."
+      ],
+      "bullets": [
+        "Growth category: Palm",
+        "Scientific binomial: Dypsis lutescens",
+        "Genus: Dypsis"
+      ]
+    },
+    {
+      "id": "classification",
+      "heading": "Scientific classification",
+      "paragraphs": [
+        "Areca Palm is formally classified under the genus Dypsis in the kingdom Plantae."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "habitat",
+      "heading": "Habitat and distribution",
+      "paragraphs": [
+        "As a palm, Areca Palm performs best in environments that match its natural light, temperature, and drainage preferences. Cultivated specimens are now commonly found well beyond their historical ranges in gardens, courtyards, and botanical collections."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Atlas",
+        "buttonLabel": "Full Habitat & Distribution guide for Areca Palm",
+        "url": "https://atlas.plantipedia.org/species/areca-palm",
+        "live": false,
+        "summary": "Native range maps, climate suitability zones, soil ecology, and global distribution history for Areca Palm."
+      }
+    },
+    {
+      "id": "ecology",
+      "heading": "Ecology and reproduction",
+      "paragraphs": [
+        "Areca Palm interacts closely with local soils, seasonal rainfall, and beneficial pollinators or wildlife typical of palm habitats. Reproduction may occur through seeds, division, or vegetative propagation depending on the species and climate."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Origins",
+        "buttonLabel": "Explore Evolution & Ecology of Areca Palm",
+        "url": "https://shahjahankabir22459-ship-it.github.io/plantipedia-origin/",
+        "live": true,
+        "summary": "Pollination relationships, ecological niches, and the deep evolutionary story connecting Areca Palm to early plant lineages."
+      }
+    },
+    {
+      "id": "uses",
+      "heading": "Uses and importance",
+      "paragraphs": [
+        "Areca Palm contributes ornamental beauty, ecological support, or practical value wherever it is grown. Many species in the genus Dypsis hold cultural, culinary, medicinal, or landscape significance across regions."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Herbal & Uses",
+        "buttonLabel": "Full Uses & Ethnobotany article on Areca Palm",
+        "url": "https://uses.plantipedia.org/species/areca-palm",
+        "live": false,
+        "summary": "Cultural history, horticultural roles, documented traditional uses, and practical safety guidance for Areca Palm."
+      }
+    },
+    {
+      "id": "cultivation",
+      "heading": "Cultivation and care",
+      "paragraphs": [
+        "Successful cultivation of Areca Palm starts with matching its preferred sunlight exposure, well-draining growing medium, and balanced watering rhythm. Avoid waterlogged roots and monitor seasonal growth closely for best vigor."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Grow",
+        "buttonLabel": "Full Cultivation & Care guide for Areca Palm",
+        "url": "https://grow.plantipedia.org/species/areca-palm",
+        "live": false,
+        "summary": "Detailed watering cadence, soil recipes, fertilizer schedules, pruning calendars, and propagation methods for Areca Palm."
+      }
+    }
+  ],
+  "relatedSlugs": [
+    "coconut"
+  ]
+}

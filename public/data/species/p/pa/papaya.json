@@ -1,0 +1,150 @@
+{
+  "schemaVersion": "2.0",
+  "slug": "papaya",
+  "legacyId": 85,
+  "status": "published",
+  "inMyGarden": false,
+  "updatedAt": "2026-12-23",
+  "names": {
+    "common": "Papaya",
+    "scientific": "Carica papaya",
+    "synonyms": [
+      "Papaw",
+      "Pawpaw"
+    ]
+  },
+  "classification": {
+    "Kingdom": "Plantae",
+    "Clade": "Tracheophytes",
+    "Order": "Recorded in full flora",
+    "Family": "Caricaceae",
+    "Genus": "Carica",
+    "Species": "Carica papaya"
+  },
+  "category": "Fruit Plant",
+  "groups": [
+    "fruit-plants"
+  ],
+  "featured": false,
+  "summary": "Papaya ( Carica papaya ) is a fast-growing tropical fruit plant known for its large edible fruits and rapid production. It is widely cultivated in home gardens and commercial farms.",
+  "theme": {
+    "accent": "#c26b0c",
+    "surface": "#fef5e8",
+    "ink": "#5c2f05"
+  },
+  "heroImage": "https://images.pexels.com/photos/14100444/pexels-photo-14100444.jpeg?auto=compress&cs=tinysrgb&w=1200",
+  "quickFacts": {
+    "Family": "Caricaceae",
+    "Plant type": "Fast-growing, usually short-lived tree-like herb",
+    "Native range": "Southern Mexico and Central America",
+    "Fruit appearance": "Green when unripe; yellow or orange when ripe, with orange or red flesh",
+    "Sunlight": "Full sun",
+    "Propagation": "Seeds",
+    "Fruit season": "Year-round in warm tropical climates"
+  },
+  "sections": [
+    {
+      "id": "introduction",
+      "heading": "Introduction",
+      "paragraphs": [
+        "Papaya ( Carica papaya ) is a fast-growing tropical fruit plant known for its large edible fruits and rapid production. It is widely cultivated in home gardens and commercial farms.",
+        "The fruit is eaten ripe or used green in salads and cooked dishes. Papaya is also valued as a source of the enzyme papain, which is used in food processing."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "description",
+      "heading": "Botanical description",
+      "paragraphs": [
+        "Papaya has a soft, usually unbranched or sparsely branched stem topped by a crown of large, deeply lobed leaves on long hollow petioles. It is tree-like in appearance but does not develop typical woody growth.",
+        "Plants may bear male, female or bisexual flowers, depending on cultivar and plant sex expression. The fruit is a large fleshy berry with a central cavity containing many black seeds."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "classification",
+      "heading": "Scientific classification",
+      "paragraphs": [
+        "Papaya belongs to the family Caricaceae , order Brassicales. Its genus is Carica and its species is Carica papaya ."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "habitat",
+      "heading": "Habitat and distribution",
+      "paragraphs": [
+        "Papaya originated in southern Mexico and Central America and is now grown throughout tropical and warm subtropical regions. It performs best in frost-free areas with warmth and good drainage.",
+        "In Bangladesh, papaya is commonly grown in homestead gardens and commercial plots. Waterlogged soil and strong winds can damage plants."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Atlas",
+        "buttonLabel": "Full Habitat & Distribution guide for Papaya",
+        "url": "https://atlas.plantipedia.org/species/papaya",
+        "live": false,
+        "summary": "Native range maps, climate suitability zones, soil ecology, and global distribution history for Papaya."
+      }
+    },
+    {
+      "id": "ecology",
+      "heading": "Ecology and pollination",
+      "paragraphs": [
+        "Papaya flowers may be pollinated by insects, including moths and bees. Flower type and pollination requirements vary among cultivars.",
+        "The numerous seeds are dispersed when animals consume ripe fruit. Seedlings grow quickly, allowing the plant to establish and begin fruiting relatively early."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Origins",
+        "buttonLabel": "Explore Evolution & Ecology of Papaya",
+        "url": "https://shahjahankabir22459-ship-it.github.io/plantipedia-origin/",
+        "live": true,
+        "summary": "Pollination relationships, ecological niches, and the deep evolutionary story connecting Papaya to early plant lineages."
+      }
+    },
+    {
+      "id": "uses",
+      "heading": "Uses and importance",
+      "paragraphs": [
+        "Ripe papaya is eaten fresh and used in juices, smoothies and desserts. Green papaya is used as a vegetable in salads, curries and other dishes.",
+        "Papaya latex contains papain, an enzyme used in meat tenderising and other food applications. Leaves and seeds have traditional uses, but concentrated preparations should not be assumed safe."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Herbal & Uses",
+        "buttonLabel": "Full Uses & Ethnobotany article on Papaya",
+        "url": "https://uses.plantipedia.org/species/papaya",
+        "live": false,
+        "summary": "Cultural history, horticultural roles, documented traditional uses, and practical safety guidance for Papaya."
+      }
+    },
+    {
+      "id": "cultivation",
+      "heading": "Cultivation and care",
+      "paragraphs": [
+        "Sow fresh seeds in a sunny site with fertile, well-drained soil. Because papaya is sensitive to waterlogging, use raised beds or mounds where drainage is poor.",
+        "Provide regular moisture without keeping roots saturated. Protect plants from strong winds, remove diseased plants and select healthy seedlings with desirable fruit characteristics."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Grow",
+        "buttonLabel": "Full Cultivation & Care guide for Papaya",
+        "url": "https://grow.plantipedia.org/species/papaya",
+        "live": false,
+        "summary": "Detailed watering cadence, soil recipes, fertilizer schedules, pruning calendars, and propagation methods for Papaya."
+      }
+    },
+    {
+      "id": "facts",
+      "heading": "Interesting facts",
+      "paragraphs": [
+        "Papaya can begin flowering and fruiting within its first year in favourable conditions. Its large leaves are arranged in a crown, and fruits often develop close to the main stem."
+      ],
+      "bullets": []
+    }
+  ],
+  "relatedSlugs": [
+    "banana",
+    "pineapple",
+    "watermelon"
+  ]
+}

@@ -1,0 +1,139 @@
+{
+  "schemaVersion": "2.0",
+  "slug": "holy-basil",
+  "legacyId": 96,
+  "status": "seed",
+  "inMyGarden": false,
+  "updatedAt": "2026-12-23",
+  "names": {
+    "common": "Holy Basil",
+    "scientific": "Ocimum tenuiflorum",
+    "synonyms": [
+      "Tulsi",
+      "Sacred Basil"
+    ]
+  },
+  "classification": {
+    "Kingdom": "Plantae",
+    "Clade": "Tracheophytes",
+    "Order": "Recorded in full flora",
+    "Family": "Ocimum lineage",
+    "Genus": "Ocimum",
+    "Species": "Ocimum tenuiflorum"
+  },
+  "category": "Medicinal Herb",
+  "groups": [
+    "herbs-shrubs"
+  ],
+  "featured": false,
+  "summary": "Holy Basil (Ocimum tenuiflorum) is a medicinal herb valued for its distinctive form and presence across gardens, landscapes, and natural ecosystems. An aromatic herb with a long history of traditional medicinal and cultural use.",
+  "theme": {
+    "accent": "#15803d",
+    "surface": "#eef9f1",
+    "ink": "#0d4021"
+  },
+  "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Tulsi_or_Tulasi_Holy_basil.jpg/960px-Tulsi_or_Tulasi_Holy_basil.jpg",
+  "quickFacts": {
+    "Category": "Medicinal Herb",
+    "Genus": "Ocimum",
+    "Scientific Name": "Ocimum tenuiflorum",
+    "Known Aliases": "Tulsi, Sacred Basil"
+  },
+  "sections": [
+    {
+      "id": "introduction",
+      "heading": "Introduction",
+      "paragraphs": [
+        "Holy Basil (Ocimum tenuiflorum) is a medicinal herb valued for its distinctive form and presence across gardens, landscapes, and natural ecosystems. An aromatic herb with a long history of traditional medicinal and cultural use.",
+        "Depending on region and tradition, Holy Basil is also widely known as Tulsi, Sacred Basil."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "description",
+      "heading": "Botanical description",
+      "paragraphs": [
+        "Holy Basil exhibits the classic growth habit associated with medicinal herb species in the genus Ocimum. Its foliage, stems, and reproductive structures are adapted to thrive under favorable light and moisture conditions.",
+        "Within the broader Plantipedia archive, this primary description establishes clear taxonomic identity and distinguishing traits so readers can reliably recognize Ocimum tenuiflorum alongside related species."
+      ],
+      "bullets": [
+        "Growth category: Medicinal Herb",
+        "Scientific binomial: Ocimum tenuiflorum",
+        "Genus: Ocimum"
+      ]
+    },
+    {
+      "id": "classification",
+      "heading": "Scientific classification",
+      "paragraphs": [
+        "Holy Basil is formally classified under the genus Ocimum in the kingdom Plantae."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "habitat",
+      "heading": "Habitat and distribution",
+      "paragraphs": [
+        "As a medicinal herb, Holy Basil performs best in environments that match its natural light, temperature, and drainage preferences. Cultivated specimens are now commonly found well beyond their historical ranges in gardens, courtyards, and botanical collections."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Atlas",
+        "buttonLabel": "Full Habitat & Distribution guide for Holy Basil",
+        "url": "https://atlas.plantipedia.org/species/holy-basil",
+        "live": false,
+        "summary": "Native range maps, climate suitability zones, soil ecology, and global distribution history for Holy Basil."
+      }
+    },
+    {
+      "id": "ecology",
+      "heading": "Ecology and reproduction",
+      "paragraphs": [
+        "Holy Basil interacts closely with local soils, seasonal rainfall, and beneficial pollinators or wildlife typical of medicinal herb habitats. Reproduction may occur through seeds, division, or vegetative propagation depending on the species and climate."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Origins",
+        "buttonLabel": "Explore Evolution & Ecology of Holy Basil",
+        "url": "https://shahjahankabir22459-ship-it.github.io/plantipedia-origin/",
+        "live": true,
+        "summary": "Pollination relationships, ecological niches, and the deep evolutionary story connecting Holy Basil to early plant lineages."
+      }
+    },
+    {
+      "id": "uses",
+      "heading": "Uses and importance",
+      "paragraphs": [
+        "Holy Basil contributes ornamental beauty, ecological support, or practical value wherever it is grown. Many species in the genus Ocimum hold cultural, culinary, medicinal, or landscape significance across regions."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Herbal & Uses",
+        "buttonLabel": "Full Uses & Ethnobotany article on Holy Basil",
+        "url": "https://uses.plantipedia.org/species/holy-basil",
+        "live": false,
+        "summary": "Cultural history, horticultural roles, documented traditional uses, and practical safety guidance for Holy Basil."
+      }
+    },
+    {
+      "id": "cultivation",
+      "heading": "Cultivation and care",
+      "paragraphs": [
+        "Successful cultivation of Holy Basil starts with matching its preferred sunlight exposure, well-draining growing medium, and balanced watering rhythm. Avoid waterlogged roots and monitor seasonal growth closely for best vigor."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Grow",
+        "buttonLabel": "Full Cultivation & Care guide for Holy Basil",
+        "url": "https://grow.plantipedia.org/species/holy-basil",
+        "live": false,
+        "summary": "Detailed watering cadence, soil recipes, fertilizer schedules, pruning calendars, and propagation methods for Holy Basil."
+      }
+    }
+  ],
+  "relatedSlugs": [
+    "mango",
+    "hibiscus",
+    "ixora"
+  ]
+}

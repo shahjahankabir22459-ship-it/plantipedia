@@ -1,0 +1,151 @@
+{
+  "schemaVersion": "2.0",
+  "slug": "lemon",
+  "legacyId": 87,
+  "status": "published",
+  "inMyGarden": false,
+  "updatedAt": "2026-12-23",
+  "names": {
+    "common": "Lemon",
+    "scientific": "Citrus limon",
+    "synonyms": [
+      "Common Lemon",
+      "Kagzi Lebu"
+    ]
+  },
+  "classification": {
+    "Kingdom": "Plantae",
+    "Clade": "Tracheophytes",
+    "Order": "Recorded in full flora",
+    "Family": "Rutaceae",
+    "Genus": "Citrus",
+    "Species": "Citrus limon"
+  },
+  "category": "Fruit Tree",
+  "groups": [
+    "fruit-plants",
+    "trees-palms"
+  ],
+  "featured": false,
+  "summary": "Lemon ( Citrus limon ) is a small evergreen citrus tree cultivated for its acidic, aromatic fruits. Its yellow fruits are used widely in cooking, beverages and food preservation.",
+  "theme": {
+    "accent": "#c26b0c",
+    "surface": "#fef5e8",
+    "ink": "#5c2f05"
+  },
+  "heroImage": "https://images.pexels.com/photos/2872846/pexels-photo-2872846.jpeg?auto=compress&cs=tinysrgb&w=1200",
+  "quickFacts": {
+    "Family": "Rutaceae",
+    "Plant type": "Small evergreen fruit tree",
+    "Native range": "Northeastern India and adjacent regions of Asia",
+    "Fruit / flower colour": "Yellow when ripe; white fragrant flowers",
+    "Sunlight": "Full sun",
+    "Propagation": "Budding; grafting; cuttings in some cultivars",
+    "Fruit season": "Several flushes; often year-round in warm climates"
+  },
+  "sections": [
+    {
+      "id": "introduction",
+      "heading": "Introduction",
+      "paragraphs": [
+        "Lemon ( Citrus limon ) is a small evergreen citrus tree cultivated for its acidic, aromatic fruits. Its yellow fruits are used widely in cooking, beverages and food preservation.",
+        "The plant is familiar in home gardens and orchards across warm regions, where it can produce several crops or flowering flushes in a year."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "description",
+      "heading": "Botanical description",
+      "paragraphs": [
+        "Lemon trees have spreading branches, glossy oval leaves and sometimes sharp thorns. Their fragrant flowers are usually white, often with a purple tint on the outside of the buds.",
+        "The fruit is oval or elliptical, with a yellow oil-rich rind and pale segmented pulp. The juicy flesh has a strongly acidic taste due mainly to citric acid."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "classification",
+      "heading": "Scientific classification",
+      "paragraphs": [
+        "Lemon belongs to the family Rutaceae and genus Citrus . Its accepted botanical name is Citrus limon ."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "habitat",
+      "heading": "Habitat and distribution",
+      "paragraphs": [
+        "Lemon is believed to have originated in northeastern India or nearby parts of Asia and spread through trade and cultivation. It is now grown widely in tropical, subtropical and Mediterranean climates.",
+        "It prefers full sun, moderate warmth and well-drained soil. Trees do not tolerate prolonged waterlogging or severe frost."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Atlas",
+        "buttonLabel": "Full Habitat & Distribution guide for Lemon",
+        "url": "https://atlas.plantipedia.org/species/lemon",
+        "live": false,
+        "summary": "Native range maps, climate suitability zones, soil ecology, and global distribution history for Lemon."
+      }
+    },
+    {
+      "id": "ecology",
+      "heading": "Ecology and pollination",
+      "paragraphs": [
+        "Lemon blossoms provide nectar and pollen for bees and other insects. Some cultivars are self-fertile, so a single tree can produce fruit when conditions are suitable.",
+        "Flowers and fruits may appear at different times on the same tree, particularly in climates with warm conditions throughout the year."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Origins",
+        "buttonLabel": "Explore Evolution & Ecology of Lemon",
+        "url": "https://shahjahankabir22459-ship-it.github.io/plantipedia-origin/",
+        "live": true,
+        "summary": "Pollination relationships, ecological niches, and the deep evolutionary story connecting Lemon to early plant lineages."
+      }
+    },
+    {
+      "id": "uses",
+      "heading": "Uses and importance",
+      "paragraphs": [
+        "Lemon juice is used in drinks, sauces, marinades, desserts and preserves. The zest contributes aromatic oils to baked goods and other foods.",
+        "Lemon is also grown as a container plant and ornamental tree because of its glossy leaves, scented flowers and colourful fruit."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Herbal & Uses",
+        "buttonLabel": "Full Uses & Ethnobotany article on Lemon",
+        "url": "https://uses.plantipedia.org/species/lemon",
+        "live": false,
+        "summary": "Cultural history, horticultural roles, documented traditional uses, and practical safety guidance for Lemon."
+      }
+    },
+    {
+      "id": "cultivation",
+      "heading": "Cultivation and care",
+      "paragraphs": [
+        "Plant in a sunny, sheltered position in well-drained soil. Grafted nursery plants are generally more reliable than seed-grown trees for fruit quality and early production.",
+        "Keep soil evenly moist but not saturated. Feed during active growth, prune lightly after harvesting and inspect leaves for citrus leaf miner, scale insects and other pests."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Grow",
+        "buttonLabel": "Full Cultivation & Care guide for Lemon",
+        "url": "https://grow.plantipedia.org/species/lemon",
+        "live": false,
+        "summary": "Detailed watering cadence, soil recipes, fertilizer schedules, pruning calendars, and propagation methods for Lemon."
+      }
+    },
+    {
+      "id": "facts",
+      "heading": "Interesting facts",
+      "paragraphs": [
+        "Lemon juice is strongly acidic, but its sourness comes from citric acid rather than vitamin C. The rind contains fragrant essential oils used in food and perfumery."
+      ],
+      "bullets": []
+    }
+  ],
+  "relatedSlugs": [
+    "mango",
+    "jackfruit",
+    "guava"
+  ]
+}

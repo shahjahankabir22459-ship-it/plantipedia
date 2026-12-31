@@ -1,0 +1,151 @@
+{
+  "schemaVersion": "2.0",
+  "slug": "pomegranate",
+  "legacyId": 89,
+  "status": "published",
+  "inMyGarden": false,
+  "updatedAt": "2026-12-23",
+  "names": {
+    "common": "Pomegranate",
+    "scientific": "Punica granatum",
+    "synonyms": [
+      "Anar",
+      "Dalim"
+    ]
+  },
+  "classification": {
+    "Kingdom": "Plantae",
+    "Clade": "Tracheophytes",
+    "Order": "Recorded in full flora",
+    "Family": "Lythraceae",
+    "Genus": "Punica",
+    "Species": "Punica granatum"
+  },
+  "category": "Fruit Shrub",
+  "groups": [
+    "fruit-plants",
+    "herbs-shrubs"
+  ],
+  "featured": false,
+  "summary": "Pomegranate ( Punica granatum ) is a fruit-bearing shrub or small tree known for its leathery fruits filled with juicy seed coverings called arils. It is also cultivated as an ornamental plant for its bright flowers and attractive fruit.",
+  "theme": {
+    "accent": "#c26b0c",
+    "surface": "#fef5e8",
+    "ink": "#5c2f05"
+  },
+  "heroImage": "https://images.pexels.com/photos/13709622/pexels-photo-13709622.jpeg?auto=compress&cs=tinysrgb&w=1200",
+  "quickFacts": {
+    "Family": "Lythraceae",
+    "Plant type": "Deciduous or semi-evergreen shrub / small tree",
+    "Native range": "Iran to northern India region",
+    "Fruit / flower colour": "Red, pink or yellowish rind; red to pale arils",
+    "Sunlight": "Full sun",
+    "Propagation": "Hardwood cuttings; air layering; seeds",
+    "Fruit season": "Autumn to winter in many climates"
+  },
+  "sections": [
+    {
+      "id": "introduction",
+      "heading": "Introduction",
+      "paragraphs": [
+        "Pomegranate ( Punica granatum ) is a fruit-bearing shrub or small tree known for its leathery fruits filled with juicy seed coverings called arils. It is also cultivated as an ornamental plant for its bright flowers and attractive fruit.",
+        "The species is adapted to warm climates and can tolerate periods of dry weather once established."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "description",
+      "heading": "Botanical description",
+      "paragraphs": [
+        "Pomegranate usually grows as a multi-stemmed shrub or small tree with glossy narrow leaves and sometimes thorny branches. Its flowers are typically orange-red, although ornamental forms may differ.",
+        "The fruit is a rounded, leathery berry with a persistent crown-like calyx. Inside, membranes divide the fruit into chambers containing numerous seeds, each surrounded by a juicy aril."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "classification",
+      "heading": "Scientific classification",
+      "paragraphs": [
+        "Pomegranate belongs to the family Lythraceae , order Myrtales. Its scientific name is Punica granatum ."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "habitat",
+      "heading": "Habitat and distribution",
+      "paragraphs": [
+        "Pomegranate is native to a broad region extending from Iran towards northern India and has been cultivated for thousands of years. It is now grown in warm, semi-arid and Mediterranean climates.",
+        "It prefers full sun and well-drained soil. Established plants tolerate heat and moderate drought, although reliable irrigation improves fruit size and quality."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Atlas",
+        "buttonLabel": "Full Habitat & Distribution guide for Pomegranate",
+        "url": "https://atlas.plantipedia.org/species/pomegranate",
+        "live": false,
+        "summary": "Native range maps, climate suitability zones, soil ecology, and global distribution history for Pomegranate."
+      }
+    },
+    {
+      "id": "ecology",
+      "heading": "Ecology and pollination",
+      "paragraphs": [
+        "The bright flowers attract bees and other pollinating insects. Some cultivars produce both functional and less-functional flowers, so fruit set can vary with cultivar and growing conditions.",
+        "Birds and mammals may feed on fallen or opened fruits, while the dense shrub can provide cover for small animals."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Origins",
+        "buttonLabel": "Explore Evolution & Ecology of Pomegranate",
+        "url": "https://shahjahankabir22459-ship-it.github.io/plantipedia-origin/",
+        "live": true,
+        "summary": "Pollination relationships, ecological niches, and the deep evolutionary story connecting Pomegranate to early plant lineages."
+      }
+    },
+    {
+      "id": "uses",
+      "heading": "Uses and importance",
+      "paragraphs": [
+        "The juicy arils are eaten fresh and used in salads, desserts and drinks. Pomegranate juice is also processed into syrups and concentrates.",
+        "The plant is grown as a fruit crop, hedge and ornamental shrub. Its attractive flowers and fruits make it suitable for home gardens and landscapes."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Herbal & Uses",
+        "buttonLabel": "Full Uses & Ethnobotany article on Pomegranate",
+        "url": "https://uses.plantipedia.org/species/pomegranate",
+        "live": false,
+        "summary": "Cultural history, horticultural roles, documented traditional uses, and practical safety guidance for Pomegranate."
+      }
+    },
+    {
+      "id": "cultivation",
+      "heading": "Cultivation and care",
+      "paragraphs": [
+        "Plant in a sunny position with good drainage. Propagation from hardwood cuttings is common because it preserves the characteristics of the parent plant.",
+        "Prune to maintain an open framework and remove suckers or damaged branches. Water during fruit development, but avoid waterlogged soil; harvest fruits when they develop full colour and sound mature."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Grow",
+        "buttonLabel": "Full Cultivation & Care guide for Pomegranate",
+        "url": "https://grow.plantipedia.org/species/pomegranate",
+        "live": false,
+        "summary": "Detailed watering cadence, soil recipes, fertilizer schedules, pruning calendars, and propagation methods for Pomegranate."
+      }
+    },
+    {
+      "id": "facts",
+      "heading": "Interesting facts",
+      "paragraphs": [
+        "The edible part commonly called the seed is the aril, a juicy covering around the true seed. A single fruit may contain hundreds of arils."
+      ],
+      "bullets": []
+    }
+  ],
+  "relatedSlugs": [
+    "mango",
+    "hibiscus",
+    "ixora"
+  ]
+}

@@ -1,0 +1,154 @@
+{
+  "schemaVersion": "2.0",
+  "slug": "orchid",
+  "legacyId": 16,
+  "status": "published",
+  "inMyGarden": false,
+  "updatedAt": "2026-12-23",
+  "names": {
+    "common": "Orchid",
+    "scientific": "Phalaenopsis amabilis",
+    "synonyms": [
+      "Moth Orchid",
+      "Moon Orchid"
+    ]
+  },
+  "classification": {
+    "Kingdom": "Plantae",
+    "Clade": "Tracheophytes",
+    "Order": "Recorded in full flora",
+    "Family": "Orchidaceae",
+    "Genus": "Phalaenopsis",
+    "Species": "Phalaenopsis amabilis"
+  },
+  "category": "Flowering Plant",
+  "groups": [
+    "flowering-plants"
+  ],
+  "featured": false,
+  "summary": "Orchids are members of the large and diverse flowering-plant family Orchidaceae . The species Phalaenopsis amabilis , commonly known as the moon orchid, is an epiphytic orchid native to parts of maritime Southeast Asia.",
+  "theme": {
+    "accent": "#be123c",
+    "surface": "#fff1f3",
+    "ink": "#59081d"
+  },
+  "heroImage": "https://images.pexels.com/photos/7412461/pexels-photo-7412461.jpeg?auto=compress&cs=tinysrgb&w=1200",
+  "quickFacts": {
+    "Family": "Orchidaceae",
+    "Plant type": "Epiphytic perennial herb",
+    "Native range": "Maritime Southeast Asia and nearby regions",
+    "Flower colour": "White, often with coloured markings",
+    "Sunlight": "Bright indirect light",
+    "Propagation": "Division or specialist propagation",
+    "Growing season": "Varies by species and growing conditions",
+    "Main uses": "Orchids are cultivated worldwide as ornamental plants and are important in the horticultural trade."
+  },
+  "sections": [
+    {
+      "id": "introduction",
+      "heading": "Introduction",
+      "paragraphs": [
+        "Orchids are members of the large and diverse flowering-plant family Orchidaceae . The species Phalaenopsis amabilis , commonly known as the moon orchid, is an epiphytic orchid native to parts of maritime Southeast Asia.",
+        "Orchids are admired for their unusual flower structures, long-lasting blooms and remarkable diversity. Many tropical orchids grow attached to trees rather than rooted in ordinary soil, using their roots to anchor themselves to bark and absorb moisture from the surrounding air and rain."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "description",
+      "heading": "Botanical description",
+      "paragraphs": [
+        "Phalaenopsis amabilis is a monopodial orchid, meaning it grows from a single main stem and produces leaves in two opposite rows. Its broad, leathery leaves form a compact rosette, while aerial roots emerge from the base of the plant.",
+        "The flowers are borne on arching stalks and are typically white, with a distinctive lip that helps guide pollinators. Orchid flowers have a specialised structure in which the male and female reproductive parts are joined into a column. The family includes terrestrial, epiphytic and even leafless species."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "classification",
+      "heading": "Scientific classification",
+      "paragraphs": [],
+      "bullets": []
+    },
+    {
+      "id": "habitat",
+      "heading": "Habitat and distribution",
+      "paragraphs": [
+        "Many Phalaenopsis orchids occur in warm, humid forests of Southeast Asia and nearby islands. They commonly grow on tree trunks and branches, where they receive filtered light and good air movement.",
+        "As epiphytes, they use trees as physical support rather than drawing food from them. Their roots are adapted to periods of wetting followed by drying and need access to air."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Atlas",
+        "buttonLabel": "Full Habitat & Distribution guide for Orchid",
+        "url": "https://atlas.plantipedia.org/species/orchid",
+        "live": false,
+        "summary": "Native range maps, climate suitability zones, soil ecology, and global distribution history for Orchid."
+      }
+    },
+    {
+      "id": "ecology",
+      "heading": "Ecology",
+      "paragraphs": [
+        "Orchid flowers often have specialised shapes, colours and scents that attract particular pollinators. In many orchid species, successful pollination depends on a close relationship with insects or other animals.",
+        "Orchid seeds are extremely small and contain very limited stored food. In nature, germination usually depends on a compatible mycorrhizal fungus that supplies nutrients to the developing seedling."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Origins",
+        "buttonLabel": "Explore Evolution & Ecology of Orchid",
+        "url": "https://shahjahankabir22459-ship-it.github.io/plantipedia-origin/",
+        "live": true,
+        "summary": "Pollination relationships, ecological niches, and the deep evolutionary story connecting Orchid to early plant lineages."
+      }
+    },
+    {
+      "id": "uses",
+      "heading": "Uses and importance",
+      "paragraphs": [
+        "Orchids are cultivated worldwide as ornamental plants and are important in the horticultural trade. Phalaenopsis hybrids are especially popular as indoor flowering plants because their blooms can last for weeks or months.",
+        "Some orchid species have culinary or fragrance uses, such as vanilla, which comes from the orchid genus Vanilla . These uses apply to particular species and should not be generalised to all orchids."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Herbal & Uses",
+        "buttonLabel": "Full Uses & Ethnobotany article on Orchid",
+        "url": "https://uses.plantipedia.org/species/orchid",
+        "live": false,
+        "summary": "Cultural history, horticultural roles, documented traditional uses, and practical safety guidance for Orchid."
+      }
+    },
+    {
+      "id": "cultivation",
+      "heading": "Cultivation and care",
+      "paragraphs": [
+        "Grow moth orchids in a free-draining orchid medium such as bark-based mix rather than dense garden soil. Place them in bright, indirect light and provide warm temperatures, moderate humidity and gentle air circulation.",
+        "Water thoroughly when the medium is approaching dryness, then allow excess water to drain away. Avoid leaving the crown or roots constantly wet. Use a weak orchid fertiliser during active growth and repot when the medium breaks down or the plant outgrows its container."
+      ],
+      "bullets": [],
+      "note": "Growing tip: Use an airy orchid mix, bright indirect light and careful watering. Never leave a Phalaenopsis sitting in waterlogged medium.",
+      "topicLink": {
+        "siteName": "Plantipedia Grow",
+        "buttonLabel": "Full Cultivation & Care guide for Orchid",
+        "url": "https://grow.plantipedia.org/species/orchid",
+        "live": false,
+        "summary": "Detailed watering cadence, soil recipes, fertilizer schedules, pruning calendars, and propagation methods for Orchid."
+      }
+    },
+    {
+      "id": "facts",
+      "heading": "Interesting facts",
+      "paragraphs": [],
+      "bullets": [
+        "Orchidaceae is one of the largest families of flowering plants.",
+        "Many tropical orchids are epiphytes that grow on trees without parasitising them.",
+        "Orchid seeds are exceptionally small and often rely on fungi to germinate.",
+        "The vanilla plant belongs to the orchid family.",
+        "Orchid flowers have a specialised reproductive structure called a column."
+      ]
+    }
+  ],
+  "relatedSlugs": [
+    "marigold",
+    "periwinkle",
+    "sunflower"
+  ]
+}

@@ -1,0 +1,163 @@
+{
+  "schemaVersion": "2.0",
+  "slug": "petunia",
+  "legacyId": 19,
+  "status": "published",
+  "inMyGarden": false,
+  "updatedAt": "2026-12-23",
+  "names": {
+    "common": "Petunia",
+    "scientific": "Petunia × atkinsiana",
+    "synonyms": [
+      "Garden Petunia"
+    ]
+  },
+  "classification": {
+    "Kingdom": "Plantae",
+    "Clade": "Eudicots",
+    "Order": "Asterales",
+    "Family": "Solanaceae",
+    "Genus": "Petunia",
+    "Species": "Petunia × atkinsiana"
+  },
+  "category": "Flowering Plant",
+  "groups": [
+    "flowering-plants"
+  ],
+  "featured": false,
+  "summary": "Petunia is a widely cultivated flowering plant in the nightshade family, Solanaceae. Modern garden petunias are hybrid ornamentals prized for their trumpet-shaped flowers and wide range of colours.",
+  "theme": {
+    "accent": "#be123c",
+    "surface": "#fff1f3",
+    "ink": "#59081d"
+  },
+  "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/PetuniaFlower.JPG/960px-PetuniaFlower.JPG",
+  "quickFacts": {
+    "Family": "Solanaceae",
+    "Plant type": "Annual or short-lived perennial herb",
+    "Native range": "South American ancestry; cultivated hybrids",
+    "Flower colour": "Purple, pink, red, white and bicolour",
+    "Sunlight": "Full sun",
+    "Propagation": "Seed; stem cuttings in some cultivars",
+    "Flowering season": "Spring through warm months"
+  },
+  "sections": [
+    {
+      "id": "introduction",
+      "heading": "Introduction",
+      "paragraphs": [
+        "Petunia is a widely cultivated flowering plant in the nightshade family, Solanaceae. Modern garden petunias are hybrid ornamentals prized for their trumpet-shaped flowers and wide range of colours.",
+        "Petunia is valued for its distinctive appearance and practical horticultural importance. Its growth habit, flowering pattern and preferred conditions vary with climate and cultivar."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "description",
+      "heading": "Botanical description",
+      "paragraphs": [
+        "Petunias are usually low-growing, branching herbs with soft stems and slightly sticky, often hairy leaves. Their funnel-shaped flowers have five fused petals and may be smooth-edged, ruffled, striped or patterned.",
+        "Plant size, flower form and foliage characteristics can differ among cultivars and according to growing conditions. For identification, the combination of leaf arrangement, flower structure and growth habit is more useful than flower colour alone."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "classification",
+      "heading": "Scientific classification",
+      "paragraphs": [
+        "Petunia belongs to the family Solanaceae . Its accepted botanical name is Petunia × atkinsiana ."
+      ],
+      "bullets": [],
+      "note": "Botanical note: Cultivated varieties may differ substantially from wild or ancestral forms."
+    },
+    {
+      "id": "habitat",
+      "heading": "Habitat and distribution",
+      "paragraphs": [
+        "The wild relatives of cultivated petunias are native to South America. Hybrid varieties are now grown around the world in gardens, parks, hanging baskets and containers.",
+        "In cultivation, the plant performs best when its light, moisture and soil requirements are matched to local conditions. In humid tropical climates, drainage and airflow can be especially important."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Atlas",
+        "buttonLabel": "Full Habitat & Distribution guide for Petunia",
+        "url": "https://atlas.plantipedia.org/species/petunia",
+        "live": false,
+        "summary": "Native range maps, climate suitability zones, soil ecology, and global distribution history for Petunia."
+      }
+    },
+    {
+      "id": "ecology",
+      "heading": "Ecology and pollination",
+      "paragraphs": [
+        "Petunia flowers are visited by bees, butterflies and other insects. Flower shape, colour and scent vary among species and cultivars and influence which pollinators visit them.",
+        "Flowering plants can contribute to garden biodiversity by providing food and shelter for insects. Avoid unnecessary pesticide use when flowers are attracting pollinators."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Origins",
+        "buttonLabel": "Explore Evolution & Ecology of Petunia",
+        "url": "https://shahjahankabir22459-ship-it.github.io/plantipedia-origin/",
+        "live": true,
+        "summary": "Pollination relationships, ecological niches, and the deep evolutionary story connecting Petunia to early plant lineages."
+      }
+    },
+    {
+      "id": "uses",
+      "heading": "Uses and importance",
+      "paragraphs": [
+        "Petunia is primarily valued in horticulture, although its uses vary by species and cultivar."
+      ],
+      "bullets": [
+        "Bedding: mass planting creates colourful borders and seasonal displays.",
+        "Hanging baskets: trailing varieties cascade over the edges of containers.",
+        "Containers: compact cultivars are suitable for pots and window boxes.",
+        "Breeding: petunias are important horticultural plants with extensive cultivar diversity."
+      ],
+      "topicLink": {
+        "siteName": "Herbal & Uses",
+        "buttonLabel": "Full Uses & Ethnobotany article on Petunia",
+        "url": "https://uses.plantipedia.org/species/petunia",
+        "live": false,
+        "summary": "Cultural history, horticultural roles, documented traditional uses, and practical safety guidance for Petunia."
+      }
+    },
+    {
+      "id": "cultivation",
+      "heading": "Cultivation and care",
+      "paragraphs": [
+        "Successful cultivation depends on choosing a suitable site and avoiding extremes of moisture or temperature."
+      ],
+      "bullets": [
+        "Sunlight: provide full sun for the best flowering, with some protection from extreme heat.",
+        "Soil: use fertile, well-drained soil rich in organic matter.",
+        "Water: keep evenly moist but avoid waterlogging; containers may need frequent watering.",
+        "Deadheading: remove faded flowers where appropriate to encourage continued blooming.",
+        "Feeding: regular light feeding supports abundant flowers in containers.",
+        "Airflow: space plants adequately to reduce fungal problems in humid weather."
+      ],
+      "note": "Growing tip: Observe the plant regularly and adjust watering to the soil's moisture rather than following a rigid daily schedule.",
+      "topicLink": {
+        "siteName": "Plantipedia Grow",
+        "buttonLabel": "Full Cultivation & Care guide for Petunia",
+        "url": "https://grow.plantipedia.org/species/petunia",
+        "live": false,
+        "summary": "Detailed watering cadence, soil recipes, fertilizer schedules, pruning calendars, and propagation methods for Petunia."
+      }
+    },
+    {
+      "id": "facts",
+      "heading": "Interesting facts",
+      "paragraphs": [],
+      "bullets": [
+        "Petunias belong to the same family as tomatoes, potatoes and peppers.",
+        "Their flowers can be single-coloured, striped, veined or dramatically patterned.",
+        "Trailing petunia hybrids are especially popular in hanging baskets."
+      ]
+    }
+  ],
+  "relatedSlugs": [
+    "marigold",
+    "periwinkle",
+    "sunflower"
+  ]
+}

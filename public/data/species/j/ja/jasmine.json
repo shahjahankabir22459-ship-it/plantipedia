@@ -1,0 +1,178 @@
+{
+  "schemaVersion": "2.0",
+  "slug": "jasmine",
+  "legacyId": 8,
+  "status": "published",
+  "inMyGarden": true,
+  "updatedAt": "2026-12-23",
+  "names": {
+    "common": "Jasmine",
+    "scientific": "Jasminum sambac",
+    "synonyms": [
+      "jasmine flower",
+      "jasmine plant",
+      "beli",
+      "mogra",
+      "arabian jasmine"
+    ]
+  },
+  "classification": {
+    "Kingdom": "Plantae",
+    "Clade": "Eudicots",
+    "Order": "Lamiales",
+    "Family": "Oleaceae",
+    "Genus": "Jasminum",
+    "Species": "Jasminum sambac"
+  },
+  "category": "Flowering Shrub",
+  "groups": [
+    "flowering-plants",
+    "herbs-shrubs"
+  ],
+  "featured": false,
+  "summary": "A fragrant flowering shrub widely cultivated for its beautiful white flowers.",
+  "theme": {
+    "accent": "#047857",
+    "surface": "#ecfdf5",
+    "ink": "#064e3b"
+  },
+  "heroImage": "./src/assets/images/species_jasmine_1798025252423.jpg",
+  "quickFacts": {
+    "Family": "Oleaceae",
+    "Plant type": "Evergreen shrub or climber",
+    "Native range": "South and Southeast Asia",
+    "Flower colour": "White",
+    "Sunlight": "Full sun to partial shade",
+    "Propagation": "Stem cuttings; layering",
+    "Flowering season": "Warm season; often repeated flowering",
+    "Main value": "Fragrance; ornamental flowers"
+  },
+  "sections": [
+    {
+      "id": "introduction",
+      "heading": "Introduction",
+      "paragraphs": [
+        "Arabian jasmine ( Jasminum sambac ) is a fragrant flowering shrub in the olive family, Oleaceae . Its small, white flowers are widely valued for their strong sweet scent and are used in gardens, garlands, ceremonies and the perfume industry.",
+        "Despite its common name, the species is native to South and Southeast Asia. It is widely cultivated in tropical regions and is particularly familiar in Bangladesh, India and neighbouring countries, where it is known by names such as beli or mogra."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "description",
+      "heading": "Botanical description",
+      "paragraphs": [
+        "Jasminum sambac is an evergreen or semi-evergreen shrub with flexible, branching stems. Depending on the cultivar and support available, it may grow as a bushy shrub or be trained along a support.",
+        "The leaves are simple, opposite and usually broadly ovate, with smooth margins and a glossy surface. Their deep green colour contrasts with the white flowers.",
+        "The flowers are borne singly or in small clusters near the ends of branches. The typical flower has a slender tubular base ending in a spreading, usually five- to eight-lobed white corolla. Cultivars may have single, semi-double or many-petalled flowers.",
+        "The fragrance is especially noticeable in the evening and at night. Some cultivars produce flowers that open more fully after sunset, although flowering behaviour varies with cultivar and environmental conditions."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "classification",
+      "heading": "Scientific classification",
+      "paragraphs": [
+        "Jasmine belongs to the family Oleaceae . Its classification is summarised below."
+      ],
+      "bullets": [],
+      "note": "Botanical fact: The sweet fragrance of jasmine flowers is one of the main reasons the plant is cultivated so widely."
+    },
+    {
+      "id": "habitat",
+      "heading": "Habitat and distribution",
+      "paragraphs": [
+        "Jasminum sambac is native to parts of South and Southeast Asia, though its precise original distribution has been affected by centuries of cultivation and movement by people.",
+        "It is now cultivated widely across tropical and subtropical Asia and in other warm regions. It grows well in gardens, courtyards and pots where it receives adequate light and moisture.",
+        "In Bangladesh it is a familiar ornamental plant in homestead gardens. Warm temperatures and a sunny position encourage vigorous growth and flowering."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Atlas",
+        "buttonLabel": "Full Habitat & Distribution guide for Jasmine",
+        "url": "https://atlas.plantipedia.org/species/jasmine",
+        "live": false,
+        "summary": "Native range maps, climate suitability zones, soil ecology, and global distribution history for Jasmine."
+      }
+    },
+    {
+      "id": "ecology",
+      "heading": "Ecology and pollination",
+      "paragraphs": [
+        "The flowers are fragrant and attract a range of insect visitors. Their scent can help guide pollinators to the flowers, particularly during the evening when the fragrance becomes more noticeable.",
+        "Successful pollination may produce small berries, although fruiting is not always common in cultivated plants. Many garden cultivars are maintained by vegetative propagation to preserve their flower characteristics.",
+        "Jasmine shrubs provide foliage cover and flowers in cultivated landscapes, but their ecological value depends on local planting conditions and the availability of other flowering plants."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Origins",
+        "buttonLabel": "Explore Evolution & Ecology of Jasmine",
+        "url": "https://shahjahankabir22459-ship-it.github.io/plantipedia-origin/",
+        "live": true,
+        "summary": "Pollination relationships, ecological niches, and the deep evolutionary story connecting Jasmine to early plant lineages."
+      }
+    },
+    {
+      "id": "uses",
+      "heading": "Uses and importance",
+      "paragraphs": [
+        "Jasmine is valued mainly for its ornamental qualities and its role in gardens, landscapes and horticulture."
+      ],
+      "bullets": [
+        "Fragrant garlands: Flowers are widely used in garlands, hair adornments and decorative arrangements.",
+        "Perfume and fragrance: The flowers are valued for their scent and are used to produce jasmine extracts and fragrance materials.",
+        "Tea scenting: Jasmine flowers are used to scent certain teas, especially in traditions associated with East and Southeast Asia.",
+        "Religious and cultural occasions: Flowers are used in offerings, celebrations and ceremonies in several countries.",
+        "Ornamental planting: The shrub is grown in home gardens, courtyards, pots and warm-climate landscapes."
+      ],
+      "topicLink": {
+        "siteName": "Herbal & Uses",
+        "buttonLabel": "Full Uses & Ethnobotany article on Jasmine",
+        "url": "https://uses.plantipedia.org/species/jasmine",
+        "live": false,
+        "summary": "Cultural history, horticultural roles, documented traditional uses, and practical safety guidance for Jasmine."
+      }
+    },
+    {
+      "id": "cultivation",
+      "heading": "Cultivation and care",
+      "paragraphs": [
+        "Jasmine can be grown successfully when its basic requirements for light, soil, water and seasonal care are met."
+      ],
+      "bullets": [
+        "Sunlight: Provide several hours of direct sunlight daily. Partial shade is tolerated, but heavy shade can reduce flowering.",
+        "Soil: Use fertile, well-drained soil with organic matter.",
+        "Water: Keep the soil evenly moist during active growth without leaving the roots waterlogged.",
+        "Temperature: Grows best in warm, frost-free conditions.",
+        "Pruning: Prune lightly after flowering or when growth becomes untidy to encourage branching.",
+        "Fertilizer: Feed moderately during active growth with a balanced fertilizer; avoid excessive nitrogen.",
+        "Propagation: Semi-hardwood cuttings and layering are commonly used. Keep cuttings humid until roots develop.",
+        "Pests: Watch for aphids, mealybugs, scale insects and bud-feeding caterpillars."
+      ],
+      "note": "Growing tip: Match watering and pruning to the plant's growth cycle, and ensure that the roots are not left in waterlogged soil.",
+      "topicLink": {
+        "siteName": "Plantipedia Grow",
+        "buttonLabel": "Full Cultivation & Care guide for Jasmine",
+        "url": "https://grow.plantipedia.org/species/jasmine",
+        "live": false,
+        "summary": "Detailed watering cadence, soil recipes, fertilizer schedules, pruning calendars, and propagation methods for Jasmine."
+      }
+    },
+    {
+      "id": "facts",
+      "heading": "Interesting facts",
+      "paragraphs": [],
+      "bullets": [
+        "Jasminum sambac is one of the most widely cultivated jasmine species in tropical Asia.",
+        "The flowers are usually white and strongly scented.",
+        "Different cultivars vary in petal number, flower size and flowering habit.",
+        "Jasmine flowers are used to scent tea and to make fragrance products.",
+        "In Bangladesh, the plant is commonly called beli or beli phul."
+      ]
+    }
+  ],
+  "relatedSlugs": [
+    "ixora",
+    "rose",
+    "hibiscus"
+  ]
+}

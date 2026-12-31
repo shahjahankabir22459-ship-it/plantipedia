@@ -1,0 +1,180 @@
+{
+  "schemaVersion": "2.0",
+  "slug": "sunflower",
+  "legacyId": 6,
+  "status": "published",
+  "inMyGarden": false,
+  "updatedAt": "2026-12-23",
+  "names": {
+    "common": "Sunflower",
+    "scientific": "Helianthus annuus",
+    "synonyms": [
+      "sun flower",
+      "common sunflower"
+    ]
+  },
+  "classification": {
+    "Kingdom": "Plantae",
+    "Clade": "Eudicots",
+    "Order": "Asterales",
+    "Family": "Asteraceae",
+    "Genus": "Helianthus",
+    "Species": "Helianthus annuus"
+  },
+  "category": "Flowering Plant",
+  "groups": [
+    "flowering-plants"
+  ],
+  "featured": false,
+  "summary": "The sunflower ( Helianthus annuus ) is an annual flowering plant belonging to the family Asteraceae . It is widely recognized for its large flower heads, bright yellow ray florets and edible seeds.",
+  "theme": {
+    "accent": "#ca8a04",
+    "surface": "#fefce8",
+    "ink": "#5f4002"
+  },
+  "heroImage": "./src/assets/images/species_sunflower_1798025252144.jpg",
+  "quickFacts": {
+    "Family": "Asteraceae",
+    "Plant type": "Annual herb",
+    "Native range": "North America",
+    "Flower colour": "Usually yellow",
+    "Sunlight": "Full sun",
+    "Propagation": "Seeds",
+    "Growing season": "Warm season",
+    "Main products": "Seeds and oil"
+  },
+  "sections": [
+    {
+      "id": "introduction",
+      "heading": "Introduction",
+      "paragraphs": [
+        "The sunflower ( Helianthus annuus ) is an annual flowering plant belonging to the family Asteraceae . It is widely recognized for its large flower heads, bright yellow ray florets and edible seeds.",
+        "Sunflowers are cultivated around the world for their seeds, vegetable oil, animal feed and ornamental value. They are also important agricultural plants and are grown commercially on a large scale.",
+        "The name Helianthus comes from the Greek words helios , meaning sun, and anthos , meaning flower. The name reflects the plant's sun-like flower head."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "description",
+      "heading": "Botanical description",
+      "paragraphs": [
+        "Sunflower is a fast-growing annual herb. Depending on the variety and growing conditions, it commonly reaches approximately 1–3 metres in height, although some cultivars grow considerably taller or remain compact.",
+        "Its stem is usually upright, strong and covered with coarse hairs. The leaves are simple, broad and heart-shaped to ovate, with rough surfaces and toothed margins. They are generally arranged alternately along the stem.",
+        "The most distinctive feature is its flower head, technically known as a capitulum . What appears to be one large flower is actually a collection of many individual flowers.",
+        "The outer yellow structures are called ray florets . They are mainly responsible for attracting pollinators. The central region consists of numerous small disc florets , which can develop into seeds after successful fertilization.",
+        "The fruit is technically an achene, commonly called a sunflower seed. Its outer covering protects the edible kernel inside."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "classification",
+      "heading": "Scientific classification",
+      "paragraphs": [
+        "Sunflower belongs to the daisy family, Asteraceae, one of the largest families of flowering plants."
+      ],
+      "bullets": [],
+      "note": "Botanical fact: The sunflower's flower head is an inflorescence containing many small flowers, not a single flower."
+    },
+    {
+      "id": "habitat",
+      "heading": "Habitat and distribution",
+      "paragraphs": [
+        "The common sunflower originated in North America, where its wild ancestors grew in open habitats. It was domesticated by Indigenous peoples of North America thousands of years ago.",
+        "Following its introduction to other continents, sunflower became an important crop in Europe, Asia, Africa and South America.",
+        "Today, it is cultivated in temperate and subtropical regions across the world. It generally grows well in open areas with plenty of sunlight and fertile, well-drained soil.",
+        "Sunflowers can also be grown in tropical countries during suitable seasons. In Bangladesh, cultivation is commonly associated with the dry winter season, when sunlight and soil conditions can be favourable."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Atlas",
+        "buttonLabel": "Full Habitat & Distribution guide for Sunflower",
+        "url": "https://atlas.plantipedia.org/species/sunflower",
+        "live": false,
+        "summary": "Native range maps, climate suitability zones, soil ecology, and global distribution history for Sunflower."
+      }
+    },
+    {
+      "id": "ecology",
+      "heading": "Ecology and pollination",
+      "paragraphs": [
+        "Sunflower is an important source of nectar and pollen for many insects. Bees, butterflies and other flower-visiting insects are attracted to its disc florets.",
+        "Many sunflower varieties benefit from insect pollination. After fertilization, the developing fruits form in the central region of the flower head.",
+        "The arrangement of seeds follows patterns related to mathematical spirals. These arrangements help the plant pack a large number of developing fruits into the available space."
+      ],
+      "bullets": [],
+      "note": "Ecological importance: Sunflower fields can provide valuable food resources for pollinators, especially when flowering plants are otherwise limited.",
+      "topicLink": {
+        "siteName": "Plantipedia Origins",
+        "buttonLabel": "Explore Evolution & Ecology of Sunflower",
+        "url": "https://shahjahankabir22459-ship-it.github.io/plantipedia-origin/",
+        "live": true,
+        "summary": "Pollination relationships, ecological niches, and the deep evolutionary story connecting Sunflower to early plant lineages."
+      }
+    },
+    {
+      "id": "uses",
+      "heading": "Uses and importance",
+      "paragraphs": [
+        "Sunflower is an economically important crop. Different parts of the plant are used in food production, agriculture and horticulture."
+      ],
+      "bullets": [
+        "Edible seeds: Sunflower seeds are eaten as snacks and used in bakery products, salads and other foods.",
+        "Vegetable oil: Sunflower seeds are processed to produce sunflower oil, widely used in cooking.",
+        "Animal feed: Seed meal remaining after oil extraction can be used as livestock feed.",
+        "Ornamental gardening: Sunflowers are cultivated for their attractive flower heads.",
+        "Bird food: Sunflower seeds are commonly used in bird-feeding mixtures.",
+        "Agricultural value: The crop provides income and employment through seed production and oil processing."
+      ],
+      "topicLink": {
+        "siteName": "Herbal & Uses",
+        "buttonLabel": "Full Uses & Ethnobotany article on Sunflower",
+        "url": "https://uses.plantipedia.org/species/sunflower",
+        "live": false,
+        "summary": "Cultural history, horticultural roles, documented traditional uses, and practical safety guidance for Sunflower."
+      }
+    },
+    {
+      "id": "cultivation",
+      "heading": "Cultivation and care",
+      "paragraphs": [
+        "Sunflowers are generally easy to grow from seeds. They perform best in open locations with sufficient sunlight and suitable soil moisture."
+      ],
+      "bullets": [
+        "Sunlight: Requires full sunlight, preferably at least 6–8 hours daily.",
+        "Soil: Prefers fertile, well-drained soil.",
+        "Water: Needs regular watering during establishment and flowering. Avoid prolonged waterlogging.",
+        "Temperature: Grows well in warm conditions and is sensitive to severe frost.",
+        "Spacing: Provide adequate spacing according to the cultivar's expected mature size.",
+        "Fertilizer: Moderate nutrient application supports healthy growth. Avoid excessive nitrogen.",
+        "Propagation: Commonly propagated directly from seeds.",
+        "Harvesting: Seeds are harvested when the back of the flower head turns yellow to brown and the seeds mature."
+      ],
+      "note": "Growing tip: Sunflowers develop deep root systems and generally perform better when sown directly in their final growing location rather than being transplanted repeatedly.",
+      "topicLink": {
+        "siteName": "Plantipedia Grow",
+        "buttonLabel": "Full Cultivation & Care guide for Sunflower",
+        "url": "https://grow.plantipedia.org/species/sunflower",
+        "live": false,
+        "summary": "Detailed watering cadence, soil recipes, fertilizer schedules, pruning calendars, and propagation methods for Sunflower."
+      }
+    },
+    {
+      "id": "facts",
+      "heading": "Interesting facts",
+      "paragraphs": [],
+      "bullets": [
+        "A sunflower head contains hundreds or even thousands of individual florets.",
+        "The scientific name of the common sunflower is Helianthus annuus .",
+        "Sunflower seeds are rich in oil, protein and several nutrients.",
+        "Young sunflower buds may show heliotropism, tracking the sun's movement across the sky.",
+        "Mature flower heads generally face east rather than continuing to follow the sun.",
+        "Sunflowers belong to the same family as daisies, chrysanthemums and marigolds."
+      ]
+    }
+  ],
+  "relatedSlugs": [
+    "marigold",
+    "periwinkle",
+    "dahlia"
+  ]
+}

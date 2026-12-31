@@ -1,0 +1,155 @@
+{
+  "schemaVersion": "2.0",
+  "slug": "lily",
+  "legacyId": 15,
+  "status": "published",
+  "inMyGarden": false,
+  "updatedAt": "2026-12-23",
+  "names": {
+    "common": "Lily",
+    "scientific": "Lilium candidum",
+    "synonyms": [
+      "White Lily",
+      "Madonna Lily",
+      "True Lily"
+    ]
+  },
+  "classification": {
+    "Kingdom": "Plantae",
+    "Clade": "Tracheophytes",
+    "Order": "Recorded in full flora",
+    "Family": "Liliaceae",
+    "Genus": "Lilium",
+    "Species": "Lilium candidum"
+  },
+  "category": "Flowering Plant",
+  "groups": [
+    "flowering-plants"
+  ],
+  "featured": false,
+  "summary": "True lilies are flowering plants in the genus Lilium , family Liliaceae . The Madonna lily, Lilium candidum , is a well-known species recognised by its fragrant white flowers and long history of cultivation.",
+  "theme": {
+    "accent": "#be123c",
+    "surface": "#fff1f3",
+    "ink": "#59081d"
+  },
+  "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/ShoshanTzachor-2-wiki-Zachi-Evenor.jpg/960px-ShoshanTzachor-2-wiki-Zachi-Evenor.jpg",
+  "quickFacts": {
+    "Family": "Liliaceae",
+    "Plant type": "Bulbous perennial",
+    "Native range": "Mediterranean region",
+    "Flower colour": "White",
+    "Sunlight": "Sun with cool roots",
+    "Propagation": "Bulb scales and offsets",
+    "Growing season": "Spring to summer",
+    "Main uses": "Madonna lilies are grown as ornamental plants and cut flowers. Their fragrant white blooms have also held symbolic importance in art, gardens and cultural traditions."
+  },
+  "sections": [
+    {
+      "id": "introduction",
+      "heading": "Introduction",
+      "paragraphs": [
+        "True lilies are flowering plants in the genus Lilium , family Liliaceae . The Madonna lily, Lilium candidum , is a well-known species recognised by its fragrant white flowers and long history of cultivation.",
+        "The name lily is also used informally for many unrelated plants, but true lilies belong specifically to the genus Lilium . They grow from bulbs and produce upright stems bearing leaves and showy flowers."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "description",
+      "heading": "Botanical description",
+      "paragraphs": [
+        "Lilium candidum develops a basal rosette of leaves and a flowering stem that can rise well above the foliage. The leaves are smooth and green, while the flowers are white, trumpet-shaped and strongly fragrant.",
+        "Like other true lilies, the flower has six tepals and six prominent stamens. The plant forms a bulb made of fleshy scales. After flowering, a seed capsule may develop, while the bulb stores energy for the next growing season."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "classification",
+      "heading": "Scientific classification",
+      "paragraphs": [],
+      "bullets": []
+    },
+    {
+      "id": "habitat",
+      "heading": "Habitat and distribution",
+      "paragraphs": [
+        "The Madonna lily is native to the eastern Mediterranean region, where it has been associated with rocky slopes and open, well-drained habitats.",
+        "It is cultivated in gardens in many parts of the world. It generally favours conditions with good air circulation, sunlight on the upper growth and cooler soil around the bulb."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Atlas",
+        "buttonLabel": "Full Habitat & Distribution guide for Lily",
+        "url": "https://atlas.plantipedia.org/species/lily",
+        "live": false,
+        "summary": "Native range maps, climate suitability zones, soil ecology, and global distribution history for Lily."
+      }
+    },
+    {
+      "id": "ecology",
+      "heading": "Ecology",
+      "paragraphs": [
+        "Lily flowers attract pollinating insects, including bees and butterflies. Their pollen is transferred between flowers as visitors seek floral resources.",
+        "The bulb is an underground storage organ that allows the plant to survive periods when above-ground growth is reduced. In suitable conditions, offsets may form and gradually produce new plants."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Origins",
+        "buttonLabel": "Explore Evolution & Ecology of Lily",
+        "url": "https://shahjahankabir22459-ship-it.github.io/plantipedia-origin/",
+        "live": true,
+        "summary": "Pollination relationships, ecological niches, and the deep evolutionary story connecting Lily to early plant lineages."
+      }
+    },
+    {
+      "id": "uses",
+      "heading": "Uses and importance",
+      "paragraphs": [
+        "Madonna lilies are grown as ornamental plants and cut flowers. Their fragrant white blooms have also held symbolic importance in art, gardens and cultural traditions.",
+        "True lilies are toxic to cats; even small exposures to lily pollen or plant material can cause severe poisoning. Keep lilies and cut flowers containing true lilies away from cats, and seek urgent veterinary advice if exposure occurs."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Herbal & Uses",
+        "buttonLabel": "Full Uses & Ethnobotany article on Lily",
+        "url": "https://uses.plantipedia.org/species/lily",
+        "live": false,
+        "summary": "Cultural history, horticultural roles, documented traditional uses, and practical safety guidance for Lily."
+      }
+    },
+    {
+      "id": "cultivation",
+      "heading": "Cultivation and care",
+      "paragraphs": [
+        "Plant bulbs in fertile, well-drained soil in a position with good light. Avoid waterlogged ground, and keep the soil around the bulb cool with a light mulch where conditions are hot.",
+        "Unlike many lilies, Lilium candidum has a different growth cycle and is often planted relatively shallowly in late summer or early autumn. Follow supplier guidance for the specific bulb and local climate. Remove spent flowers but allow healthy leaves to die back naturally."
+      ],
+      "bullets": [],
+      "note": "Growing tip: Provide well-drained soil and good air circulation. Keep all true lilies away from cats because of their severe toxicity to them.",
+      "topicLink": {
+        "siteName": "Plantipedia Grow",
+        "buttonLabel": "Full Cultivation & Care guide for Lily",
+        "url": "https://grow.plantipedia.org/species/lily",
+        "live": false,
+        "summary": "Detailed watering cadence, soil recipes, fertilizer schedules, pruning calendars, and propagation methods for Lily."
+      }
+    },
+    {
+      "id": "facts",
+      "heading": "Interesting facts",
+      "paragraphs": [],
+      "bullets": [
+        "The Madonna lily is a true lily belonging to the genus Lilium .",
+        "Its flowers are white and strongly fragrant.",
+        "True lilies are especially dangerous to cats and should be kept out of their reach.",
+        "Lilies grow from bulbs made of overlapping fleshy scales.",
+        "The word lily is used for many plants that are not members of the genus Lilium ."
+      ]
+    }
+  ],
+  "relatedSlugs": [
+    "marigold",
+    "periwinkle",
+    "sunflower"
+  ]
+}

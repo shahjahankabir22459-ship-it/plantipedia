@@ -1,0 +1,174 @@
+{
+  "schemaVersion": "2.0",
+  "slug": "dahlia",
+  "legacyId": 9,
+  "status": "published",
+  "inMyGarden": false,
+  "updatedAt": "2026-12-23",
+  "names": {
+    "common": "Dahlia",
+    "scientific": "Dahlia pinnata",
+    "synonyms": [
+      "dahlia flower",
+      "dahlia plant"
+    ]
+  },
+  "classification": {
+    "Kingdom": "Plantae",
+    "Clade": "Eudicots",
+    "Order": "Asterales",
+    "Family": "Asteraceae",
+    "Genus": "Dahlia",
+    "Species": "Dahlia pinnata (cultivated garden dahlias include complex hybrids)"
+  },
+  "category": "Flowering Plant",
+  "groups": [
+    "flowering-plants"
+  ],
+  "featured": false,
+  "summary": "Dahlia ( Dahlia pinnata ) is a tuberous perennial flowering plant in the daisy family, Asteraceae . It is cultivated for its showy flower heads, which occur in a remarkable range of sizes, shapes and colours.",
+  "theme": {
+    "accent": "#be123c",
+    "surface": "#fff1f3",
+    "ink": "#59081d"
+  },
+  "heroImage": "https://images.pexels.com/photos/36449814/pexels-photo-36449814.jpeg?auto=compress&cs=tinysrgb&w=1200",
+  "quickFacts": {
+    "Family": "Asteraceae",
+    "Plant type": "Tuberous perennial herb",
+    "Native range": "Mexico and Central America",
+    "Flower colour": "Many colours and combinations",
+    "Sunlight": "Full sun",
+    "Propagation": "Division of tubers; seeds; cuttings",
+    "Flowering season": "Usually cool to mild flowering season",
+    "Main value": "Ornamental flowers; cut flowers"
+  },
+  "sections": [
+    {
+      "id": "introduction",
+      "heading": "Introduction",
+      "paragraphs": [
+        "Dahlia ( Dahlia pinnata ) is a tuberous perennial flowering plant in the daisy family, Asteraceae . It is cultivated for its showy flower heads, which occur in a remarkable range of sizes, shapes and colours.",
+        "Dahlias are native to Mexico and Central America and have become important ornamental plants worldwide. They are grown in garden beds, containers and commercial flower plots, and are especially valued as cut flowers."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "description",
+      "heading": "Botanical description",
+      "paragraphs": [
+        "Dahlias grow from underground storage roots called tuberous roots. New shoots arise from the crown, producing upright or branching stems. Plant height varies greatly among cultivars, from compact bedding types to tall garden varieties.",
+        "The leaves are usually opposite or arranged in pairs, and are often divided into several toothed leaflets. Their texture and colour vary among cultivars.",
+        "The flower head is a capitulum, as in other members of the daisy family. It contains many small florets arranged on a common receptacle. The visible flower form varies widely: some cultivars have a single outer ring of florets, while others have dense, layered or tightly rolled petals.",
+        "Dahlia flowers may be white, yellow, orange, pink, red, purple, burgundy or multicoloured. Flower size ranges from small pompon forms to very large decorative blooms."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "classification",
+      "heading": "Scientific classification",
+      "paragraphs": [
+        "Dahlia belongs to the family Asteraceae . Its classification is summarised below."
+      ],
+      "bullets": [],
+      "note": "Botanical fact: A dahlia's flower head is a composite structure made of many individual florets, just like a sunflower or daisy."
+    },
+    {
+      "id": "habitat",
+      "heading": "Habitat and distribution",
+      "paragraphs": [
+        "Wild dahlias are native to Mexico and parts of Central America, where different species occur in varied habitats, including open woodland, scrub and mountain environments.",
+        "Garden dahlias have been developed through extensive selection and hybridisation. They are now cultivated in temperate and subtropical regions around the world.",
+        "In Bangladesh, dahlias are commonly grown during the cooler dry season. They perform best where they receive good sunlight and are protected from excessive heat and waterlogging."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Atlas",
+        "buttonLabel": "Full Habitat & Distribution guide for Dahlia",
+        "url": "https://atlas.plantipedia.org/species/dahlia",
+        "live": false,
+        "summary": "Native range maps, climate suitability zones, soil ecology, and global distribution history for Dahlia."
+      }
+    },
+    {
+      "id": "ecology",
+      "heading": "Ecology and pollination",
+      "paragraphs": [
+        "Dahlia flower heads attract bees, butterflies and other flower-visiting insects. The small florets within each head provide pollen and, in some cultivars, nectar.",
+        "Single-flowered and open-centred varieties generally make pollen and floral structures more accessible to insects than very densely double varieties.",
+        "After successful pollination, some dahlias produce dry fruits containing seeds. However, named garden cultivars are usually propagated by tuber division to preserve their characteristics."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Origins",
+        "buttonLabel": "Explore Evolution & Ecology of Dahlia",
+        "url": "https://shahjahankabir22459-ship-it.github.io/plantipedia-origin/",
+        "live": true,
+        "summary": "Pollination relationships, ecological niches, and the deep evolutionary story connecting Dahlia to early plant lineages."
+      }
+    },
+    {
+      "id": "uses",
+      "heading": "Uses and importance",
+      "paragraphs": [
+        "Dahlia is valued mainly for its ornamental qualities and its role in gardens, landscapes and horticulture."
+      ],
+      "bullets": [
+        "Garden ornament: Planted in flower beds, borders and mixed ornamental displays.",
+        "Cut flowers: Many cultivars are grown for bouquets and floral arrangements.",
+        "Container planting: Compact varieties can be grown in large pots with good drainage.",
+        "Horticultural breeding: Dahlias are important in ornamental selection because of their extensive variation in flower form and colour.",
+        "Exhibition flowers: Large and unusual cultivars are grown for flower shows and competitions."
+      ],
+      "topicLink": {
+        "siteName": "Herbal & Uses",
+        "buttonLabel": "Full Uses & Ethnobotany article on Dahlia",
+        "url": "https://uses.plantipedia.org/species/dahlia",
+        "live": false,
+        "summary": "Cultural history, horticultural roles, documented traditional uses, and practical safety guidance for Dahlia."
+      }
+    },
+    {
+      "id": "cultivation",
+      "heading": "Cultivation and care",
+      "paragraphs": [
+        "Dahlia can be grown successfully when its basic requirements for light, soil, water and seasonal care are met."
+      ],
+      "bullets": [
+        "Sunlight: Choose a sunny site, ideally receiving at least 6 hours of direct light.",
+        "Soil: Use fertile, loose, well-drained soil enriched with mature organic matter.",
+        "Water: Water consistently during active growth and flowering, but avoid waterlogging around the tubers.",
+        "Temperature: Dahlias generally flower best in mild conditions; excessive heat can reduce flower quality.",
+        "Spacing: Space plants according to their mature size to provide airflow and room for branching.",
+        "Staking: Tall cultivars may need stakes or supports to prevent stems from bending.",
+        "Propagation: Divide healthy tuber clumps, ensuring each division has a viable bud or eye. Seed is used for raising new varieties.",
+        "Maintenance: Remove faded flowers to encourage continued blooming and monitor for aphids, mites and fungal diseases."
+      ],
+      "note": "Growing tip: Match watering and pruning to the plant's growth cycle, and ensure that the roots are not left in waterlogged soil.",
+      "topicLink": {
+        "siteName": "Plantipedia Grow",
+        "buttonLabel": "Full Cultivation & Care guide for Dahlia",
+        "url": "https://grow.plantipedia.org/species/dahlia",
+        "live": false,
+        "summary": "Detailed watering cadence, soil recipes, fertilizer schedules, pruning calendars, and propagation methods for Dahlia."
+      }
+    },
+    {
+      "id": "facts",
+      "heading": "Interesting facts",
+      "paragraphs": [],
+      "bullets": [
+        "Dahlias are native to Mexico and are recognised as an important national flower there.",
+        "The underground tubers store energy and allow the plant to regrow in a suitable season.",
+        "Modern garden dahlias show an exceptional range of flower shapes and sizes.",
+        "A dahlia head is made up of many individual florets rather than a single simple flower.",
+        "Very double cultivars may have a different value to pollinators from open-centred forms."
+      ]
+    }
+  ],
+  "relatedSlugs": [
+    "marigold",
+    "periwinkle",
+    "sunflower"
+  ]
+}

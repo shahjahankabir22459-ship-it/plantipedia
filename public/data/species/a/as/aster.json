@@ -1,0 +1,139 @@
+{
+  "schemaVersion": "2.0",
+  "slug": "aster",
+  "legacyId": 58,
+  "status": "seed",
+  "inMyGarden": false,
+  "updatedAt": "2026-12-23",
+  "names": {
+    "common": "Aster",
+    "scientific": "Symphyotrichum novi-belgii",
+    "synonyms": [
+      "New York Aster",
+      "Michaelmas Daisy"
+    ]
+  },
+  "classification": {
+    "Kingdom": "Plantae",
+    "Clade": "Tracheophytes",
+    "Order": "Recorded in full flora",
+    "Family": "Symphyotrichum lineage",
+    "Genus": "Symphyotrichum",
+    "Species": "Symphyotrichum novi-belgii"
+  },
+  "category": "Flowering Plant",
+  "groups": [
+    "flowering-plants"
+  ],
+  "featured": false,
+  "summary": "Aster (Symphyotrichum novi-belgii) is a flowering plant valued for its distinctive form and presence across gardens, landscapes, and natural ecosystems. A daisy-like flowering perennial that produces abundant blooms.",
+  "theme": {
+    "accent": "#be123c",
+    "surface": "#fff1f3",
+    "ink": "#59081d"
+  },
+  "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Symphyotrichum_novi-belgii_97930086.jpg/960px-Symphyotrichum_novi-belgii_97930086.jpg",
+  "quickFacts": {
+    "Category": "Flowering Plant",
+    "Genus": "Symphyotrichum",
+    "Scientific Name": "Symphyotrichum novi-belgii",
+    "Known Aliases": "New York Aster, Michaelmas Daisy"
+  },
+  "sections": [
+    {
+      "id": "introduction",
+      "heading": "Introduction",
+      "paragraphs": [
+        "Aster (Symphyotrichum novi-belgii) is a flowering plant valued for its distinctive form and presence across gardens, landscapes, and natural ecosystems. A daisy-like flowering perennial that produces abundant blooms.",
+        "Depending on region and tradition, Aster is also widely known as New York Aster, Michaelmas Daisy."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "description",
+      "heading": "Botanical description",
+      "paragraphs": [
+        "Aster exhibits the classic growth habit associated with flowering plant species in the genus Symphyotrichum. Its foliage, stems, and reproductive structures are adapted to thrive under favorable light and moisture conditions.",
+        "Within the broader Plantipedia archive, this primary description establishes clear taxonomic identity and distinguishing traits so readers can reliably recognize Symphyotrichum novi-belgii alongside related species."
+      ],
+      "bullets": [
+        "Growth category: Flowering Plant",
+        "Scientific binomial: Symphyotrichum novi-belgii",
+        "Genus: Symphyotrichum"
+      ]
+    },
+    {
+      "id": "classification",
+      "heading": "Scientific classification",
+      "paragraphs": [
+        "Aster is formally classified under the genus Symphyotrichum in the kingdom Plantae."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "habitat",
+      "heading": "Habitat and distribution",
+      "paragraphs": [
+        "As a flowering plant, Aster performs best in environments that match its natural light, temperature, and drainage preferences. Cultivated specimens are now commonly found well beyond their historical ranges in gardens, courtyards, and botanical collections."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Atlas",
+        "buttonLabel": "Full Habitat & Distribution guide for Aster",
+        "url": "https://atlas.plantipedia.org/species/aster",
+        "live": false,
+        "summary": "Native range maps, climate suitability zones, soil ecology, and global distribution history for Aster."
+      }
+    },
+    {
+      "id": "ecology",
+      "heading": "Ecology and reproduction",
+      "paragraphs": [
+        "Aster interacts closely with local soils, seasonal rainfall, and beneficial pollinators or wildlife typical of flowering plant habitats. Reproduction may occur through seeds, division, or vegetative propagation depending on the species and climate."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Origins",
+        "buttonLabel": "Explore Evolution & Ecology of Aster",
+        "url": "https://shahjahankabir22459-ship-it.github.io/plantipedia-origin/",
+        "live": true,
+        "summary": "Pollination relationships, ecological niches, and the deep evolutionary story connecting Aster to early plant lineages."
+      }
+    },
+    {
+      "id": "uses",
+      "heading": "Uses and importance",
+      "paragraphs": [
+        "Aster contributes ornamental beauty, ecological support, or practical value wherever it is grown. Many species in the genus Symphyotrichum hold cultural, culinary, medicinal, or landscape significance across regions."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Herbal & Uses",
+        "buttonLabel": "Full Uses & Ethnobotany article on Aster",
+        "url": "https://uses.plantipedia.org/species/aster",
+        "live": false,
+        "summary": "Cultural history, horticultural roles, documented traditional uses, and practical safety guidance for Aster."
+      }
+    },
+    {
+      "id": "cultivation",
+      "heading": "Cultivation and care",
+      "paragraphs": [
+        "Successful cultivation of Aster starts with matching its preferred sunlight exposure, well-draining growing medium, and balanced watering rhythm. Avoid waterlogged roots and monitor seasonal growth closely for best vigor."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Grow",
+        "buttonLabel": "Full Cultivation & Care guide for Aster",
+        "url": "https://grow.plantipedia.org/species/aster",
+        "live": false,
+        "summary": "Detailed watering cadence, soil recipes, fertilizer schedules, pruning calendars, and propagation methods for Aster."
+      }
+    }
+  ],
+  "relatedSlugs": [
+    "marigold",
+    "periwinkle",
+    "sunflower"
+  ]
+}

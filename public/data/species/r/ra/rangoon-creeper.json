@@ -1,0 +1,140 @@
+{
+  "schemaVersion": "2.0",
+  "slug": "rangoon-creeper",
+  "legacyId": 39,
+  "status": "seed",
+  "inMyGarden": false,
+  "updatedAt": "2026-12-23",
+  "names": {
+    "common": "Rangoon Creeper",
+    "scientific": "Combretum indicum",
+    "synonyms": [
+      "Chinese Honeysuckle",
+      "Madhumalati"
+    ]
+  },
+  "classification": {
+    "Kingdom": "Plantae",
+    "Clade": "Tracheophytes",
+    "Order": "Recorded in full flora",
+    "Family": "Combretum lineage",
+    "Genus": "Combretum",
+    "Species": "Combretum indicum"
+  },
+  "category": "Flowering Climber",
+  "groups": [
+    "flowering-plants",
+    "indoor-climbers"
+  ],
+  "featured": false,
+  "summary": "Rangoon Creeper (Combretum indicum) is a flowering climber valued for its distinctive form and presence across gardens, landscapes, and natural ecosystems. A vigorous tropical climber whose fragrant flowers change colour as they mature.",
+  "theme": {
+    "accent": "#be123c",
+    "surface": "#fff1f3",
+    "ink": "#59081d"
+  },
+  "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Combretum_indicum_01.JPG/960px-Combretum_indicum_01.JPG",
+  "quickFacts": {
+    "Category": "Flowering Climber",
+    "Genus": "Combretum",
+    "Scientific Name": "Combretum indicum",
+    "Known Aliases": "Chinese Honeysuckle, Madhumalati"
+  },
+  "sections": [
+    {
+      "id": "introduction",
+      "heading": "Introduction",
+      "paragraphs": [
+        "Rangoon Creeper (Combretum indicum) is a flowering climber valued for its distinctive form and presence across gardens, landscapes, and natural ecosystems. A vigorous tropical climber whose fragrant flowers change colour as they mature.",
+        "Depending on region and tradition, Rangoon Creeper is also widely known as Chinese Honeysuckle, Madhumalati."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "description",
+      "heading": "Botanical description",
+      "paragraphs": [
+        "Rangoon Creeper exhibits the classic growth habit associated with flowering climber species in the genus Combretum. Its foliage, stems, and reproductive structures are adapted to thrive under favorable light and moisture conditions.",
+        "Within the broader Plantipedia archive, this primary description establishes clear taxonomic identity and distinguishing traits so readers can reliably recognize Combretum indicum alongside related species."
+      ],
+      "bullets": [
+        "Growth category: Flowering Climber",
+        "Scientific binomial: Combretum indicum",
+        "Genus: Combretum"
+      ]
+    },
+    {
+      "id": "classification",
+      "heading": "Scientific classification",
+      "paragraphs": [
+        "Rangoon Creeper is formally classified under the genus Combretum in the kingdom Plantae."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "habitat",
+      "heading": "Habitat and distribution",
+      "paragraphs": [
+        "As a flowering climber, Rangoon Creeper performs best in environments that match its natural light, temperature, and drainage preferences. Cultivated specimens are now commonly found well beyond their historical ranges in gardens, courtyards, and botanical collections."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Atlas",
+        "buttonLabel": "Full Habitat & Distribution guide for Rangoon Creeper",
+        "url": "https://atlas.plantipedia.org/species/rangoon-creeper",
+        "live": false,
+        "summary": "Native range maps, climate suitability zones, soil ecology, and global distribution history for Rangoon Creeper."
+      }
+    },
+    {
+      "id": "ecology",
+      "heading": "Ecology and reproduction",
+      "paragraphs": [
+        "Rangoon Creeper interacts closely with local soils, seasonal rainfall, and beneficial pollinators or wildlife typical of flowering climber habitats. Reproduction may occur through seeds, division, or vegetative propagation depending on the species and climate."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Origins",
+        "buttonLabel": "Explore Evolution & Ecology of Rangoon Creeper",
+        "url": "https://shahjahankabir22459-ship-it.github.io/plantipedia-origin/",
+        "live": true,
+        "summary": "Pollination relationships, ecological niches, and the deep evolutionary story connecting Rangoon Creeper to early plant lineages."
+      }
+    },
+    {
+      "id": "uses",
+      "heading": "Uses and importance",
+      "paragraphs": [
+        "Rangoon Creeper contributes ornamental beauty, ecological support, or practical value wherever it is grown. Many species in the genus Combretum hold cultural, culinary, medicinal, or landscape significance across regions."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Herbal & Uses",
+        "buttonLabel": "Full Uses & Ethnobotany article on Rangoon Creeper",
+        "url": "https://uses.plantipedia.org/species/rangoon-creeper",
+        "live": false,
+        "summary": "Cultural history, horticultural roles, documented traditional uses, and practical safety guidance for Rangoon Creeper."
+      }
+    },
+    {
+      "id": "cultivation",
+      "heading": "Cultivation and care",
+      "paragraphs": [
+        "Successful cultivation of Rangoon Creeper starts with matching its preferred sunlight exposure, well-draining growing medium, and balanced watering rhythm. Avoid waterlogged roots and monitor seasonal growth closely for best vigor."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Grow",
+        "buttonLabel": "Full Cultivation & Care guide for Rangoon Creeper",
+        "url": "https://grow.plantipedia.org/species/rangoon-creeper",
+        "live": false,
+        "summary": "Detailed watering cadence, soil recipes, fertilizer schedules, pruning calendars, and propagation methods for Rangoon Creeper."
+      }
+    }
+  ],
+  "relatedSlugs": [
+    "bougainvillea",
+    "morning-glory",
+    "passion-flower"
+  ]
+}

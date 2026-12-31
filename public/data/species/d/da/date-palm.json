@@ -1,0 +1,152 @@
+{
+  "schemaVersion": "2.0",
+  "slug": "date-palm",
+  "legacyId": 107,
+  "status": "published",
+  "inMyGarden": false,
+  "updatedAt": "2026-12-23",
+  "names": {
+    "common": "Date Palm",
+    "scientific": "Phoenix dactylifera",
+    "synonyms": [
+      "Date Tree",
+      "Khejur",
+      "Khejur Gach"
+    ]
+  },
+  "classification": {
+    "Kingdom": "Plantae",
+    "Clade": "Tracheophytes",
+    "Order": "Recorded in full flora",
+    "Family": "Arecaceae",
+    "Genus": "Phoenix",
+    "Species": "Phoenix dactylifera"
+  },
+  "category": "Fruit Palm",
+  "groups": [
+    "fruit-plants",
+    "trees-palms"
+  ],
+  "featured": false,
+  "summary": "Date palm ( Phoenix dactylifera ) is a tall palm cultivated for its sweet fruits, known as dates. It has been important in the agriculture, food traditions and economies of arid regions for thousands of years.",
+  "theme": {
+    "accent": "#c26b0c",
+    "surface": "#fef5e8",
+    "ink": "#5c2f05"
+  },
+  "heroImage": "https://images.pexels.com/photos/10067548/pexels-photo-10067548.jpeg?auto=compress&cs=tinysrgb&w=1200",
+  "quickFacts": {
+    "Family": "Arecaceae",
+    "Plant type": "Tall dioecious palm",
+    "Native range": "Middle East and North Africa",
+    "Fruit / flower colour": "Yellow, amber, red or brown as fruits mature",
+    "Sunlight": "Full sun",
+    "Propagation": "Offshoots; tissue culture; seeds for breeding",
+    "Fruit season": "Late summer to autumn in many regions"
+  },
+  "sections": [
+    {
+      "id": "introduction",
+      "heading": "Introduction",
+      "paragraphs": [
+        "Date palm ( Phoenix dactylifera ) is a tall palm cultivated for its sweet fruits, known as dates. It has been important in the agriculture, food traditions and economies of arid regions for thousands of years.",
+        "The species is adapted to hot, dry climates and is grown in oases and irrigated farms across the Middle East, North Africa and other warm regions."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "description",
+      "heading": "Botanical description",
+      "paragraphs": [
+        "Date palms develop a single upright trunk topped by a crown of long, feather-like leaves. Individual trees are male or female, so female trees require pollen from male flowers for fruit production.",
+        "The fruits grow in large hanging clusters. They change colour and texture as they mature, progressing through stages that may be yellow or red, then soft and sweet, and finally partially or fully dried."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "classification",
+      "heading": "Scientific classification",
+      "paragraphs": [
+        "Date palm belongs to the palm family, Arecaceae , order Arecales. Its scientific name is Phoenix dactylifera ."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "habitat",
+      "heading": "Habitat and distribution",
+      "paragraphs": [
+        "Date palm is believed to have originated in the Middle East and surrounding regions and has been cultivated across North Africa and Southwest Asia. It is now grown in many hot, dry climates.",
+        "The palm tolerates high temperatures and dry air but needs access to water for productive fruiting. It performs best in deep soils with good drainage and a hot ripening season."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Atlas",
+        "buttonLabel": "Full Habitat & Distribution guide for Date Palm",
+        "url": "https://atlas.plantipedia.org/species/date-palm",
+        "live": false,
+        "summary": "Native range maps, climate suitability zones, soil ecology, and global distribution history for Date Palm."
+      }
+    },
+    {
+      "id": "ecology",
+      "heading": "Ecology and pollination",
+      "paragraphs": [
+        "Date palms are dioecious, meaning male and female flowers occur on separate plants. In traditional and commercial orchards, pollen is often transferred by hand to ensure reliable fruit set.",
+        "The tall canopy provides shade and structure in oasis farming systems, where date palms may be grown above smaller crops in layered agroforestry arrangements."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Origins",
+        "buttonLabel": "Explore Evolution & Ecology of Date Palm",
+        "url": "https://shahjahankabir22459-ship-it.github.io/plantipedia-origin/",
+        "live": true,
+        "summary": "Pollination relationships, ecological niches, and the deep evolutionary story connecting Date Palm to early plant lineages."
+      }
+    },
+    {
+      "id": "uses",
+      "heading": "Uses and importance",
+      "paragraphs": [
+        "Dates are eaten fresh or dried and used in sweets, baked foods, drinks and syrups. The fruit is rich in natural sugars and contains fibre and minerals.",
+        "Leaves, leaf bases, fibres and trunks have traditional uses in mats, baskets, roofing and other materials. Date production remains important to food security and livelihoods in arid regions."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Herbal & Uses",
+        "buttonLabel": "Full Uses & Ethnobotany article on Date Palm",
+        "url": "https://uses.plantipedia.org/species/date-palm",
+        "live": false,
+        "summary": "Cultural history, horticultural roles, documented traditional uses, and practical safety guidance for Date Palm."
+      }
+    },
+    {
+      "id": "cultivation",
+      "heading": "Cultivation and care",
+      "paragraphs": [
+        "Plant in a hot, sunny location with deep, well-drained soil and reliable irrigation. Offshoots or tissue-cultured plants are preferred for maintaining cultivar traits and producing female fruiting palms.",
+        "Remove old dead leaves carefully and thin fruit clusters when needed to improve fruit size and quality. In commercial production, ensure pollination by a compatible male source."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Grow",
+        "buttonLabel": "Full Cultivation & Care guide for Date Palm",
+        "url": "https://grow.plantipedia.org/species/date-palm",
+        "live": false,
+        "summary": "Detailed watering cadence, soil recipes, fertilizer schedules, pruning calendars, and propagation methods for Date Palm."
+      }
+    },
+    {
+      "id": "facts",
+      "heading": "Interesting facts",
+      "paragraphs": [
+        "Date palms are among the oldest cultivated fruit crops. Because male and female flowers grow on separate trees, growers traditionally identify and manage male palms specifically for pollen."
+      ],
+      "bullets": []
+    }
+  ],
+  "relatedSlugs": [
+    "mango",
+    "hibiscus",
+    "ixora"
+  ]
+}

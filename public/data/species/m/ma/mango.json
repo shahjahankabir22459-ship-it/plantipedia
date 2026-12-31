@@ -1,0 +1,184 @@
+{
+  "schemaVersion": "2.0",
+  "slug": "mango",
+  "legacyId": 2,
+  "status": "published",
+  "inMyGarden": false,
+  "updatedAt": "2026-12-23",
+  "names": {
+    "common": "Mango",
+    "scientific": "Mangifera indica",
+    "synonyms": [
+      "mango tree",
+      "aam",
+      "mango plant"
+    ]
+  },
+  "classification": {
+    "Kingdom": "Plantae",
+    "Clade": "Eudicots",
+    "Order": "Sapindales",
+    "Family": "Anacardiaceae",
+    "Genus": "Mangifera",
+    "Species": "Mangifera indica"
+  },
+  "category": "Fruit Tree",
+  "groups": [
+    "fruit-plants",
+    "trees-palms"
+  ],
+  "featured": true,
+  "summary": "The mango ( Mangifera indica ) is a tropical evergreen tree belonging to the family Anacardiaceae . It is cultivated for its sweet, fleshy fruits, which are eaten fresh and used in a wide variety of foods and beverages.",
+  "theme": {
+    "accent": "#c26b0c",
+    "surface": "#fef5e8",
+    "ink": "#5c2f05"
+  },
+  "heroImage": "./src/assets/images/species_mango_1798024041105.jpg",
+  "quickFacts": {
+    "Family": "Anacardiaceae",
+    "Plant type": "Evergreen tree",
+    "Native range": "South Asia",
+    "Fruit type": "Drupe",
+    "Sunlight": "Full sun",
+    "Propagation": "Grafting and seeds",
+    "Growing climate": "Tropical and subtropical",
+    "Main products": "Fresh fruit and food products"
+  },
+  "sections": [
+    {
+      "id": "introduction",
+      "heading": "Introduction",
+      "paragraphs": [
+        "The mango ( Mangifera indica ) is a tropical evergreen tree belonging to the family Anacardiaceae . It is cultivated for its sweet, fleshy fruits, which are eaten fresh and used in a wide variety of foods and beverages.",
+        "Mango is one of the most widely cultivated fruit trees in tropical and subtropical regions. It is especially important in South Asia, where its fruit has considerable culinary, cultural and economic value.",
+        "The mango tree can live for many decades and may grow into a large, spreading tree. Its dense canopy provides shade, while its seasonal flowering produces clusters of small flowers that may develop into fruits."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "description",
+      "heading": "Botanical description",
+      "paragraphs": [
+        "Mango is a large, evergreen tree that commonly reaches around 10–30 metres in height when grown in favourable conditions. Its size and shape vary according to the cultivar, climate, soil and pruning practices.",
+        "The trunk is sturdy and develops rough, greyish-brown bark as the tree matures. Mature trees often form a broad, rounded or spreading crown with dense foliage.",
+        "The leaves are simple, alternate and usually lance-shaped or elliptic. They have smooth margins and a leathery texture. Young leaves may appear reddish, bronze or copper-coloured before becoming green as they mature.",
+        "The flowers are small and borne in branched clusters called panicles. Individual flowers may be male or bisexual. Their colour is commonly pale yellowish, cream or greenish-white.",
+        "The fruit is a fleshy drupe. It generally contains a single large, flattened seed enclosed within a hard, fibrous stone. The skin and flesh colour vary widely among varieties, ranging from green and yellow to orange and reddish shades."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "classification",
+      "heading": "Scientific classification",
+      "paragraphs": [
+        "Mango belongs to the family Anacardiaceae, which also includes cashew and pistachio. Its scientific classification is listed below."
+      ],
+      "bullets": [],
+      "note": "Botanical fact: Although commonly called a fruit, a mango is botanically a drupe because it has a fleshy outer part and a stone-like inner layer enclosing the seed."
+    },
+    {
+      "id": "habitat",
+      "heading": "Habitat and distribution",
+      "paragraphs": [
+        "Mango is believed to have originated in the Indo-Burma region of South Asia. It has been cultivated in the region for thousands of years and gradually spread to other tropical and subtropical parts of the world.",
+        "Today, mango is widely grown across South Asia, Southeast Asia, parts of Africa, the Caribbean, Central America and other warm regions. India, Bangladesh, Pakistan and several Southeast Asian countries have long histories of mango cultivation.",
+        "Mango trees grow best in tropical and subtropical climates with warm temperatures. Established trees can tolerate a dry period, which often helps promote flowering, while prolonged cold and frost can damage them.",
+        "In Bangladesh, mango trees are common in homestead gardens, orchards and agricultural areas. The north-western districts are particularly well known for commercial mango production, although the tree is cultivated in many other parts of the country.",
+        "Mango prefers deep, well-drained soil. It can grow in a range of soil types, but waterlogged conditions are unsuitable because they can damage the roots."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Atlas",
+        "buttonLabel": "Full Habitat & Distribution guide for Mango",
+        "url": "https://atlas.plantipedia.org/species/mango",
+        "live": false,
+        "summary": "Native range maps, climate suitability zones, soil ecology, and global distribution history for Mango."
+      }
+    },
+    {
+      "id": "ecology",
+      "heading": "Ecology and reproduction",
+      "paragraphs": [
+        "Mango produces numerous small flowers in large panicles. Insects, including flies, bees and other flower visitors, may contribute to pollination. Not every flower develops into a fruit; many flowers and young fruits naturally fall during development.",
+        "Mango can reproduce through seeds, but seedlings may not retain all the characteristics of the parent variety. For this reason, named cultivars are commonly propagated vegetatively by methods such as grafting.",
+        "Mango trees provide food and shelter for a variety of organisms. Their flowers attract insects, while the fruits are eaten by birds, mammals and people. The broad canopy can also provide shade and habitat in cultivated landscapes."
+      ],
+      "bullets": [],
+      "note": "Ecological importance: Mango trees can form a useful part of home gardens and mixed farming systems, providing fruit, shade and resources for wildlife.",
+      "topicLink": {
+        "siteName": "Plantipedia Origins",
+        "buttonLabel": "Explore Evolution & Ecology of Mango",
+        "url": "https://shahjahankabir22459-ship-it.github.io/plantipedia-origin/",
+        "live": true,
+        "summary": "Pollination relationships, ecological niches, and the deep evolutionary story connecting Mango to early plant lineages."
+      }
+    },
+    {
+      "id": "uses",
+      "heading": "Uses and importance",
+      "paragraphs": [
+        "Mango is valued primarily for its fruit, but different parts of the tree also have food, agricultural, cultural and commercial uses."
+      ],
+      "bullets": [
+        "Fresh fruit: Ripe mangoes are eaten fresh and are valued for their sweet flavour, aroma and soft flesh.",
+        "Food products: Mango is used to prepare juice, smoothies, desserts, ice cream, chutney, jam and pickles.",
+        "Unripe mango: Green mangoes are commonly used in pickles, chutneys, salads and sour dishes.",
+        "Nutrition: Mango flesh provides dietary fibre and nutrients, including vitamin C and provitamin A carotenoids.",
+        "Timber and wood: Mango wood is used locally for some furniture, packing materials and other wood products.",
+        "Shade and landscaping: Mature mango trees are planted in gardens, homesteads and public spaces for shade and their broad canopy.",
+        "Economic importance: Mango cultivation supports growers, traders, nursery businesses, transport services and food-processing industries."
+      ],
+      "topicLink": {
+        "siteName": "Herbal & Uses",
+        "buttonLabel": "Full Uses & Ethnobotany article on Mango",
+        "url": "https://uses.plantipedia.org/species/mango",
+        "live": false,
+        "summary": "Cultural history, horticultural roles, documented traditional uses, and practical safety guidance for Mango."
+      }
+    },
+    {
+      "id": "cultivation",
+      "heading": "Cultivation and care",
+      "paragraphs": [
+        "Mango is generally propagated by grafting for commercial cultivation, although seeds are also used to raise rootstocks and grow trees in home gardens. Good sunlight, suitable soil and proper water management are important for healthy growth."
+      ],
+      "bullets": [
+        "Sunlight: Requires an open location with full sunlight for good growth and fruit production.",
+        "Soil: Prefers deep, fertile and well-drained soil. Avoid sites where water remains around the roots.",
+        "Water: Young trees need regular watering while becoming established. Mature trees are more tolerant of short dry periods, but water is important during fruit development when rainfall is insufficient.",
+        "Temperature: Grows best in warm tropical and subtropical conditions. Frost can injure leaves, flowers and young trees.",
+        "Propagation: Grafting is widely used to maintain the characteristics of selected cultivars. Seeds are commonly used for raising rootstocks.",
+        "Spacing: Planting distance depends on the cultivar, rootstock, soil and orchard management system. Large-growing trees require ample space.",
+        "Pruning: Remove dead, diseased and crossing branches. Light pruning can help maintain a manageable canopy and improve air circulation.",
+        "Harvesting: Fruits are harvested when they reach maturity. The exact harvesting stage depends on the cultivar and intended use."
+      ],
+      "note": "Growing tip: Choose a sunny, well-drained location and allow enough room for the mature tree's wide canopy. Avoid excessive watering, especially where drainage is poor.",
+      "topicLink": {
+        "siteName": "Plantipedia Grow",
+        "buttonLabel": "Full Cultivation & Care guide for Mango",
+        "url": "https://grow.plantipedia.org/species/mango",
+        "live": false,
+        "summary": "Detailed watering cadence, soil recipes, fertilizer schedules, pruning calendars, and propagation methods for Mango."
+      }
+    },
+    {
+      "id": "facts",
+      "heading": "Interesting facts",
+      "paragraphs": [],
+      "bullets": [
+        "Mango is often called the “king of fruits” in South Asia.",
+        "The mango belongs to the same botanical family as cashew and pistachio.",
+        "Mango trees are evergreen and can remain productive for many decades.",
+        "There are thousands of named mango varieties around the world, differing in flavour, texture, shape and season.",
+        "A mango fruit is botanically classified as a drupe.",
+        "Mango leaves may appear reddish or coppery when young before turning green."
+      ]
+    }
+  ],
+  "relatedSlugs": [
+    "jackfruit",
+    "guava",
+    "litchi"
+  ]
+}

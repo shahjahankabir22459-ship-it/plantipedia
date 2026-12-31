@@ -1,0 +1,140 @@
+{
+  "schemaVersion": "2.0",
+  "slug": "hydrangea",
+  "legacyId": 34,
+  "status": "seed",
+  "inMyGarden": false,
+  "updatedAt": "2026-12-23",
+  "names": {
+    "common": "Hydrangea",
+    "scientific": "Hydrangea macrophylla",
+    "synonyms": [
+      "Bigleaf Hydrangea",
+      "French Hydrangea"
+    ]
+  },
+  "classification": {
+    "Kingdom": "Plantae",
+    "Clade": "Tracheophytes",
+    "Order": "Recorded in full flora",
+    "Family": "Hydrangea lineage",
+    "Genus": "Hydrangea",
+    "Species": "Hydrangea macrophylla"
+  },
+  "category": "Flowering Shrub",
+  "groups": [
+    "flowering-plants",
+    "herbs-shrubs"
+  ],
+  "featured": false,
+  "summary": "An ornamental shrub with large flower clusters whose colour can vary with soil conditions.",
+  "theme": {
+    "accent": "#be123c",
+    "surface": "#fff1f3",
+    "ink": "#59081d"
+  },
+  "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Hydrangea_macrophylla_-_Hortensia_hydrangea.jpg/960px-Hydrangea_macrophylla_-_Hortensia_hydrangea.jpg",
+  "quickFacts": {
+    "Category": "Flowering Shrub",
+    "Genus": "Hydrangea",
+    "Scientific Name": "Hydrangea macrophylla",
+    "Known Aliases": "Bigleaf Hydrangea, French Hydrangea"
+  },
+  "sections": [
+    {
+      "id": "introduction",
+      "heading": "Introduction",
+      "paragraphs": [
+        "Hydrangea (Hydrangea macrophylla) is a flowering shrub valued for its distinctive form and presence across gardens, landscapes, and natural ecosystems. An ornamental shrub with large flower clusters whose colour can vary with soil conditions.",
+        "Depending on region and tradition, Hydrangea is also widely known as Bigleaf Hydrangea, French Hydrangea."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "description",
+      "heading": "Botanical description",
+      "paragraphs": [
+        "Hydrangea exhibits the classic growth habit associated with flowering shrub species in the genus Hydrangea. Its foliage, stems, and reproductive structures are adapted to thrive under favorable light and moisture conditions.",
+        "Within the broader Plantipedia archive, this primary description establishes clear taxonomic identity and distinguishing traits so readers can reliably recognize Hydrangea macrophylla alongside related species."
+      ],
+      "bullets": [
+        "Growth category: Flowering Shrub",
+        "Scientific binomial: Hydrangea macrophylla",
+        "Genus: Hydrangea"
+      ]
+    },
+    {
+      "id": "classification",
+      "heading": "Scientific classification",
+      "paragraphs": [
+        "Hydrangea is formally classified under the genus Hydrangea in the kingdom Plantae."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "habitat",
+      "heading": "Habitat and distribution",
+      "paragraphs": [
+        "As a flowering shrub, Hydrangea performs best in environments that match its natural light, temperature, and drainage preferences. Cultivated specimens are now commonly found well beyond their historical ranges in gardens, courtyards, and botanical collections."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Atlas",
+        "buttonLabel": "Full Habitat & Distribution guide for Hydrangea",
+        "url": "https://atlas.plantipedia.org/species/hydrangea",
+        "live": false,
+        "summary": "Native range maps, climate suitability zones, soil ecology, and global distribution history for Hydrangea."
+      }
+    },
+    {
+      "id": "ecology",
+      "heading": "Ecology and reproduction",
+      "paragraphs": [
+        "Hydrangea interacts closely with local soils, seasonal rainfall, and beneficial pollinators or wildlife typical of flowering shrub habitats. Reproduction may occur through seeds, division, or vegetative propagation depending on the species and climate."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Origins",
+        "buttonLabel": "Explore Evolution & Ecology of Hydrangea",
+        "url": "https://shahjahankabir22459-ship-it.github.io/plantipedia-origin/",
+        "live": true,
+        "summary": "Pollination relationships, ecological niches, and the deep evolutionary story connecting Hydrangea to early plant lineages."
+      }
+    },
+    {
+      "id": "uses",
+      "heading": "Uses and importance",
+      "paragraphs": [
+        "Hydrangea contributes ornamental beauty, ecological support, or practical value wherever it is grown. Many species in the genus Hydrangea hold cultural, culinary, medicinal, or landscape significance across regions."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Herbal & Uses",
+        "buttonLabel": "Full Uses & Ethnobotany article on Hydrangea",
+        "url": "https://uses.plantipedia.org/species/hydrangea",
+        "live": false,
+        "summary": "Cultural history, horticultural roles, documented traditional uses, and practical safety guidance for Hydrangea."
+      }
+    },
+    {
+      "id": "cultivation",
+      "heading": "Cultivation and care",
+      "paragraphs": [
+        "Successful cultivation of Hydrangea starts with matching its preferred sunlight exposure, well-draining growing medium, and balanced watering rhythm. Avoid waterlogged roots and monitor seasonal growth closely for best vigor."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Grow",
+        "buttonLabel": "Full Cultivation & Care guide for Hydrangea",
+        "url": "https://grow.plantipedia.org/species/hydrangea",
+        "live": false,
+        "summary": "Detailed watering cadence, soil recipes, fertilizer schedules, pruning calendars, and propagation methods for Hydrangea."
+      }
+    }
+  ],
+  "relatedSlugs": [
+    "ixora",
+    "rose",
+    "hibiscus"
+  ]
+}

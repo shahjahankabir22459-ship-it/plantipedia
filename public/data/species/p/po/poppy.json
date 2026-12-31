@@ -1,0 +1,150 @@
+{
+  "schemaVersion": "2.0",
+  "slug": "poppy",
+  "legacyId": 22,
+  "status": "published",
+  "inMyGarden": false,
+  "updatedAt": "2026-12-23",
+  "names": {
+    "common": "Poppy",
+    "scientific": "Papaver rhoeas",
+    "synonyms": [
+      "Corn Poppy",
+      "Common Poppy"
+    ]
+  },
+  "classification": {
+    "Kingdom": "Plantae",
+    "Clade": "Tracheophytes",
+    "Order": "Recorded in full flora",
+    "Family": "Papaveraceae",
+    "Genus": "Papaver",
+    "Species": "Papaver rhoeas"
+  },
+  "category": "Flowering Plant",
+  "groups": [
+    "flowering-plants"
+  ],
+  "featured": false,
+  "summary": "The common poppy ( Papaver rhoeas ) is an annual flowering plant known for its delicate, papery petals and vivid red blooms. It is often associated with traditional agricultural landscapes and wildflower meadows.",
+  "theme": {
+    "accent": "#be123c",
+    "surface": "#fff1f3",
+    "ink": "#59081d"
+  },
+  "heroImage": "https://images.pexels.com/photos/12433725/pexels-photo-12433725.jpeg?auto=compress&cs=tinysrgb&w=1200",
+  "quickFacts": {
+    "Family": "Papaveraceae",
+    "Plant type": "Annual flowering herb",
+    "Native range": "Europe, North Africa and western Asia",
+    "Flower colour": "Scarlet red; sometimes pink or white",
+    "Sunlight": "Full sun",
+    "Propagation": "Seeds",
+    "Flowering season": "Spring to early summer"
+  },
+  "sections": [
+    {
+      "id": "introduction",
+      "heading": "Introduction",
+      "paragraphs": [
+        "The common poppy ( Papaver rhoeas ) is an annual flowering plant known for its delicate, papery petals and vivid red blooms. It is often associated with traditional agricultural landscapes and wildflower meadows.",
+        "The species is a member of the poppy family, Papaveraceae . It is cultivated in gardens and wildflower mixes, although it is also widely recognised as a plant of disturbed ground and cultivated fields."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "description",
+      "heading": "Botanical description",
+      "paragraphs": [
+        "Common poppy usually grows about 20–80 cm tall. Its stems are slender, branching and covered with stiff hairs. The leaves are alternate and deeply divided into narrow, toothed segments.",
+        "The flowers are usually solitary at the ends of long stalks. Before opening, each bud is enclosed by two hairy sepals that fall as the flower expands. Four broad, delicate petals surround numerous dark stamens. The fruit is a rounded capsule containing many tiny seeds."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "classification",
+      "heading": "Scientific classification",
+      "paragraphs": [
+        "The common poppy belongs to the family Papaveraceae . Its main classification is: Kingdom Plantae; Clade Angiosperms; Clade Eudicots; Order Ranunculales; Family Papaveraceae; Genus Papaver ; Species Papaver rhoeas ."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "habitat",
+      "heading": "Habitat and distribution",
+      "paragraphs": [
+        "The species is native to parts of Europe, North Africa and western Asia and has become naturalised in many other temperate regions. It commonly grows in fields, roadsides, field margins and other open disturbed habitats.",
+        "It prefers open sunny sites and soils that are not permanently waterlogged. In warmer climates, it is often grown during the cooler part of the year."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Atlas",
+        "buttonLabel": "Full Habitat & Distribution guide for Poppy",
+        "url": "https://atlas.plantipedia.org/species/poppy",
+        "live": false,
+        "summary": "Native range maps, climate suitability zones, soil ecology, and global distribution history for Poppy."
+      }
+    },
+    {
+      "id": "ecology",
+      "heading": "Ecology and pollination",
+      "paragraphs": [
+        "Poppy flowers provide pollen for bees and other insects. The open flower structure makes the stamens accessible to visiting pollinators.",
+        "After pollination, the flower develops a dry capsule. When mature, tiny seeds are released through openings near the top of the capsule, helping the plant spread in suitable habitats."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Origins",
+        "buttonLabel": "Explore Evolution & Ecology of Poppy",
+        "url": "https://shahjahankabir22459-ship-it.github.io/plantipedia-origin/",
+        "live": true,
+        "summary": "Pollination relationships, ecological niches, and the deep evolutionary story connecting Poppy to early plant lineages."
+      }
+    },
+    {
+      "id": "uses",
+      "heading": "Uses and importance",
+      "paragraphs": [
+        "The common poppy is grown primarily for its ornamental flowers and value in wildflower planting.",
+        "It is used in meadow-style gardens, pollinator-friendly planting and educational displays. The seeds of some poppy species are used as food, but the common poppy should not be confused with the opium poppy ( Papaver somniferum )."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Herbal & Uses",
+        "buttonLabel": "Full Uses & Ethnobotany article on Poppy",
+        "url": "https://uses.plantipedia.org/species/poppy",
+        "live": false,
+        "summary": "Cultural history, horticultural roles, documented traditional uses, and practical safety guidance for Poppy."
+      }
+    },
+    {
+      "id": "cultivation",
+      "heading": "Cultivation and care",
+      "paragraphs": [
+        "Sow seeds directly where plants are to flower, because poppies generally dislike root disturbance. Scatter seeds over finely prepared soil and press them lightly into the surface; many poppy seeds need light to germinate.",
+        "Choose a sunny position and well-drained soil. Water during establishment, then avoid excessive watering. Allow some seed capsules to mature if natural self-seeding is desired."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Grow",
+        "buttonLabel": "Full Cultivation & Care guide for Poppy",
+        "url": "https://grow.plantipedia.org/species/poppy",
+        "live": false,
+        "summary": "Detailed watering cadence, soil recipes, fertilizer schedules, pruning calendars, and propagation methods for Poppy."
+      }
+    },
+    {
+      "id": "facts",
+      "heading": "Interesting facts",
+      "paragraphs": [
+        "The petals of a poppy are thin and often appear almost translucent in sunlight. The common poppy became a widely recognised symbol of remembrance in several countries. Its small seeds can remain viable in soil for extended periods, allowing plants to appear when the ground is disturbed."
+      ],
+      "bullets": []
+    }
+  ],
+  "relatedSlugs": [
+    "marigold",
+    "periwinkle",
+    "sunflower"
+  ]
+}

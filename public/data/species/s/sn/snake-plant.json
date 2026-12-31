@@ -1,0 +1,139 @@
+{
+  "schemaVersion": "2.0",
+  "slug": "snake-plant",
+  "legacyId": 66,
+  "status": "seed",
+  "inMyGarden": false,
+  "updatedAt": "2026-12-23",
+  "names": {
+    "common": "Snake Plant",
+    "scientific": "Dracaena trifasciata",
+    "synonyms": [
+      "Sansevieria",
+      "Mother-in-Law's Tongue"
+    ]
+  },
+  "classification": {
+    "Kingdom": "Plantae",
+    "Clade": "Tracheophytes",
+    "Order": "Recorded in full flora",
+    "Family": "Dracaena lineage",
+    "Genus": "Dracaena",
+    "Species": "Dracaena trifasciata"
+  },
+  "category": "Indoor Plant",
+  "groups": [
+    "indoor-climbers"
+  ],
+  "featured": false,
+  "summary": "Snake Plant (Dracaena trifasciata) is a indoor plant valued for its distinctive form and presence across gardens, landscapes, and natural ecosystems. A hardy foliage plant with upright, sword-shaped leaves and high drought tolerance.",
+  "theme": {
+    "accent": "#047857",
+    "surface": "#ecfaf4",
+    "ink": "#064e3b"
+  },
+  "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/Snake_Plant_%28Sansevieria_trifasciata_%27Laurentii%27%29.jpg/960px-Snake_Plant_%28Sansevieria_trifasciata_%27Laurentii%27%29.jpg",
+  "quickFacts": {
+    "Category": "Indoor Plant",
+    "Genus": "Dracaena",
+    "Scientific Name": "Dracaena trifasciata",
+    "Known Aliases": "Sansevieria, Mother-in-Law's Tongue"
+  },
+  "sections": [
+    {
+      "id": "introduction",
+      "heading": "Introduction",
+      "paragraphs": [
+        "Snake Plant (Dracaena trifasciata) is a indoor plant valued for its distinctive form and presence across gardens, landscapes, and natural ecosystems. A hardy foliage plant with upright, sword-shaped leaves and high drought tolerance.",
+        "Depending on region and tradition, Snake Plant is also widely known as Sansevieria, Mother-in-Law's Tongue."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "description",
+      "heading": "Botanical description",
+      "paragraphs": [
+        "Snake Plant exhibits the classic growth habit associated with indoor plant species in the genus Dracaena. Its foliage, stems, and reproductive structures are adapted to thrive under favorable light and moisture conditions.",
+        "Within the broader Plantipedia archive, this primary description establishes clear taxonomic identity and distinguishing traits so readers can reliably recognize Dracaena trifasciata alongside related species."
+      ],
+      "bullets": [
+        "Growth category: Indoor Plant",
+        "Scientific binomial: Dracaena trifasciata",
+        "Genus: Dracaena"
+      ]
+    },
+    {
+      "id": "classification",
+      "heading": "Scientific classification",
+      "paragraphs": [
+        "Snake Plant is formally classified under the genus Dracaena in the kingdom Plantae."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "habitat",
+      "heading": "Habitat and distribution",
+      "paragraphs": [
+        "As a indoor plant, Snake Plant performs best in environments that match its natural light, temperature, and drainage preferences. Cultivated specimens are now commonly found well beyond their historical ranges in gardens, courtyards, and botanical collections."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Atlas",
+        "buttonLabel": "Full Habitat & Distribution guide for Snake Plant",
+        "url": "https://atlas.plantipedia.org/species/snake-plant",
+        "live": false,
+        "summary": "Native range maps, climate suitability zones, soil ecology, and global distribution history for Snake Plant."
+      }
+    },
+    {
+      "id": "ecology",
+      "heading": "Ecology and reproduction",
+      "paragraphs": [
+        "Snake Plant interacts closely with local soils, seasonal rainfall, and beneficial pollinators or wildlife typical of indoor plant habitats. Reproduction may occur through seeds, division, or vegetative propagation depending on the species and climate."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Origins",
+        "buttonLabel": "Explore Evolution & Ecology of Snake Plant",
+        "url": "https://shahjahankabir22459-ship-it.github.io/plantipedia-origin/",
+        "live": true,
+        "summary": "Pollination relationships, ecological niches, and the deep evolutionary story connecting Snake Plant to early plant lineages."
+      }
+    },
+    {
+      "id": "uses",
+      "heading": "Uses and importance",
+      "paragraphs": [
+        "Snake Plant contributes ornamental beauty, ecological support, or practical value wherever it is grown. Many species in the genus Dracaena hold cultural, culinary, medicinal, or landscape significance across regions."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Herbal & Uses",
+        "buttonLabel": "Full Uses & Ethnobotany article on Snake Plant",
+        "url": "https://uses.plantipedia.org/species/snake-plant",
+        "live": false,
+        "summary": "Cultural history, horticultural roles, documented traditional uses, and practical safety guidance for Snake Plant."
+      }
+    },
+    {
+      "id": "cultivation",
+      "heading": "Cultivation and care",
+      "paragraphs": [
+        "Successful cultivation of Snake Plant starts with matching its preferred sunlight exposure, well-draining growing medium, and balanced watering rhythm. Avoid waterlogged roots and monitor seasonal growth closely for best vigor."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Grow",
+        "buttonLabel": "Full Cultivation & Care guide for Snake Plant",
+        "url": "https://grow.plantipedia.org/species/snake-plant",
+        "live": false,
+        "summary": "Detailed watering cadence, soil recipes, fertilizer schedules, pruning calendars, and propagation methods for Snake Plant."
+      }
+    }
+  ],
+  "relatedSlugs": [
+    "peace-lily",
+    "zz-plant",
+    "money-plant"
+  ]
+}

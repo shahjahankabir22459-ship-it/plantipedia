@@ -1,0 +1,151 @@
+{
+  "schemaVersion": "2.0",
+  "slug": "jackfruit",
+  "legacyId": 82,
+  "status": "published",
+  "inMyGarden": false,
+  "updatedAt": "2026-12-23",
+  "names": {
+    "common": "Jackfruit",
+    "scientific": "Artocarpus heterophyllus",
+    "synonyms": [
+      "Kathal",
+      "Kanthal"
+    ]
+  },
+  "classification": {
+    "Kingdom": "Plantae",
+    "Clade": "Tracheophytes",
+    "Order": "Recorded in full flora",
+    "Family": "Moraceae",
+    "Genus": "Artocarpus",
+    "Species": "Artocarpus heterophyllus"
+  },
+  "category": "Fruit Tree",
+  "groups": [
+    "fruit-plants",
+    "trees-palms"
+  ],
+  "featured": false,
+  "summary": "Jackfruit ( Artocarpus heterophyllus ) is a large tropical evergreen tree famous for producing very large fruits directly from its trunk and major branches. It is the national fruit of Bangladesh.",
+  "theme": {
+    "accent": "#c26b0c",
+    "surface": "#fef5e8",
+    "ink": "#5c2f05"
+  },
+  "heroImage": "https://images.pexels.com/photos/37541294/pexels-photo-37541294.jpeg?auto=compress&cs=tinysrgb&w=1200",
+  "quickFacts": {
+    "Family": "Moraceae",
+    "Plant type": "Large evergreen tree",
+    "Native range": "South and Southeast Asia",
+    "Fruit appearance": "Green when immature; yellowish-brown when ripe; golden-yellow bulbs",
+    "Sunlight": "Full sun",
+    "Propagation": "Seeds; grafting; budding; air layering",
+    "Fruit season": "Mainly spring to summer, varying by region"
+  },
+  "sections": [
+    {
+      "id": "introduction",
+      "heading": "Introduction",
+      "paragraphs": [
+        "Jackfruit ( Artocarpus heterophyllus ) is a large tropical evergreen tree famous for producing very large fruits directly from its trunk and major branches. It is the national fruit of Bangladesh.",
+        "The ripe bulbs are sweet and aromatic, while young green jackfruit is widely cooked as a vegetable. The tree is an important food and shade resource in South Asian homesteads."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "description",
+      "heading": "Botanical description",
+      "paragraphs": [
+        "Jackfruit trees have a dense crown, glossy leathery leaves and a straight trunk containing sticky latex. The species is monoecious, producing separate male and female flower clusters on the same tree.",
+        "The fruit is a multiple fruit formed from many flowers. Inside its thick rind are fleshy yellow bulbs, each surrounding a seed. A mature fruit can become exceptionally large and heavy."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "classification",
+      "heading": "Scientific classification",
+      "paragraphs": [
+        "Jackfruit belongs to the mulberry family, Moraceae , order Rosales. Its genus is Artocarpus and its species is Artocarpus heterophyllus ."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "habitat",
+      "heading": "Habitat and distribution",
+      "paragraphs": [
+        "Jackfruit is native to South and Southeast Asia and is cultivated widely in humid tropical regions. It prefers warm conditions, ample sunlight and deep soil with good drainage.",
+        "It is widespread in Bangladesh, where mature trees are common around homes, farms and village roads."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Atlas",
+        "buttonLabel": "Full Habitat & Distribution guide for Jackfruit",
+        "url": "https://atlas.plantipedia.org/species/jackfruit",
+        "live": false,
+        "summary": "Native range maps, climate suitability zones, soil ecology, and global distribution history for Jackfruit."
+      }
+    },
+    {
+      "id": "ecology",
+      "heading": "Ecology and pollination",
+      "paragraphs": [
+        "Small insects and wind can contribute to pollination of jackfruit flower clusters. The tree provides food and shelter for a range of organisms in tropical home-garden landscapes.",
+        "Seeds can germinate readily after removal from ripe fruit, although seed-grown trees may vary in fruit quality and take longer to bear than grafted plants."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Origins",
+        "buttonLabel": "Explore Evolution & Ecology of Jackfruit",
+        "url": "https://shahjahankabir22459-ship-it.github.io/plantipedia-origin/",
+        "live": true,
+        "summary": "Pollination relationships, ecological niches, and the deep evolutionary story connecting Jackfruit to early plant lineages."
+      }
+    },
+    {
+      "id": "uses",
+      "heading": "Uses and importance",
+      "paragraphs": [
+        "Ripe jackfruit bulbs are eaten fresh and used in desserts and preserves. Young fruits are cooked in curries and savoury dishes; seeds are boiled, roasted or cooked.",
+        "The wood is used for furniture, construction and musical instruments. The tree also provides shade, and its fruit is an important seasonal food and source of income."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Herbal & Uses",
+        "buttonLabel": "Full Uses & Ethnobotany article on Jackfruit",
+        "url": "https://uses.plantipedia.org/species/jackfruit",
+        "live": false,
+        "summary": "Cultural history, horticultural roles, documented traditional uses, and practical safety guidance for Jackfruit."
+      }
+    },
+    {
+      "id": "cultivation",
+      "heading": "Cultivation and care",
+      "paragraphs": [
+        "Plant jackfruit in a spacious, sunny location with deep, fertile, well-drained soil. Allow room for the mature canopy and avoid low areas that remain waterlogged.",
+        "Water young trees during dry periods and mulch around (but not against) the trunk. Remove damaged branches and use grafted planting material when known fruit quality is important."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Grow",
+        "buttonLabel": "Full Cultivation & Care guide for Jackfruit",
+        "url": "https://grow.plantipedia.org/species/jackfruit",
+        "live": false,
+        "summary": "Detailed watering cadence, soil recipes, fertilizer schedules, pruning calendars, and propagation methods for Jackfruit."
+      }
+    },
+    {
+      "id": "facts",
+      "heading": "Interesting facts",
+      "paragraphs": [
+        "Jackfruit is among the largest tree-borne fruits in the world. Its many edible bulbs develop within a single compound fruit, and the tree can produce fruit on its trunk and older branches."
+      ],
+      "bullets": []
+    }
+  ],
+  "relatedSlugs": [
+    "mango",
+    "guava",
+    "litchi"
+  ]
+}

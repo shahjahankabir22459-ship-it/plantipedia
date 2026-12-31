@@ -1,0 +1,139 @@
+{
+  "schemaVersion": "2.0",
+  "slug": "echeveria",
+  "legacyId": 76,
+  "status": "seed",
+  "inMyGarden": false,
+  "updatedAt": "2026-12-23",
+  "names": {
+    "common": "Echeveria",
+    "scientific": "Echeveria elegans",
+    "synonyms": [
+      "Mexican Snowball",
+      "White Mexican Rose"
+    ]
+  },
+  "classification": {
+    "Kingdom": "Plantae",
+    "Clade": "Tracheophytes",
+    "Order": "Recorded in full flora",
+    "Family": "Echeveria lineage",
+    "Genus": "Echeveria",
+    "Species": "Echeveria elegans"
+  },
+  "category": "Succulent Plant",
+  "groups": [
+    "succulents-cacti"
+  ],
+  "featured": false,
+  "summary": "Echeveria (Echeveria elegans) is a succulent plant valued for its distinctive form and presence across gardens, landscapes, and natural ecosystems. A rosette-forming succulent widely cultivated for its attractive geometric appearance.",
+  "theme": {
+    "accent": "#b45309",
+    "surface": "#fdf4eb",
+    "ink": "#5c2805"
+  },
+  "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Echeveria_elegans_-_1.png/960px-Echeveria_elegans_-_1.png",
+  "quickFacts": {
+    "Category": "Succulent Plant",
+    "Genus": "Echeveria",
+    "Scientific Name": "Echeveria elegans",
+    "Known Aliases": "Mexican Snowball, White Mexican Rose"
+  },
+  "sections": [
+    {
+      "id": "introduction",
+      "heading": "Introduction",
+      "paragraphs": [
+        "Echeveria (Echeveria elegans) is a succulent plant valued for its distinctive form and presence across gardens, landscapes, and natural ecosystems. A rosette-forming succulent widely cultivated for its attractive geometric appearance.",
+        "Depending on region and tradition, Echeveria is also widely known as Mexican Snowball, White Mexican Rose."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "description",
+      "heading": "Botanical description",
+      "paragraphs": [
+        "Echeveria exhibits the classic growth habit associated with succulent plant species in the genus Echeveria. Its foliage, stems, and reproductive structures are adapted to thrive under favorable light and moisture conditions.",
+        "Within the broader Plantipedia archive, this primary description establishes clear taxonomic identity and distinguishing traits so readers can reliably recognize Echeveria elegans alongside related species."
+      ],
+      "bullets": [
+        "Growth category: Succulent Plant",
+        "Scientific binomial: Echeveria elegans",
+        "Genus: Echeveria"
+      ]
+    },
+    {
+      "id": "classification",
+      "heading": "Scientific classification",
+      "paragraphs": [
+        "Echeveria is formally classified under the genus Echeveria in the kingdom Plantae."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "habitat",
+      "heading": "Habitat and distribution",
+      "paragraphs": [
+        "As a succulent plant, Echeveria performs best in environments that match its natural light, temperature, and drainage preferences. Cultivated specimens are now commonly found well beyond their historical ranges in gardens, courtyards, and botanical collections."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Atlas",
+        "buttonLabel": "Full Habitat & Distribution guide for Echeveria",
+        "url": "https://atlas.plantipedia.org/species/echeveria",
+        "live": false,
+        "summary": "Native range maps, climate suitability zones, soil ecology, and global distribution history for Echeveria."
+      }
+    },
+    {
+      "id": "ecology",
+      "heading": "Ecology and reproduction",
+      "paragraphs": [
+        "Echeveria interacts closely with local soils, seasonal rainfall, and beneficial pollinators or wildlife typical of succulent plant habitats. Reproduction may occur through seeds, division, or vegetative propagation depending on the species and climate."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Origins",
+        "buttonLabel": "Explore Evolution & Ecology of Echeveria",
+        "url": "https://shahjahankabir22459-ship-it.github.io/plantipedia-origin/",
+        "live": true,
+        "summary": "Pollination relationships, ecological niches, and the deep evolutionary story connecting Echeveria to early plant lineages."
+      }
+    },
+    {
+      "id": "uses",
+      "heading": "Uses and importance",
+      "paragraphs": [
+        "Echeveria contributes ornamental beauty, ecological support, or practical value wherever it is grown. Many species in the genus Echeveria hold cultural, culinary, medicinal, or landscape significance across regions."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Herbal & Uses",
+        "buttonLabel": "Full Uses & Ethnobotany article on Echeveria",
+        "url": "https://uses.plantipedia.org/species/echeveria",
+        "live": false,
+        "summary": "Cultural history, horticultural roles, documented traditional uses, and practical safety guidance for Echeveria."
+      }
+    },
+    {
+      "id": "cultivation",
+      "heading": "Cultivation and care",
+      "paragraphs": [
+        "Successful cultivation of Echeveria starts with matching its preferred sunlight exposure, well-draining growing medium, and balanced watering rhythm. Avoid waterlogged roots and monitor seasonal growth closely for best vigor."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Grow",
+        "buttonLabel": "Full Cultivation & Care guide for Echeveria",
+        "url": "https://grow.plantipedia.org/species/echeveria",
+        "live": false,
+        "summary": "Detailed watering cadence, soil recipes, fertilizer schedules, pruning calendars, and propagation methods for Echeveria."
+      }
+    }
+  ],
+  "relatedSlugs": [
+    "kalanchoe",
+    "portulaca",
+    "jade-plant"
+  ]
+}

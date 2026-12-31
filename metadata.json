@@ -1,0 +1,6 @@
+{
+  "name": "Plantipedia Atlas",
+  "description": "Repository audit and mothership-to-daughter ecosystem architecture blueprint for Plantipedia.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

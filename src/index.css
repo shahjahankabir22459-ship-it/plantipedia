@@ -1,0 +1,102 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --font-serif: "Fraunces", Georgia, serif;
+  --font-sans: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, monospace;
+
+  /* Semantic tokens bound to CSS custom properties for true Light/Dark Green theming */
+  --color-paper: var(--pt-paper);
+  --color-card: var(--pt-card);
+  --color-canopy: var(--pt-canopy);
+  --color-canopy-deep: var(--pt-canopy-deep);
+  --color-surface: var(--pt-surface);
+  --color-rule: var(--pt-rule);
+  --color-ink: var(--pt-ink);
+  --color-ink-muted: var(--pt-ink-muted);
+  --color-ink-subtle: var(--pt-ink-subtle);
+  --color-leaf: var(--pt-leaf);
+  --color-leaf-bright: var(--pt-leaf-bright);
+  --color-leaf-ink: var(--pt-leaf-ink);
+  --color-saffron: var(--pt-saffron);
+  --color-hibiscus: var(--pt-hibiscus);
+  --color-lotus: var(--pt-lotus);
+  --color-coral: var(--pt-coral);
+}
+
+:root {
+  /* Light Mode — fresh lush botanical green (never harsh white) */
+  --pt-paper: #dfeee0;
+  --pt-card: #ebf5ec;
+  --pt-surface: #cde3cf;
+  --pt-canopy: #082619;
+  --pt-canopy-deep: #04150d;
+  --pt-rule: #a8caa9;
+  --pt-ink: #0a2415;
+  --pt-ink-muted: #244a33;
+  --pt-ink-subtle: #3b6149;
+  --pt-leaf: #146b34;
+  --pt-leaf-bright: #1c8c44;
+  --pt-leaf-ink: #f1faf2;
+  --pt-saffron: #b45309;
+  --pt-hibiscus: #be123c;
+  --pt-lotus: #0f766e;
+  --pt-coral: #b93227;
+  color-scheme: light;
+}
+
+.dark {
+  /* Dark Mode — faithful to original plantipedia-upgrade deep emerald palette */
+  --pt-paper: #061b13;
+  --pt-card: #0c281c;
+  --pt-surface: #0a2218;
+  --pt-canopy: #04130d;
+  --pt-canopy-deep: #020c08;
+  --pt-rule: #1e4b35;
+  --pt-ink: #e8f5e9;
+  --pt-ink-muted: #a9c4b0;
+  --pt-ink-subtle: #7fa08a;
+  --pt-leaf: #a5ff9b;
+  --pt-leaf-bright: #68d77b;
+  --pt-leaf-ink: #062113;
+  --pt-saffron: #ffe18a;
+  --pt-hibiscus: #ff8fa8;
+  --pt-lotus: #5eead4;
+  --pt-coral: #ff9c8a;
+  color-scheme: dark;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    background-color: var(--pt-paper);
+    color: var(--pt-ink);
+    font-family: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, sans-serif;
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+  }
+
+  body {
+    margin: 0;
+    background-color: var(--pt-paper);
+    color: var(--pt-ink);
+    transition: background-color 200ms ease, color 200ms ease;
+  }
+
+  h1, h2, h3 {
+    text-wrap: balance;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}

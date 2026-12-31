@@ -1,0 +1,138 @@
+{
+  "schemaVersion": "2.0",
+  "slug": "peepal",
+  "legacyId": 81,
+  "status": "seed",
+  "inMyGarden": false,
+  "updatedAt": "2026-12-23",
+  "names": {
+    "common": "Peepal",
+    "scientific": "Ficus religiosa",
+    "synonyms": [
+      "Sacred Fig",
+      "Bodhi Tree",
+      "Ashvattha"
+    ]
+  },
+  "classification": {
+    "Kingdom": "Plantae",
+    "Clade": "Tracheophytes",
+    "Order": "Recorded in full flora",
+    "Family": "Ficus lineage",
+    "Genus": "Ficus",
+    "Species": "Ficus religiosa"
+  },
+  "category": "Tree",
+  "groups": [
+    "trees-palms"
+  ],
+  "featured": false,
+  "summary": "Peepal (Ficus religiosa) is a tree valued for its distinctive form and presence across gardens, landscapes, and natural ecosystems. A large deciduous tree with distinctive heart-shaped leaves and cultural significance.",
+  "theme": {
+    "accent": "#166534",
+    "surface": "#edf7f0",
+    "ink": "#0c391d"
+  },
+  "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Ficus_religiosa_Bo.jpg/960px-Ficus_religiosa_Bo.jpg",
+  "quickFacts": {
+    "Category": "Tree",
+    "Genus": "Ficus",
+    "Scientific Name": "Ficus religiosa",
+    "Known Aliases": "Sacred Fig, Bodhi Tree, Ashvattha"
+  },
+  "sections": [
+    {
+      "id": "introduction",
+      "heading": "Introduction",
+      "paragraphs": [
+        "Peepal (Ficus religiosa) is a tree valued for its distinctive form and presence across gardens, landscapes, and natural ecosystems. A large deciduous tree with distinctive heart-shaped leaves and cultural significance.",
+        "Depending on region and tradition, Peepal is also widely known as Sacred Fig, Bodhi Tree, Ashvattha."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "description",
+      "heading": "Botanical description",
+      "paragraphs": [
+        "Peepal exhibits the classic growth habit associated with tree species in the genus Ficus. Its foliage, stems, and reproductive structures are adapted to thrive under favorable light and moisture conditions.",
+        "Within the broader Plantipedia archive, this primary description establishes clear taxonomic identity and distinguishing traits so readers can reliably recognize Ficus religiosa alongside related species."
+      ],
+      "bullets": [
+        "Growth category: Tree",
+        "Scientific binomial: Ficus religiosa",
+        "Genus: Ficus"
+      ]
+    },
+    {
+      "id": "classification",
+      "heading": "Scientific classification",
+      "paragraphs": [
+        "Peepal is formally classified under the genus Ficus in the kingdom Plantae."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "habitat",
+      "heading": "Habitat and distribution",
+      "paragraphs": [
+        "As a tree, Peepal performs best in environments that match its natural light, temperature, and drainage preferences. Cultivated specimens are now commonly found well beyond their historical ranges in gardens, courtyards, and botanical collections."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Atlas",
+        "buttonLabel": "Full Habitat & Distribution guide for Peepal",
+        "url": "https://atlas.plantipedia.org/species/peepal",
+        "live": false,
+        "summary": "Native range maps, climate suitability zones, soil ecology, and global distribution history for Peepal."
+      }
+    },
+    {
+      "id": "ecology",
+      "heading": "Ecology and reproduction",
+      "paragraphs": [
+        "Peepal interacts closely with local soils, seasonal rainfall, and beneficial pollinators or wildlife typical of tree habitats. Reproduction may occur through seeds, division, or vegetative propagation depending on the species and climate."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Origins",
+        "buttonLabel": "Explore Evolution & Ecology of Peepal",
+        "url": "https://shahjahankabir22459-ship-it.github.io/plantipedia-origin/",
+        "live": true,
+        "summary": "Pollination relationships, ecological niches, and the deep evolutionary story connecting Peepal to early plant lineages."
+      }
+    },
+    {
+      "id": "uses",
+      "heading": "Uses and importance",
+      "paragraphs": [
+        "Peepal contributes ornamental beauty, ecological support, or practical value wherever it is grown. Many species in the genus Ficus hold cultural, culinary, medicinal, or landscape significance across regions."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Herbal & Uses",
+        "buttonLabel": "Full Uses & Ethnobotany article on Peepal",
+        "url": "https://uses.plantipedia.org/species/peepal",
+        "live": false,
+        "summary": "Cultural history, horticultural roles, documented traditional uses, and practical safety guidance for Peepal."
+      }
+    },
+    {
+      "id": "cultivation",
+      "heading": "Cultivation and care",
+      "paragraphs": [
+        "Successful cultivation of Peepal starts with matching its preferred sunlight exposure, well-draining growing medium, and balanced watering rhythm. Avoid waterlogged roots and monitor seasonal growth closely for best vigor."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Grow",
+        "buttonLabel": "Full Cultivation & Care guide for Peepal",
+        "url": "https://grow.plantipedia.org/species/peepal",
+        "live": false,
+        "summary": "Detailed watering cadence, soil recipes, fertilizer schedules, pruning calendars, and propagation methods for Peepal."
+      }
+    }
+  ],
+  "relatedSlugs": [
+    "banyan"
+  ]
+}

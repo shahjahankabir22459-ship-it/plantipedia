@@ -1,0 +1,140 @@
+{
+  "schemaVersion": "2.0",
+  "slug": "litchi",
+  "legacyId": 84,
+  "status": "seed",
+  "inMyGarden": false,
+  "updatedAt": "2026-12-23",
+  "names": {
+    "common": "Litchi",
+    "scientific": "Litchi chinensis",
+    "synonyms": [
+      "Lychee",
+      "Lichi"
+    ]
+  },
+  "classification": {
+    "Kingdom": "Plantae",
+    "Clade": "Tracheophytes",
+    "Order": "Recorded in full flora",
+    "Family": "Litchi lineage",
+    "Genus": "Litchi",
+    "Species": "Litchi chinensis"
+  },
+  "category": "Fruit Tree",
+  "groups": [
+    "fruit-plants",
+    "trees-palms"
+  ],
+  "featured": false,
+  "summary": "Litchi (Litchi chinensis) is a fruit tree valued for its distinctive form and presence across gardens, landscapes, and natural ecosystems. A subtropical evergreen tree cultivated for its sweet, juicy fruits.",
+  "theme": {
+    "accent": "#c26b0c",
+    "surface": "#fef5e8",
+    "ink": "#5c2f05"
+  },
+  "heroImage": "https://images.pexels.com/photos/2161935/pexels-photo-2161935.jpeg?auto=compress&cs=tinysrgb&w=1200",
+  "quickFacts": {
+    "Category": "Fruit Tree",
+    "Genus": "Litchi",
+    "Scientific Name": "Litchi chinensis",
+    "Known Aliases": "Lychee, Lichi"
+  },
+  "sections": [
+    {
+      "id": "introduction",
+      "heading": "Introduction",
+      "paragraphs": [
+        "Litchi (Litchi chinensis) is a fruit tree valued for its distinctive form and presence across gardens, landscapes, and natural ecosystems. A subtropical evergreen tree cultivated for its sweet, juicy fruits.",
+        "Depending on region and tradition, Litchi is also widely known as Lychee, Lichi."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "description",
+      "heading": "Botanical description",
+      "paragraphs": [
+        "Litchi exhibits the classic growth habit associated with fruit tree species in the genus Litchi. Its foliage, stems, and reproductive structures are adapted to thrive under favorable light and moisture conditions.",
+        "Within the broader Plantipedia archive, this primary description establishes clear taxonomic identity and distinguishing traits so readers can reliably recognize Litchi chinensis alongside related species."
+      ],
+      "bullets": [
+        "Growth category: Fruit Tree",
+        "Scientific binomial: Litchi chinensis",
+        "Genus: Litchi"
+      ]
+    },
+    {
+      "id": "classification",
+      "heading": "Scientific classification",
+      "paragraphs": [
+        "Litchi is formally classified under the genus Litchi in the kingdom Plantae."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "habitat",
+      "heading": "Habitat and distribution",
+      "paragraphs": [
+        "As a fruit tree, Litchi performs best in environments that match its natural light, temperature, and drainage preferences. Cultivated specimens are now commonly found well beyond their historical ranges in gardens, courtyards, and botanical collections."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Atlas",
+        "buttonLabel": "Full Habitat & Distribution guide for Litchi",
+        "url": "https://atlas.plantipedia.org/species/litchi",
+        "live": false,
+        "summary": "Native range maps, climate suitability zones, soil ecology, and global distribution history for Litchi."
+      }
+    },
+    {
+      "id": "ecology",
+      "heading": "Ecology and reproduction",
+      "paragraphs": [
+        "Litchi interacts closely with local soils, seasonal rainfall, and beneficial pollinators or wildlife typical of fruit tree habitats. Reproduction may occur through seeds, division, or vegetative propagation depending on the species and climate."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Origins",
+        "buttonLabel": "Explore Evolution & Ecology of Litchi",
+        "url": "https://shahjahankabir22459-ship-it.github.io/plantipedia-origin/",
+        "live": true,
+        "summary": "Pollination relationships, ecological niches, and the deep evolutionary story connecting Litchi to early plant lineages."
+      }
+    },
+    {
+      "id": "uses",
+      "heading": "Uses and importance",
+      "paragraphs": [
+        "Litchi contributes ornamental beauty, ecological support, or practical value wherever it is grown. Many species in the genus Litchi hold cultural, culinary, medicinal, or landscape significance across regions."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Herbal & Uses",
+        "buttonLabel": "Full Uses & Ethnobotany article on Litchi",
+        "url": "https://uses.plantipedia.org/species/litchi",
+        "live": false,
+        "summary": "Cultural history, horticultural roles, documented traditional uses, and practical safety guidance for Litchi."
+      }
+    },
+    {
+      "id": "cultivation",
+      "heading": "Cultivation and care",
+      "paragraphs": [
+        "Successful cultivation of Litchi starts with matching its preferred sunlight exposure, well-draining growing medium, and balanced watering rhythm. Avoid waterlogged roots and monitor seasonal growth closely for best vigor."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Grow",
+        "buttonLabel": "Full Cultivation & Care guide for Litchi",
+        "url": "https://grow.plantipedia.org/species/litchi",
+        "live": false,
+        "summary": "Detailed watering cadence, soil recipes, fertilizer schedules, pruning calendars, and propagation methods for Litchi."
+      }
+    }
+  ],
+  "relatedSlugs": [
+    "mango",
+    "jackfruit",
+    "guava"
+  ]
+}

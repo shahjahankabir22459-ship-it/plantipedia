@@ -1,0 +1,139 @@
+{
+  "schemaVersion": "2.0",
+  "slug": "plumeria",
+  "legacyId": 27,
+  "status": "seed",
+  "inMyGarden": false,
+  "updatedAt": "2026-12-23",
+  "names": {
+    "common": "Plumeria",
+    "scientific": "Plumeria rubra",
+    "synonyms": [
+      "Frangipani",
+      "Temple Tree",
+      "Kath Golap"
+    ]
+  },
+  "classification": {
+    "Kingdom": "Plantae",
+    "Clade": "Tracheophytes",
+    "Order": "Recorded in full flora",
+    "Family": "Plumeria lineage",
+    "Genus": "Plumeria",
+    "Species": "Plumeria rubra"
+  },
+  "category": "Flowering Tree",
+  "groups": [
+    "flowering-plants",
+    "trees-palms"
+  ],
+  "featured": false,
+  "summary": "Plumeria (Plumeria rubra) is a flowering tree valued for its distinctive form and presence across gardens, landscapes, and natural ecosystems. A tropical flowering tree famous for its fragrant, waxy flowers.",
+  "theme": {
+    "accent": "#166534",
+    "surface": "#edf7f0",
+    "ink": "#0c391d"
+  },
+  "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Champa_tree_with_pink_flowers_in_Islamabad%2C_Pakistan.jpg/960px-Champa_tree_with_pink_flowers_in_Islamabad%2C_Pakistan.jpg",
+  "quickFacts": {
+    "Category": "Flowering Tree",
+    "Genus": "Plumeria",
+    "Scientific Name": "Plumeria rubra",
+    "Known Aliases": "Frangipani, Temple Tree, Kath Golap"
+  },
+  "sections": [
+    {
+      "id": "introduction",
+      "heading": "Introduction",
+      "paragraphs": [
+        "Plumeria (Plumeria rubra) is a flowering tree valued for its distinctive form and presence across gardens, landscapes, and natural ecosystems. A tropical flowering tree famous for its fragrant, waxy flowers.",
+        "Depending on region and tradition, Plumeria is also widely known as Frangipani, Temple Tree, Kath Golap."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "description",
+      "heading": "Botanical description",
+      "paragraphs": [
+        "Plumeria exhibits the classic growth habit associated with flowering tree species in the genus Plumeria. Its foliage, stems, and reproductive structures are adapted to thrive under favorable light and moisture conditions.",
+        "Within the broader Plantipedia archive, this primary description establishes clear taxonomic identity and distinguishing traits so readers can reliably recognize Plumeria rubra alongside related species."
+      ],
+      "bullets": [
+        "Growth category: Flowering Tree",
+        "Scientific binomial: Plumeria rubra",
+        "Genus: Plumeria"
+      ]
+    },
+    {
+      "id": "classification",
+      "heading": "Scientific classification",
+      "paragraphs": [
+        "Plumeria is formally classified under the genus Plumeria in the kingdom Plantae."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "habitat",
+      "heading": "Habitat and distribution",
+      "paragraphs": [
+        "As a flowering tree, Plumeria performs best in environments that match its natural light, temperature, and drainage preferences. Cultivated specimens are now commonly found well beyond their historical ranges in gardens, courtyards, and botanical collections."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Atlas",
+        "buttonLabel": "Full Habitat & Distribution guide for Plumeria",
+        "url": "https://atlas.plantipedia.org/species/plumeria",
+        "live": false,
+        "summary": "Native range maps, climate suitability zones, soil ecology, and global distribution history for Plumeria."
+      }
+    },
+    {
+      "id": "ecology",
+      "heading": "Ecology and reproduction",
+      "paragraphs": [
+        "Plumeria interacts closely with local soils, seasonal rainfall, and beneficial pollinators or wildlife typical of flowering tree habitats. Reproduction may occur through seeds, division, or vegetative propagation depending on the species and climate."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Origins",
+        "buttonLabel": "Explore Evolution & Ecology of Plumeria",
+        "url": "https://shahjahankabir22459-ship-it.github.io/plantipedia-origin/",
+        "live": true,
+        "summary": "Pollination relationships, ecological niches, and the deep evolutionary story connecting Plumeria to early plant lineages."
+      }
+    },
+    {
+      "id": "uses",
+      "heading": "Uses and importance",
+      "paragraphs": [
+        "Plumeria contributes ornamental beauty, ecological support, or practical value wherever it is grown. Many species in the genus Plumeria hold cultural, culinary, medicinal, or landscape significance across regions."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Herbal & Uses",
+        "buttonLabel": "Full Uses & Ethnobotany article on Plumeria",
+        "url": "https://uses.plantipedia.org/species/plumeria",
+        "live": false,
+        "summary": "Cultural history, horticultural roles, documented traditional uses, and practical safety guidance for Plumeria."
+      }
+    },
+    {
+      "id": "cultivation",
+      "heading": "Cultivation and care",
+      "paragraphs": [
+        "Successful cultivation of Plumeria starts with matching its preferred sunlight exposure, well-draining growing medium, and balanced watering rhythm. Avoid waterlogged roots and monitor seasonal growth closely for best vigor."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Grow",
+        "buttonLabel": "Full Cultivation & Care guide for Plumeria",
+        "url": "https://grow.plantipedia.org/species/plumeria",
+        "live": false,
+        "summary": "Detailed watering cadence, soil recipes, fertilizer schedules, pruning calendars, and propagation methods for Plumeria."
+      }
+    }
+  ],
+  "relatedSlugs": [
+    "magnolia"
+  ]
+}
