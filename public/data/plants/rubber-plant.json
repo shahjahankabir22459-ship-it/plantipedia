@@ -1,0 +1,139 @@
+{
+  "schemaVersion": "2.0",
+  "slug": "rubber-plant",
+  "legacyId": 71,
+  "status": "seed",
+  "inMyGarden": false,
+  "updatedAt": "2026-12-23",
+  "names": {
+    "common": "Rubber Plant",
+    "scientific": "Ficus elastica",
+    "synonyms": [
+      "Rubber Fig",
+      "Indian Rubber Tree"
+    ]
+  },
+  "classification": {
+    "Kingdom": "Plantae",
+    "Clade": "Tracheophytes",
+    "Order": "Recorded in full flora",
+    "Family": "Ficus lineage",
+    "Genus": "Ficus",
+    "Species": "Ficus elastica"
+  },
+  "category": "Indoor Plant",
+  "groups": [
+    "indoor-climbers"
+  ],
+  "featured": false,
+  "summary": "Rubber Plant (Ficus elastica) is a indoor plant valued for its distinctive form and presence across gardens, landscapes, and natural ecosystems. An evergreen tree commonly grown indoors for its large, glossy leaves.",
+  "theme": {
+    "accent": "#047857",
+    "surface": "#ecfaf4",
+    "ink": "#064e3b"
+  },
+  "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Ficus_elastica_leaves_02.JPG/960px-Ficus_elastica_leaves_02.JPG",
+  "quickFacts": {
+    "Category": "Indoor Plant",
+    "Genus": "Ficus",
+    "Scientific Name": "Ficus elastica",
+    "Known Aliases": "Rubber Fig, Indian Rubber Tree"
+  },
+  "sections": [
+    {
+      "id": "introduction",
+      "heading": "Introduction",
+      "paragraphs": [
+        "Rubber Plant (Ficus elastica) is a indoor plant valued for its distinctive form and presence across gardens, landscapes, and natural ecosystems. An evergreen tree commonly grown indoors for its large, glossy leaves.",
+        "Depending on region and tradition, Rubber Plant is also widely known as Rubber Fig, Indian Rubber Tree."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "description",
+      "heading": "Botanical description",
+      "paragraphs": [
+        "Rubber Plant exhibits the classic growth habit associated with indoor plant species in the genus Ficus. Its foliage, stems, and reproductive structures are adapted to thrive under favorable light and moisture conditions.",
+        "Within the broader Plantipedia archive, this primary description establishes clear taxonomic identity and distinguishing traits so readers can reliably recognize Ficus elastica alongside related species."
+      ],
+      "bullets": [
+        "Growth category: Indoor Plant",
+        "Scientific binomial: Ficus elastica",
+        "Genus: Ficus"
+      ]
+    },
+    {
+      "id": "classification",
+      "heading": "Scientific classification",
+      "paragraphs": [
+        "Rubber Plant is formally classified under the genus Ficus in the kingdom Plantae."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "habitat",
+      "heading": "Habitat and distribution",
+      "paragraphs": [
+        "As a indoor plant, Rubber Plant performs best in environments that match its natural light, temperature, and drainage preferences. Cultivated specimens are now commonly found well beyond their historical ranges in gardens, courtyards, and botanical collections."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Atlas",
+        "buttonLabel": "Full Habitat & Distribution guide for Rubber Plant",
+        "url": "https://atlas.plantipedia.org/species/rubber-plant",
+        "live": false,
+        "summary": "Native range maps, climate suitability zones, soil ecology, and global distribution history for Rubber Plant."
+      }
+    },
+    {
+      "id": "ecology",
+      "heading": "Ecology and reproduction",
+      "paragraphs": [
+        "Rubber Plant interacts closely with local soils, seasonal rainfall, and beneficial pollinators or wildlife typical of indoor plant habitats. Reproduction may occur through seeds, division, or vegetative propagation depending on the species and climate."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Origins",
+        "buttonLabel": "Explore Evolution & Ecology of Rubber Plant",
+        "url": "https://shahjahankabir22459-ship-it.github.io/plantipedia-origin/",
+        "live": true,
+        "summary": "Pollination relationships, ecological niches, and the deep evolutionary story connecting Rubber Plant to early plant lineages."
+      }
+    },
+    {
+      "id": "uses",
+      "heading": "Uses and importance",
+      "paragraphs": [
+        "Rubber Plant contributes ornamental beauty, ecological support, or practical value wherever it is grown. Many species in the genus Ficus hold cultural, culinary, medicinal, or landscape significance across regions."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Herbal & Uses",
+        "buttonLabel": "Full Uses & Ethnobotany article on Rubber Plant",
+        "url": "https://uses.plantipedia.org/species/rubber-plant",
+        "live": false,
+        "summary": "Cultural history, horticultural roles, documented traditional uses, and practical safety guidance for Rubber Plant."
+      }
+    },
+    {
+      "id": "cultivation",
+      "heading": "Cultivation and care",
+      "paragraphs": [
+        "Successful cultivation of Rubber Plant starts with matching its preferred sunlight exposure, well-draining growing medium, and balanced watering rhythm. Avoid waterlogged roots and monitor seasonal growth closely for best vigor."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Grow",
+        "buttonLabel": "Full Cultivation & Care guide for Rubber Plant",
+        "url": "https://grow.plantipedia.org/species/rubber-plant",
+        "live": false,
+        "summary": "Detailed watering cadence, soil recipes, fertilizer schedules, pruning calendars, and propagation methods for Rubber Plant."
+      }
+    }
+  ],
+  "relatedSlugs": [
+    "peace-lily",
+    "snake-plant",
+    "zz-plant"
+  ]
+}

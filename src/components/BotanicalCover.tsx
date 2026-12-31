@@ -1,4 +1,5 @@
 import { useEffect, useState } from 'react';
+import { resolvePublicAssetUrl } from '../lib/speciesStore';
 
 interface BotanicalCoverProps {
   name: string;
@@ -22,16 +23,17 @@ export function BotanicalCover({
   compact = false,
 }: BotanicalCoverProps) {
   const [failed, setFailed] = useState(false);
+  const resolvedSrc = resolvePublicAssetUrl(heroImage);
 
   useEffect(() => {
     setFailed(false);
-  }, [heroImage]);
+  }, [resolvedSrc]);
 
-  if (heroImage && !failed) {
+  if (resolvedSrc && !failed) {
     return (
       <div className={`relative overflow-hidden ${className}`} style={{ backgroundColor: surface }}>
         <img
-          src={heroImage}
+          src={resolvedSrc}
           alt={`${name}${sci ? ` (${sci})` : ''}`}
           loading="lazy"
           referrerPolicy="no-referrer"

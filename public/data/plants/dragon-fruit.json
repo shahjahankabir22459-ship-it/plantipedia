@@ -1,0 +1,152 @@
+{
+  "schemaVersion": "2.0",
+  "slug": "dragon-fruit",
+  "legacyId": 105,
+  "status": "published",
+  "inMyGarden": false,
+  "updatedAt": "2026-12-23",
+  "names": {
+    "common": "Dragon Fruit",
+    "scientific": "Selenicereus undatus",
+    "synonyms": [
+      "Pitaya",
+      "Pitahaya",
+      "Strawberry Pear"
+    ]
+  },
+  "classification": {
+    "Kingdom": "Plantae",
+    "Clade": "Tracheophytes",
+    "Order": "Recorded in full flora",
+    "Family": "Cactaceae",
+    "Genus": "Selenicereus",
+    "Species": "Selenicereus undatus"
+  },
+  "category": "Fruit Cactus",
+  "groups": [
+    "fruit-plants",
+    "succulents-cacti"
+  ],
+  "featured": false,
+  "summary": "Dragon fruit, also called pitaya, is produced by climbing cactus species in the genus Selenicereus . The fruit is recognised by its bright pink or red skin, leafy-looking scales and sweet flesh dotted with tiny black seeds.",
+  "theme": {
+    "accent": "#c26b0c",
+    "surface": "#fef5e8",
+    "ink": "#5c2f05"
+  },
+  "heroImage": "https://images.pexels.com/photos/11760089/pexels-photo-11760089.jpeg?auto=compress&cs=tinysrgb&w=1200",
+  "quickFacts": {
+    "Family": "Cactaceae",
+    "Plant type": "Climbing or sprawling epiphytic cactus",
+    "Native range": "Mexico and Central America",
+    "Fruit / flower colour": "Pink or red skin; white flesh with tiny black seeds",
+    "Sunlight": "Full sun to partial shade",
+    "Propagation": "Stem cuttings; seeds",
+    "Fruit season": "Warm season; flowers open at night"
+  },
+  "sections": [
+    {
+      "id": "introduction",
+      "heading": "Introduction",
+      "paragraphs": [
+        "Dragon fruit, also called pitaya, is produced by climbing cactus species in the genus Selenicereus . The fruit is recognised by its bright pink or red skin, leafy-looking scales and sweet flesh dotted with tiny black seeds.",
+        "Dragon fruit is increasingly cultivated in tropical and subtropical regions, including Bangladesh, where its unusual appearance and market value have encouraged orchard planting."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "description",
+      "heading": "Botanical description",
+      "paragraphs": [
+        "The plant has long, fleshy, three-angled or winged green stems that climb using aerial roots. It is a cactus, despite its leafy-looking stems and large flowers.",
+        "Large white flowers open at night and are followed by oval or rounded fruits. In the common white-fleshed type, the skin is pink-red and the pulp is white with many small edible seeds."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "classification",
+      "heading": "Scientific classification",
+      "paragraphs": [
+        "Dragon fruit belongs to the cactus family, Cactaceae , order Caryophyllales. The white-fleshed pitaya commonly cultivated is Selenicereus undatus ; other species and hybrids are also grown."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "habitat",
+      "heading": "Habitat and distribution",
+      "paragraphs": [
+        "Pitaya species are native to tropical America and are now cultivated across warm regions of Asia and elsewhere. They grow naturally as climbing or scrambling cacti in tropical forests.",
+        "The crop prefers warm temperatures, bright light and well-drained soil. It can tolerate some drought but is vulnerable to prolonged waterlogging and cold conditions."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Atlas",
+        "buttonLabel": "Full Habitat & Distribution guide for Dragon Fruit",
+        "url": "https://atlas.plantipedia.org/species/dragon-fruit",
+        "live": false,
+        "summary": "Native range maps, climate suitability zones, soil ecology, and global distribution history for Dragon Fruit."
+      }
+    },
+    {
+      "id": "ecology",
+      "heading": "Ecology and pollination",
+      "paragraphs": [
+        "The large night-blooming flowers can be pollinated by moths and bats in their native habitats, while hand pollination is used in some commercial systems.",
+        "The fleshy stems store water, and aerial roots help the plant attach to supports. Flowers and fruits develop on mature stem sections."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Origins",
+        "buttonLabel": "Explore Evolution & Ecology of Dragon Fruit",
+        "url": "https://shahjahankabir22459-ship-it.github.io/plantipedia-origin/",
+        "live": true,
+        "summary": "Pollination relationships, ecological niches, and the deep evolutionary story connecting Dragon Fruit to early plant lineages."
+      }
+    },
+    {
+      "id": "uses",
+      "heading": "Uses and importance",
+      "paragraphs": [
+        "Dragon fruit is eaten fresh, chilled or added to fruit salads, smoothies and desserts. Its mild flavour and striking appearance make it popular in fresh-fruit markets.",
+        "The plant is also grown as an ornamental cactus, and its climbing growth habit makes it suitable for supported garden structures."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Herbal & Uses",
+        "buttonLabel": "Full Uses & Ethnobotany article on Dragon Fruit",
+        "url": "https://uses.plantipedia.org/species/dragon-fruit",
+        "live": false,
+        "summary": "Cultural history, horticultural roles, documented traditional uses, and practical safety guidance for Dragon Fruit."
+      }
+    },
+    {
+      "id": "cultivation",
+      "heading": "Cultivation and care",
+      "paragraphs": [
+        "Grow dragon fruit on a strong post or trellis that can support the heavy mature plant. Use a loose, well-drained growing medium and place it in a sunny location with some protection from extreme midday heat.",
+        "Water during active growth but allow excess water to drain. Prune to create a manageable canopy, remove unhealthy stems and use healthy stem cuttings for propagation."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Grow",
+        "buttonLabel": "Full Cultivation & Care guide for Dragon Fruit",
+        "url": "https://grow.plantipedia.org/species/dragon-fruit",
+        "live": false,
+        "summary": "Detailed watering cadence, soil recipes, fertilizer schedules, pruning calendars, and propagation methods for Dragon Fruit."
+      }
+    },
+    {
+      "id": "facts",
+      "heading": "Interesting facts",
+      "paragraphs": [
+        "Dragon fruit flowers are among the largest flowers produced by cultivated cacti and often open for only one night. The fruit’s tiny black seeds are edible."
+      ],
+      "bullets": []
+    }
+  ],
+  "relatedSlugs": [
+    "mango",
+    "hibiscus",
+    "ixora"
+  ]
+}

@@ -23,6 +23,12 @@
   --color-hibiscus: var(--pt-hibiscus);
   --color-lotus: var(--pt-lotus);
   --color-coral: var(--pt-coral);
+
+  /* Reusable button/surface system tokens */
+  --radius-btn: 0.75rem;
+  --radius-pill: 9999px;
+  --shadow-glass: 0 12px 32px -16px rgb(6 27 19 / 0.34), inset 0 1px 0 rgb(255 255 255 / 0.45);
+  --shadow-btn-lift: 0 8px 20px -10px rgb(6 27 19 / 0.38);
 }
 
 :root {
@@ -37,12 +43,17 @@
   --pt-ink-muted: #244a33;
   --pt-ink-subtle: #3b6149;
   --pt-leaf: #146b34;
-  --pt-leaf-bright: #1c8c44;
+  --pt-leaf-bright: #197c3c;
   --pt-leaf-ink: #f1faf2;
-  --pt-saffron: #b45309;
+  --pt-saffron: #9a4306;
   --pt-hibiscus: #be123c;
   --pt-lotus: #0f766e;
   --pt-coral: #b93227;
+  --pt-glass-bg: rgb(235 245 236 / 0.8);
+  --pt-glass-bg-hover: rgb(241 250 242 / 0.94);
+  --pt-glass-border: rgb(20 107 52 / 0.22);
+  --pt-glass-highlight: rgb(255 255 255 / 0.55);
+  --pt-focus-ring: #146b34;
   color-scheme: light;
 }
 
@@ -64,6 +75,11 @@
   --pt-hibiscus: #ff8fa8;
   --pt-lotus: #5eead4;
   --pt-coral: #ff9c8a;
+  --pt-glass-bg: rgb(12 40 28 / 0.78);
+  --pt-glass-bg-hover: rgb(18 56 39 / 0.92);
+  --pt-glass-border: rgb(165 255 155 / 0.22);
+  --pt-glass-highlight: rgb(255 255 255 / 0.14);
+  --pt-focus-ring: #a5ff9b;
   color-scheme: dark;
 }
 
@@ -87,6 +103,470 @@
   h1, h2, h3 {
     text-wrap: balance;
   }
+
+  a:focus-visible,
+  button:focus-visible,
+  input:focus-visible,
+  select:focus-visible,
+  [role='option']:focus-visible,
+  [tabindex]:not([tabindex='-1']):focus-visible {
+    outline: 2px solid var(--pt-focus-ring);
+    outline-offset: 2px;
+  }
+}
+
+/* Frosted glass surface helper (floating header, drawer, search modal) */
+.glass-surface {
+  background-color: var(--pt-glass-bg);
+  backdrop-filter: blur(18px) saturate(140%);
+  -webkit-backdrop-filter: blur(18px) saturate(140%);
+  box-shadow: var(--shadow-glass);
+}
+
+/* Reusable button system: variants (primary, glass, icon, pill) + sizes (sm, md, lg) */
+@layer components {
+  .btn-primary,
+  .btn-glass,
+  .btn-icon {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.45rem;
+    border-radius: var(--radius-btn);
+    font-weight: 600;
+    line-height: 1.2;
+    white-space: nowrap;
+    flex-shrink: 0;
+    cursor: pointer;
+    user-select: none;
+    transition:
+      transform 160ms cubic-bezier(0.22, 1, 0.36, 1),
+      background-color 160ms ease,
+      border-color 160ms ease,
+      color 160ms ease,
+      box-shadow 180ms ease;
+  }
+
+  /* Sizes */
+  .btn-sm {
+    min-height: 2.125rem;
+    padding: 0.45rem 0.9rem;
+    font-size: 0.75rem;
+  }
+
+  .btn-md {
+    min-height: 2.5rem;
+    padding: 0.6rem 1.2rem;
+    font-size: 0.8125rem;
+  }
+
+  .btn-lg {
+    min-height: 2.875rem;
+    padding: 0.75rem 1.5rem;
+    font-size: 0.875rem;
+  }
+
+  /* Pill modifier */
+  .btn-pill {
+    border-radius: var(--radius-pill);
+  }
+
+  /* Primary — >= 6:1 contrast in Light (#f1faf2 on #146b34) and 14:1 in Dark (#062113 on #a5ff9b) */
+  .btn-primary {
+    background-color: var(--pt-leaf);
+    color: var(--pt-leaf-ink);
+    border: 1px solid transparent;
+    box-shadow: inset 0 1px 0 rgb(255 255 255 / 0.22), 0 4px 12px -6px rgb(6 27 19 / 0.4);
+  }
+
+  .btn-primary:hover:not(:disabled) {
+    background-color: var(--pt-leaf-bright);
+    transform: translateY(-1px);
+    box-shadow: inset 0 1px 0 rgb(255 255 255 / 0.28), var(--shadow-btn-lift);
+  }
+
+  /* Glass — frosted translucent green with subtle top gloss */
+  .btn-glass {
+    background-color: var(--pt-glass-bg);
+    color: var(--pt-ink);
+    border: 1px solid var(--pt-glass-border);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    box-shadow: inset 0 1px 0 var(--pt-glass-highlight), 0 3px 10px -6px rgb(6 27 19 / 0.28);
+  }
+
+  .btn-glass:hover:not(:disabled) {
+    background-color: var(--pt-glass-bg-hover);
+    border-color: var(--pt-leaf);
+    color: var(--pt-leaf);
+    transform: translateY(-1px);
+    box-shadow: inset 0 1px 0 var(--pt-glass-highlight), var(--shadow-btn-lift);
+  }
+
+  /* Icon button — square glass button */
+  .btn-icon {
+    background-color: var(--pt-glass-bg);
+    color: var(--pt-ink);
+    border: 1px solid var(--pt-glass-border);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    padding: 0;
+    box-shadow: inset 0 1px 0 var(--pt-glass-highlight);
+  }
+
+  .btn-icon.btn-sm {
+    width: 2.125rem;
+    height: 2.125rem;
+  }
+
+  .btn-icon.btn-md {
+    width: 2.5rem;
+    height: 2.5rem;
+  }
+
+  .btn-icon.btn-lg {
+    width: 2.875rem;
+    height: 2.875rem;
+  }
+
+  .btn-icon:hover:not(:disabled) {
+    background-color: var(--pt-glass-bg-hover);
+    border-color: var(--pt-leaf);
+    color: var(--pt-leaf);
+    transform: translateY(-1px);
+    box-shadow: inset 0 1px 0 var(--pt-glass-highlight), var(--shadow-btn-lift);
+  }
+
+  /* Shared active press, focus-visible, and disabled states */
+  .btn-primary:active:not(:disabled),
+  .btn-glass:active:not(:disabled),
+  .btn-icon:active:not(:disabled) {
+    transform: translateY(0) scale(0.98);
+  }
+
+  .btn-primary:focus-visible,
+  .btn-glass:focus-visible,
+  .btn-icon:focus-visible,
+  .hero-chip:focus-visible {
+    outline: 2px solid var(--pt-focus-ring);
+    outline-offset: 2px;
+  }
+
+  .btn-primary:disabled,
+  .btn-glass:disabled,
+  .btn-icon:disabled {
+    opacity: 0.48;
+    cursor: not-allowed;
+    transform: none;
+    box-shadow: none;
+  }
+
+  /* Hero glass popular-term capsule (designed specifically for dark canopy hero surface) */
+  .hero-chip {
+    display: inline-flex;
+    align-items: center;
+    border-radius: var(--radius-pill);
+    padding: 0.35rem 0.85rem;
+    font-size: 0.75rem;
+    font-weight: 600;
+    color: #f0fbf1;
+    background: linear-gradient(180deg, rgb(240 251 241 / 0.2) 0%, rgb(240 251 241 / 0.08) 100%);
+    border: 1px solid rgb(165 255 155 / 0.32);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    box-shadow: inset 0 1px 0 rgb(255 255 255 / 0.34), 0 4px 12px -6px rgb(0 0 0 / 0.55);
+    transition:
+      transform 160ms cubic-bezier(0.22, 1, 0.36, 1),
+      background-color 160ms ease,
+      border-color 160ms ease,
+      color 160ms ease;
+  }
+
+  .hero-chip:hover {
+    color: #a5ff9b;
+    border-color: rgb(165 255 155 / 0.7);
+    background: linear-gradient(180deg, rgb(165 255 155 / 0.24) 0%, rgb(165 255 155 / 0.1) 100%);
+    transform: translateY(-2px);
+  }
+
+  .hero-chip:active {
+    transform: translateY(0) scale(0.97);
+  }
+
+  .hero-chip:focus-visible {
+    outline: 2px solid #a5ff9b;
+    outline-offset: 2px;
+  }
+  /* Consistent card style across Home sections & Explore */
+  .plant-card {
+    background-color: var(--pt-card);
+    border: 1px solid var(--pt-rule);
+    border-radius: 1rem;
+    box-shadow: 0 4px 16px -12px rgb(6 27 19 / 0.25);
+    transition:
+      transform 200ms cubic-bezier(0.22, 1, 0.36, 1),
+      border-color 180ms ease,
+      box-shadow 200ms ease;
+  }
+
+  .plant-card-interactive:hover {
+    border-color: color-mix(in srgb, var(--pt-leaf) 60%, transparent);
+    transform: translateY(-3px);
+    box-shadow: 0 14px 28px -16px rgb(6 27 19 / 0.38);
+  }
+
+  .plant-card-interactive:hover .card-arrow {
+    transform: translateX(4px);
+  }
+
+  .card-arrow {
+    transition: transform 180ms cubic-bezier(0.22, 1, 0.36, 1);
+  }
+
+  /* Glass input focus glow */
+  .focus-glow:focus-within {
+    border-color: var(--pt-leaf);
+    box-shadow: 0 0 0 3px color-mix(in srgb, var(--pt-leaf) 22%, transparent),
+      0 6px 18px -10px rgb(6 27 19 / 0.3);
+  }
+
+  /* Pagination glass pills (~40px) */
+  .pagination-pill {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    height: 2.5rem;
+    min-width: 2.5rem;
+    padding: 0 0.7rem;
+    border-radius: 9999px;
+    font-size: 0.8125rem;
+    font-weight: 600;
+    color: var(--pt-ink);
+    background-color: var(--pt-glass-bg);
+    border: 1px solid var(--pt-glass-border);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    box-shadow: inset 0 1px 0 var(--pt-glass-highlight);
+    transition:
+      transform 160ms cubic-bezier(0.22, 1, 0.36, 1),
+      background-color 160ms ease,
+      border-color 160ms ease,
+      color 160ms ease,
+      box-shadow 180ms ease;
+  }
+
+  .pagination-pill:hover:not(:disabled):not(.pagination-pill-active) {
+    border-color: var(--pt-leaf);
+    color: var(--pt-leaf);
+    transform: translateY(-1px);
+  }
+
+  .pagination-pill-active {
+    background-color: var(--pt-leaf);
+    color: var(--pt-leaf-ink);
+    border-color: transparent;
+    box-shadow:
+      0 0 0 3px color-mix(in srgb, var(--pt-leaf) 22%, transparent),
+      0 6px 18px -6px color-mix(in srgb, var(--pt-leaf) 65%, transparent);
+  }
+
+  .pagination-pill:focus-visible {
+    outline: 2px solid var(--pt-focus-ring);
+    outline-offset: 2px;
+  }
+
+  @keyframes listboxFadeSlide {
+    from {
+      opacity: 0;
+      transform: translateY(-6px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+
+  @keyframes sheetSlideUp {
+    from {
+      opacity: 0;
+      transform: translateY(20px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+
+  .listbox-panel-in {
+    animation: listboxFadeSlide 180ms cubic-bezier(0.22, 1, 0.36, 1) forwards;
+  }
+
+  .sheet-panel-in {
+    animation: sheetSlideUp 180ms cubic-bezier(0.22, 1, 0.36, 1) forwards;
+  }
+
+  /* Frosted glass card with subtle botanical gradient border */
+  .glass-gradient-card {
+    position: relative;
+    background:
+      linear-gradient(155deg, color-mix(in srgb, var(--pt-glass-bg-hover) 92%, transparent), color-mix(in srgb, var(--pt-glass-bg) 82%, transparent)) padding-box,
+      linear-gradient(135deg, color-mix(in srgb, var(--pt-leaf) 55%, transparent), color-mix(in srgb, var(--pt-rule) 45%, transparent) 48%, color-mix(in srgb, var(--pt-leaf-bright) 38%, transparent)) border-box;
+    border: 1px solid transparent;
+    backdrop-filter: blur(18px) saturate(145%);
+    -webkit-backdrop-filter: blur(18px) saturate(145%);
+    box-shadow: var(--shadow-glass);
+  }
+
+  /* Species deep emerald backdrop gradient in dark mode */
+  .species-page-backdrop {
+    background-image: linear-gradient(180deg, color-mix(in srgb, var(--pt-surface) 35%, transparent) 0%, transparent 48%);
+  }
+
+  .dark .species-page-backdrop {
+    background-image:
+      radial-gradient(ellipse 68% 42% at 50% 0%, rgb(28 118 68 / 0.24), transparent 72%),
+      linear-gradient(180deg, #072217 0%, #061b13 42%, #04130d 100%);
+  }
+
+  /* Soft atmospheric glow behind the hero photo in dark mode */
+  .species-hero-glow {
+    opacity: 0;
+    transition: opacity 220ms ease;
+  }
+
+  .dark .species-hero-glow {
+    opacity: 0.55;
+    background: radial-gradient(circle at 50% 50%, color-mix(in srgb, var(--pt-leaf) 48%, transparent) 0%, rgb(28 140 68 / 0.22) 45%, transparent 74%);
+    filter: blur(56px);
+  }
+
+  /* Glass breadcrumb pill for species hero */
+  .hero-breadcrumb-pill {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.35rem;
+    border-radius: 9999px;
+    padding: 0.3rem 0.78rem;
+    font-size: 0.72rem;
+    font-weight: 600;
+    color: rgb(241 250 242 / 0.92);
+    background-color: rgb(8 38 25 / 0.48);
+    border: 1px solid rgb(241 250 242 / 0.22);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    transition: background-color 160ms ease, border-color 160ms ease, color 160ms ease;
+  }
+
+  a.hero-breadcrumb-pill:hover {
+    background-color: rgb(20 107 52 / 0.65);
+    border-color: rgb(165 255 155 / 0.55);
+    color: #a5ff9b;
+  }
+
+  .hero-breadcrumb-pill:focus-visible {
+    outline: 2px solid #a5ff9b;
+    outline-offset: 2px;
+  }
+
+  /* Dark-hero glass icon button (Save / Share) */
+  .hero-icon-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 2.5rem;
+    height: 2.5rem;
+    border-radius: 9999px;
+    color: #f1faf2;
+    background-color: rgb(8 38 25 / 0.52);
+    border: 1px solid rgb(241 250 242 / 0.28);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    cursor: pointer;
+    box-shadow: inset 0 1px 0 rgb(255 255 255 / 0.2), 0 6px 18px -8px rgb(0 0 0 / 0.55);
+    transition:
+      transform 160ms cubic-bezier(0.22, 1, 0.36, 1),
+      background-color 160ms ease,
+      border-color 160ms ease,
+      color 160ms ease;
+  }
+
+  .hero-icon-btn:hover {
+    background-color: rgb(20 107 52 / 0.7);
+    border-color: rgb(165 255 155 / 0.65);
+    color: #a5ff9b;
+    transform: translateY(-1px);
+  }
+
+  .hero-icon-btn[aria-pressed='true'] {
+    background-color: #a5ff9b;
+    border-color: #a5ff9b;
+    color: #062113;
+  }
+
+  .hero-icon-btn:active {
+    transform: scale(0.96);
+  }
+
+  .hero-icon-btn:focus-visible {
+    outline: 2px solid #a5ff9b;
+    outline-offset: 2px;
+  }
+
+  /* Editorial drop cap for introduction section (matching plantipedia-origin) */
+  .article-dropcap::first-letter {
+    float: left;
+    font-family: "Fraunces", Georgia, serif;
+    font-size: 3.6rem;
+    font-weight: 500;
+    line-height: 0.82;
+    padding-top: 0.14rem;
+    padding-right: 0.6rem;
+    color: var(--pt-leaf);
+  }
+
+  /* Scroll-triggered fade-up reveal for article sections */
+  .section-reveal {
+    opacity: 0;
+    transform: translateY(18px);
+    transition:
+      opacity 480ms cubic-bezier(0.22, 1, 0.36, 1),
+      transform 480ms cubic-bezier(0.22, 1, 0.36, 1);
+  }
+
+  .section-reveal.is-visible {
+    opacity: 1;
+    transform: translateY(0);
+  }
+
+  @keyframes drawerSlideLeft {
+    from {
+      transform: translateX(-100%);
+      opacity: 0.85;
+    }
+    to {
+      transform: translateX(0);
+      opacity: 1;
+    }
+  }
+
+  .drawer-left-in {
+    animation: drawerSlideLeft 220ms cubic-bezier(0.22, 1, 0.36, 1) forwards;
+  }
+
+  @keyframes toastPopIn {
+    from {
+      opacity: 0;
+      transform: translateY(12px) scale(0.98);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0) scale(1);
+    }
+  }
+
+  .toast-in {
+    animation: toastPopIn 180ms cubic-bezier(0.22, 1, 0.36, 1) forwards;
+  }
 }
 
 .tabular-nums {
@@ -98,5 +578,32 @@
   *, *::before, *::after {
     animation-duration: 0.01ms !important;
     transition-duration: 0.01ms !important;
+  }
+  .btn-primary:hover:not(:disabled),
+  .btn-glass:hover:not(:disabled),
+  .btn-icon:hover:not(:disabled),
+  .btn-primary:active:not(:disabled),
+  .btn-glass:active:not(:disabled),
+  .btn-icon:active:not(:disabled),
+  .hero-chip:hover,
+  .hero-chip:active,
+  .hero-icon-btn:hover,
+  .hero-icon-btn:active,
+  .plant-card-interactive:hover,
+  .plant-card-interactive:hover .card-arrow,
+  .pagination-pill:hover:not(:disabled) {
+    transform: none !important;
+  }
+  .section-reveal {
+    opacity: 1 !important;
+    transform: none !important;
+    transition: none !important;
+  }
+  .animate-pulse,
+  .drawer-left-in,
+  .toast-in,
+  .listbox-panel-in,
+  .sheet-panel-in {
+    animation: none !important;
   }
 }

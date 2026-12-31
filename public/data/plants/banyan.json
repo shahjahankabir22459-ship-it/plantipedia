@@ -1,0 +1,137 @@
+{
+  "schemaVersion": "2.0",
+  "slug": "banyan",
+  "legacyId": 80,
+  "status": "seed",
+  "inMyGarden": false,
+  "updatedAt": "2026-12-23",
+  "names": {
+    "common": "Banyan",
+    "scientific": "Ficus benghalensis",
+    "synonyms": [
+      "Banyan Tree",
+      "Indian Banyan"
+    ]
+  },
+  "classification": {
+    "Kingdom": "Plantae",
+    "Clade": "Tracheophytes",
+    "Order": "Recorded in full flora",
+    "Family": "Ficus lineage",
+    "Genus": "Ficus",
+    "Species": "Ficus benghalensis"
+  },
+  "category": "Tree",
+  "groups": [
+    "trees-palms"
+  ],
+  "featured": false,
+  "summary": "Banyan (Ficus benghalensis) is a tree valued for its distinctive form and presence across gardens, landscapes, and natural ecosystems. A massive tropical tree recognised by its spreading crown and aerial prop roots.",
+  "theme": {
+    "accent": "#166534",
+    "surface": "#edf7f0",
+    "ink": "#0c391d"
+  },
+  "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Great_banyan_tree_kol.jpg/960px-Great_banyan_tree_kol.jpg",
+  "quickFacts": {
+    "Category": "Tree",
+    "Genus": "Ficus",
+    "Scientific Name": "Ficus benghalensis",
+    "Known Aliases": "Banyan Tree, Indian Banyan"
+  },
+  "sections": [
+    {
+      "id": "introduction",
+      "heading": "Introduction",
+      "paragraphs": [
+        "Banyan (Ficus benghalensis) is a tree valued for its distinctive form and presence across gardens, landscapes, and natural ecosystems. A massive tropical tree recognised by its spreading crown and aerial prop roots.",
+        "Depending on region and tradition, Banyan is also widely known as Banyan Tree, Indian Banyan."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "description",
+      "heading": "Botanical description",
+      "paragraphs": [
+        "Banyan exhibits the classic growth habit associated with tree species in the genus Ficus. Its foliage, stems, and reproductive structures are adapted to thrive under favorable light and moisture conditions.",
+        "Within the broader Plantipedia archive, this primary description establishes clear taxonomic identity and distinguishing traits so readers can reliably recognize Ficus benghalensis alongside related species."
+      ],
+      "bullets": [
+        "Growth category: Tree",
+        "Scientific binomial: Ficus benghalensis",
+        "Genus: Ficus"
+      ]
+    },
+    {
+      "id": "classification",
+      "heading": "Scientific classification",
+      "paragraphs": [
+        "Banyan is formally classified under the genus Ficus in the kingdom Plantae."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "habitat",
+      "heading": "Habitat and distribution",
+      "paragraphs": [
+        "As a tree, Banyan performs best in environments that match its natural light, temperature, and drainage preferences. Cultivated specimens are now commonly found well beyond their historical ranges in gardens, courtyards, and botanical collections."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Atlas",
+        "buttonLabel": "Full Habitat & Distribution guide for Banyan",
+        "url": "https://atlas.plantipedia.org/species/banyan",
+        "live": false,
+        "summary": "Native range maps, climate suitability zones, soil ecology, and global distribution history for Banyan."
+      }
+    },
+    {
+      "id": "ecology",
+      "heading": "Ecology and reproduction",
+      "paragraphs": [
+        "Banyan interacts closely with local soils, seasonal rainfall, and beneficial pollinators or wildlife typical of tree habitats. Reproduction may occur through seeds, division, or vegetative propagation depending on the species and climate."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Origins",
+        "buttonLabel": "Explore Evolution & Ecology of Banyan",
+        "url": "https://shahjahankabir22459-ship-it.github.io/plantipedia-origin/",
+        "live": true,
+        "summary": "Pollination relationships, ecological niches, and the deep evolutionary story connecting Banyan to early plant lineages."
+      }
+    },
+    {
+      "id": "uses",
+      "heading": "Uses and importance",
+      "paragraphs": [
+        "Banyan contributes ornamental beauty, ecological support, or practical value wherever it is grown. Many species in the genus Ficus hold cultural, culinary, medicinal, or landscape significance across regions."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Herbal & Uses",
+        "buttonLabel": "Full Uses & Ethnobotany article on Banyan",
+        "url": "https://uses.plantipedia.org/species/banyan",
+        "live": false,
+        "summary": "Cultural history, horticultural roles, documented traditional uses, and practical safety guidance for Banyan."
+      }
+    },
+    {
+      "id": "cultivation",
+      "heading": "Cultivation and care",
+      "paragraphs": [
+        "Successful cultivation of Banyan starts with matching its preferred sunlight exposure, well-draining growing medium, and balanced watering rhythm. Avoid waterlogged roots and monitor seasonal growth closely for best vigor."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Grow",
+        "buttonLabel": "Full Cultivation & Care guide for Banyan",
+        "url": "https://grow.plantipedia.org/species/banyan",
+        "live": false,
+        "summary": "Detailed watering cadence, soil recipes, fertilizer schedules, pruning calendars, and propagation methods for Banyan."
+      }
+    }
+  ],
+  "relatedSlugs": [
+    "peepal"
+  ]
+}

@@ -1,0 +1,138 @@
+{
+  "schemaVersion": "2.0",
+  "slug": "magnolia",
+  "legacyId": 30,
+  "status": "seed",
+  "inMyGarden": false,
+  "updatedAt": "2026-12-23",
+  "names": {
+    "common": "Magnolia",
+    "scientific": "Magnolia grandiflora",
+    "synonyms": [
+      "Southern Magnolia",
+      "Bull Bay"
+    ]
+  },
+  "classification": {
+    "Kingdom": "Plantae",
+    "Clade": "Tracheophytes",
+    "Order": "Recorded in full flora",
+    "Family": "Magnolia lineage",
+    "Genus": "Magnolia",
+    "Species": "Magnolia grandiflora"
+  },
+  "category": "Flowering Tree",
+  "groups": [
+    "flowering-plants",
+    "trees-palms"
+  ],
+  "featured": false,
+  "summary": "Magnolia (Magnolia grandiflora) is a flowering tree valued for its distinctive form and presence across gardens, landscapes, and natural ecosystems. A tree with large, fragrant flowers and glossy evergreen foliage.",
+  "theme": {
+    "accent": "#166534",
+    "surface": "#edf7f0",
+    "ink": "#0c391d"
+  },
+  "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Magn%C3%B2lia_a_Verbania.JPG/960px-Magn%C3%B2lia_a_Verbania.JPG",
+  "quickFacts": {
+    "Category": "Flowering Tree",
+    "Genus": "Magnolia",
+    "Scientific Name": "Magnolia grandiflora",
+    "Known Aliases": "Southern Magnolia, Bull Bay"
+  },
+  "sections": [
+    {
+      "id": "introduction",
+      "heading": "Introduction",
+      "paragraphs": [
+        "Magnolia (Magnolia grandiflora) is a flowering tree valued for its distinctive form and presence across gardens, landscapes, and natural ecosystems. A tree with large, fragrant flowers and glossy evergreen foliage.",
+        "Depending on region and tradition, Magnolia is also widely known as Southern Magnolia, Bull Bay."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "description",
+      "heading": "Botanical description",
+      "paragraphs": [
+        "Magnolia exhibits the classic growth habit associated with flowering tree species in the genus Magnolia. Its foliage, stems, and reproductive structures are adapted to thrive under favorable light and moisture conditions.",
+        "Within the broader Plantipedia archive, this primary description establishes clear taxonomic identity and distinguishing traits so readers can reliably recognize Magnolia grandiflora alongside related species."
+      ],
+      "bullets": [
+        "Growth category: Flowering Tree",
+        "Scientific binomial: Magnolia grandiflora",
+        "Genus: Magnolia"
+      ]
+    },
+    {
+      "id": "classification",
+      "heading": "Scientific classification",
+      "paragraphs": [
+        "Magnolia is formally classified under the genus Magnolia in the kingdom Plantae."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "habitat",
+      "heading": "Habitat and distribution",
+      "paragraphs": [
+        "As a flowering tree, Magnolia performs best in environments that match its natural light, temperature, and drainage preferences. Cultivated specimens are now commonly found well beyond their historical ranges in gardens, courtyards, and botanical collections."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Atlas",
+        "buttonLabel": "Full Habitat & Distribution guide for Magnolia",
+        "url": "https://atlas.plantipedia.org/species/magnolia",
+        "live": false,
+        "summary": "Native range maps, climate suitability zones, soil ecology, and global distribution history for Magnolia."
+      }
+    },
+    {
+      "id": "ecology",
+      "heading": "Ecology and reproduction",
+      "paragraphs": [
+        "Magnolia interacts closely with local soils, seasonal rainfall, and beneficial pollinators or wildlife typical of flowering tree habitats. Reproduction may occur through seeds, division, or vegetative propagation depending on the species and climate."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Origins",
+        "buttonLabel": "Explore Evolution & Ecology of Magnolia",
+        "url": "https://shahjahankabir22459-ship-it.github.io/plantipedia-origin/",
+        "live": true,
+        "summary": "Pollination relationships, ecological niches, and the deep evolutionary story connecting Magnolia to early plant lineages."
+      }
+    },
+    {
+      "id": "uses",
+      "heading": "Uses and importance",
+      "paragraphs": [
+        "Magnolia contributes ornamental beauty, ecological support, or practical value wherever it is grown. Many species in the genus Magnolia hold cultural, culinary, medicinal, or landscape significance across regions."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Herbal & Uses",
+        "buttonLabel": "Full Uses & Ethnobotany article on Magnolia",
+        "url": "https://uses.plantipedia.org/species/magnolia",
+        "live": false,
+        "summary": "Cultural history, horticultural roles, documented traditional uses, and practical safety guidance for Magnolia."
+      }
+    },
+    {
+      "id": "cultivation",
+      "heading": "Cultivation and care",
+      "paragraphs": [
+        "Successful cultivation of Magnolia starts with matching its preferred sunlight exposure, well-draining growing medium, and balanced watering rhythm. Avoid waterlogged roots and monitor seasonal growth closely for best vigor."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Grow",
+        "buttonLabel": "Full Cultivation & Care guide for Magnolia",
+        "url": "https://grow.plantipedia.org/species/magnolia",
+        "live": false,
+        "summary": "Detailed watering cadence, soil recipes, fertilizer schedules, pruning calendars, and propagation methods for Magnolia."
+      }
+    }
+  ],
+  "relatedSlugs": [
+    "plumeria"
+  ]
+}

@@ -1,0 +1,87 @@
+[
+  {
+    "slug": "flowering-plants",
+    "label": "Flowering Plants",
+    "accent": "#be123c",
+    "surface": "#fff1f3",
+    "categories": [
+      "Flowering Plant",
+      "Flowering Shrub",
+      "Flowering Climber",
+      "Flowering Tree",
+      "Aquatic Plant"
+    ],
+    "count": 57
+  },
+  {
+    "slug": "fruit-plants",
+    "label": "Fruit Plants",
+    "accent": "#c26b0c",
+    "surface": "#fef5e8",
+    "categories": [
+      "Fruit Tree",
+      "Fruit Plant",
+      "Fruit Shrub",
+      "Fruit Climber",
+      "Fruit Cactus",
+      "Fruit Palm"
+    ],
+    "count": 18
+  },
+  {
+    "slug": "trees-palms",
+    "label": "Trees & Palms",
+    "accent": "#166534",
+    "surface": "#edf7f0",
+    "categories": [
+      "Tree",
+      "Flowering Tree",
+      "Fruit Tree",
+      "Medicinal Tree",
+      "Palm",
+      "Fruit Palm"
+    ],
+    "count": 20
+  },
+  {
+    "slug": "herbs-shrubs",
+    "label": "Herbs & Shrubs",
+    "accent": "#15803d",
+    "surface": "#eef9f1",
+    "categories": [
+      "Herb",
+      "Medicinal Herb",
+      "Medicinal Plant",
+      "Flowering Shrub",
+      "Fruit Shrub",
+      "Succulent Shrub",
+      "Vegetable Plant",
+      "Grass"
+    ],
+    "count": 24
+  },
+  {
+    "slug": "succulents-cacti",
+    "label": "Succulents & Cacti",
+    "accent": "#b45309",
+    "surface": "#fdf4eb",
+    "categories": [
+      "Succulent Plant",
+      "Succulent Shrub",
+      "Fruit Cactus"
+    ],
+    "count": 8
+  },
+  {
+    "slug": "indoor-climbers",
+    "label": "Indoor & Climbers",
+    "accent": "#0f766e",
+    "surface": "#effaf8",
+    "categories": [
+      "Indoor Plant",
+      "Flowering Climber",
+      "Fruit Climber"
+    ],
+    "count": 17
+  }
+]

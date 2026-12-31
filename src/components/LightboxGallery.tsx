@@ -1,0 +1,186 @@
+import { useEffect, useRef, useState } from 'react';
+import { ChevronLeft, ChevronRight, X } from 'lucide-react';
+import { PlantGalleryImage, resolvePublicAssetUrl } from '../lib/speciesStore';
+
+interface LightboxGalleryProps {
+  images: PlantGalleryImage[];
+  plantName: string;
+}
+
+export function LightboxGallery({ images, plantName }: LightboxGalleryProps) {
+  const [activeIndex, setActiveIndex] = useState<number | null>(null);
+  const lastThumbRef = useRef<HTMLButtonElement | null>(null);
+  const dialogRef = useRef<HTMLDivElement>(null);
+
+  // Only render when the plant has more than one image
+  const resolved = images
+    .map(img => ({
+      ...img,
+      url: resolvePublicAssetUrl(img.src),
+    }))
+    .filter((img): img is PlantGalleryImage & { url: string } => Boolean(img.url));
+
+  useEffect(() => {
+    if (activeIndex === null) return;
+
+    const handleKey = (e: KeyboardEvent) => {
+      if (e.key === 'Escape') {
+        e.preventDefault();
+        setActiveIndex(null);
+        lastThumbRef.current?.focus();
+      } else if (e.key === 'ArrowRight') {
+        e.preventDefault();
+        setActiveIndex(prev => (prev === null ? 0 : (prev + 1) % resolved.length));
+      } else if (e.key === 'ArrowLeft') {
+        e.preventDefault();
+        setActiveIndex(prev =>
+          prev === null ? 0 : (prev - 1 + resolved.length) % resolved.length,
+        );
+      } else if (e.key === 'Tab' && dialogRef.current) {
+        const focusable = Array.from(
+          dialogRef.current.querySelectorAll<HTMLElement>(
+            'button:not([disabled]), [tabindex]:not([tabindex="-1"])',
+          ),
+        );
+        if (focusable.length === 0) return;
+        const first = focusable[0];
+        const last = focusable[focusable.length - 1];
+        if (e.shiftKey && document.activeElement === first) {
+          e.preventDefault();
+          last.focus();
+        } else if (!e.shiftKey && document.activeElement === last) {
+          e.preventDefault();
+          first.focus();
+        }
+      }
+    };
+
+    const prevOverflow = document.body.style.overflow;
+    document.body.style.overflow = 'hidden';
+    document.addEventListener('keydown', handleKey);
+    return () => {
+      document.body.style.overflow = prevOverflow;
+      document.removeEventListener('keydown', handleKey);
+    };
+  }, [activeIndex, resolved.length]);
+
+  if (resolved.length <= 1) return null;
+
+  const active = activeIndex !== null ? resolved[activeIndex] : null;
+
+  return (
+    <>
+      <div className="mt-8" aria-label={`${plantName} image gallery`}>
+        <p className="mb-3 text-[11px] font-semibold uppercase tracking-[0.14em] text-ink-subtle">
+          Gallery · {resolved.length} photos
+        </p>
+        <div className="grid grid-cols-3 gap-3 sm:grid-cols-4">
+          {resolved.map((img, idx) => (
+            <button
+              key={`${img.url}-${idx}`}
+              type="button"
+              onClick={e => {
+                lastThumbRef.current = e.currentTarget;
+                setActiveIndex(idx);
+              }}
+              aria-label={`Open photo ${idx + 1} of ${resolved.length}: ${img.alt || plantName}`}
+              className="group overflow-hidden rounded-xl border border-rule bg-card focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-leaf"
+            >
+              <img
+                src={img.url}
+                alt={img.alt || `${plantName} photo ${idx + 1}`}
+                loading="lazy"
+                className="aspect-[4/3] w-full object-cover transition-transform duration-300 group-hover:scale-105"
+              />
+            </button>
+          ))}
+        </div>
+      </div>
+
+      {active && activeIndex !== null && (
+        <div
+          ref={dialogRef}
+          role="dialog"
+          aria-modal="true"
+          aria-label={`${plantName} photo lightbox`}
+          className="fixed inset-0 z-50 flex flex-col items-center justify-center bg-[#04150d]/92 p-4 backdrop-blur-md"
+          onClick={() => {
+            setActiveIndex(null);
+            lastThumbRef.current?.focus();
+          }}
+        >
+          <div
+            className="relative flex w-full max-w-4xl flex-col items-center"
+            onClick={e => e.stopPropagation()}
+          >
+            <div className="mb-3 flex w-full items-center justify-between text-xs font-semibold text-white/85">
+              <span className="tabular-nums">
+                {activeIndex + 1} / {resolved.length}
+              </span>
+              <button
+                type="button"
+                aria-label="Close gallery"
+                onClick={() => {
+                  setActiveIndex(null);
+                  lastThumbRef.current?.focus();
+                }}
+                className="hero-icon-btn"
+              >
+                <X className="h-4 w-4" aria-hidden="true" />
+              </button>
+            </div>
+
+            <div className="relative w-full overflow-hidden rounded-2xl border border-white/15 bg-black/40">
+              <img
+                src={active.url}
+                alt={active.alt || `${plantName} photo ${activeIndex + 1}`}
+                className="max-h-[70vh] w-full object-contain"
+              />
+              <button
+                type="button"
+                aria-label="Previous photo"
+                onClick={() =>
+                  setActiveIndex((activeIndex - 1 + resolved.length) % resolved.length)
+                }
+                className="hero-icon-btn absolute left-3 top-1/2 -translate-y-1/2"
+              >
+                <ChevronLeft className="h-4 w-4" aria-hidden="true" />
+              </button>
+              <button
+                type="button"
+                aria-label="Next photo"
+                onClick={() => setActiveIndex((activeIndex + 1) % resolved.length)}
+                className="hero-icon-btn absolute right-3 top-1/2 -translate-y-1/2"
+              >
+                <ChevronRight className="h-4 w-4" aria-hidden="true" />
+              </button>
+            </div>
+
+            {active.caption && (
+              <p className="mt-3 max-w-2xl text-center text-sm text-white/80">{active.caption}</p>
+            )}
+
+            <div className="mt-4 flex flex-wrap justify-center gap-2">
+              {resolved.map((thumb, idx) => (
+                <button
+                  key={`lb-${thumb.url}-${idx}`}
+                  type="button"
+                  aria-label={`View photo ${idx + 1}`}
+                  aria-current={idx === activeIndex ? 'true' : undefined}
+                  onClick={() => setActiveIndex(idx)}
+                  className={`h-14 w-16 overflow-hidden rounded-lg border-2 transition-all ${
+                    idx === activeIndex
+                      ? 'border-[#a5ff9b] opacity-100'
+                      : 'border-white/20 opacity-60 hover:opacity-95'
+                  }`}
+                >
+                  <img src={thumb.url} alt="" className="h-full w-full object-cover" />
+                </button>
+              ))}
+            </div>
+          </div>
+        </div>
+      )}
+    </>
+  );
+}

@@ -1,0 +1,151 @@
+{
+  "schemaVersion": "2.0",
+  "slug": "guava",
+  "legacyId": 83,
+  "status": "published",
+  "inMyGarden": false,
+  "updatedAt": "2026-12-23",
+  "names": {
+    "common": "Guava",
+    "scientific": "Psidium guajava",
+    "synonyms": [
+      "Common Guava",
+      "Peyara"
+    ]
+  },
+  "classification": {
+    "Kingdom": "Plantae",
+    "Clade": "Tracheophytes",
+    "Order": "Recorded in full flora",
+    "Family": "Myrtaceae",
+    "Genus": "Psidium",
+    "Species": "Psidium guajava"
+  },
+  "category": "Fruit Tree",
+  "groups": [
+    "fruit-plants",
+    "trees-palms"
+  ],
+  "featured": false,
+  "summary": "Guava ( Psidium guajava ) is a small tropical fruit tree valued for its aromatic fruit, adaptability and nutritional importance. It is widely grown in home gardens and commercial orchards.",
+  "theme": {
+    "accent": "#c26b0c",
+    "surface": "#fef5e8",
+    "ink": "#5c2f05"
+  },
+  "heroImage": "https://images.pexels.com/photos/32650716/pexels-photo-32650716.jpeg?auto=compress&cs=tinysrgb&w=1200",
+  "quickFacts": {
+    "Family": "Myrtaceae",
+    "Plant type": "Evergreen or semi-evergreen fruit tree",
+    "Native range": "Tropical America; naturalised and cultivated throughout the tropics",
+    "Fruit appearance": "Green to yellow skin; white, cream or pink flesh",
+    "Sunlight": "Full sun",
+    "Propagation": "Seeds; air layering; grafting; cuttings",
+    "Fruit season": "Mainly warm season; often multiple crops"
+  },
+  "sections": [
+    {
+      "id": "introduction",
+      "heading": "Introduction",
+      "paragraphs": [
+        "Guava ( Psidium guajava ) is a small tropical fruit tree valued for its aromatic fruit, adaptability and nutritional importance. It is widely grown in home gardens and commercial orchards.",
+        "The fruit is eaten fresh and processed into juice, jelly, jam and other products. Guava is well suited to many parts of Bangladesh."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "description",
+      "heading": "Botanical description",
+      "paragraphs": [
+        "Guava is a small tree or large shrub, commonly with smooth, mottled bark that may peel in thin flakes. Its opposite leaves are oval or elliptic, with prominent veins and a slightly rough texture.",
+        "The flowers are usually white, with numerous conspicuous stamens. The round, oval or pear-shaped fruit contains a fragrant pulp and many hard seeds; flesh colour varies among cultivars."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "classification",
+      "heading": "Scientific classification",
+      "paragraphs": [
+        "Guava belongs to the myrtle family, Myrtaceae , in the order Myrtales. Its genus is Psidium and its species is Psidium guajava ."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "habitat",
+      "heading": "Habitat and distribution",
+      "paragraphs": [
+        "Guava is native to tropical America and is now cultivated across tropical and subtropical regions. It tolerates a range of soils and can grow in areas with distinct wet and dry seasons.",
+        "In Bangladesh it is cultivated in homesteads and orchards, including areas around Barishal, Chattogram, Dhaka and Mymensingh."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Atlas",
+        "buttonLabel": "Full Habitat & Distribution guide for Guava",
+        "url": "https://atlas.plantipedia.org/species/guava",
+        "live": false,
+        "summary": "Native range maps, climate suitability zones, soil ecology, and global distribution history for Guava."
+      }
+    },
+    {
+      "id": "ecology",
+      "heading": "Ecology and pollination",
+      "paragraphs": [
+        "Guava flowers attract bees and other insects that transfer pollen between flowers. Pollination can improve fruit set and fruit development.",
+        "Birds and mammals may eat fallen or ripe fruits and disperse seeds. The tree can regenerate readily from seed in suitable warm environments."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Origins",
+        "buttonLabel": "Explore Evolution & Ecology of Guava",
+        "url": "https://shahjahankabir22459-ship-it.github.io/plantipedia-origin/",
+        "live": true,
+        "summary": "Pollination relationships, ecological niches, and the deep evolutionary story connecting Guava to early plant lineages."
+      }
+    },
+    {
+      "id": "uses",
+      "heading": "Uses and importance",
+      "paragraphs": [
+        "Guava is eaten fresh and used in juice, nectar, jam, jelly, chutney and fruit leather. It is a valuable source of dietary fibre and vitamin C.",
+        "The tree provides shade in homestead gardens. Leaves and other plant parts have a history of traditional use, but traditional use does not establish medical effectiveness."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Herbal & Uses",
+        "buttonLabel": "Full Uses & Ethnobotany article on Guava",
+        "url": "https://uses.plantipedia.org/species/guava",
+        "live": false,
+        "summary": "Cultural history, horticultural roles, documented traditional uses, and practical safety guidance for Guava."
+      }
+    },
+    {
+      "id": "cultivation",
+      "heading": "Cultivation and care",
+      "paragraphs": [
+        "Plant guava in a sunny position with well-drained soil. Grafted or air-layered plants are preferred when consistent fruit quality and earlier bearing are desired.",
+        "Water young plants regularly, prune to maintain an open canopy and remove diseased branches. Apply compost and balanced nutrients; monitor fruit flies and other common orchard pests."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Grow",
+        "buttonLabel": "Full Cultivation & Care guide for Guava",
+        "url": "https://grow.plantipedia.org/species/guava",
+        "live": false,
+        "summary": "Detailed watering cadence, soil recipes, fertilizer schedules, pruning calendars, and propagation methods for Guava."
+      }
+    },
+    {
+      "id": "facts",
+      "heading": "Interesting facts",
+      "paragraphs": [
+        "Guava fruit may have white, cream, pink or deep salmon-coloured flesh. The species is highly adaptable and can produce fruit more than once in a year under favourable tropical conditions."
+      ],
+      "bullets": []
+    }
+  ],
+  "relatedSlugs": [
+    "mango",
+    "jackfruit",
+    "litchi"
+  ]
+}

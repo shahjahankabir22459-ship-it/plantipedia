@@ -1,0 +1,140 @@
+{
+  "schemaVersion": "2.0",
+  "slug": "gardenia",
+  "legacyId": 29,
+  "status": "seed",
+  "inMyGarden": false,
+  "updatedAt": "2026-12-23",
+  "names": {
+    "common": "Gardenia",
+    "scientific": "Gardenia jasminoides",
+    "synonyms": [
+      "Cape Jasmine",
+      "Gandharaj"
+    ]
+  },
+  "classification": {
+    "Kingdom": "Plantae",
+    "Clade": "Tracheophytes",
+    "Order": "Recorded in full flora",
+    "Family": "Gardenia lineage",
+    "Genus": "Gardenia",
+    "Species": "Gardenia jasminoides"
+  },
+  "category": "Flowering Shrub",
+  "groups": [
+    "flowering-plants",
+    "herbs-shrubs"
+  ],
+  "featured": false,
+  "summary": "Gardenia (Gardenia jasminoides) is a flowering shrub valued for its distinctive form and presence across gardens, landscapes, and natural ecosystems. An evergreen shrub valued for its glossy leaves and intensely fragrant white flowers.",
+  "theme": {
+    "accent": "#be123c",
+    "surface": "#fff1f3",
+    "ink": "#59081d"
+  },
+  "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Gardenia_jasminoides_flower_Argentina.jpg/960px-Gardenia_jasminoides_flower_Argentina.jpg",
+  "quickFacts": {
+    "Category": "Flowering Shrub",
+    "Genus": "Gardenia",
+    "Scientific Name": "Gardenia jasminoides",
+    "Known Aliases": "Cape Jasmine, Gandharaj"
+  },
+  "sections": [
+    {
+      "id": "introduction",
+      "heading": "Introduction",
+      "paragraphs": [
+        "Gardenia (Gardenia jasminoides) is a flowering shrub valued for its distinctive form and presence across gardens, landscapes, and natural ecosystems. An evergreen shrub valued for its glossy leaves and intensely fragrant white flowers.",
+        "Depending on region and tradition, Gardenia is also widely known as Cape Jasmine, Gandharaj."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "description",
+      "heading": "Botanical description",
+      "paragraphs": [
+        "Gardenia exhibits the classic growth habit associated with flowering shrub species in the genus Gardenia. Its foliage, stems, and reproductive structures are adapted to thrive under favorable light and moisture conditions.",
+        "Within the broader Plantipedia archive, this primary description establishes clear taxonomic identity and distinguishing traits so readers can reliably recognize Gardenia jasminoides alongside related species."
+      ],
+      "bullets": [
+        "Growth category: Flowering Shrub",
+        "Scientific binomial: Gardenia jasminoides",
+        "Genus: Gardenia"
+      ]
+    },
+    {
+      "id": "classification",
+      "heading": "Scientific classification",
+      "paragraphs": [
+        "Gardenia is formally classified under the genus Gardenia in the kingdom Plantae."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "habitat",
+      "heading": "Habitat and distribution",
+      "paragraphs": [
+        "As a flowering shrub, Gardenia performs best in environments that match its natural light, temperature, and drainage preferences. Cultivated specimens are now commonly found well beyond their historical ranges in gardens, courtyards, and botanical collections."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Atlas",
+        "buttonLabel": "Full Habitat & Distribution guide for Gardenia",
+        "url": "https://atlas.plantipedia.org/species/gardenia",
+        "live": false,
+        "summary": "Native range maps, climate suitability zones, soil ecology, and global distribution history for Gardenia."
+      }
+    },
+    {
+      "id": "ecology",
+      "heading": "Ecology and reproduction",
+      "paragraphs": [
+        "Gardenia interacts closely with local soils, seasonal rainfall, and beneficial pollinators or wildlife typical of flowering shrub habitats. Reproduction may occur through seeds, division, or vegetative propagation depending on the species and climate."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Origins",
+        "buttonLabel": "Explore Evolution & Ecology of Gardenia",
+        "url": "https://shahjahankabir22459-ship-it.github.io/plantipedia-origin/",
+        "live": true,
+        "summary": "Pollination relationships, ecological niches, and the deep evolutionary story connecting Gardenia to early plant lineages."
+      }
+    },
+    {
+      "id": "uses",
+      "heading": "Uses and importance",
+      "paragraphs": [
+        "Gardenia contributes ornamental beauty, ecological support, or practical value wherever it is grown. Many species in the genus Gardenia hold cultural, culinary, medicinal, or landscape significance across regions."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Herbal & Uses",
+        "buttonLabel": "Full Uses & Ethnobotany article on Gardenia",
+        "url": "https://uses.plantipedia.org/species/gardenia",
+        "live": false,
+        "summary": "Cultural history, horticultural roles, documented traditional uses, and practical safety guidance for Gardenia."
+      }
+    },
+    {
+      "id": "cultivation",
+      "heading": "Cultivation and care",
+      "paragraphs": [
+        "Successful cultivation of Gardenia starts with matching its preferred sunlight exposure, well-draining growing medium, and balanced watering rhythm. Avoid waterlogged roots and monitor seasonal growth closely for best vigor."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Grow",
+        "buttonLabel": "Full Cultivation & Care guide for Gardenia",
+        "url": "https://grow.plantipedia.org/species/gardenia",
+        "live": false,
+        "summary": "Detailed watering cadence, soil recipes, fertilizer schedules, pruning calendars, and propagation methods for Gardenia."
+      }
+    }
+  ],
+  "relatedSlugs": [
+    "ixora",
+    "rose",
+    "hibiscus"
+  ]
+}

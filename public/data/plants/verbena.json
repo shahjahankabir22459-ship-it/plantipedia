@@ -1,0 +1,139 @@
+{
+  "schemaVersion": "2.0",
+  "slug": "verbena",
+  "legacyId": 56,
+  "status": "seed",
+  "inMyGarden": false,
+  "updatedAt": "2026-12-23",
+  "names": {
+    "common": "Verbena",
+    "scientific": "Verbena × hybrida",
+    "synonyms": [
+      "Garden Verbena",
+      "Hybrid Verbena"
+    ]
+  },
+  "classification": {
+    "Kingdom": "Plantae",
+    "Clade": "Tracheophytes",
+    "Order": "Recorded in full flora",
+    "Family": "Verbena lineage",
+    "Genus": "Verbena",
+    "Species": "Verbena × hybrida"
+  },
+  "category": "Flowering Plant",
+  "groups": [
+    "flowering-plants"
+  ],
+  "featured": false,
+  "summary": "Verbena (Verbena × hybrida) is a flowering plant valued for its distinctive form and presence across gardens, landscapes, and natural ecosystems. A flowering ornamental plant producing clusters of small colourful blooms.",
+  "theme": {
+    "accent": "#be123c",
+    "surface": "#fff1f3",
+    "ink": "#59081d"
+  },
+  "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Eisenkraut%2C_Passau.JPG/960px-Eisenkraut%2C_Passau.JPG",
+  "quickFacts": {
+    "Category": "Flowering Plant",
+    "Genus": "Verbena",
+    "Scientific Name": "Verbena × hybrida",
+    "Known Aliases": "Garden Verbena, Hybrid Verbena"
+  },
+  "sections": [
+    {
+      "id": "introduction",
+      "heading": "Introduction",
+      "paragraphs": [
+        "Verbena (Verbena × hybrida) is a flowering plant valued for its distinctive form and presence across gardens, landscapes, and natural ecosystems. A flowering ornamental plant producing clusters of small colourful blooms.",
+        "Depending on region and tradition, Verbena is also widely known as Garden Verbena, Hybrid Verbena."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "description",
+      "heading": "Botanical description",
+      "paragraphs": [
+        "Verbena exhibits the classic growth habit associated with flowering plant species in the genus Verbena. Its foliage, stems, and reproductive structures are adapted to thrive under favorable light and moisture conditions.",
+        "Within the broader Plantipedia archive, this primary description establishes clear taxonomic identity and distinguishing traits so readers can reliably recognize Verbena × hybrida alongside related species."
+      ],
+      "bullets": [
+        "Growth category: Flowering Plant",
+        "Scientific binomial: Verbena × hybrida",
+        "Genus: Verbena"
+      ]
+    },
+    {
+      "id": "classification",
+      "heading": "Scientific classification",
+      "paragraphs": [
+        "Verbena is formally classified under the genus Verbena in the kingdom Plantae."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "habitat",
+      "heading": "Habitat and distribution",
+      "paragraphs": [
+        "As a flowering plant, Verbena performs best in environments that match its natural light, temperature, and drainage preferences. Cultivated specimens are now commonly found well beyond their historical ranges in gardens, courtyards, and botanical collections."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Atlas",
+        "buttonLabel": "Full Habitat & Distribution guide for Verbena",
+        "url": "https://atlas.plantipedia.org/species/verbena",
+        "live": false,
+        "summary": "Native range maps, climate suitability zones, soil ecology, and global distribution history for Verbena."
+      }
+    },
+    {
+      "id": "ecology",
+      "heading": "Ecology and reproduction",
+      "paragraphs": [
+        "Verbena interacts closely with local soils, seasonal rainfall, and beneficial pollinators or wildlife typical of flowering plant habitats. Reproduction may occur through seeds, division, or vegetative propagation depending on the species and climate."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Origins",
+        "buttonLabel": "Explore Evolution & Ecology of Verbena",
+        "url": "https://shahjahankabir22459-ship-it.github.io/plantipedia-origin/",
+        "live": true,
+        "summary": "Pollination relationships, ecological niches, and the deep evolutionary story connecting Verbena to early plant lineages."
+      }
+    },
+    {
+      "id": "uses",
+      "heading": "Uses and importance",
+      "paragraphs": [
+        "Verbena contributes ornamental beauty, ecological support, or practical value wherever it is grown. Many species in the genus Verbena hold cultural, culinary, medicinal, or landscape significance across regions."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Herbal & Uses",
+        "buttonLabel": "Full Uses & Ethnobotany article on Verbena",
+        "url": "https://uses.plantipedia.org/species/verbena",
+        "live": false,
+        "summary": "Cultural history, horticultural roles, documented traditional uses, and practical safety guidance for Verbena."
+      }
+    },
+    {
+      "id": "cultivation",
+      "heading": "Cultivation and care",
+      "paragraphs": [
+        "Successful cultivation of Verbena starts with matching its preferred sunlight exposure, well-draining growing medium, and balanced watering rhythm. Avoid waterlogged roots and monitor seasonal growth closely for best vigor."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Grow",
+        "buttonLabel": "Full Cultivation & Care guide for Verbena",
+        "url": "https://grow.plantipedia.org/species/verbena",
+        "live": false,
+        "summary": "Detailed watering cadence, soil recipes, fertilizer schedules, pruning calendars, and propagation methods for Verbena."
+      }
+    }
+  ],
+  "relatedSlugs": [
+    "marigold",
+    "periwinkle",
+    "sunflower"
+  ]
+}

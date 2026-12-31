@@ -1,0 +1,139 @@
+{
+  "schemaVersion": "2.0",
+  "slug": "gladiolus",
+  "legacyId": 50,
+  "status": "seed",
+  "inMyGarden": false,
+  "updatedAt": "2026-12-23",
+  "names": {
+    "common": "Gladiolus",
+    "scientific": "Gladiolus dalenii",
+    "synonyms": [
+      "Sword Lily",
+      "Gladiola"
+    ]
+  },
+  "classification": {
+    "Kingdom": "Plantae",
+    "Clade": "Tracheophytes",
+    "Order": "Recorded in full flora",
+    "Family": "Gladiolus lineage",
+    "Genus": "Gladiolus",
+    "Species": "Gladiolus dalenii"
+  },
+  "category": "Flowering Plant",
+  "groups": [
+    "flowering-plants"
+  ],
+  "featured": false,
+  "summary": "Gladiolus (Gladiolus dalenii) is a flowering plant valued for its distinctive form and presence across gardens, landscapes, and natural ecosystems. A corm-producing plant with tall flower spikes and striking blossoms.",
+  "theme": {
+    "accent": "#be123c",
+    "surface": "#fff1f3",
+    "ink": "#59081d"
+  },
+  "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Gladiolus_dalenii_1DS-II_1-7221.png/960px-Gladiolus_dalenii_1DS-II_1-7221.png",
+  "quickFacts": {
+    "Category": "Flowering Plant",
+    "Genus": "Gladiolus",
+    "Scientific Name": "Gladiolus dalenii",
+    "Known Aliases": "Sword Lily, Gladiola"
+  },
+  "sections": [
+    {
+      "id": "introduction",
+      "heading": "Introduction",
+      "paragraphs": [
+        "Gladiolus (Gladiolus dalenii) is a flowering plant valued for its distinctive form and presence across gardens, landscapes, and natural ecosystems. A corm-producing plant with tall flower spikes and striking blossoms.",
+        "Depending on region and tradition, Gladiolus is also widely known as Sword Lily, Gladiola."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "description",
+      "heading": "Botanical description",
+      "paragraphs": [
+        "Gladiolus exhibits the classic growth habit associated with flowering plant species in the genus Gladiolus. Its foliage, stems, and reproductive structures are adapted to thrive under favorable light and moisture conditions.",
+        "Within the broader Plantipedia archive, this primary description establishes clear taxonomic identity and distinguishing traits so readers can reliably recognize Gladiolus dalenii alongside related species."
+      ],
+      "bullets": [
+        "Growth category: Flowering Plant",
+        "Scientific binomial: Gladiolus dalenii",
+        "Genus: Gladiolus"
+      ]
+    },
+    {
+      "id": "classification",
+      "heading": "Scientific classification",
+      "paragraphs": [
+        "Gladiolus is formally classified under the genus Gladiolus in the kingdom Plantae."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "habitat",
+      "heading": "Habitat and distribution",
+      "paragraphs": [
+        "As a flowering plant, Gladiolus performs best in environments that match its natural light, temperature, and drainage preferences. Cultivated specimens are now commonly found well beyond their historical ranges in gardens, courtyards, and botanical collections."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Atlas",
+        "buttonLabel": "Full Habitat & Distribution guide for Gladiolus",
+        "url": "https://atlas.plantipedia.org/species/gladiolus",
+        "live": false,
+        "summary": "Native range maps, climate suitability zones, soil ecology, and global distribution history for Gladiolus."
+      }
+    },
+    {
+      "id": "ecology",
+      "heading": "Ecology and reproduction",
+      "paragraphs": [
+        "Gladiolus interacts closely with local soils, seasonal rainfall, and beneficial pollinators or wildlife typical of flowering plant habitats. Reproduction may occur through seeds, division, or vegetative propagation depending on the species and climate."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Origins",
+        "buttonLabel": "Explore Evolution & Ecology of Gladiolus",
+        "url": "https://shahjahankabir22459-ship-it.github.io/plantipedia-origin/",
+        "live": true,
+        "summary": "Pollination relationships, ecological niches, and the deep evolutionary story connecting Gladiolus to early plant lineages."
+      }
+    },
+    {
+      "id": "uses",
+      "heading": "Uses and importance",
+      "paragraphs": [
+        "Gladiolus contributes ornamental beauty, ecological support, or practical value wherever it is grown. Many species in the genus Gladiolus hold cultural, culinary, medicinal, or landscape significance across regions."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Herbal & Uses",
+        "buttonLabel": "Full Uses & Ethnobotany article on Gladiolus",
+        "url": "https://uses.plantipedia.org/species/gladiolus",
+        "live": false,
+        "summary": "Cultural history, horticultural roles, documented traditional uses, and practical safety guidance for Gladiolus."
+      }
+    },
+    {
+      "id": "cultivation",
+      "heading": "Cultivation and care",
+      "paragraphs": [
+        "Successful cultivation of Gladiolus starts with matching its preferred sunlight exposure, well-draining growing medium, and balanced watering rhythm. Avoid waterlogged roots and monitor seasonal growth closely for best vigor."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Grow",
+        "buttonLabel": "Full Cultivation & Care guide for Gladiolus",
+        "url": "https://grow.plantipedia.org/species/gladiolus",
+        "live": false,
+        "summary": "Detailed watering cadence, soil recipes, fertilizer schedules, pruning calendars, and propagation methods for Gladiolus."
+      }
+    }
+  ],
+  "relatedSlugs": [
+    "marigold",
+    "periwinkle",
+    "sunflower"
+  ]
+}

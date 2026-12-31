@@ -1,0 +1,183 @@
+{
+  "schemaVersion": "2.0",
+  "slug": "rose",
+  "legacyId": 5,
+  "status": "published",
+  "inMyGarden": false,
+  "updatedAt": "2026-12-23",
+  "names": {
+    "common": "Rose",
+    "scientific": "Rosa",
+    "synonyms": [
+      "roses",
+      "garden rose",
+      "rose plant"
+    ]
+  },
+  "classification": {
+    "Kingdom": "Plantae",
+    "Clade": "Eudicots",
+    "Order": "Rosales",
+    "Family": "Rosaceae",
+    "Subfamily": "Rosoideae",
+    "Genus": "Rosa"
+  },
+  "category": "Flowering Shrub",
+  "groups": [
+    "flowering-plants",
+    "herbs-shrubs"
+  ],
+  "featured": true,
+  "summary": "The rose is a flowering plant belonging to the genus Rosa in the family Rosaceae . Roses are among the most widely cultivated ornamental plants in the world, admired for their attractive flowers, fragrance and variety of colours.",
+  "theme": {
+    "accent": "#9f1239",
+    "surface": "#fff1f2",
+    "ink": "#4c0519"
+  },
+  "heroImage": "./src/assets/images/species_rose_1798025252402.jpg",
+  "quickFacts": {
+    "Family": "Rosaceae",
+    "Plant type": "Woody perennial",
+    "Native range": "Northern Hemisphere",
+    "Flower colours": "Red, pink, white, yellow and more",
+    "Sunlight": "Full sun (most garden varieties)",
+    "Propagation": "Cuttings, budding and grafting",
+    "Growth habit": "Shrub, climber or trailing plant",
+    "Fruit": "Rose hip"
+  },
+  "sections": [
+    {
+      "id": "introduction",
+      "heading": "Introduction",
+      "paragraphs": [
+        "The rose is a flowering plant belonging to the genus Rosa in the family Rosaceae . Roses are among the most widely cultivated ornamental plants in the world, admired for their attractive flowers, fragrance and variety of colours.",
+        "The genus includes wild species, naturally occurring varieties, and thousands of cultivated garden varieties and hybrids. Roses may grow as shrubs, climbing plants or trailing plants, depending on the species and cultivar.",
+        "Beyond their ornamental value, roses have cultural, commercial and ecological importance. They are used in gardens, flower arrangements, perfumery, cosmetics and some food products."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "description",
+      "heading": "Botanical description",
+      "paragraphs": [
+        "Roses are generally woody perennial shrubs, although their growth habits vary considerably. Some species develop long climbing or arching stems, while others form compact bushes.",
+        "Their stems commonly bear sharp structures known as prickles. These are not true botanical thorns because they arise from the outer tissues of the stem rather than being modified branches.",
+        "Rose leaves are usually arranged alternately and are commonly compound, with several leaflets attached to a central stalk. The leaflet margins are generally serrated.",
+        "Rose flowers vary in size, shape, fragrance and colour. Wild roses often have five petals, while many cultivated varieties have numerous petals due to the development of additional petal-like structures.",
+        "Following pollination, some roses produce a fleshy fruit called a rose hip . Rose hips contain several small fruits called achenes."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "classification",
+      "heading": "Scientific classification",
+      "paragraphs": [
+        "Roses belong to the family Rosaceae, which also includes apples, pears, strawberries, cherries and many other economically important plants."
+      ],
+      "bullets": [],
+      "note": "Taxonomic note: Rose is a genus, not a single species. Examples of species include Rosa canina , Rosa gallica and Rosa rugosa ."
+    },
+    {
+      "id": "habitat",
+      "heading": "Habitat and distribution",
+      "paragraphs": [
+        "Wild roses are native to temperate and subtropical regions of the Northern Hemisphere. They occur naturally across parts of Asia, Europe, North America and northwestern Africa.",
+        "Depending on the species, wild roses can grow in woodlands, forest margins, grasslands, scrublands and mountainous regions.",
+        "Through cultivation, roses have spread throughout the world. They are now grown in gardens, parks, commercial flower farms and greenhouses across many climates.",
+        "Different rose varieties have different environmental requirements. Many garden roses perform best in temperate conditions with good sunlight and well-drained soil."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Atlas",
+        "buttonLabel": "Full Habitat & Distribution guide for Rose",
+        "url": "https://atlas.plantipedia.org/species/rose",
+        "live": false,
+        "summary": "Native range maps, climate suitability zones, soil ecology, and global distribution history for Rose."
+      }
+    },
+    {
+      "id": "ecology",
+      "heading": "Ecology and pollination",
+      "paragraphs": [
+        "Rose flowers can attract bees, beetles, flies and other pollinating insects. Wild roses often have relatively open flowers that provide easy access to pollen.",
+        "Many wild rose species produce rose hips that are eaten by birds and mammals. These animals can help disperse the seeds to new locations.",
+        "Rose shrubs can also provide shelter and nesting opportunities for small animals and insects."
+      ],
+      "bullets": [],
+      "note": "Ecological importance: Wild roses can contribute to biodiversity by providing food and shelter for various organisms.",
+      "topicLink": {
+        "siteName": "Plantipedia Origins",
+        "buttonLabel": "Explore Evolution & Ecology of Rose",
+        "url": "https://shahjahankabir22459-ship-it.github.io/plantipedia-origin/",
+        "live": true,
+        "summary": "Pollination relationships, ecological niches, and the deep evolutionary story connecting Rose to early plant lineages."
+      }
+    },
+    {
+      "id": "uses",
+      "heading": "Uses and importance",
+      "paragraphs": [
+        "Roses have been cultivated for centuries and remain important in horticulture, commerce, traditional practices and cultural activities."
+      ],
+      "bullets": [
+        "Ornamental gardening: Roses are widely grown in gardens, parks, flower beds and landscapes.",
+        "Cut flowers: Rose stems are commercially produced for bouquets and floral arrangements.",
+        "Perfumery: Rose essential oil and rose extracts are used in fragrances and cosmetics.",
+        "Food products: Rose petals and rose water are used in selected beverages, desserts and traditional foods.",
+        "Rose hips: The fruits of some species are used in teas, jams and other food preparations.",
+        "Cultural importance: Roses are commonly associated with love, beauty, celebration and remembrance."
+      ],
+      "topicLink": {
+        "siteName": "Herbal & Uses",
+        "buttonLabel": "Full Uses & Ethnobotany article on Rose",
+        "url": "https://uses.plantipedia.org/species/rose",
+        "live": false,
+        "summary": "Cultural history, horticultural roles, documented traditional uses, and practical safety guidance for Rose."
+      }
+    },
+    {
+      "id": "cultivation",
+      "heading": "Cultivation and care",
+      "paragraphs": [
+        "Roses can be grown in gardens, containers and commercial flower farms. Proper sunlight, soil preparation, watering and pruning are important for healthy growth and flowering."
+      ],
+      "bullets": [
+        "Sunlight: Most garden roses perform best with at least 6 hours of direct sunlight daily.",
+        "Soil: Prefer fertile, well-drained soil rich in organic matter.",
+        "Water: Water deeply when necessary, preferably near the base of the plant. Avoid prolonged waterlogging.",
+        "Temperature: Requirements vary by variety. Many roses grow well in mild to warm conditions.",
+        "Pruning: Remove dead, damaged and weak branches. Pruning requirements vary among rose groups.",
+        "Fertilizer: Apply a balanced fertilizer suitable for roses according to its instructions.",
+        "Propagation: Common methods include stem cuttings, budding and grafting.",
+        "Pest management: Monitor for aphids, spider mites and fungal diseases. Maintain good air circulation."
+      ],
+      "note": "Growing tip: Water roses at the base rather than regularly wetting their leaves. This can help reduce the risk of certain fungal diseases.",
+      "topicLink": {
+        "siteName": "Plantipedia Grow",
+        "buttonLabel": "Full Cultivation & Care guide for Rose",
+        "url": "https://grow.plantipedia.org/species/rose",
+        "live": false,
+        "summary": "Detailed watering cadence, soil recipes, fertilizer schedules, pruning calendars, and propagation methods for Rose."
+      }
+    },
+    {
+      "id": "facts",
+      "heading": "Interesting facts",
+      "paragraphs": [],
+      "bullets": [
+        "The genus Rosa contains many species and thousands of cultivated varieties.",
+        "Roses belong to the same family as apples and strawberries.",
+        "Rose prickles are not true botanical thorns.",
+        "Some roses produce edible fruits called rose hips.",
+        "Roses have been cultivated for thousands of years.",
+        "Different rose varieties can produce flowers in red, pink, white, yellow, orange and other colours.",
+        "Not all roses have a strong fragrance; scent varies among species and cultivars."
+      ]
+    }
+  ],
+  "relatedSlugs": [
+    "ixora",
+    "hibiscus",
+    "jasmine"
+  ]
+}

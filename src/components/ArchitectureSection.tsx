@@ -171,7 +171,7 @@ export function ArchitectureSection({ daughters, routing }: ArchitectureSectionP
               <div className="mt-4 space-y-5">
                 <div className="overflow-hidden rounded-xl border border-rule bg-limestone/60">
                   <div className="flex items-center justify-between border-b border-rule px-5 py-2.5 text-xs text-ink-subtle">
-                    <span className="font-mono">Current · src/data/plants.data.js</span>
+                    <span className="font-mono">Current · public/data/plants/&#123;slug&#125;.json + public/data/index.json</span>
                     <span>9 keys · numeric ID</span>
                   </div>
                   <pre className="overflow-x-auto p-4 font-mono text-[12px] leading-relaxed text-ink-muted">

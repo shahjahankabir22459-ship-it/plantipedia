@@ -1,0 +1,150 @@
+{
+  "schemaVersion": "2.0",
+  "slug": "banana",
+  "legacyId": 86,
+  "status": "published",
+  "inMyGarden": false,
+  "updatedAt": "2026-12-23",
+  "names": {
+    "common": "Banana",
+    "scientific": "Musa acuminata",
+    "synonyms": [
+      "Dessert Banana",
+      "Kola"
+    ]
+  },
+  "classification": {
+    "Kingdom": "Plantae",
+    "Clade": "Tracheophytes",
+    "Order": "Recorded in full flora",
+    "Family": "Musaceae",
+    "Genus": "Musa",
+    "Species": "Musa acuminata"
+  },
+  "category": "Fruit Plant",
+  "groups": [
+    "fruit-plants"
+  ],
+  "featured": false,
+  "summary": "Banana is one of the world’s most important tropical fruit crops. The plant is a giant herb rather than a woody tree, and its familiar trunk-like structure is formed by tightly wrapped leaf bases.",
+  "theme": {
+    "accent": "#c26b0c",
+    "surface": "#fef5e8",
+    "ink": "#5c2f05"
+  },
+  "heroImage": "https://images.pexels.com/photos/2168838/pexels-photo-2168838.jpeg?auto=compress&cs=tinysrgb&w=1200",
+  "quickFacts": {
+    "Family": "Musaceae",
+    "Plant type": "Large perennial herb",
+    "Native range": "Southeast Asia and the western Pacific; cultivated worldwide",
+    "Fruit appearance": "Green, yellow or reddish-purple fruit skin",
+    "Sunlight": "Full sun",
+    "Propagation": "Suckers; tissue culture",
+    "Fruit season": "Year-round in tropical climates"
+  },
+  "sections": [
+    {
+      "id": "introduction",
+      "heading": "Introduction",
+      "paragraphs": [
+        "Banana is one of the world’s most important tropical fruit crops. The plant is a giant herb rather than a woody tree, and its familiar trunk-like structure is formed by tightly wrapped leaf bases.",
+        "Cultivated bananas include dessert and cooking types. They are important foods, market crops and components of mixed farming systems across tropical regions."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "description",
+      "heading": "Botanical description",
+      "paragraphs": [
+        "Banana plants grow from an underground corm or rhizome and produce a pseudostem made of overlapping leaf sheaths. Large paddle-shaped leaves emerge from the centre and may split in strong wind.",
+        "The flower stalk emerges from the top and bends downward, bearing clusters called hands. Individual fruits are botanically berries; many cultivated dessert bananas are seedless or contain tiny undeveloped seeds."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "classification",
+      "heading": "Scientific classification",
+      "paragraphs": [
+        "Banana belongs to the family Musaceae , order Zingiberales. The genus is Musa . Most edible bananas are complex hybrids and cultivars derived mainly from Musa acuminata and Musa balbisiana ."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "habitat",
+      "heading": "Habitat and distribution",
+      "paragraphs": [
+        "Edible bananas originated in the tropical Indo-Malesian region and spread through cultivation to tropical and subtropical regions worldwide. They grow best in warm, humid climates with reliable moisture.",
+        "In Bangladesh, bananas are grown widely in homestead gardens and commercial orchards, including in Mymensingh and other agricultural districts."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Atlas",
+        "buttonLabel": "Full Habitat & Distribution guide for Banana",
+        "url": "https://atlas.plantipedia.org/species/banana",
+        "live": false,
+        "summary": "Native range maps, climate suitability zones, soil ecology, and global distribution history for Banana."
+      }
+    },
+    {
+      "id": "ecology",
+      "heading": "Ecology and reproduction",
+      "paragraphs": [
+        "Wild bananas produce flowers that may be pollinated by bats, birds or insects, depending on the species. Many cultivated edible varieties produce fruit without fertilisation.",
+        "New plants are commonly raised from suckers that emerge around the base of the mother plant, preserving the characteristics of a selected cultivar."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Origins",
+        "buttonLabel": "Explore Evolution & Ecology of Banana",
+        "url": "https://shahjahankabir22459-ship-it.github.io/plantipedia-origin/",
+        "live": true,
+        "summary": "Pollination relationships, ecological niches, and the deep evolutionary story connecting Banana to early plant lineages."
+      }
+    },
+    {
+      "id": "uses",
+      "heading": "Uses and importance",
+      "paragraphs": [
+        "Banana fruits are eaten fresh, dried or cooked. Green fruits and plantains are used in savoury dishes, while ripe fruits are used in snacks, desserts and beverages.",
+        "Leaves are used as food wrappers and serving plates in many regions. Fibres from some banana plants are used for textiles, paper and craft materials."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Herbal & Uses",
+        "buttonLabel": "Full Uses & Ethnobotany article on Banana",
+        "url": "https://uses.plantipedia.org/species/banana",
+        "live": false,
+        "summary": "Cultural history, horticultural roles, documented traditional uses, and practical safety guidance for Banana."
+      }
+    },
+    {
+      "id": "cultivation",
+      "heading": "Cultivation and care",
+      "paragraphs": [
+        "Choose a sunny, sheltered site with deep, fertile, well-drained soil rich in organic matter. Plant healthy sword suckers or certified tissue-culture plants and provide enough spacing for the cultivar.",
+        "Bananas need regular water and nutrients, especially during active leaf and bunch development. Remove excess suckers, support heavy bunches if needed, and cut down the harvested pseudostem."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Grow",
+        "buttonLabel": "Full Cultivation & Care guide for Banana",
+        "url": "https://grow.plantipedia.org/species/banana",
+        "live": false,
+        "summary": "Detailed watering cadence, soil recipes, fertilizer schedules, pruning calendars, and propagation methods for Banana."
+      }
+    },
+    {
+      "id": "facts",
+      "heading": "Interesting facts",
+      "paragraphs": [
+        "A banana bunch is made up of hands, each containing individual fingers. Because the plant has no woody trunk and its stem is largely made of leaf bases, banana is botanically a giant herb."
+      ],
+      "bullets": []
+    }
+  ],
+  "relatedSlugs": [
+    "papaya",
+    "pineapple",
+    "watermelon"
+  ]
+}

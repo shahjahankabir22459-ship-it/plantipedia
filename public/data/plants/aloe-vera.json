@@ -1,0 +1,140 @@
+{
+  "schemaVersion": "2.0",
+  "slug": "aloe-vera",
+  "legacyId": 74,
+  "status": "seed",
+  "inMyGarden": false,
+  "updatedAt": "2026-12-23",
+  "names": {
+    "common": "Aloe Vera",
+    "scientific": "Aloe vera",
+    "synonyms": [
+      "Aloe",
+      "Medicinal Aloe",
+      "Ghritakumari"
+    ]
+  },
+  "classification": {
+    "Kingdom": "Plantae",
+    "Clade": "Tracheophytes",
+    "Order": "Recorded in full flora",
+    "Family": "Aloe lineage",
+    "Genus": "Aloe",
+    "Species": "Aloe vera"
+  },
+  "category": "Medicinal Plant",
+  "groups": [
+    "herbs-shrubs"
+  ],
+  "featured": false,
+  "summary": "Aloe Vera (Aloe vera) is a medicinal plant valued for its distinctive form and presence across gardens, landscapes, and natural ecosystems. A succulent plant whose leaf gel is widely used in cosmetics and traditional preparations.",
+  "theme": {
+    "accent": "#15803d",
+    "surface": "#eef9f1",
+    "ink": "#0d4021"
+  },
+  "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/Aloe_vera_flower_inset.png/960px-Aloe_vera_flower_inset.png",
+  "quickFacts": {
+    "Category": "Medicinal Plant",
+    "Genus": "Aloe",
+    "Scientific Name": "Aloe vera",
+    "Known Aliases": "Aloe, Medicinal Aloe, Ghritakumari"
+  },
+  "sections": [
+    {
+      "id": "introduction",
+      "heading": "Introduction",
+      "paragraphs": [
+        "Aloe Vera (Aloe vera) is a medicinal plant valued for its distinctive form and presence across gardens, landscapes, and natural ecosystems. A succulent plant whose leaf gel is widely used in cosmetics and traditional preparations.",
+        "Depending on region and tradition, Aloe Vera is also widely known as Aloe, Medicinal Aloe, Ghritakumari."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "description",
+      "heading": "Botanical description",
+      "paragraphs": [
+        "Aloe Vera exhibits the classic growth habit associated with medicinal plant species in the genus Aloe. Its foliage, stems, and reproductive structures are adapted to thrive under favorable light and moisture conditions.",
+        "Within the broader Plantipedia archive, this primary description establishes clear taxonomic identity and distinguishing traits so readers can reliably recognize Aloe vera alongside related species."
+      ],
+      "bullets": [
+        "Growth category: Medicinal Plant",
+        "Scientific binomial: Aloe vera",
+        "Genus: Aloe"
+      ]
+    },
+    {
+      "id": "classification",
+      "heading": "Scientific classification",
+      "paragraphs": [
+        "Aloe Vera is formally classified under the genus Aloe in the kingdom Plantae."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "habitat",
+      "heading": "Habitat and distribution",
+      "paragraphs": [
+        "As a medicinal plant, Aloe Vera performs best in environments that match its natural light, temperature, and drainage preferences. Cultivated specimens are now commonly found well beyond their historical ranges in gardens, courtyards, and botanical collections."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Atlas",
+        "buttonLabel": "Full Habitat & Distribution guide for Aloe Vera",
+        "url": "https://atlas.plantipedia.org/species/aloe-vera",
+        "live": false,
+        "summary": "Native range maps, climate suitability zones, soil ecology, and global distribution history for Aloe Vera."
+      }
+    },
+    {
+      "id": "ecology",
+      "heading": "Ecology and reproduction",
+      "paragraphs": [
+        "Aloe Vera interacts closely with local soils, seasonal rainfall, and beneficial pollinators or wildlife typical of medicinal plant habitats. Reproduction may occur through seeds, division, or vegetative propagation depending on the species and climate."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Origins",
+        "buttonLabel": "Explore Evolution & Ecology of Aloe Vera",
+        "url": "https://shahjahankabir22459-ship-it.github.io/plantipedia-origin/",
+        "live": true,
+        "summary": "Pollination relationships, ecological niches, and the deep evolutionary story connecting Aloe Vera to early plant lineages."
+      }
+    },
+    {
+      "id": "uses",
+      "heading": "Uses and importance",
+      "paragraphs": [
+        "Aloe Vera contributes ornamental beauty, ecological support, or practical value wherever it is grown. Many species in the genus Aloe hold cultural, culinary, medicinal, or landscape significance across regions."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Herbal & Uses",
+        "buttonLabel": "Full Uses & Ethnobotany article on Aloe Vera",
+        "url": "https://uses.plantipedia.org/species/aloe-vera",
+        "live": false,
+        "summary": "Cultural history, horticultural roles, documented traditional uses, and practical safety guidance for Aloe Vera."
+      }
+    },
+    {
+      "id": "cultivation",
+      "heading": "Cultivation and care",
+      "paragraphs": [
+        "Successful cultivation of Aloe Vera starts with matching its preferred sunlight exposure, well-draining growing medium, and balanced watering rhythm. Avoid waterlogged roots and monitor seasonal growth closely for best vigor."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Grow",
+        "buttonLabel": "Full Cultivation & Care guide for Aloe Vera",
+        "url": "https://grow.plantipedia.org/species/aloe-vera",
+        "live": false,
+        "summary": "Detailed watering cadence, soil recipes, fertilizer schedules, pruning calendars, and propagation methods for Aloe Vera."
+      }
+    }
+  ],
+  "relatedSlugs": [
+    "mango",
+    "hibiscus",
+    "ixora"
+  ]
+}

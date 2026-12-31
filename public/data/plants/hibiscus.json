@@ -1,0 +1,177 @@
+{
+  "schemaVersion": "2.0",
+  "slug": "hibiscus",
+  "legacyId": 7,
+  "status": "published",
+  "inMyGarden": false,
+  "updatedAt": "2026-12-23",
+  "names": {
+    "common": "Hibiscus",
+    "scientific": "Hibiscus rosa-sinensis",
+    "synonyms": [
+      "hibiscus flower",
+      "hibiscus plant",
+      "joba",
+      "china rose"
+    ]
+  },
+  "classification": {
+    "Kingdom": "Plantae",
+    "Clade": "Eudicots",
+    "Order": "Malvales",
+    "Family": "Malvaceae",
+    "Genus": "Hibiscus",
+    "Species": "Hibiscus rosa-sinensis"
+  },
+  "category": "Flowering Shrub",
+  "groups": [
+    "flowering-plants",
+    "herbs-shrubs"
+  ],
+  "featured": true,
+  "summary": "An evergreen tropical shrub known for its large, colourful flowers.",
+  "theme": {
+    "accent": "#be123c",
+    "surface": "#fff1f3",
+    "ink": "#59081d"
+  },
+  "heroImage": "./src/assets/images/species_hibiscus_1798024041572.jpg",
+  "quickFacts": {
+    "Family": "Malvaceae",
+    "Plant type": "Evergreen shrub",
+    "Native range": "Tropical Asia (cultivated origin uncertain)",
+    "Flower colour": "Red, pink, yellow, orange and white",
+    "Sunlight": "Full sun to partial shade",
+    "Propagation": "Stem cuttings; grafting",
+    "Flowering season": "Warm conditions; often year-round",
+    "Main value": "Ornamental flowers; traditional uses"
+  },
+  "sections": [
+    {
+      "id": "introduction",
+      "heading": "Introduction",
+      "paragraphs": [
+        "The Chinese hibiscus ( Hibiscus rosa-sinensis ) is a widely cultivated evergreen shrub in the mallow family, Malvaceae . It is especially popular in tropical and subtropical gardens because of its large, colourful flowers and long flowering period.",
+        "It is commonly grown as a garden shrub, hedge, potted plant or small ornamental tree. Although the familiar garden hibiscus is often associated with tropical Asia, its exact wild origin is uncertain because it has been cultivated and hybridised for a very long time."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "description",
+      "heading": "Botanical description",
+      "paragraphs": [
+        "Hibiscus rosa-sinensis is a branching, woody shrub that commonly grows about 1–3 metres tall in gardens, although pruning and growing conditions can produce larger specimens. Its young stems are green and become woody with age.",
+        "The leaves are simple, alternate and usually ovate, with pointed tips and toothed margins. They are generally glossy green and provide a dense background for the flowers.",
+        "The flowers are large and usually solitary, arising from the leaf axils. Each flower has five petals in many single-flowered cultivars, while double-flowered varieties have additional petal-like structures. A prominent staminal column projects from the centre and carries numerous stamens, with the stigma lobes at its tip.",
+        "Flower colour varies widely among cultivated varieties, including red, pink, orange, yellow, cream and white. Individual flowers often last only one or two days, but a healthy shrub can produce successive blooms over a long period."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "classification",
+      "heading": "Scientific classification",
+      "paragraphs": [
+        "Hibiscus belongs to the family Malvaceae . Its classification is summarised below."
+      ],
+      "bullets": [],
+      "note": "Botanical fact: The long central column is one of the easiest features to recognise in a hibiscus flower."
+    },
+    {
+      "id": "habitat",
+      "heading": "Habitat and distribution",
+      "paragraphs": [
+        "The familiar Chinese hibiscus is known mainly as a cultivated ornamental rather than as a clearly defined wild species. Its long history of cultivation and hybridisation makes its original native range difficult to establish with certainty.",
+        "It is now grown throughout tropical and warm subtropical regions, including South and Southeast Asia, the Pacific islands, Africa, the Caribbean and the Americas. In Bangladesh it is a common garden and roadside ornamental.",
+        "It performs best in warm climates with good light and protection from prolonged cold. In cooler regions it is grown in containers or protected during winter."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Atlas",
+        "buttonLabel": "Full Habitat & Distribution guide for Hibiscus",
+        "url": "https://atlas.plantipedia.org/species/hibiscus",
+        "live": false,
+        "summary": "Native range maps, climate suitability zones, soil ecology, and global distribution history for Hibiscus."
+      }
+    },
+    {
+      "id": "ecology",
+      "heading": "Ecology and pollination",
+      "paragraphs": [
+        "Hibiscus flowers provide pollen and, in some varieties, nectar for visiting insects. Bees and other insects may visit the flowers, although the degree of pollinator attraction varies among cultivars.",
+        "The flower's projecting staminal column brings the reproductive structures into contact with visiting animals. In suitable conditions, pollination can lead to the development of a capsule containing seeds, though many ornamental cultivars set few seeds or are propagated vegetatively.",
+        "Because many garden forms are hybrids or selected cultivars, their flower shape and reproductive performance can differ considerably."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Origins",
+        "buttonLabel": "Explore Evolution & Ecology of Hibiscus",
+        "url": "https://shahjahankabir22459-ship-it.github.io/plantipedia-origin/",
+        "live": true,
+        "summary": "Pollination relationships, ecological niches, and the deep evolutionary story connecting Hibiscus to early plant lineages."
+      }
+    },
+    {
+      "id": "uses",
+      "heading": "Uses and importance",
+      "paragraphs": [
+        "Hibiscus is valued mainly for its ornamental qualities and its role in gardens, landscapes and horticulture."
+      ],
+      "bullets": [
+        "Ornamental gardening: Widely planted in home gardens, parks, institutional landscapes and tropical hedges.",
+        "Container plant: Compact varieties are suitable for pots, balconies and terraces where adequate sunlight is available.",
+        "Living screens: Regularly pruned shrubs can form attractive informal hedges and privacy screens.",
+        "Traditional uses: Leaves and flowers have a history of use in traditional practices in several regions; such uses should not be treated as proof of medical effectiveness.",
+        "Breeding and horticulture: The species and its hybrids are important in ornamental breeding because of their diverse flower colours and forms."
+      ],
+      "topicLink": {
+        "siteName": "Herbal & Uses",
+        "buttonLabel": "Full Uses & Ethnobotany article on Hibiscus",
+        "url": "https://uses.plantipedia.org/species/hibiscus",
+        "live": false,
+        "summary": "Cultural history, horticultural roles, documented traditional uses, and practical safety guidance for Hibiscus."
+      }
+    },
+    {
+      "id": "cultivation",
+      "heading": "Cultivation and care",
+      "paragraphs": [
+        "Hibiscus can be grown successfully when its basic requirements for light, soil, water and seasonal care are met."
+      ],
+      "bullets": [
+        "Sunlight: Best flowering usually occurs in full sun, though some afternoon shade can help in very hot locations.",
+        "Soil: Use fertile, well-drained soil enriched with organic matter. Avoid waterlogged conditions.",
+        "Water: Water regularly during active growth; allow excess water to drain and reduce watering during cooler or slower-growth periods.",
+        "Temperature: Prefers warm conditions and may be damaged by frost or prolonged cold.",
+        "Pruning: Prune to maintain shape and encourage branching. Light pruning after a flowering flush can promote fresh growth.",
+        "Fertilizer: Apply a balanced garden fertilizer at moderate rates during active growth. Avoid excessive nitrogen, which can favour leaves over flowers.",
+        "Propagation: Semi-hardwood stem cuttings are commonly used; selected cultivars may also be grafted or air-layered.",
+        "Pests: Inspect for aphids, whiteflies, mealybugs, spider mites and scale insects."
+      ],
+      "note": "Growing tip: Match watering and pruning to the plant's growth cycle, and ensure that the roots are not left in waterlogged soil.",
+      "topicLink": {
+        "siteName": "Plantipedia Grow",
+        "buttonLabel": "Full Cultivation & Care guide for Hibiscus",
+        "url": "https://grow.plantipedia.org/species/hibiscus",
+        "live": false,
+        "summary": "Detailed watering cadence, soil recipes, fertilizer schedules, pruning calendars, and propagation methods for Hibiscus."
+      }
+    },
+    {
+      "id": "facts",
+      "heading": "Interesting facts",
+      "paragraphs": [],
+      "bullets": [
+        "The conspicuous central column of a hibiscus flower is formed by fused filaments bearing many stamens.",
+        "The familiar garden hibiscus includes many cultivated forms with single, semi-double and double flowers.",
+        "Individual blooms are often short-lived, but plants can produce new flowers repeatedly during warm growing periods.",
+        "Hibiscus belongs to the mallow family, which also includes cotton, okra and cacao.",
+        "In Bangladesh, hibiscus is commonly known as joba."
+      ]
+    }
+  ],
+  "relatedSlugs": [
+    "ixora",
+    "rose",
+    "jasmine"
+  ]
+}

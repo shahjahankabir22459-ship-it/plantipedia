@@ -1,0 +1,151 @@
+{
+  "schemaVersion": "2.0",
+  "slug": "watermelon",
+  "legacyId": 103,
+  "status": "published",
+  "inMyGarden": false,
+  "updatedAt": "2026-12-23",
+  "names": {
+    "common": "Watermelon",
+    "scientific": "Citrullus lanatus",
+    "synonyms": [
+      "Tarbooz",
+      "Tormuj",
+      "Watermelon Vine"
+    ]
+  },
+  "classification": {
+    "Kingdom": "Plantae",
+    "Clade": "Tracheophytes",
+    "Order": "Recorded in full flora",
+    "Family": "Cucurbitaceae",
+    "Genus": "Citrullus",
+    "Species": "Citrullus lanatus"
+  },
+  "category": "Fruit Plant",
+  "groups": [
+    "fruit-plants"
+  ],
+  "featured": false,
+  "summary": "Watermelon ( Citrullus lanatus ) is a warm-season vine grown for its large, juicy fruits. The sweet flesh is mostly water, making the crop especially popular during hot weather.",
+  "theme": {
+    "accent": "#c26b0c",
+    "surface": "#fef5e8",
+    "ink": "#5c2f05"
+  },
+  "heroImage": "https://images.pexels.com/photos/5729895/pexels-photo-5729895.jpeg?auto=compress&cs=tinysrgb&w=1200",
+  "quickFacts": {
+    "Family": "Cucurbitaceae",
+    "Plant type": "Annual trailing vine",
+    "Native range": "Northeastern Africa",
+    "Fruit / flower colour": "Green striped rind; red, pink or yellow flesh",
+    "Sunlight": "Full sun",
+    "Propagation": "Seeds",
+    "Fruit season": "Warm season; commonly 70–100 days to maturity"
+  },
+  "sections": [
+    {
+      "id": "introduction",
+      "heading": "Introduction",
+      "paragraphs": [
+        "Watermelon ( Citrullus lanatus ) is a warm-season vine grown for its large, juicy fruits. The sweet flesh is mostly water, making the crop especially popular during hot weather.",
+        "It is cultivated in fields and home gardens across tropical and subtropical regions and is an important seasonal crop in many parts of Bangladesh."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "description",
+      "heading": "Botanical description",
+      "paragraphs": [
+        "The plant has long, creeping stems with tendrils and deeply lobed leaves. Yellow male and female flowers usually appear separately on the same plant.",
+        "The fruit is a large pepo with a hard rind and juicy interior. Flesh colour varies among cultivars and may be red, pink, orange or yellow; seeds may be black, brown or pale."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "classification",
+      "heading": "Scientific classification",
+      "paragraphs": [
+        "Watermelon belongs to the gourd family, Cucurbitaceae , in the order Cucurbitales. Its scientific name is Citrullus lanatus ."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "habitat",
+      "heading": "Habitat and distribution",
+      "paragraphs": [
+        "Watermelon originated in Africa and is now cultivated in warm regions worldwide. It performs best in long, warm growing seasons with abundant sunlight.",
+        "The crop prefers sandy or loamy soil with good drainage. Warm soil helps seeds germinate and supports rapid vine growth."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Atlas",
+        "buttonLabel": "Full Habitat & Distribution guide for Watermelon",
+        "url": "https://atlas.plantipedia.org/species/watermelon",
+        "live": false,
+        "summary": "Native range maps, climate suitability zones, soil ecology, and global distribution history for Watermelon."
+      }
+    },
+    {
+      "id": "ecology",
+      "heading": "Ecology and pollination",
+      "paragraphs": [
+        "Male and female flowers are visited by bees and other insects. Successful pollination is important for normal fruit development and shape.",
+        "The spreading vines cover the soil surface and can reduce direct soil exposure around developing fruits, although fruits should be protected from prolonged contact with wet ground."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Origins",
+        "buttonLabel": "Explore Evolution & Ecology of Watermelon",
+        "url": "https://shahjahankabir22459-ship-it.github.io/plantipedia-origin/",
+        "live": true,
+        "summary": "Pollination relationships, ecological niches, and the deep evolutionary story connecting Watermelon to early plant lineages."
+      }
+    },
+    {
+      "id": "uses",
+      "heading": "Uses and importance",
+      "paragraphs": [
+        "Watermelon flesh is eaten fresh, served in fruit salads or blended into drinks. Rind and seeds are also used in some regional cuisines.",
+        "The crop provides seasonal income for farmers and is widely sold in local markets during the hot months."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Herbal & Uses",
+        "buttonLabel": "Full Uses & Ethnobotany article on Watermelon",
+        "url": "https://uses.plantipedia.org/species/watermelon",
+        "live": false,
+        "summary": "Cultural history, horticultural roles, documented traditional uses, and practical safety guidance for Watermelon."
+      }
+    },
+    {
+      "id": "cultivation",
+      "heading": "Cultivation and care",
+      "paragraphs": [
+        "Sow seeds directly in warm, fertile, well-drained soil. Give vines adequate space to spread and maintain consistent moisture during flowering and fruit enlargement.",
+        "Reduce watering near maturity if appropriate for the cultivar and soil, while avoiding severe stress. Rotate crops to reduce soil-borne disease and harvest when fruits show maturity indicators such as a dried tendril near the fruit stem."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Grow",
+        "buttonLabel": "Full Cultivation & Care guide for Watermelon",
+        "url": "https://grow.plantipedia.org/species/watermelon",
+        "live": false,
+        "summary": "Detailed watering cadence, soil recipes, fertilizer schedules, pruning calendars, and propagation methods for Watermelon."
+      }
+    },
+    {
+      "id": "facts",
+      "heading": "Interesting facts",
+      "paragraphs": [
+        "Watermelon is botanically a berry-like fruit called a pepo. Its flesh is typically more than 90 percent water, and different cultivars vary widely in size and colour."
+      ],
+      "bullets": []
+    }
+  ],
+  "relatedSlugs": [
+    "papaya",
+    "banana",
+    "pineapple"
+  ]
+}

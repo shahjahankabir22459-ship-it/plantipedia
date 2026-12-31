@@ -1,0 +1,153 @@
+{
+  "schemaVersion": "2.0",
+  "slug": "water-lily",
+  "legacyId": 13,
+  "status": "published",
+  "inMyGarden": false,
+  "updatedAt": "2026-12-23",
+  "names": {
+    "common": "Water Lily",
+    "scientific": "Nymphaea nouchali",
+    "synonyms": [
+      "Blue Water Lily",
+      "Shapla",
+      "Nymphaea"
+    ]
+  },
+  "classification": {
+    "Kingdom": "Plantae",
+    "Clade": "Tracheophytes",
+    "Order": "Recorded in full flora",
+    "Family": "Nymphaeaceae",
+    "Genus": "Nymphaea",
+    "Species": "Nymphaea nouchali"
+  },
+  "category": "Aquatic Plant",
+  "groups": [
+    "flowering-plants"
+  ],
+  "featured": false,
+  "summary": "An aquatic flowering plant with floating leaves and attractive flowers.",
+  "theme": {
+    "accent": "#0f766e",
+    "surface": "#effaf8",
+    "ink": "#0b443f"
+  },
+  "heroImage": "https://images.pexels.com/photos/8175951/pexels-photo-8175951.jpeg?auto=compress&cs=tinysrgb&w=1200",
+  "quickFacts": {
+    "Family": "Nymphaeaceae",
+    "Plant type": "Aquatic perennial",
+    "Native range": "South and Southeast Asia",
+    "Flower colour": "Blue, violet, pink or white",
+    "Sunlight": "Full sun",
+    "Propagation": "Rhizomes and seeds",
+    "Growing season": "Warm growing season",
+    "Main uses": "['Water lilies are widely grown as ornamental plants because of their flowers and floating foliage. They are used in ponds, aquatic displays and landscape water features."
+  },
+  "sections": [
+    {
+      "id": "introduction",
+      "heading": "Introduction",
+      "paragraphs": [
+        "Water lilies are aquatic flowering plants in the family Nymphaeaceae . The species Nymphaea nouchali , often called the blue water lily or star lotus, is native to tropical and subtropical parts of Asia and is familiar in ponds, wetlands and water gardens.",
+        "Unlike the sacred lotus, water lilies generally have leaves that float on the water surface and flowers that sit at or just above it. Their broad leaves and attractive blooms make them important ornamental plants as well as characteristic members of freshwater ecosystems."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "description",
+      "heading": "Botanical description",
+      "paragraphs": [
+        "Water lilies grow from submerged rhizomes or tubers anchored in the pond bottom. Long flexible leaf stalks reach the surface, where rounded leaves spread across the water. Many leaves have a deep notch extending from the edge toward the centre.",
+        "Flowers are borne on separate stalks and may be blue, violet, pink or white depending on species and cultivar. The flowers usually open during the day, although some water lily species bloom at night. After pollination, the flower stalk often bends and the developing fruit matures underwater."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "classification",
+      "heading": "Scientific classification",
+      "paragraphs": [],
+      "bullets": []
+    },
+    {
+      "id": "habitat",
+      "heading": "Habitat and distribution",
+      "paragraphs": [
+        "Water lilies inhabit still or slow-moving freshwater, including ponds, lakes, marshes and sheltered waterways. They are rooted in the sediment while their leaves and flowers occupy the water surface.",
+        "Nymphaea nouchali occurs naturally in South and Southeast Asia and is adapted to warm climates. It is commonly cultivated in ornamental ponds and water gardens."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Atlas",
+        "buttonLabel": "Full Habitat & Distribution guide for Water Lily",
+        "url": "https://atlas.plantipedia.org/species/water-lily",
+        "live": false,
+        "summary": "Native range maps, climate suitability zones, soil ecology, and global distribution history for Water Lily."
+      }
+    },
+    {
+      "id": "ecology",
+      "heading": "Ecology",
+      "paragraphs": [
+        "Floating leaves provide shade and shelter for fish, amphibians and invertebrates. The flowers offer pollen and other resources to visiting insects, while the plant contributes to the structure of shallow-water habitats.",
+        "Dense growth can reduce the amount of sunlight reaching submerged vegetation. In balanced ponds, however, water lilies form part of a diverse aquatic plant community."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Origins",
+        "buttonLabel": "Explore Evolution & Ecology of Water Lily",
+        "url": "https://shahjahankabir22459-ship-it.github.io/plantipedia-origin/",
+        "live": true,
+        "summary": "Pollination relationships, ecological niches, and the deep evolutionary story connecting Water Lily to early plant lineages."
+      }
+    },
+    {
+      "id": "uses",
+      "heading": "Uses and importance",
+      "paragraphs": [
+        "Water lilies are widely grown as ornamental plants because of their flowers and floating foliage. They are used in ponds, aquatic displays and landscape water features.",
+        "Native water lily species also have ecological value as components of wetlands. Some species have traditional food or medicinal uses in particular regions, but the uses and safety of one species should not be assumed to apply to all water lilies."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Herbal & Uses",
+        "buttonLabel": "Full Uses & Ethnobotany article on Water Lily",
+        "url": "https://uses.plantipedia.org/species/water-lily",
+        "live": false,
+        "summary": "Cultural history, horticultural roles, documented traditional uses, and practical safety guidance for Water Lily."
+      }
+    },
+    {
+      "id": "cultivation",
+      "heading": "Cultivation and care",
+      "paragraphs": [
+        "Grow water lilies in a broad aquatic basket or container filled with heavy loam or aquatic soil. Position the rhizome according to its growth habit, then lower the container into a pond at a depth suitable for the species or cultivar.",
+        "Provide a sunny location for reliable flowering. Remove old leaves and spent flowers, and divide crowded plants when flowering declines. Use fertiliser formulated for aquatic plants and avoid adding garden chemicals that could harm pond life."
+      ],
+      "bullets": [],
+      "note": "Growing tip: Choose a water lily suited to your pond depth and give it plenty of direct sunlight for the best flowering.",
+      "topicLink": {
+        "siteName": "Plantipedia Grow",
+        "buttonLabel": "Full Cultivation & Care guide for Water Lily",
+        "url": "https://grow.plantipedia.org/species/water-lily",
+        "live": false,
+        "summary": "Detailed watering cadence, soil recipes, fertilizer schedules, pruning calendars, and propagation methods for Water Lily."
+      }
+    },
+    {
+      "id": "facts",
+      "heading": "Interesting facts",
+      "paragraphs": [],
+      "bullets": [
+        "Water lily leaves usually float on the surface, while lotus leaves are often held above the water.",
+        "The notch in many water lily leaves helps distinguish them from the nearly circular, unnotched leaves of lotus.",
+        "Water lilies belong to the family Nymphaeaceae.",
+        "Some water lily species open by day, while others open at night.",
+        "The plants are rooted in pond sediment rather than freely floating."
+      ]
+    }
+  ],
+  "relatedSlugs": [
+    "lotus"
+  ]
+}

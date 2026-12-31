@@ -1,0 +1,153 @@
+{
+  "schemaVersion": "2.0",
+  "slug": "lotus",
+  "legacyId": 12,
+  "status": "published",
+  "inMyGarden": false,
+  "updatedAt": "2026-12-23",
+  "names": {
+    "common": "Lotus",
+    "scientific": "Nelumbo nucifera",
+    "synonyms": [
+      "Sacred Lotus",
+      "Indian Lotus",
+      "Padma"
+    ]
+  },
+  "classification": {
+    "Kingdom": "Plantae",
+    "Clade": "Tracheophytes",
+    "Order": "Recorded in full flora",
+    "Family": "Nelumbonaceae",
+    "Genus": "Nelumbo",
+    "Species": "Nelumbo nucifera"
+  },
+  "category": "Aquatic Plant",
+  "groups": [
+    "flowering-plants"
+  ],
+  "featured": true,
+  "summary": "A beautiful aquatic plant with large floating leaves and distinctive flowers.",
+  "theme": {
+    "accent": "#0f766e",
+    "surface": "#effaf8",
+    "ink": "#0b443f"
+  },
+  "heroImage": "./src/assets/images/species_lotus_1798024041226.jpg",
+  "quickFacts": {
+    "Family": "Nelumbonaceae",
+    "Plant type": "Aquatic perennial",
+    "Native range": "Asia and Australia",
+    "Flower colour": "Pink or white",
+    "Sunlight": "Full sun",
+    "Propagation": "Seeds and rhizomes",
+    "Growing season": "Warm growing season",
+    "Main uses": "ornamental plant in ponds and water gardens. Its flowers are valued in art, ceremony and cultural traditions across many Asian societies."
+  },
+  "sections": [
+    {
+      "id": "introduction",
+      "heading": "Introduction",
+      "paragraphs": [
+        "The sacred lotus ( Nelumbo nucifera ) is an aquatic perennial plant recognised by its large circular leaves and distinctive flowers, which are held above the water surface. It belongs to the family Nelumbonaceae and has deep cultural, religious and culinary importance across parts of Asia.",
+        "Lotus grows from thick underground rhizomes anchored in the muddy bottom of shallow water bodies. Its flowers, leaves, seeds and rhizomes have all been used by people in different ways, while the plant also provides habitat and shelter for aquatic organisms."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "description",
+      "heading": "Botanical description",
+      "paragraphs": [
+        "The lotus has long, flexible stalks that arise from underground rhizomes. Its nearly circular leaves may float on the water or stand well above it. The leaf surface is famously water-repellent, allowing droplets to bead and roll away.",
+        "Flowers are large and showy, usually pink or white, with numerous petals arranged around a central receptacle. After flowering, the receptacle enlarges into a distinctive seed head containing several individual seeds. The rhizome is elongated, segmented and rich in stored nutrients."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "classification",
+      "heading": "Scientific classification",
+      "paragraphs": [],
+      "bullets": []
+    },
+    {
+      "id": "habitat",
+      "heading": "Habitat and distribution",
+      "paragraphs": [
+        "Lotus is native across a broad region of Asia and extends naturally into parts of Australia. It occurs in still or slow-moving freshwater habitats such as ponds, lakes, marshes and the quiet margins of rivers.",
+        "It grows best in shallow, warm water with a soft, nutrient-rich bottom in which its rhizomes can spread. It is widely cultivated beyond its native range in ornamental ponds and water gardens."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Atlas",
+        "buttonLabel": "Full Habitat & Distribution guide for Lotus",
+        "url": "https://atlas.plantipedia.org/species/lotus",
+        "live": false,
+        "summary": "Native range maps, climate suitability zones, soil ecology, and global distribution history for Lotus."
+      }
+    },
+    {
+      "id": "ecology",
+      "heading": "Ecology",
+      "paragraphs": [
+        "Lotus leaves provide shade and resting surfaces for aquatic animals, while its flowers attract insects, including beetles and bees. Its seeds can remain viable for long periods under suitable conditions, helping the species persist.",
+        "The plant's extensive rhizomes store energy and allow it to regrow after seasonal dieback. In suitable ponds, vigorous growth can form dense stands that influence light levels and water movement."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Origins",
+        "buttonLabel": "Explore Evolution & Ecology of Lotus",
+        "url": "https://shahjahankabir22459-ship-it.github.io/plantipedia-origin/",
+        "live": true,
+        "summary": "Pollination relationships, ecological niches, and the deep evolutionary story connecting Lotus to early plant lineages."
+      }
+    },
+    {
+      "id": "uses",
+      "heading": "Uses and importance",
+      "paragraphs": [
+        "Lotus is an important ornamental plant in ponds and water gardens. Its flowers are valued in art, ceremony and cultural traditions across many Asian societies.",
+        "Different parts are used as food in various cuisines: rhizomes are eaten as vegetables, seeds are consumed fresh or cooked, and young leaves and flower parts are used in selected dishes. Traditional medicinal uses are also recorded, although such uses should not be treated as proof of medical effectiveness."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Herbal & Uses",
+        "buttonLabel": "Full Uses & Ethnobotany article on Lotus",
+        "url": "https://uses.plantipedia.org/species/lotus",
+        "live": false,
+        "summary": "Cultural history, horticultural roles, documented traditional uses, and practical safety guidance for Lotus."
+      }
+    },
+    {
+      "id": "cultivation",
+      "heading": "Cultivation and care",
+      "paragraphs": [
+        "Plant lotus rhizomes or seeds in a wide, sturdy container filled with heavy loam or aquatic planting soil. Place the container in a pond or water feature where the plant can receive several hours of direct sunlight each day.",
+        "Keep the growing medium submerged under shallow water during active growth and provide warmth. Avoid ordinary lightweight potting mixes, which can float and cloud the water. Divide crowded rhizomes during the dormant or cool season, taking care not to damage the growing tips."
+      ],
+      "bullets": [],
+      "note": "Growing tip: Give lotus a wide container, warm water and full sun. Its rhizomes spread, so allow enough room for growth.",
+      "topicLink": {
+        "siteName": "Plantipedia Grow",
+        "buttonLabel": "Full Cultivation & Care guide for Lotus",
+        "url": "https://grow.plantipedia.org/species/lotus",
+        "live": false,
+        "summary": "Detailed watering cadence, soil recipes, fertilizer schedules, pruning calendars, and propagation methods for Lotus."
+      }
+    },
+    {
+      "id": "facts",
+      "heading": "Interesting facts",
+      "paragraphs": [],
+      "bullets": [
+        "Lotus leaves can repel water because of microscopic surface structures that create the well-known lotus effect.",
+        "The flowers are generally held above the water, unlike many water lilies whose flowers float at or near the surface.",
+        "The edible lotus rhizome is commonly called lotus root.",
+        "Lotus seeds are enclosed in the distinctive flat-topped seed head.",
+        "The plant is a perennial that regrows from underground rhizomes."
+      ]
+    }
+  ],
+  "relatedSlugs": [
+    "water-lily"
+  ]
+}

@@ -1,0 +1,139 @@
+{
+  "schemaVersion": "2.0",
+  "slug": "canna-lily",
+  "legacyId": 62,
+  "status": "seed",
+  "inMyGarden": false,
+  "updatedAt": "2026-12-23",
+  "names": {
+    "common": "Canna Lily",
+    "scientific": "Canna indica",
+    "synonyms": [
+      "Indian Shot",
+      "Canna"
+    ]
+  },
+  "classification": {
+    "Kingdom": "Plantae",
+    "Clade": "Tracheophytes",
+    "Order": "Recorded in full flora",
+    "Family": "Canna lineage",
+    "Genus": "Canna",
+    "Species": "Canna indica"
+  },
+  "category": "Flowering Plant",
+  "groups": [
+    "flowering-plants"
+  ],
+  "featured": false,
+  "summary": "Canna Lily (Canna indica) is a flowering plant valued for its distinctive form and presence across gardens, landscapes, and natural ecosystems. A tropical perennial with large leaves and vivid flowers.",
+  "theme": {
+    "accent": "#be123c",
+    "surface": "#fff1f3",
+    "ink": "#59081d"
+  },
+  "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Canna_indica_BW_1.JPG/960px-Canna_indica_BW_1.JPG",
+  "quickFacts": {
+    "Category": "Flowering Plant",
+    "Genus": "Canna",
+    "Scientific Name": "Canna indica",
+    "Known Aliases": "Indian Shot, Canna"
+  },
+  "sections": [
+    {
+      "id": "introduction",
+      "heading": "Introduction",
+      "paragraphs": [
+        "Canna Lily (Canna indica) is a flowering plant valued for its distinctive form and presence across gardens, landscapes, and natural ecosystems. A tropical perennial with large leaves and vivid flowers.",
+        "Depending on region and tradition, Canna Lily is also widely known as Indian Shot, Canna."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "description",
+      "heading": "Botanical description",
+      "paragraphs": [
+        "Canna Lily exhibits the classic growth habit associated with flowering plant species in the genus Canna. Its foliage, stems, and reproductive structures are adapted to thrive under favorable light and moisture conditions.",
+        "Within the broader Plantipedia archive, this primary description establishes clear taxonomic identity and distinguishing traits so readers can reliably recognize Canna indica alongside related species."
+      ],
+      "bullets": [
+        "Growth category: Flowering Plant",
+        "Scientific binomial: Canna indica",
+        "Genus: Canna"
+      ]
+    },
+    {
+      "id": "classification",
+      "heading": "Scientific classification",
+      "paragraphs": [
+        "Canna Lily is formally classified under the genus Canna in the kingdom Plantae."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "habitat",
+      "heading": "Habitat and distribution",
+      "paragraphs": [
+        "As a flowering plant, Canna Lily performs best in environments that match its natural light, temperature, and drainage preferences. Cultivated specimens are now commonly found well beyond their historical ranges in gardens, courtyards, and botanical collections."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Atlas",
+        "buttonLabel": "Full Habitat & Distribution guide for Canna Lily",
+        "url": "https://atlas.plantipedia.org/species/canna-lily",
+        "live": false,
+        "summary": "Native range maps, climate suitability zones, soil ecology, and global distribution history for Canna Lily."
+      }
+    },
+    {
+      "id": "ecology",
+      "heading": "Ecology and reproduction",
+      "paragraphs": [
+        "Canna Lily interacts closely with local soils, seasonal rainfall, and beneficial pollinators or wildlife typical of flowering plant habitats. Reproduction may occur through seeds, division, or vegetative propagation depending on the species and climate."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Origins",
+        "buttonLabel": "Explore Evolution & Ecology of Canna Lily",
+        "url": "https://shahjahankabir22459-ship-it.github.io/plantipedia-origin/",
+        "live": true,
+        "summary": "Pollination relationships, ecological niches, and the deep evolutionary story connecting Canna Lily to early plant lineages."
+      }
+    },
+    {
+      "id": "uses",
+      "heading": "Uses and importance",
+      "paragraphs": [
+        "Canna Lily contributes ornamental beauty, ecological support, or practical value wherever it is grown. Many species in the genus Canna hold cultural, culinary, medicinal, or landscape significance across regions."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Herbal & Uses",
+        "buttonLabel": "Full Uses & Ethnobotany article on Canna Lily",
+        "url": "https://uses.plantipedia.org/species/canna-lily",
+        "live": false,
+        "summary": "Cultural history, horticultural roles, documented traditional uses, and practical safety guidance for Canna Lily."
+      }
+    },
+    {
+      "id": "cultivation",
+      "heading": "Cultivation and care",
+      "paragraphs": [
+        "Successful cultivation of Canna Lily starts with matching its preferred sunlight exposure, well-draining growing medium, and balanced watering rhythm. Avoid waterlogged roots and monitor seasonal growth closely for best vigor."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Grow",
+        "buttonLabel": "Full Cultivation & Care guide for Canna Lily",
+        "url": "https://grow.plantipedia.org/species/canna-lily",
+        "live": false,
+        "summary": "Detailed watering cadence, soil recipes, fertilizer schedules, pruning calendars, and propagation methods for Canna Lily."
+      }
+    }
+  ],
+  "relatedSlugs": [
+    "marigold",
+    "periwinkle",
+    "sunflower"
+  ]
+}

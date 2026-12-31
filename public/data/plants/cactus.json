@@ -1,0 +1,139 @@
+{
+  "schemaVersion": "2.0",
+  "slug": "cactus",
+  "legacyId": 77,
+  "status": "seed",
+  "inMyGarden": false,
+  "updatedAt": "2026-12-23",
+  "names": {
+    "common": "Cactus",
+    "scientific": "Echinopsis oxygona",
+    "synonyms": [
+      "Easter Lily Cactus",
+      "Hedgehog Cactus"
+    ]
+  },
+  "classification": {
+    "Kingdom": "Plantae",
+    "Clade": "Tracheophytes",
+    "Order": "Recorded in full flora",
+    "Family": "Echinopsis lineage",
+    "Genus": "Echinopsis",
+    "Species": "Echinopsis oxygona"
+  },
+  "category": "Succulent Plant",
+  "groups": [
+    "succulents-cacti"
+  ],
+  "featured": false,
+  "summary": "Cactus (Echinopsis oxygona) is a succulent plant valued for its distinctive form and presence across gardens, landscapes, and natural ecosystems. A spiny succulent adapted to dry environments, with specialised water-storing stems.",
+  "theme": {
+    "accent": "#b45309",
+    "surface": "#fdf4eb",
+    "ink": "#5c2805"
+  },
+  "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Echinopsis_oxygona_%285%29.jpg/960px-Echinopsis_oxygona_%285%29.jpg",
+  "quickFacts": {
+    "Category": "Succulent Plant",
+    "Genus": "Echinopsis",
+    "Scientific Name": "Echinopsis oxygona",
+    "Known Aliases": "Easter Lily Cactus, Hedgehog Cactus"
+  },
+  "sections": [
+    {
+      "id": "introduction",
+      "heading": "Introduction",
+      "paragraphs": [
+        "Cactus (Echinopsis oxygona) is a succulent plant valued for its distinctive form and presence across gardens, landscapes, and natural ecosystems. A spiny succulent adapted to dry environments, with specialised water-storing stems.",
+        "Depending on region and tradition, Cactus is also widely known as Easter Lily Cactus, Hedgehog Cactus."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "description",
+      "heading": "Botanical description",
+      "paragraphs": [
+        "Cactus exhibits the classic growth habit associated with succulent plant species in the genus Echinopsis. Its foliage, stems, and reproductive structures are adapted to thrive under favorable light and moisture conditions.",
+        "Within the broader Plantipedia archive, this primary description establishes clear taxonomic identity and distinguishing traits so readers can reliably recognize Echinopsis oxygona alongside related species."
+      ],
+      "bullets": [
+        "Growth category: Succulent Plant",
+        "Scientific binomial: Echinopsis oxygona",
+        "Genus: Echinopsis"
+      ]
+    },
+    {
+      "id": "classification",
+      "heading": "Scientific classification",
+      "paragraphs": [
+        "Cactus is formally classified under the genus Echinopsis in the kingdom Plantae."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "habitat",
+      "heading": "Habitat and distribution",
+      "paragraphs": [
+        "As a succulent plant, Cactus performs best in environments that match its natural light, temperature, and drainage preferences. Cultivated specimens are now commonly found well beyond their historical ranges in gardens, courtyards, and botanical collections."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Atlas",
+        "buttonLabel": "Full Habitat & Distribution guide for Cactus",
+        "url": "https://atlas.plantipedia.org/species/cactus",
+        "live": false,
+        "summary": "Native range maps, climate suitability zones, soil ecology, and global distribution history for Cactus."
+      }
+    },
+    {
+      "id": "ecology",
+      "heading": "Ecology and reproduction",
+      "paragraphs": [
+        "Cactus interacts closely with local soils, seasonal rainfall, and beneficial pollinators or wildlife typical of succulent plant habitats. Reproduction may occur through seeds, division, or vegetative propagation depending on the species and climate."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Origins",
+        "buttonLabel": "Explore Evolution & Ecology of Cactus",
+        "url": "https://shahjahankabir22459-ship-it.github.io/plantipedia-origin/",
+        "live": true,
+        "summary": "Pollination relationships, ecological niches, and the deep evolutionary story connecting Cactus to early plant lineages."
+      }
+    },
+    {
+      "id": "uses",
+      "heading": "Uses and importance",
+      "paragraphs": [
+        "Cactus contributes ornamental beauty, ecological support, or practical value wherever it is grown. Many species in the genus Echinopsis hold cultural, culinary, medicinal, or landscape significance across regions."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Herbal & Uses",
+        "buttonLabel": "Full Uses & Ethnobotany article on Cactus",
+        "url": "https://uses.plantipedia.org/species/cactus",
+        "live": false,
+        "summary": "Cultural history, horticultural roles, documented traditional uses, and practical safety guidance for Cactus."
+      }
+    },
+    {
+      "id": "cultivation",
+      "heading": "Cultivation and care",
+      "paragraphs": [
+        "Successful cultivation of Cactus starts with matching its preferred sunlight exposure, well-draining growing medium, and balanced watering rhythm. Avoid waterlogged roots and monitor seasonal growth closely for best vigor."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Grow",
+        "buttonLabel": "Full Cultivation & Care guide for Cactus",
+        "url": "https://grow.plantipedia.org/species/cactus",
+        "live": false,
+        "summary": "Detailed watering cadence, soil recipes, fertilizer schedules, pruning calendars, and propagation methods for Cactus."
+      }
+    }
+  ],
+  "relatedSlugs": [
+    "kalanchoe",
+    "portulaca",
+    "jade-plant"
+  ]
+}

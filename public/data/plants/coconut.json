@@ -1,0 +1,148 @@
+{
+  "schemaVersion": "2.0",
+  "slug": "coconut",
+  "legacyId": 88,
+  "status": "published",
+  "inMyGarden": false,
+  "updatedAt": "2026-12-23",
+  "names": {
+    "common": "Coconut",
+    "scientific": "Cocos nucifera",
+    "synonyms": [
+      "Coconut Palm",
+      "Narkel"
+    ]
+  },
+  "classification": {
+    "Kingdom": "Plantae",
+    "Clade": "Tracheophytes",
+    "Order": "Recorded in full flora",
+    "Family": "Arecaceae",
+    "Genus": "Cocos",
+    "Species": "Cocos nucifera"
+  },
+  "category": "Palm",
+  "groups": [
+    "trees-palms"
+  ],
+  "featured": false,
+  "summary": "Coconut ( Cocos nucifera ) is a tropical palm valued for its many useful parts. Its large fruit supplies drinking water, edible kernel, oil and fibre, making it an important multipurpose crop.",
+  "theme": {
+    "accent": "#166534",
+    "surface": "#edf7f0",
+    "ink": "#0c391d"
+  },
+  "heroImage": "https://images.pexels.com/photos/5008822/pexels-photo-5008822.jpeg?auto=compress&cs=tinysrgb&w=1200",
+  "quickFacts": {
+    "Family": "Arecaceae",
+    "Plant type": "Tall or dwarf evergreen palm",
+    "Native range": "Indo-Pacific region; precise origin debated",
+    "Fruit / flower colour": "Green, yellow or orange husk; white kernel",
+    "Sunlight": "Full sun",
+    "Propagation": "Mature seed nuts",
+    "Fruit season": "Year-round in tropical climates"
+  },
+  "sections": [
+    {
+      "id": "introduction",
+      "heading": "Introduction",
+      "paragraphs": [
+        "Coconut ( Cocos nucifera ) is a tropical palm valued for its many useful parts. Its large fruit supplies drinking water, edible kernel, oil and fibre, making it an important multipurpose crop.",
+        "Coconut palms are common in coastal and inland tropical landscapes and are widely cultivated in Bangladesh and other humid regions."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "description",
+      "heading": "Botanical description",
+      "paragraphs": [
+        "The palm has a tall, usually unbranched trunk topped by a crown of large pinnate leaves. Flower clusters emerge from within a protective sheath and carry both male and female flowers.",
+        "The fruit is a fibrous drupe with an outer husk, a hard inner shell, liquid endosperm (coconut water) and a solid white kernel that develops as the fruit matures."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "classification",
+      "heading": "Scientific classification",
+      "paragraphs": [
+        "Coconut belongs to the palm family, Arecaceae , order Arecales. It is the sole living species in the genus Cocos , with the scientific name Cocos nucifera ."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "habitat",
+      "heading": "Habitat and distribution",
+      "paragraphs": [
+        "Coconut is associated with tropical coastal regions across the Indo-Pacific and is now cultivated throughout the humid tropics. It tolerates salty sea air and can grow on sandy coastal soils.",
+        "It needs warmth, sunlight and regular moisture. Young palms establish best in deep, well-drained soil with adequate organic matter."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Atlas",
+        "buttonLabel": "Full Habitat & Distribution guide for Coconut",
+        "url": "https://atlas.plantipedia.org/species/coconut",
+        "live": false,
+        "summary": "Native range maps, climate suitability zones, soil ecology, and global distribution history for Coconut."
+      }
+    },
+    {
+      "id": "ecology",
+      "heading": "Ecology and pollination",
+      "paragraphs": [
+        "Coconut flowers are visited by insects, including bees, and pollination patterns vary among cultivars. The fruits can float and remain viable after dispersal by seawater, helping explain the palm’s broad island distribution.",
+        "The palm provides habitat and shade in tropical landscapes, while fallen leaves and husks contribute organic material to the soil."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Origins",
+        "buttonLabel": "Explore Evolution & Ecology of Coconut",
+        "url": "https://shahjahankabir22459-ship-it.github.io/plantipedia-origin/",
+        "live": true,
+        "summary": "Pollination relationships, ecological niches, and the deep evolutionary story connecting Coconut to early plant lineages."
+      }
+    },
+    {
+      "id": "uses",
+      "heading": "Uses and importance",
+      "paragraphs": [
+        "Coconut water is consumed as a beverage, while the kernel is eaten fresh or processed into milk, cream and oil. Coir fibre from the husk is used in ropes, mats and growing media.",
+        "Leaves, shells and trunks are used in local construction, handicrafts and fuel. Few tropical crops provide such a wide range of products from one plant."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Herbal & Uses",
+        "buttonLabel": "Full Uses & Ethnobotany article on Coconut",
+        "url": "https://uses.plantipedia.org/species/coconut",
+        "live": false,
+        "summary": "Cultural history, horticultural roles, documented traditional uses, and practical safety guidance for Coconut."
+      }
+    },
+    {
+      "id": "cultivation",
+      "heading": "Cultivation and care",
+      "paragraphs": [
+        "Plant fresh mature nuts in a sunny, open location with enough space for the crown. Choose a well-drained site and avoid areas where water remains around the roots.",
+        "Water young palms during dry periods and maintain a balanced supply of nutrients. Remove only dead or damaged fronds; excessive removal of healthy leaves can weaken the palm."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Grow",
+        "buttonLabel": "Full Cultivation & Care guide for Coconut",
+        "url": "https://grow.plantipedia.org/species/coconut",
+        "live": false,
+        "summary": "Detailed watering cadence, soil recipes, fertilizer schedules, pruning calendars, and propagation methods for Coconut."
+      }
+    },
+    {
+      "id": "facts",
+      "heading": "Interesting facts",
+      "paragraphs": [
+        "A coconut is botanically a fibrous drupe, not a true nut. Coconut water is the liquid endosperm of the developing seed, while the white kernel is the solid endosperm."
+      ],
+      "bullets": []
+    }
+  ],
+  "relatedSlugs": [
+    "areca-palm"
+  ]
+}

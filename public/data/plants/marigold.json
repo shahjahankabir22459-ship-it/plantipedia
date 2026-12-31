@@ -1,0 +1,148 @@
+{
+  "schemaVersion": "2.0",
+  "slug": "marigold",
+  "legacyId": 3,
+  "status": "published",
+  "inMyGarden": false,
+  "updatedAt": "2026-12-23",
+  "names": {
+    "common": "Marigold",
+    "scientific": "Tagetes",
+    "synonyms": [
+      "genda",
+      "genda phool",
+      "african marigold",
+      "tagetes"
+    ]
+  },
+  "classification": {
+    "Kingdom": "Plantae",
+    "Clade": "Eudicots",
+    "Order": "Asterales",
+    "Family": "Asteraceae",
+    "Genus": "Tagetes",
+    "Species": "Tagetes erecta",
+    "African marigold": "Tagetes erecta , generally taller and known for its large flower heads.",
+    "French marigold": "Tagetes patula , usually shorter, bushier and often bearing smaller flowers."
+  },
+  "category": "Flowering Plant",
+  "groups": [
+    "flowering-plants"
+  ],
+  "featured": true,
+  "summary": "A popular flowering plant recognized for its bright orange and yellow flowers.",
+  "theme": {
+    "accent": "#d97706",
+    "surface": "#fffbeb",
+    "ink": "#6b3604"
+  },
+  "heroImage": "./src/assets/images/species_marigold_1798024041531.jpg",
+  "quickFacts": {
+    "Family": "Asteraceae",
+    "Plant type": "Erect Annual herb",
+    "Native range": "Americas",
+    "Flower colour": "Usually yellow to Orange",
+    "Sunlight": "Full sun",
+    "Propagation": "Stem cutting",
+    "Growing season": "cold season",
+    "Main products": "Herbal medicine"
+  },
+  "sections": [
+    {
+      "id": "description",
+      "heading": "01. Description",
+      "paragraphs": [
+        "African marigold ( Tagetes erecta ) is an annual herbaceous flowering plant belonging to the sunflower family, Asteraceae. It generally grows upright and develops a branched stem with characteristic divided leaves.",
+        "The flowers are arranged in dense flower heads called capitula. Depending on the variety, they may be single or double, with colours ranging from pale yellow to deep orange. Some cultivated varieties produce large, rounded flower heads with numerous overlapping ray florets.",
+        "The leaves are generally pinnately divided into several narrow leaflets. They are green and aromatic when crushed. The stems are upright, branched and may become somewhat woody near the base as the plant matures.",
+        "After pollination, the flower heads produce elongated, dark-coloured dry fruits called achenes. These contain the seeds used for propagation."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "classification",
+      "heading": "02. Classification",
+      "paragraphs": [
+        "Marigold belongs to the family Asteraceae, one of the largest families of flowering plants. Its botanical classification is presented below.",
+        "Several species and cultivated varieties are commonly known as marigolds. Two especially familiar garden types are:"
+      ],
+      "bullets": []
+    },
+    {
+      "id": "habitat",
+      "heading": "03. Habitat and Distribution",
+      "paragraphs": [
+        "Tagetes erecta is native to Mexico and Guatemala. Despite the common name African marigold, the species originated in the Americas rather than Africa.",
+        "Through cultivation, marigold has spread to many parts of the world. It is now widely grown in tropical, subtropical and warm temperate regions, including South Asia.",
+        "Marigold grows well in open areas receiving abundant sunlight. It is commonly found in gardens, flower beds, parks, roadside plantings and cultivated landscapes.",
+        "The plant prefers moderately fertile, well-drained soil. Although it can tolerate some variation in soil conditions, prolonged waterlogging can damage its roots."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Atlas",
+        "buttonLabel": "Full Habitat & Distribution guide for Marigold",
+        "url": "https://atlas.plantipedia.org/species/marigold",
+        "live": false,
+        "summary": "Native range maps, climate suitability zones, soil ecology, and global distribution history for Marigold."
+      }
+    },
+    {
+      "id": "uses",
+      "heading": "04. Uses and Importance",
+      "paragraphs": [
+        "Marigold is widely cultivated for its colourful flowers. It is suitable for flower beds, borders, containers, public gardens and landscape decoration.",
+        "The flowers are frequently used in garlands, floral arrangements, festivals, ceremonies and other cultural occasions. Their bright colours make them especially popular for decorative purposes.",
+        "Marigold petals contain carotenoid pigments, including lutein. Extracts from the flowers are commercially used as natural colour sources, particularly in certain food and animal-feed applications.",
+        "Some marigold species, particularly French marigold, are used in crop rotations and soil-management practices because certain varieties can help suppress root-knot nematodes."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Herbal & Uses",
+        "buttonLabel": "Full Uses & Ethnobotany article on Marigold",
+        "url": "https://uses.plantipedia.org/species/marigold",
+        "live": false,
+        "summary": "Cultural history, horticultural roles, documented traditional uses, and practical safety guidance for Marigold."
+      }
+    },
+    {
+      "id": "cultivation",
+      "heading": "05. Cultivation",
+      "paragraphs": [
+        "Marigold is relatively easy to grow and can be propagated from seeds. Successful cultivation mainly depends on sunlight, suitable soil, proper watering and regular removal of faded flowers.",
+        "Seeds are the most common method of propagation. They can be sown in seed trays or nursery beds. Once seedlings develop several true leaves and become strong enough, they can be transplanted into individual pots or garden beds.",
+        "Use loose, fertile and well-drained soil. A mixture of garden soil, compost and coarse sand can provide a suitable growing medium for container plants.",
+        "Marigold performs best in full sunlight. A location receiving approximately six or more hours of direct sunlight each day generally encourages healthy growth and flowering.",
+        "Water the plant when the upper layer of soil begins to dry. Keep the soil moderately moist but avoid excessive watering and stagnant water around the roots.",
+        "Pinching the growing tips of young plants can encourage branching and a bushier appearance. Remove faded flower heads regularly to improve appearance and encourage further flowering.",
+        "Choose an open, sunny location.",
+        "Use fertile, loose and well-drained soil.",
+        "Water regularly without waterlogging.",
+        "Remove faded flowers and pinch young tips."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Grow",
+        "buttonLabel": "Full Cultivation & Care guide for Marigold",
+        "url": "https://grow.plantipedia.org/species/marigold",
+        "live": false,
+        "summary": "Detailed watering cadence, soil recipes, fertilizer schedules, pruning calendars, and propagation methods for Marigold."
+      }
+    },
+    {
+      "id": "references",
+      "heading": "06. References and Further Reading",
+      "paragraphs": [],
+      "bullets": [
+        "Kew Science — Plants of the World Online: Tagetes erecta",
+        "North Carolina State University — Tagetes erecta",
+        "University of Wisconsin — Marigolds",
+        "Royal Horticultural Society — Tagetes erecta"
+      ]
+    }
+  ],
+  "relatedSlugs": [
+    "periwinkle",
+    "sunflower",
+    "dahlia"
+  ]
+}

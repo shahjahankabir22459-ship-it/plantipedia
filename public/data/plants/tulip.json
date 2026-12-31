@@ -1,0 +1,153 @@
+{
+  "schemaVersion": "2.0",
+  "slug": "tulip",
+  "legacyId": 14,
+  "status": "published",
+  "inMyGarden": false,
+  "updatedAt": "2026-12-23",
+  "names": {
+    "common": "Tulip",
+    "scientific": "Tulipa gesneriana",
+    "synonyms": [
+      "Garden Tulip"
+    ]
+  },
+  "classification": {
+    "Kingdom": "Plantae",
+    "Clade": "Tracheophytes",
+    "Order": "Recorded in full flora",
+    "Family": "Liliaceae",
+    "Genus": "Tulipa",
+    "Species": "Tulipa gesneriana"
+  },
+  "category": "Flowering Plant",
+  "groups": [
+    "flowering-plants"
+  ],
+  "featured": false,
+  "summary": "A popular ornamental bulbous plant known for its colourful cup-shaped flowers.",
+  "theme": {
+    "accent": "#be123c",
+    "surface": "#fff1f3",
+    "ink": "#59081d"
+  },
+  "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/%D7%A6%D7%91%D7%A2%D7%95%D7%A0%D7%99%D7%9D.JPG/960px-%D7%A6%D7%91%D7%A2%D7%95%D7%A0%D7%99%D7%9D.JPG",
+  "quickFacts": {
+    "Family": "Liliaceae",
+    "Plant type": "Bulbous perennial",
+    "Native range": "Cultivated garden hybrid; genus native to Eurasia",
+    "Flower colour": "Many colours",
+    "Sunlight": "Full sun",
+    "Propagation": "Bulbs and offsets",
+    "Growing season": "Cool season / spring flowering",
+    "Main uses": "Tulips are grown primarily as ornamental plants in beds, borders, parks and containers."
+  },
+  "sections": [
+    {
+      "id": "introduction",
+      "heading": "Introduction",
+      "paragraphs": [
+        "Tulips are bulb-forming perennial plants in the genus Tulipa , family Liliaceae . The familiar garden tulip, Tulipa gesneriana , represents a long history of cultivation, selection and hybridisation that has produced thousands of garden varieties.",
+        "Tulips are especially associated with spring gardens and cut-flower displays. Their simple, elegant flowers come in a wide range of colours and forms, making them among the most recognisable ornamental plants in the world."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "description",
+      "heading": "Botanical description",
+      "paragraphs": [
+        "Tulips grow from compact underground bulbs that store nutrients and allow the plant to survive an unfavourable season. The leaves are usually broad, smooth and somewhat fleshy, emerging near the base of the flowering stem.",
+        "A typical flower has six petal-like tepals, often forming a cup or goblet shape. Flower colour varies widely, including red, yellow, pink, purple, orange, white and combinations of these colours. After flowering, a seed capsule may develop, although garden tulips are more commonly propagated from bulbs."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "classification",
+      "heading": "Scientific classification",
+      "paragraphs": [],
+      "bullets": []
+    },
+    {
+      "id": "habitat",
+      "heading": "Habitat and distribution",
+      "paragraphs": [
+        "Wild tulip species are native mainly to regions of Central Asia, western Asia and parts of Europe, where they occur in steppe, mountain slopes and open habitats with seasonal climates.",
+        "Garden tulips are cultivated widely in temperate regions. They generally perform best where winters are cool enough to provide the cold period required for normal flowering."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Atlas",
+        "buttonLabel": "Full Habitat & Distribution guide for Tulip",
+        "url": "https://atlas.plantipedia.org/species/tulip",
+        "live": false,
+        "summary": "Native range maps, climate suitability zones, soil ecology, and global distribution history for Tulip."
+      }
+    },
+    {
+      "id": "ecology",
+      "heading": "Ecology",
+      "paragraphs": [
+        "In their native habitats, tulips grow from bulbs and often flower during a short favourable period in spring. Their flowers are visited by insects that transfer pollen between plants.",
+        "The bulb allows the plant to store resources underground after the leaves die back. This seasonal strategy helps tulips survive dry or cold periods when above-ground growth is not favourable."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Origins",
+        "buttonLabel": "Explore Evolution & Ecology of Tulip",
+        "url": "https://shahjahankabir22459-ship-it.github.io/plantipedia-origin/",
+        "live": true,
+        "summary": "Pollination relationships, ecological niches, and the deep evolutionary story connecting Tulip to early plant lineages."
+      }
+    },
+    {
+      "id": "uses",
+      "heading": "Uses and importance",
+      "paragraphs": [
+        "Tulips are grown primarily as ornamental plants in beds, borders, parks and containers. They are also important commercial cut flowers and are widely used in bouquets and seasonal displays.",
+        "The bulbs are not food crops. Tulips may cause irritation or other adverse effects if eaten, and the bulbs should not be treated as edible."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Herbal & Uses",
+        "buttonLabel": "Full Uses & Ethnobotany article on Tulip",
+        "url": "https://uses.plantipedia.org/species/tulip",
+        "live": false,
+        "summary": "Cultural history, horticultural roles, documented traditional uses, and practical safety guidance for Tulip."
+      }
+    },
+    {
+      "id": "cultivation",
+      "heading": "Cultivation and care",
+      "paragraphs": [
+        "Plant healthy tulip bulbs in autumn in well-drained soil, usually at a depth of roughly two to three times the bulb's height. Choose a sunny site and avoid waterlogged soil, which can cause bulbs to rot.",
+        "In warm climates, tulips can be difficult to grow because they need a sustained cool period. Pre-chilled bulbs may be used where appropriate, but flowering results depend on local temperatures and cultivar requirements. Allow foliage to yellow naturally after flowering so the bulb can replenish its reserves."
+      ],
+      "bullets": [],
+      "note": "Growing tip: Use firm, healthy bulbs and excellent drainage. In warm regions, select pre-chilled bulbs and manage expectations about repeat flowering.",
+      "topicLink": {
+        "siteName": "Plantipedia Grow",
+        "buttonLabel": "Full Cultivation & Care guide for Tulip",
+        "url": "https://grow.plantipedia.org/species/tulip",
+        "live": false,
+        "summary": "Detailed watering cadence, soil recipes, fertilizer schedules, pruning calendars, and propagation methods for Tulip."
+      }
+    },
+    {
+      "id": "facts",
+      "heading": "Interesting facts",
+      "paragraphs": [],
+      "bullets": [
+        "Tulips grow from true bulbs rather than from tubers or rhizomes.",
+        "Thousands of cultivated tulip varieties have been developed.",
+        "Many tulips flower in spring after experiencing a cool dormant period.",
+        "The six showy parts of a tulip flower are technically tepals.",
+        "Tulip bulbs should be kept away from children and pets because they are not edible."
+      ]
+    }
+  ],
+  "relatedSlugs": [
+    "marigold",
+    "periwinkle",
+    "sunflower"
+  ]
+}

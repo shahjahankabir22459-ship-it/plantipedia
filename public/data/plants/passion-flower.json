@@ -1,0 +1,151 @@
+{
+  "schemaVersion": "2.0",
+  "slug": "passion-flower",
+  "legacyId": 26,
+  "status": "published",
+  "inMyGarden": false,
+  "updatedAt": "2026-12-23",
+  "names": {
+    "common": "Passion Flower",
+    "scientific": "Passiflora incarnata",
+    "synonyms": [
+      "Maypop",
+      "Purple Passionflower"
+    ]
+  },
+  "classification": {
+    "Kingdom": "Plantae",
+    "Clade": "Tracheophytes",
+    "Order": "Recorded in full flora",
+    "Family": "Passifloraceae",
+    "Genus": "Passiflora",
+    "Species": "Passiflora incarnata"
+  },
+  "category": "Flowering Climber",
+  "groups": [
+    "flowering-plants",
+    "indoor-climbers"
+  ],
+  "featured": false,
+  "summary": "Purple passionflower ( Passiflora incarnata ) is a perennial climbing vine recognised for its intricate flowers, coiling tendrils and edible fruit. It belongs to the passionflower family, Passifloraceae .",
+  "theme": {
+    "accent": "#be123c",
+    "surface": "#fff1f3",
+    "ink": "#59081d"
+  },
+  "heroImage": "https://images.pexels.com/photos/5943108/pexels-photo-5943108.jpeg?auto=compress&cs=tinysrgb&w=1200",
+  "quickFacts": {
+    "Family": "Passifloraceae",
+    "Plant type": "Perennial climbing vine",
+    "Native range": "Southeastern United States",
+    "Flower colour": "Lavender, purple, white and pinkish tones",
+    "Sunlight": "Full sun to partial shade",
+    "Propagation": "Seeds; stem cuttings; root suckers",
+    "Flowering season": "Warm season"
+  },
+  "sections": [
+    {
+      "id": "introduction",
+      "heading": "Introduction",
+      "paragraphs": [
+        "Purple passionflower ( Passiflora incarnata ) is a perennial climbing vine recognised for its intricate flowers, coiling tendrils and edible fruit. It belongs to the passionflower family, Passifloraceae .",
+        "The species is also known as maypop and is cultivated for its unusual flowers and, in suitable climates, its aromatic fruits. The flower’s complex structure makes it one of the most distinctive ornamental vines."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "description",
+      "heading": "Botanical description",
+      "paragraphs": [
+        "The plant is a herbaceous to semi-woody vine that climbs using slender tendrils. Its alternate leaves are usually divided into three lobes, with finely toothed margins.",
+        "The flowers are solitary and elaborate, with five petals, five sepals and a conspicuous corona of thread-like filaments. The reproductive structures are raised on a central stalk. The fruit is an oval berry that becomes yellowish when ripe."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "classification",
+      "heading": "Scientific classification",
+      "paragraphs": [
+        "Passionflower belongs to the family Passifloraceae . Classification: Kingdom Plantae; Angiosperms; Eudicots; Order Malpighiales; Family Passifloraceae; Genus Passiflora ; Species Passiflora incarnata ."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "habitat",
+      "heading": "Habitat and distribution",
+      "paragraphs": [
+        "Purple passionflower is native to the southeastern United States, where it occurs in open woods, roadsides, thickets and sunny disturbed habitats. It is cultivated elsewhere in warm regions.",
+        "The vine grows in sunny to partly shaded places and may spread through underground roots as well as seeds. It benefits from a sturdy support and room for its climbing stems."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Atlas",
+        "buttonLabel": "Full Habitat & Distribution guide for Passion Flower",
+        "url": "https://atlas.plantipedia.org/species/passion-flower",
+        "live": false,
+        "summary": "Native range maps, climate suitability zones, soil ecology, and global distribution history for Passion Flower."
+      }
+    },
+    {
+      "id": "ecology",
+      "heading": "Ecology and pollination",
+      "paragraphs": [
+        "The complex flowers attract bees and other pollinators. Some passionflower species have specialised relationships with particular pollinators, and the flower structure helps position visiting insects near the reproductive organs.",
+        "The leaves are also food for caterpillars of certain butterflies, including some fritillary species. The fruits may be eaten by wildlife, which can disperse seeds."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Origins",
+        "buttonLabel": "Explore Evolution & Ecology of Passion Flower",
+        "url": "https://shahjahankabir22459-ship-it.github.io/plantipedia-origin/",
+        "live": true,
+        "summary": "Pollination relationships, ecological niches, and the deep evolutionary story connecting Passion Flower to early plant lineages."
+      }
+    },
+    {
+      "id": "uses",
+      "heading": "Uses and importance",
+      "paragraphs": [
+        "Passionflower is valued as an ornamental climber and for its fruit.",
+        "The ripe fruit of P. incarnata is edible and may be eaten fresh or used in drinks and preserves. The plant also supports pollinators and butterfly larvae. Traditional herbal use is reported, but it should not be treated as proof of safety or medical effectiveness."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Herbal & Uses",
+        "buttonLabel": "Full Uses & Ethnobotany article on Passion Flower",
+        "url": "https://uses.plantipedia.org/species/passion-flower",
+        "live": false,
+        "summary": "Cultural history, horticultural roles, documented traditional uses, and practical safety guidance for Passion Flower."
+      }
+    },
+    {
+      "id": "cultivation",
+      "heading": "Cultivation and care",
+      "paragraphs": [
+        "Plant passionflower in well-drained soil with full sun for best flowering, although some afternoon shade is useful in very hot climates. Provide a trellis, fence or other support for its tendrils.",
+        "Water during establishment and prolonged dry periods. Prune dead or tangled growth as needed, and allow space for root spread. Propagation is possible from seeds or stem cuttings; seed germination may be slow or uneven."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Grow",
+        "buttonLabel": "Full Cultivation & Care guide for Passion Flower",
+        "url": "https://grow.plantipedia.org/species/passion-flower",
+        "live": false,
+        "summary": "Detailed watering cadence, soil recipes, fertilizer schedules, pruning calendars, and propagation methods for Passion Flower."
+      }
+    },
+    {
+      "id": "facts",
+      "heading": "Interesting facts",
+      "paragraphs": [
+        "The word “passion” in the common name refers to historical religious symbolism associated with parts of the flower. The fruit is sometimes called maypop because of the popping sound made when ripe fruits are stepped on."
+      ],
+      "bullets": []
+    }
+  ],
+  "relatedSlugs": [
+    "bougainvillea",
+    "morning-glory",
+    "butterfly-pea"
+  ]
+}

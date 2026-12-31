@@ -1,0 +1,138 @@
+{
+  "schemaVersion": "2.0",
+  "slug": "crown-of-thorns",
+  "legacyId": 41,
+  "status": "seed",
+  "inMyGarden": false,
+  "updatedAt": "2026-12-23",
+  "names": {
+    "common": "Crown of Thorns",
+    "scientific": "Euphorbia milii",
+    "synonyms": [
+      "Christ Plant",
+      "Christ Thorn"
+    ]
+  },
+  "classification": {
+    "Kingdom": "Plantae",
+    "Clade": "Tracheophytes",
+    "Order": "Recorded in full flora",
+    "Family": "Euphorbia lineage",
+    "Genus": "Euphorbia",
+    "Species": "Euphorbia milii"
+  },
+  "category": "Succulent Shrub",
+  "groups": [
+    "herbs-shrubs",
+    "succulents-cacti"
+  ],
+  "featured": false,
+  "summary": "Crown of Thorns (Euphorbia milii) is a succulent shrub valued for its distinctive form and presence across gardens, landscapes, and natural ecosystems. A thorny succulent shrub with small colourful bracts surrounding its flowers.",
+  "theme": {
+    "accent": "#b45309",
+    "surface": "#fdf4eb",
+    "ink": "#5c2805"
+  },
+  "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Euphorbia_Milii_flowers.jpg/960px-Euphorbia_Milii_flowers.jpg",
+  "quickFacts": {
+    "Category": "Succulent Shrub",
+    "Genus": "Euphorbia",
+    "Scientific Name": "Euphorbia milii",
+    "Known Aliases": "Christ Plant, Christ Thorn"
+  },
+  "sections": [
+    {
+      "id": "introduction",
+      "heading": "Introduction",
+      "paragraphs": [
+        "Crown of Thorns (Euphorbia milii) is a succulent shrub valued for its distinctive form and presence across gardens, landscapes, and natural ecosystems. A thorny succulent shrub with small colourful bracts surrounding its flowers.",
+        "Depending on region and tradition, Crown of Thorns is also widely known as Christ Plant, Christ Thorn."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "description",
+      "heading": "Botanical description",
+      "paragraphs": [
+        "Crown of Thorns exhibits the classic growth habit associated with succulent shrub species in the genus Euphorbia. Its foliage, stems, and reproductive structures are adapted to thrive under favorable light and moisture conditions.",
+        "Within the broader Plantipedia archive, this primary description establishes clear taxonomic identity and distinguishing traits so readers can reliably recognize Euphorbia milii alongside related species."
+      ],
+      "bullets": [
+        "Growth category: Succulent Shrub",
+        "Scientific binomial: Euphorbia milii",
+        "Genus: Euphorbia"
+      ]
+    },
+    {
+      "id": "classification",
+      "heading": "Scientific classification",
+      "paragraphs": [
+        "Crown of Thorns is formally classified under the genus Euphorbia in the kingdom Plantae."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "habitat",
+      "heading": "Habitat and distribution",
+      "paragraphs": [
+        "As a succulent shrub, Crown of Thorns performs best in environments that match its natural light, temperature, and drainage preferences. Cultivated specimens are now commonly found well beyond their historical ranges in gardens, courtyards, and botanical collections."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Atlas",
+        "buttonLabel": "Full Habitat & Distribution guide for Crown of Thorns",
+        "url": "https://atlas.plantipedia.org/species/crown-of-thorns",
+        "live": false,
+        "summary": "Native range maps, climate suitability zones, soil ecology, and global distribution history for Crown of Thorns."
+      }
+    },
+    {
+      "id": "ecology",
+      "heading": "Ecology and reproduction",
+      "paragraphs": [
+        "Crown of Thorns interacts closely with local soils, seasonal rainfall, and beneficial pollinators or wildlife typical of succulent shrub habitats. Reproduction may occur through seeds, division, or vegetative propagation depending on the species and climate."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Origins",
+        "buttonLabel": "Explore Evolution & Ecology of Crown of Thorns",
+        "url": "https://shahjahankabir22459-ship-it.github.io/plantipedia-origin/",
+        "live": true,
+        "summary": "Pollination relationships, ecological niches, and the deep evolutionary story connecting Crown of Thorns to early plant lineages."
+      }
+    },
+    {
+      "id": "uses",
+      "heading": "Uses and importance",
+      "paragraphs": [
+        "Crown of Thorns contributes ornamental beauty, ecological support, or practical value wherever it is grown. Many species in the genus Euphorbia hold cultural, culinary, medicinal, or landscape significance across regions."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Herbal & Uses",
+        "buttonLabel": "Full Uses & Ethnobotany article on Crown of Thorns",
+        "url": "https://uses.plantipedia.org/species/crown-of-thorns",
+        "live": false,
+        "summary": "Cultural history, horticultural roles, documented traditional uses, and practical safety guidance for Crown of Thorns."
+      }
+    },
+    {
+      "id": "cultivation",
+      "heading": "Cultivation and care",
+      "paragraphs": [
+        "Successful cultivation of Crown of Thorns starts with matching its preferred sunlight exposure, well-draining growing medium, and balanced watering rhythm. Avoid waterlogged roots and monitor seasonal growth closely for best vigor."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Grow",
+        "buttonLabel": "Full Cultivation & Care guide for Crown of Thorns",
+        "url": "https://grow.plantipedia.org/species/crown-of-thorns",
+        "live": false,
+        "summary": "Detailed watering cadence, soil recipes, fertilizer schedules, pruning calendars, and propagation methods for Crown of Thorns."
+      }
+    }
+  ],
+  "relatedSlugs": [
+    "desert-rose"
+  ]
+}

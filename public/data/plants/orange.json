@@ -1,0 +1,152 @@
+{
+  "schemaVersion": "2.0",
+  "slug": "orange",
+  "legacyId": 101,
+  "status": "published",
+  "inMyGarden": false,
+  "updatedAt": "2026-12-23",
+  "names": {
+    "common": "Orange",
+    "scientific": "Citrus × sinensis",
+    "synonyms": [
+      "Sweet Orange",
+      "Kamala",
+      "Orange Tree"
+    ]
+  },
+  "classification": {
+    "Kingdom": "Plantae",
+    "Clade": "Tracheophytes",
+    "Order": "Recorded in full flora",
+    "Family": "Rutaceae",
+    "Genus": "Citrus",
+    "Species": "Citrus × sinensis"
+  },
+  "category": "Fruit Tree",
+  "groups": [
+    "fruit-plants",
+    "trees-palms"
+  ],
+  "featured": false,
+  "summary": "Sweet orange ( Citrus × sinensis ) is one of the world’s most widely cultivated citrus fruits. The evergreen tree produces fragrant white blossoms followed by round fruits with a bright orange rind and juicy segments.",
+  "theme": {
+    "accent": "#c26b0c",
+    "surface": "#fef5e8",
+    "ink": "#5c2f05"
+  },
+  "heroImage": "https://images.pexels.com/photos/6342323/pexels-photo-6342323.jpeg?auto=compress&cs=tinysrgb&w=1200",
+  "quickFacts": {
+    "Family": "Rutaceae",
+    "Plant type": "Evergreen fruit tree",
+    "Native range": "Southeast Asia; cultivated origin",
+    "Fruit / flower colour": "Orange to orange-red when ripe",
+    "Sunlight": "Full sun",
+    "Propagation": "Grafting; budding; seeds for rootstocks",
+    "Fruit season": "Winter to spring, depending on cultivar and climate"
+  },
+  "sections": [
+    {
+      "id": "introduction",
+      "heading": "Introduction",
+      "paragraphs": [
+        "Sweet orange ( Citrus × sinensis ) is one of the world’s most widely cultivated citrus fruits. The evergreen tree produces fragrant white blossoms followed by round fruits with a bright orange rind and juicy segments.",
+        "Orange trees are grown in tropical and subtropical regions. They are valued in home gardens and commercial orchards for fresh fruit, juice and aromatic peel."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "description",
+      "heading": "Botanical description",
+      "paragraphs": [
+        "The tree commonly reaches several metres in height and has a rounded canopy, glossy evergreen leaves and often thorny young branches. Small white flowers are strongly scented and may occur singly or in clusters.",
+        "The fruit is a hesperidium, a specialised berry with a leathery rind and segmented interior. Each segment contains juice vesicles; seeds may be present or absent depending on the cultivar."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "classification",
+      "heading": "Scientific classification",
+      "paragraphs": [
+        "Sweet orange belongs to the citrus family, Rutaceae . It is generally treated as Citrus × sinensis , a cultivated hybrid within the genus Citrus ."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "habitat",
+      "heading": "Habitat and distribution",
+      "paragraphs": [
+        "Sweet orange has a long cultivation history in Asia and is now grown throughout suitable warm regions worldwide. Commercial production is concentrated in countries with mild winters and adequate water.",
+        "The tree grows best in warm, sunny sites with well-drained soil. It is sensitive to severe frost and prolonged waterlogging."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Atlas",
+        "buttonLabel": "Full Habitat & Distribution guide for Orange",
+        "url": "https://atlas.plantipedia.org/species/orange",
+        "live": false,
+        "summary": "Native range maps, climate suitability zones, soil ecology, and global distribution history for Orange."
+      }
+    },
+    {
+      "id": "ecology",
+      "heading": "Ecology and pollination",
+      "paragraphs": [
+        "Orange flowers attract bees and other insects. Many cultivars can set fruit without cross-pollination, although insect activity can improve pollination in some orchard settings.",
+        "Fruit development takes several months. The evergreen canopy provides shelter and food resources for small garden organisms throughout the year."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Origins",
+        "buttonLabel": "Explore Evolution & Ecology of Orange",
+        "url": "https://shahjahankabir22459-ship-it.github.io/plantipedia-origin/",
+        "live": true,
+        "summary": "Pollination relationships, ecological niches, and the deep evolutionary story connecting Orange to early plant lineages."
+      }
+    },
+    {
+      "id": "uses",
+      "heading": "Uses and importance",
+      "paragraphs": [
+        "Oranges are eaten fresh and processed into juice, marmalade, concentrates and flavouring products. The peel contains aromatic oils used in food, fragrance and cleaning products.",
+        "Orange cultivation supports growers, traders, processors and seasonal agricultural employment in many countries."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Herbal & Uses",
+        "buttonLabel": "Full Uses & Ethnobotany article on Orange",
+        "url": "https://uses.plantipedia.org/species/orange",
+        "live": false,
+        "summary": "Cultural history, horticultural roles, documented traditional uses, and practical safety guidance for Orange."
+      }
+    },
+    {
+      "id": "cultivation",
+      "heading": "Cultivation and care",
+      "paragraphs": [
+        "Choose a sunny location with fertile, well-drained soil. Grafted trees usually produce fruit earlier and maintain the characteristics of the selected cultivar.",
+        "Water deeply during dry periods, especially while young trees establish and fruits develop. Prune lightly to remove dead or crossing branches, and monitor for citrus pests and diseases."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Grow",
+        "buttonLabel": "Full Cultivation & Care guide for Orange",
+        "url": "https://grow.plantipedia.org/species/orange",
+        "live": false,
+        "summary": "Detailed watering cadence, soil recipes, fertilizer schedules, pruning calendars, and propagation methods for Orange."
+      }
+    },
+    {
+      "id": "facts",
+      "heading": "Interesting facts",
+      "paragraphs": [
+        "The orange fruit is botanically a type of berry called a hesperidium. Orange peel contains oil glands that release a distinctive fragrance when the rind is pressed."
+      ],
+      "bullets": []
+    }
+  ],
+  "relatedSlugs": [
+    "mango",
+    "jackfruit",
+    "guava"
+  ]
+}

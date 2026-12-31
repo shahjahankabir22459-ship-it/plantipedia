@@ -1,0 +1,84 @@
+name: Deploy to GitHub Pages
+
+on:
+  push:
+    branches:
+      - main
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Node.js 22
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Lint
+        run: npm run lint
+
+      - name: Build
+        run: npm run build
+
+      - name: Verify build output
+        run: |
+          node - <<'EOF'
+          const fs = require('fs');
+          const errors = [];
+          if (!fs.existsSync('dist/index.html')) {
+            errors.push('Missing dist/index.html');
+          } else {
+            const html = fs.readFileSync('dist/index.html', 'utf8');
+            const assetMatches = [...html.matchAll(/(?:src|href)="([^"]*assets\/[^"]+)"/g)].map(m => m[1]);
+            if (assetMatches.length === 0) {
+              errors.push('No built asset references found in dist/index.html');
+            }
+            const bad = assetMatches.filter(p => !p.startsWith('/plantipedia/'));
+            if (bad.length > 0) {
+              errors.push('Asset paths do not start with /plantipedia/: ' + bad.join(', '));
+            }
+          }
+          if (!fs.existsSync('dist/404.html')) errors.push('Missing dist/404.html');
+          if (!fs.existsSync('dist/sitemap.xml')) errors.push('Missing dist/sitemap.xml');
+          if (errors.length > 0) {
+            console.error('Build verification failed:\n- ' + errors.join('\n- '));
+            process.exit(1);
+          }
+          console.log('Build output verified: dist/index.html (/plantipedia/ assets), dist/404.html, and dist/sitemap.xml exist.');
+          EOF
+
+      - name: Configure GitHub Pages
+        uses: actions/configure-pages@v5
+
+      - name: Upload Pages artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: dist
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4

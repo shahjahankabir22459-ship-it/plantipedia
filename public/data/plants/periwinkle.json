@@ -1,0 +1,182 @@
+{
+  "schemaVersion": "2.0",
+  "slug": "periwinkle",
+  "legacyId": 4,
+  "status": "published",
+  "inMyGarden": true,
+  "updatedAt": "2026-12-23",
+  "names": {
+    "common": "Periwinkle",
+    "scientific": "Catharanthus roseus",
+    "synonyms": [
+      "sadabahar",
+      "vinca",
+      "madagascar periwinkle",
+      "nayantara"
+    ]
+  },
+  "classification": {
+    "Kingdom": "Plantae",
+    "Clade": "Eudicots",
+    "Order": "Gentianales",
+    "Family": "Apocynaceae",
+    "Subfamily": "Rauvolfioideae",
+    "Genus": "Catharanthus",
+    "Species": "Catharanthus roseus"
+  },
+  "category": "Flowering Plant",
+  "groups": [
+    "flowering-plants"
+  ],
+  "featured": false,
+  "summary": "Madagascar periwinkle ( Catharanthus roseus ) is an evergreen flowering perennial plant belonging to the family Apocynaceae . It is widely grown as an ornamental plant because of its attractive flowers and ability to grow in warm climates.",
+  "theme": {
+    "accent": "#be123c",
+    "surface": "#fff1f3",
+    "ink": "#59081d"
+  },
+  "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Vinca_%28Catharanthus_roseus%29_cultivada_em_Bag%C3%A9%2C_RS%2C_Brasil_-_55231652268.jpg/960px-Vinca_%28Catharanthus_roseus%29_cultivada_em_Bag%C3%A9%2C_RS%2C_Brasil_-_55231652268.jpg",
+  "quickFacts": {
+    "Family": "Apocynaceae",
+    "Plant type": "Evergreen perennial",
+    "Native range": "Madagascar",
+    "Flower colours": "Pink, white, rose and purple",
+    "Sunlight": "Full sun to partial shade",
+    "Propagation": "Seeds and stem cuttings",
+    "Common name": "Sadabahar",
+    "Growth habit": "Herb or subshrub"
+  },
+  "sections": [
+    {
+      "id": "introduction",
+      "heading": "Introduction",
+      "paragraphs": [
+        "Madagascar periwinkle ( Catharanthus roseus ) is an evergreen flowering perennial plant belonging to the family Apocynaceae . It is widely grown as an ornamental plant because of its attractive flowers and ability to grow in warm climates.",
+        "In Bangladesh and several other South Asian countries, it is commonly known as Sadabahar , a name referring to its tendency to flower over much of the year under favourable conditions.",
+        "The flowers commonly appear in shades of pink, rose, white and purple, often with a contrasting central eye. Its adaptability, relatively low maintenance requirements and long flowering period make it popular in home gardens and landscape designs."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "description",
+      "heading": "Botanical description",
+      "paragraphs": [
+        "Catharanthus roseus is a small, much-branched evergreen herb or subshrub. It commonly grows to approximately 30–100 cm tall, depending on environmental conditions and cultivar.",
+        "Its stems are generally erect and become somewhat woody near the base as the plant matures. The leaves are simple, opposite, glossy and elliptic to oblong, with a prominent pale midrib.",
+        "The flowers are usually borne singly or in small groups in the leaf axils. Each flower has five spreading petals forming a characteristic pinwheel-like shape.",
+        "Flower colours include pink, rose, white and occasionally other shades in cultivated varieties. Many flowers have a contrasting central eye.",
+        "The fruit consists of two narrow, elongated follicles. When mature, they split open to release small seeds."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "classification",
+      "heading": "Scientific classification",
+      "paragraphs": [
+        "Madagascar periwinkle belongs to the dogbane family, Apocynaceae, which contains many flowering plants with milky latex."
+      ],
+      "bullets": [],
+      "note": "Taxonomic note: Madagascar periwinkle was formerly classified under the genus Vinca . Its currently accepted scientific name is Catharanthus roseus ."
+    },
+    {
+      "id": "habitat",
+      "heading": "Habitat and distribution",
+      "paragraphs": [
+        "Madagascar periwinkle is native to Madagascar, an island nation off the southeastern coast of Africa. Its natural habitats include open areas, grasslands and disturbed sites in tropical environments.",
+        "Through ornamental cultivation, the plant has become widespread in tropical and subtropical regions around the world.",
+        "It is commonly cultivated in South Asia, Southeast Asia, Africa, the Caribbean and parts of the Americas.",
+        "In Bangladesh, it is a familiar garden plant and can grow in home gardens, roadsides, pots and flower beds. It generally performs well in warm weather with adequate sunlight and well-drained soil."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Atlas",
+        "buttonLabel": "Full Habitat & Distribution guide for Periwinkle",
+        "url": "https://atlas.plantipedia.org/species/periwinkle",
+        "live": false,
+        "summary": "Native range maps, climate suitability zones, soil ecology, and global distribution history for Periwinkle."
+      }
+    },
+    {
+      "id": "ecology",
+      "heading": "Ecology",
+      "paragraphs": [
+        "The flowers of Madagascar periwinkle can attract butterflies and other insects. Their nectar provides a food resource for visiting pollinators.",
+        "The plant is relatively tolerant of heat and short periods of dry weather once established. However, it does not perform well in persistently waterlogged soil.",
+        "In regions where it has been introduced, it can sometimes establish outside gardens. Its spread should be monitored in areas where it is considered invasive or environmentally problematic."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Origins",
+        "buttonLabel": "Explore Evolution & Ecology of Periwinkle",
+        "url": "https://shahjahankabir22459-ship-it.github.io/plantipedia-origin/",
+        "live": true,
+        "summary": "Pollination relationships, ecological niches, and the deep evolutionary story connecting Periwinkle to early plant lineages."
+      }
+    },
+    {
+      "id": "uses",
+      "heading": "Uses and importance",
+      "paragraphs": [
+        "Madagascar periwinkle is important both as an ornamental plant and as a source of scientifically significant natural compounds."
+      ],
+      "bullets": [
+        "Ornamental gardening: Widely grown in flower beds, borders, pots and home gardens.",
+        "Landscape decoration: Its long flowering period makes it useful for tropical landscaping.",
+        "Pharmaceutical importance: The plant produces important alkaloids, including vincristine and vinblastine, which are used in certain cancer treatments.",
+        "Scientific research: Its complex alkaloid chemistry has made it an important subject of pharmacological research."
+      ],
+      "note": "Important safety information: Madagascar periwinkle contains toxic alkaloids. It should not be eaten or used for self-treatment. Its medicinal compounds require controlled pharmaceutical preparation and medical supervision.",
+      "topicLink": {
+        "siteName": "Herbal & Uses",
+        "buttonLabel": "Full Uses & Ethnobotany article on Periwinkle",
+        "url": "https://uses.plantipedia.org/species/periwinkle",
+        "live": false,
+        "summary": "Cultural history, horticultural roles, documented traditional uses, and practical safety guidance for Periwinkle."
+      }
+    },
+    {
+      "id": "cultivation",
+      "heading": "Cultivation and care",
+      "paragraphs": [
+        "Madagascar periwinkle is relatively easy to cultivate in tropical climates. It is suitable for garden beds and containers and can flower for much of the year in favourable conditions."
+      ],
+      "bullets": [
+        "Sunlight: Full sunlight encourages abundant flowering. Partial shade is tolerated.",
+        "Soil: Prefers well-drained soil. A loose mixture containing garden soil, compost and sand works well for containers.",
+        "Water: Water when the upper soil begins to dry. Avoid overwatering.",
+        "Temperature: Prefers warm conditions and is sensitive to frost.",
+        "Fertilizer: Apply a balanced fertilizer in moderate amounts during active growth.",
+        "Pruning: Pinching growing tips can encourage branching and a bushier appearance.",
+        "Propagation: Commonly propagated by seeds and stem cuttings.",
+        "Drainage: Good drainage is essential because prolonged waterlogging can damage the roots."
+      ],
+      "note": "Growing tip: In Bangladesh's warm climate, grow Sadabahar in a sunny location and use a pot with drainage holes. Avoid keeping the soil continuously wet.",
+      "topicLink": {
+        "siteName": "Plantipedia Grow",
+        "buttonLabel": "Full Cultivation & Care guide for Periwinkle",
+        "url": "https://grow.plantipedia.org/species/periwinkle",
+        "live": false,
+        "summary": "Detailed watering cadence, soil recipes, fertilizer schedules, pruning calendars, and propagation methods for Periwinkle."
+      }
+    },
+    {
+      "id": "facts",
+      "heading": "Interesting facts",
+      "paragraphs": [],
+      "bullets": [
+        "Madagascar periwinkle is native to Madagascar.",
+        "In Bangladesh, it is widely known as Sadabahar.",
+        "Its flowers have five characteristic petals.",
+        "It belongs to the dogbane family, Apocynaceae.",
+        "It produces alkaloids that have important pharmaceutical applications.",
+        "The plant can flower over much of the year in warm tropical conditions.",
+        "Despite its attractive appearance, the plant is toxic if ingested."
+      ]
+    }
+  ],
+  "relatedSlugs": [
+    "marigold",
+    "sunflower",
+    "dahlia"
+  ]
+}

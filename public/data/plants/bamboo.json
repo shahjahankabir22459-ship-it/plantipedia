@@ -1,0 +1,139 @@
+{
+  "schemaVersion": "2.0",
+  "slug": "bamboo",
+  "legacyId": 78,
+  "status": "seed",
+  "inMyGarden": false,
+  "updatedAt": "2026-12-23",
+  "names": {
+    "common": "Bamboo",
+    "scientific": "Bambusa vulgaris",
+    "synonyms": [
+      "Common Bamboo",
+      "Golden Bamboo"
+    ]
+  },
+  "classification": {
+    "Kingdom": "Plantae",
+    "Clade": "Tracheophytes",
+    "Order": "Recorded in full flora",
+    "Family": "Bambusa lineage",
+    "Genus": "Bambusa",
+    "Species": "Bambusa vulgaris"
+  },
+  "category": "Grass",
+  "groups": [
+    "herbs-shrubs"
+  ],
+  "featured": false,
+  "summary": "Bamboo (Bambusa vulgaris) is a grass valued for its distinctive form and presence across gardens, landscapes, and natural ecosystems. A fast-growing woody grass used for construction, crafts, food and landscaping.",
+  "theme": {
+    "accent": "#166534",
+    "surface": "#edf7f0",
+    "ink": "#0c391d"
+  },
+  "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Golden_Bamboo%28Bambusa_vulgaris%29_in_Hong_Kong.jpg/960px-Golden_Bamboo%28Bambusa_vulgaris%29_in_Hong_Kong.jpg",
+  "quickFacts": {
+    "Category": "Grass",
+    "Genus": "Bambusa",
+    "Scientific Name": "Bambusa vulgaris",
+    "Known Aliases": "Common Bamboo, Golden Bamboo"
+  },
+  "sections": [
+    {
+      "id": "introduction",
+      "heading": "Introduction",
+      "paragraphs": [
+        "Bamboo (Bambusa vulgaris) is a grass valued for its distinctive form and presence across gardens, landscapes, and natural ecosystems. A fast-growing woody grass used for construction, crafts, food and landscaping.",
+        "Depending on region and tradition, Bamboo is also widely known as Common Bamboo, Golden Bamboo."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "description",
+      "heading": "Botanical description",
+      "paragraphs": [
+        "Bamboo exhibits the classic growth habit associated with grass species in the genus Bambusa. Its foliage, stems, and reproductive structures are adapted to thrive under favorable light and moisture conditions.",
+        "Within the broader Plantipedia archive, this primary description establishes clear taxonomic identity and distinguishing traits so readers can reliably recognize Bambusa vulgaris alongside related species."
+      ],
+      "bullets": [
+        "Growth category: Grass",
+        "Scientific binomial: Bambusa vulgaris",
+        "Genus: Bambusa"
+      ]
+    },
+    {
+      "id": "classification",
+      "heading": "Scientific classification",
+      "paragraphs": [
+        "Bamboo is formally classified under the genus Bambusa in the kingdom Plantae."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "habitat",
+      "heading": "Habitat and distribution",
+      "paragraphs": [
+        "As a grass, Bamboo performs best in environments that match its natural light, temperature, and drainage preferences. Cultivated specimens are now commonly found well beyond their historical ranges in gardens, courtyards, and botanical collections."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Atlas",
+        "buttonLabel": "Full Habitat & Distribution guide for Bamboo",
+        "url": "https://atlas.plantipedia.org/species/bamboo",
+        "live": false,
+        "summary": "Native range maps, climate suitability zones, soil ecology, and global distribution history for Bamboo."
+      }
+    },
+    {
+      "id": "ecology",
+      "heading": "Ecology and reproduction",
+      "paragraphs": [
+        "Bamboo interacts closely with local soils, seasonal rainfall, and beneficial pollinators or wildlife typical of grass habitats. Reproduction may occur through seeds, division, or vegetative propagation depending on the species and climate."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Origins",
+        "buttonLabel": "Explore Evolution & Ecology of Bamboo",
+        "url": "https://shahjahankabir22459-ship-it.github.io/plantipedia-origin/",
+        "live": true,
+        "summary": "Pollination relationships, ecological niches, and the deep evolutionary story connecting Bamboo to early plant lineages."
+      }
+    },
+    {
+      "id": "uses",
+      "heading": "Uses and importance",
+      "paragraphs": [
+        "Bamboo contributes ornamental beauty, ecological support, or practical value wherever it is grown. Many species in the genus Bambusa hold cultural, culinary, medicinal, or landscape significance across regions."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Herbal & Uses",
+        "buttonLabel": "Full Uses & Ethnobotany article on Bamboo",
+        "url": "https://uses.plantipedia.org/species/bamboo",
+        "live": false,
+        "summary": "Cultural history, horticultural roles, documented traditional uses, and practical safety guidance for Bamboo."
+      }
+    },
+    {
+      "id": "cultivation",
+      "heading": "Cultivation and care",
+      "paragraphs": [
+        "Successful cultivation of Bamboo starts with matching its preferred sunlight exposure, well-draining growing medium, and balanced watering rhythm. Avoid waterlogged roots and monitor seasonal growth closely for best vigor."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Grow",
+        "buttonLabel": "Full Cultivation & Care guide for Bamboo",
+        "url": "https://grow.plantipedia.org/species/bamboo",
+        "live": false,
+        "summary": "Detailed watering cadence, soil recipes, fertilizer schedules, pruning calendars, and propagation methods for Bamboo."
+      }
+    }
+  ],
+  "relatedSlugs": [
+    "mango",
+    "hibiscus",
+    "ixora"
+  ]
+}

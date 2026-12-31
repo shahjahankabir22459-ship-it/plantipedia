@@ -1,0 +1,139 @@
+{
+  "schemaVersion": "2.0",
+  "slug": "peace-lily",
+  "legacyId": 65,
+  "status": "seed",
+  "inMyGarden": false,
+  "updatedAt": "2026-12-23",
+  "names": {
+    "common": "Peace Lily",
+    "scientific": "Spathiphyllum wallisii",
+    "synonyms": [
+      "White Sails",
+      "Spathe Flower"
+    ]
+  },
+  "classification": {
+    "Kingdom": "Plantae",
+    "Clade": "Tracheophytes",
+    "Order": "Recorded in full flora",
+    "Family": "Spathiphyllum lineage",
+    "Genus": "Spathiphyllum",
+    "Species": "Spathiphyllum wallisii"
+  },
+  "category": "Indoor Plant",
+  "groups": [
+    "indoor-climbers"
+  ],
+  "featured": false,
+  "summary": "Peace Lily (Spathiphyllum wallisii) is a indoor plant valued for its distinctive form and presence across gardens, landscapes, and natural ecosystems. A popular indoor plant with dark green foliage and elegant white flower spathes.",
+  "theme": {
+    "accent": "#047857",
+    "surface": "#ecfaf4",
+    "ink": "#064e3b"
+  },
+  "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Peace_lily_-_1_-_cropped.jpg/960px-Peace_lily_-_1_-_cropped.jpg",
+  "quickFacts": {
+    "Category": "Indoor Plant",
+    "Genus": "Spathiphyllum",
+    "Scientific Name": "Spathiphyllum wallisii",
+    "Known Aliases": "White Sails, Spathe Flower"
+  },
+  "sections": [
+    {
+      "id": "introduction",
+      "heading": "Introduction",
+      "paragraphs": [
+        "Peace Lily (Spathiphyllum wallisii) is a indoor plant valued for its distinctive form and presence across gardens, landscapes, and natural ecosystems. A popular indoor plant with dark green foliage and elegant white flower spathes.",
+        "Depending on region and tradition, Peace Lily is also widely known as White Sails, Spathe Flower."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "description",
+      "heading": "Botanical description",
+      "paragraphs": [
+        "Peace Lily exhibits the classic growth habit associated with indoor plant species in the genus Spathiphyllum. Its foliage, stems, and reproductive structures are adapted to thrive under favorable light and moisture conditions.",
+        "Within the broader Plantipedia archive, this primary description establishes clear taxonomic identity and distinguishing traits so readers can reliably recognize Spathiphyllum wallisii alongside related species."
+      ],
+      "bullets": [
+        "Growth category: Indoor Plant",
+        "Scientific binomial: Spathiphyllum wallisii",
+        "Genus: Spathiphyllum"
+      ]
+    },
+    {
+      "id": "classification",
+      "heading": "Scientific classification",
+      "paragraphs": [
+        "Peace Lily is formally classified under the genus Spathiphyllum in the kingdom Plantae."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "habitat",
+      "heading": "Habitat and distribution",
+      "paragraphs": [
+        "As a indoor plant, Peace Lily performs best in environments that match its natural light, temperature, and drainage preferences. Cultivated specimens are now commonly found well beyond their historical ranges in gardens, courtyards, and botanical collections."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Atlas",
+        "buttonLabel": "Full Habitat & Distribution guide for Peace Lily",
+        "url": "https://atlas.plantipedia.org/species/peace-lily",
+        "live": false,
+        "summary": "Native range maps, climate suitability zones, soil ecology, and global distribution history for Peace Lily."
+      }
+    },
+    {
+      "id": "ecology",
+      "heading": "Ecology and reproduction",
+      "paragraphs": [
+        "Peace Lily interacts closely with local soils, seasonal rainfall, and beneficial pollinators or wildlife typical of indoor plant habitats. Reproduction may occur through seeds, division, or vegetative propagation depending on the species and climate."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Origins",
+        "buttonLabel": "Explore Evolution & Ecology of Peace Lily",
+        "url": "https://shahjahankabir22459-ship-it.github.io/plantipedia-origin/",
+        "live": true,
+        "summary": "Pollination relationships, ecological niches, and the deep evolutionary story connecting Peace Lily to early plant lineages."
+      }
+    },
+    {
+      "id": "uses",
+      "heading": "Uses and importance",
+      "paragraphs": [
+        "Peace Lily contributes ornamental beauty, ecological support, or practical value wherever it is grown. Many species in the genus Spathiphyllum hold cultural, culinary, medicinal, or landscape significance across regions."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Herbal & Uses",
+        "buttonLabel": "Full Uses & Ethnobotany article on Peace Lily",
+        "url": "https://uses.plantipedia.org/species/peace-lily",
+        "live": false,
+        "summary": "Cultural history, horticultural roles, documented traditional uses, and practical safety guidance for Peace Lily."
+      }
+    },
+    {
+      "id": "cultivation",
+      "heading": "Cultivation and care",
+      "paragraphs": [
+        "Successful cultivation of Peace Lily starts with matching its preferred sunlight exposure, well-draining growing medium, and balanced watering rhythm. Avoid waterlogged roots and monitor seasonal growth closely for best vigor."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Grow",
+        "buttonLabel": "Full Cultivation & Care guide for Peace Lily",
+        "url": "https://grow.plantipedia.org/species/peace-lily",
+        "live": false,
+        "summary": "Detailed watering cadence, soil recipes, fertilizer schedules, pruning calendars, and propagation methods for Peace Lily."
+      }
+    }
+  ],
+  "relatedSlugs": [
+    "snake-plant",
+    "zz-plant",
+    "money-plant"
+  ]
+}

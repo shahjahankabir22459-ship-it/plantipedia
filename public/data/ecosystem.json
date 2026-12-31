@@ -1,0 +1,44 @@
+[
+  {
+    "name": "My Garden",
+    "status": "Live Site",
+    "href": "https://shahjahankabir22459-ship-it.github.io/my-garden/",
+    "accent": "#15803d",
+    "description": "A personal showcase of the plants growing in my own garden—including Ixora, Periwinkle, Star Jasmine, English Lavender, Golden Allamanda, and Helicopter Plant."
+  },
+  {
+    "name": "Plantipedia Origins",
+    "status": "Live Site",
+    "href": "https://shahjahankabir22459-ship-it.github.io/plantipedia-origin/",
+    "accent": "#b45309",
+    "description": "Deep-time essays on Early Earth, primordial oceans, and how plant and biological life first emerged."
+  },
+  {
+    "name": "Plantipedia Atlas",
+    "status": "Coming Soon",
+    "href": null,
+    "accent": "#0f766e",
+    "description": "Full habitat, native range maps, climate suitability zones, and global distribution articles for every species."
+  },
+  {
+    "name": "Plantipedia Grow",
+    "status": "Coming Soon",
+    "href": null,
+    "accent": "#c26b0c",
+    "description": "Dedicated cultivation, watering schedules, soil mixes, propagation guides, and pruning calendars per plant."
+  },
+  {
+    "name": "Herbal & Uses",
+    "status": "Coming Soon",
+    "href": null,
+    "accent": "#be123c",
+    "description": "Detailed cultural history, culinary and ornamental roles, traditional uses, and safety references."
+  },
+  {
+    "name": "Plantipedia Bangla",
+    "status": "Coming Soon",
+    "href": null,
+    "accent": "#047857",
+    "description": "Regional flora guides paired to every plant using local names and Bangla prose."
+  }
+]

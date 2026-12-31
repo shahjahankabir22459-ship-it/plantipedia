@@ -1,0 +1,139 @@
+{
+  "schemaVersion": "2.0",
+  "slug": "gaillardia",
+  "legacyId": 59,
+  "status": "seed",
+  "inMyGarden": false,
+  "updatedAt": "2026-12-23",
+  "names": {
+    "common": "Gaillardia",
+    "scientific": "Gaillardia pulchella",
+    "synonyms": [
+      "Firewheel",
+      "Indian Blanket"
+    ]
+  },
+  "classification": {
+    "Kingdom": "Plantae",
+    "Clade": "Tracheophytes",
+    "Order": "Recorded in full flora",
+    "Family": "Gaillardia lineage",
+    "Genus": "Gaillardia",
+    "Species": "Gaillardia pulchella"
+  },
+  "category": "Flowering Plant",
+  "groups": [
+    "flowering-plants"
+  ],
+  "featured": false,
+  "summary": "Gaillardia (Gaillardia pulchella) is a flowering plant valued for its distinctive form and presence across gardens, landscapes, and natural ecosystems. A drought-tolerant flowering plant with striking red and yellow daisy-like blooms.",
+  "theme": {
+    "accent": "#be123c",
+    "surface": "#fff1f3",
+    "ink": "#59081d"
+  },
+  "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Gaillardia_in_Aspen_%2891273%29.jpg/960px-Gaillardia_in_Aspen_%2891273%29.jpg",
+  "quickFacts": {
+    "Category": "Flowering Plant",
+    "Genus": "Gaillardia",
+    "Scientific Name": "Gaillardia pulchella",
+    "Known Aliases": "Firewheel, Indian Blanket"
+  },
+  "sections": [
+    {
+      "id": "introduction",
+      "heading": "Introduction",
+      "paragraphs": [
+        "Gaillardia (Gaillardia pulchella) is a flowering plant valued for its distinctive form and presence across gardens, landscapes, and natural ecosystems. A drought-tolerant flowering plant with striking red and yellow daisy-like blooms.",
+        "Depending on region and tradition, Gaillardia is also widely known as Firewheel, Indian Blanket."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "description",
+      "heading": "Botanical description",
+      "paragraphs": [
+        "Gaillardia exhibits the classic growth habit associated with flowering plant species in the genus Gaillardia. Its foliage, stems, and reproductive structures are adapted to thrive under favorable light and moisture conditions.",
+        "Within the broader Plantipedia archive, this primary description establishes clear taxonomic identity and distinguishing traits so readers can reliably recognize Gaillardia pulchella alongside related species."
+      ],
+      "bullets": [
+        "Growth category: Flowering Plant",
+        "Scientific binomial: Gaillardia pulchella",
+        "Genus: Gaillardia"
+      ]
+    },
+    {
+      "id": "classification",
+      "heading": "Scientific classification",
+      "paragraphs": [
+        "Gaillardia is formally classified under the genus Gaillardia in the kingdom Plantae."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "habitat",
+      "heading": "Habitat and distribution",
+      "paragraphs": [
+        "As a flowering plant, Gaillardia performs best in environments that match its natural light, temperature, and drainage preferences. Cultivated specimens are now commonly found well beyond their historical ranges in gardens, courtyards, and botanical collections."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Atlas",
+        "buttonLabel": "Full Habitat & Distribution guide for Gaillardia",
+        "url": "https://atlas.plantipedia.org/species/gaillardia",
+        "live": false,
+        "summary": "Native range maps, climate suitability zones, soil ecology, and global distribution history for Gaillardia."
+      }
+    },
+    {
+      "id": "ecology",
+      "heading": "Ecology and reproduction",
+      "paragraphs": [
+        "Gaillardia interacts closely with local soils, seasonal rainfall, and beneficial pollinators or wildlife typical of flowering plant habitats. Reproduction may occur through seeds, division, or vegetative propagation depending on the species and climate."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Origins",
+        "buttonLabel": "Explore Evolution & Ecology of Gaillardia",
+        "url": "https://shahjahankabir22459-ship-it.github.io/plantipedia-origin/",
+        "live": true,
+        "summary": "Pollination relationships, ecological niches, and the deep evolutionary story connecting Gaillardia to early plant lineages."
+      }
+    },
+    {
+      "id": "uses",
+      "heading": "Uses and importance",
+      "paragraphs": [
+        "Gaillardia contributes ornamental beauty, ecological support, or practical value wherever it is grown. Many species in the genus Gaillardia hold cultural, culinary, medicinal, or landscape significance across regions."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Herbal & Uses",
+        "buttonLabel": "Full Uses & Ethnobotany article on Gaillardia",
+        "url": "https://uses.plantipedia.org/species/gaillardia",
+        "live": false,
+        "summary": "Cultural history, horticultural roles, documented traditional uses, and practical safety guidance for Gaillardia."
+      }
+    },
+    {
+      "id": "cultivation",
+      "heading": "Cultivation and care",
+      "paragraphs": [
+        "Successful cultivation of Gaillardia starts with matching its preferred sunlight exposure, well-draining growing medium, and balanced watering rhythm. Avoid waterlogged roots and monitor seasonal growth closely for best vigor."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Grow",
+        "buttonLabel": "Full Cultivation & Care guide for Gaillardia",
+        "url": "https://grow.plantipedia.org/species/gaillardia",
+        "live": false,
+        "summary": "Detailed watering cadence, soil recipes, fertilizer schedules, pruning calendars, and propagation methods for Gaillardia."
+      }
+    }
+  ],
+  "relatedSlugs": [
+    "marigold",
+    "periwinkle",
+    "sunflower"
+  ]
+}

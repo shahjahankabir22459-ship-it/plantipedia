@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="Plantipedia leaf icon">
+  <path
+    d="M54 10C34 10 14 20 12 42c-.5 5.4 1 9.5 2.5 12 2.5 1.5 6.6 3 12 2.5C48.5 54 58 34 54 10Z"
+    fill="#1B4D3E"
+  />
+  <path
+    d="M15 51C22 39 32 28 45 19"
+    fill="none"
+    stroke="#E8F5E9"
+    stroke-width="3.5"
+    stroke-linecap="round"
+  />
+  <path
+    d="M27 36l-3-10M35 28l9 2"
+    fill="none"
+    stroke="#E8F5E9"
+    stroke-width="2.5"
+    stroke-linecap="round"
+  />
+</svg>

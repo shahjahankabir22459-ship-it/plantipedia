@@ -1,0 +1,140 @@
+{
+  "schemaVersion": "2.0",
+  "slug": "curry-leaf",
+  "legacyId": 95,
+  "status": "seed",
+  "inMyGarden": false,
+  "updatedAt": "2026-12-23",
+  "names": {
+    "common": "Curry Leaf",
+    "scientific": "Bergera koenigii",
+    "synonyms": [
+      "Murraya koenigii",
+      "Curry Tree",
+      "Sweet Neem"
+    ]
+  },
+  "classification": {
+    "Kingdom": "Plantae",
+    "Clade": "Tracheophytes",
+    "Order": "Recorded in full flora",
+    "Family": "Bergera lineage",
+    "Genus": "Bergera",
+    "Species": "Bergera koenigii"
+  },
+  "category": "Herb",
+  "groups": [
+    "herbs-shrubs"
+  ],
+  "featured": false,
+  "summary": "Curry Leaf (Bergera koenigii) is a herb valued for its distinctive form and presence across gardens, landscapes, and natural ecosystems. A small aromatic tree whose leaves are widely used as a culinary seasoning.",
+  "theme": {
+    "accent": "#15803d",
+    "surface": "#eef9f1",
+    "ink": "#0d4021"
+  },
+  "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Curry_Trees.jpg/960px-Curry_Trees.jpg",
+  "quickFacts": {
+    "Category": "Herb",
+    "Genus": "Bergera",
+    "Scientific Name": "Bergera koenigii",
+    "Known Aliases": "Murraya koenigii, Curry Tree, Sweet Neem"
+  },
+  "sections": [
+    {
+      "id": "introduction",
+      "heading": "Introduction",
+      "paragraphs": [
+        "Curry Leaf (Bergera koenigii) is a herb valued for its distinctive form and presence across gardens, landscapes, and natural ecosystems. A small aromatic tree whose leaves are widely used as a culinary seasoning.",
+        "Depending on region and tradition, Curry Leaf is also widely known as Murraya koenigii, Curry Tree, Sweet Neem."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "description",
+      "heading": "Botanical description",
+      "paragraphs": [
+        "Curry Leaf exhibits the classic growth habit associated with herb species in the genus Bergera. Its foliage, stems, and reproductive structures are adapted to thrive under favorable light and moisture conditions.",
+        "Within the broader Plantipedia archive, this primary description establishes clear taxonomic identity and distinguishing traits so readers can reliably recognize Bergera koenigii alongside related species."
+      ],
+      "bullets": [
+        "Growth category: Herb",
+        "Scientific binomial: Bergera koenigii",
+        "Genus: Bergera"
+      ]
+    },
+    {
+      "id": "classification",
+      "heading": "Scientific classification",
+      "paragraphs": [
+        "Curry Leaf is formally classified under the genus Bergera in the kingdom Plantae."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "habitat",
+      "heading": "Habitat and distribution",
+      "paragraphs": [
+        "As a herb, Curry Leaf performs best in environments that match its natural light, temperature, and drainage preferences. Cultivated specimens are now commonly found well beyond their historical ranges in gardens, courtyards, and botanical collections."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Atlas",
+        "buttonLabel": "Full Habitat & Distribution guide for Curry Leaf",
+        "url": "https://atlas.plantipedia.org/species/curry-leaf",
+        "live": false,
+        "summary": "Native range maps, climate suitability zones, soil ecology, and global distribution history for Curry Leaf."
+      }
+    },
+    {
+      "id": "ecology",
+      "heading": "Ecology and reproduction",
+      "paragraphs": [
+        "Curry Leaf interacts closely with local soils, seasonal rainfall, and beneficial pollinators or wildlife typical of herb habitats. Reproduction may occur through seeds, division, or vegetative propagation depending on the species and climate."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Origins",
+        "buttonLabel": "Explore Evolution & Ecology of Curry Leaf",
+        "url": "https://shahjahankabir22459-ship-it.github.io/plantipedia-origin/",
+        "live": true,
+        "summary": "Pollination relationships, ecological niches, and the deep evolutionary story connecting Curry Leaf to early plant lineages."
+      }
+    },
+    {
+      "id": "uses",
+      "heading": "Uses and importance",
+      "paragraphs": [
+        "Curry Leaf contributes ornamental beauty, ecological support, or practical value wherever it is grown. Many species in the genus Bergera hold cultural, culinary, medicinal, or landscape significance across regions."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Herbal & Uses",
+        "buttonLabel": "Full Uses & Ethnobotany article on Curry Leaf",
+        "url": "https://uses.plantipedia.org/species/curry-leaf",
+        "live": false,
+        "summary": "Cultural history, horticultural roles, documented traditional uses, and practical safety guidance for Curry Leaf."
+      }
+    },
+    {
+      "id": "cultivation",
+      "heading": "Cultivation and care",
+      "paragraphs": [
+        "Successful cultivation of Curry Leaf starts with matching its preferred sunlight exposure, well-draining growing medium, and balanced watering rhythm. Avoid waterlogged roots and monitor seasonal growth closely for best vigor."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Grow",
+        "buttonLabel": "Full Cultivation & Care guide for Curry Leaf",
+        "url": "https://grow.plantipedia.org/species/curry-leaf",
+        "live": false,
+        "summary": "Detailed watering cadence, soil recipes, fertilizer schedules, pruning calendars, and propagation methods for Curry Leaf."
+      }
+    }
+  ],
+  "relatedSlugs": [
+    "lavender",
+    "mint",
+    "coriander"
+  ]
+}

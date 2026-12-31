@@ -1,0 +1,152 @@
+{
+  "schemaVersion": "2.0",
+  "slug": "grape",
+  "legacyId": 104,
+  "status": "published",
+  "inMyGarden": false,
+  "updatedAt": "2026-12-23",
+  "names": {
+    "common": "Grape",
+    "scientific": "Vitis vinifera",
+    "synonyms": [
+      "Grapevine",
+      "Common Grape",
+      "Angur"
+    ]
+  },
+  "classification": {
+    "Kingdom": "Plantae",
+    "Clade": "Tracheophytes",
+    "Order": "Recorded in full flora",
+    "Family": "Vitaceae",
+    "Genus": "Vitis",
+    "Species": "Vitis vinifera"
+  },
+  "category": "Fruit Climber",
+  "groups": [
+    "fruit-plants",
+    "indoor-climbers"
+  ],
+  "featured": false,
+  "summary": "Grape ( Vitis vinifera ) is a woody climbing vine cultivated for clusters of edible berries. It is one of the oldest domesticated fruit crops and has a long history in food, trade and agriculture.",
+  "theme": {
+    "accent": "#c26b0c",
+    "surface": "#fef5e8",
+    "ink": "#5c2f05"
+  },
+  "heroImage": "https://images.pexels.com/photos/28250975/pexels-photo-28250975.jpeg?auto=compress&cs=tinysrgb&w=1200",
+  "quickFacts": {
+    "Family": "Vitaceae",
+    "Plant type": "Woody perennial climbing vine",
+    "Native range": "Western Asia and the Mediterranean region",
+    "Fruit / flower colour": "Green, red, purple, blue-black and amber",
+    "Sunlight": "Full sun",
+    "Propagation": "Hardwood cuttings; grafting",
+    "Fruit season": "Late summer to autumn, depending on climate and cultivar"
+  },
+  "sections": [
+    {
+      "id": "introduction",
+      "heading": "Introduction",
+      "paragraphs": [
+        "Grape ( Vitis vinifera ) is a woody climbing vine cultivated for clusters of edible berries. It is one of the oldest domesticated fruit crops and has a long history in food, trade and agriculture.",
+        "Grapes are eaten fresh, dried as raisins and processed into juice and many other products. Different cultivars are selected for table fruit, drying or processing."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "description",
+      "heading": "Botanical description",
+      "paragraphs": [
+        "Grapevines develop long woody stems and climb using forked tendrils. The leaves are broad and palmately lobed, while small greenish flowers are arranged in branched clusters.",
+        "After pollination, the flowers develop into berries grouped in bunches. Fruit colour, skin thickness, seed presence, flavour and berry size vary greatly among cultivars."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "classification",
+      "heading": "Scientific classification",
+      "paragraphs": [
+        "Grape belongs to the family Vitaceae , order Vitales. The common cultivated European grape is Vitis vinifera ."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "habitat",
+      "heading": "Habitat and distribution",
+      "paragraphs": [
+        "European grape is native to western Asia and the Mediterranean region and is now cultivated in temperate and subtropical areas worldwide. It performs well where summers are warm and growing seasons are sufficiently long.",
+        "The vine needs full sun, good air movement and well-drained soil. Trellises or other supports are used to manage its climbing growth."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Atlas",
+        "buttonLabel": "Full Habitat & Distribution guide for Grape",
+        "url": "https://atlas.plantipedia.org/species/grape",
+        "live": false,
+        "summary": "Native range maps, climate suitability zones, soil ecology, and global distribution history for Grape."
+      }
+    },
+    {
+      "id": "ecology",
+      "heading": "Ecology and pollination",
+      "paragraphs": [
+        "Many cultivated grape varieties are self-fertile, with flowers that can pollinate within the same cluster. Insects may visit flowers, but wind and flower structure also contribute to pollen transfer.",
+        "Birds and mammals eat ripe grapes and can disperse seeds from wild vines. Vineyard management often uses pruning and canopy training to balance fruit production and plant growth."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Origins",
+        "buttonLabel": "Explore Evolution & Ecology of Grape",
+        "url": "https://shahjahankabir22459-ship-it.github.io/plantipedia-origin/",
+        "live": true,
+        "summary": "Pollination relationships, ecological niches, and the deep evolutionary story connecting Grape to early plant lineages."
+      }
+    },
+    {
+      "id": "uses",
+      "heading": "Uses and importance",
+      "paragraphs": [
+        "Table grapes are eaten fresh, while dried grapes are known as raisins or sultanas. Grapes are also processed into juice, jams, vinegar and other products.",
+        "The crop supports large agricultural and processing industries and has considerable cultural importance in many regions."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Herbal & Uses",
+        "buttonLabel": "Full Uses & Ethnobotany article on Grape",
+        "url": "https://uses.plantipedia.org/species/grape",
+        "live": false,
+        "summary": "Cultural history, horticultural roles, documented traditional uses, and practical safety guidance for Grape."
+      }
+    },
+    {
+      "id": "cultivation",
+      "heading": "Cultivation and care",
+      "paragraphs": [
+        "Plant vines in full sun and provide a strong trellis or wire support. Prune during the dormant season to regulate the number of fruiting shoots and maintain a manageable canopy.",
+        "Avoid excessive shade and overcrowding, which can increase disease pressure. Water consistently during establishment and fruit development, and monitor for fungal diseases in humid weather."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Grow",
+        "buttonLabel": "Full Cultivation & Care guide for Grape",
+        "url": "https://grow.plantipedia.org/species/grape",
+        "live": false,
+        "summary": "Detailed watering cadence, soil recipes, fertilizer schedules, pruning calendars, and propagation methods for Grape."
+      }
+    },
+    {
+      "id": "facts",
+      "heading": "Interesting facts",
+      "paragraphs": [
+        "A grape berry is botanically a true berry. Raisins are simply grapes that have been dried, concentrating their natural sugars and flavour."
+      ],
+      "bullets": []
+    }
+  ],
+  "relatedSlugs": [
+    "mango",
+    "hibiscus",
+    "ixora"
+  ]
+}

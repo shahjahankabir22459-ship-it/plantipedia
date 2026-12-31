@@ -1,0 +1,2321 @@
+[
+  {
+    "title": "Allamanda",
+    "slug": "allamanda",
+    "category": "Flowering Climber",
+    "categorySlug": "flowering-plants",
+    "groups": [
+      "flowering-plants",
+      "indoor-climbers"
+    ],
+    "sci": "Allamanda cathartica",
+    "syn": [
+      "Golden Trumpet",
+      "Yellow Allamanda"
+    ],
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Flowers_of_Allamanda_cathartica_in_West_Bengal%2C_India.jpg/960px-Flowers_of_Allamanda_cathartica_in_West_Bengal%2C_India.jpg",
+    "summary": "Allamanda (Allamanda cathartica) is a flowering climber valued for its distinctive form and presence across gardens, landscapes, and natural ecosystems. A tropical ornamental climber with large, bright yellow trumpet-shaped flowers.",
+    "file": "data/plants/allamanda.json",
+    "accent": "#be123c",
+    "surface": "#fff1f3",
+    "featured": false,
+    "status": "seed"
+  },
+  {
+    "title": "Aloe Vera",
+    "slug": "aloe-vera",
+    "category": "Medicinal Plant",
+    "categorySlug": "herbs-shrubs",
+    "groups": [
+      "herbs-shrubs"
+    ],
+    "sci": "Aloe vera",
+    "syn": [
+      "Aloe",
+      "Medicinal Aloe",
+      "Ghritakumari"
+    ],
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/Aloe_vera_flower_inset.png/960px-Aloe_vera_flower_inset.png",
+    "summary": "Aloe Vera (Aloe vera) is a medicinal plant valued for its distinctive form and presence across gardens, landscapes, and natural ecosystems. A succulent plant whose leaf gel is widely used in cosmetics and traditional preparations.",
+    "file": "data/plants/aloe-vera.json",
+    "accent": "#15803d",
+    "surface": "#eef9f1",
+    "featured": false,
+    "status": "seed"
+  },
+  {
+    "title": "Amaranth",
+    "slug": "amaranth",
+    "category": "Vegetable Plant",
+    "categorySlug": "herbs-shrubs",
+    "groups": [
+      "herbs-shrubs"
+    ],
+    "sci": "Amaranthus tricolor",
+    "syn": [
+      "Joseph's Coat",
+      "Red Amaranth",
+      "Lal Shak"
+    ],
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Amaranthus_tricolor_in_a_flower_bed_near_Notre-Dame_cathedral_in_Paris3.jpg/960px-Amaranthus_tricolor_in_a_flower_bed_near_Notre-Dame_cathedral_in_Paris3.jpg",
+    "summary": "Amaranth (Amaranthus tricolor) is a vegetable plant valued for its distinctive form and presence across gardens, landscapes, and natural ecosystems. A leafy plant cultivated for its edible leaves and colourful foliage.",
+    "file": "data/plants/amaranth.json",
+    "accent": "#15803d",
+    "surface": "#eef9f1",
+    "featured": false,
+    "status": "seed"
+  },
+  {
+    "title": "Anthurium",
+    "slug": "anthurium",
+    "category": "Flowering Plant",
+    "categorySlug": "flowering-plants",
+    "groups": [
+      "flowering-plants"
+    ],
+    "sci": "Anthurium andraeanum",
+    "syn": [
+      "Flamingo Flower",
+      "Laceleaf"
+    ],
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/AnthuriumAndraenum.jpg/960px-AnthuriumAndraenum.jpg",
+    "summary": "Anthurium (Anthurium andraeanum) is a flowering plant valued for its distinctive form and presence across gardens, landscapes, and natural ecosystems. A tropical plant with glossy leaves and colourful, heart-shaped flower spathes.",
+    "file": "data/plants/anthurium.json",
+    "accent": "#be123c",
+    "surface": "#fff1f3",
+    "featured": false,
+    "status": "seed"
+  },
+  {
+    "title": "Areca Palm",
+    "slug": "areca-palm",
+    "category": "Palm",
+    "categorySlug": "trees-palms",
+    "groups": [
+      "trees-palms"
+    ],
+    "sci": "Dypsis lutescens",
+    "syn": [
+      "Butterfly Palm",
+      "Golden Cane Palm"
+    ],
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/%E6%95%A3%E5%B0%BE%E8%91%B5Dypsis_lutescens_20210511145013_05.jpg/960px-%E6%95%A3%E5%B0%BE%E8%91%B5Dypsis_lutescens_20210511145013_05.jpg",
+    "summary": "Areca Palm (Dypsis lutescens) is a palm valued for its distinctive form and presence across gardens, landscapes, and natural ecosystems. A tropical palm with graceful feather-like fronds, widely grown as an ornamental plant.",
+    "file": "data/plants/areca-palm.json",
+    "accent": "#166534",
+    "surface": "#edf7f0",
+    "featured": false,
+    "status": "seed"
+  },
+  {
+    "title": "Aster",
+    "slug": "aster",
+    "category": "Flowering Plant",
+    "categorySlug": "flowering-plants",
+    "groups": [
+      "flowering-plants"
+    ],
+    "sci": "Symphyotrichum novi-belgii",
+    "syn": [
+      "New York Aster",
+      "Michaelmas Daisy"
+    ],
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Symphyotrichum_novi-belgii_97930086.jpg/960px-Symphyotrichum_novi-belgii_97930086.jpg",
+    "summary": "Aster (Symphyotrichum novi-belgii) is a flowering plant valued for its distinctive form and presence across gardens, landscapes, and natural ecosystems. A daisy-like flowering perennial that produces abundant blooms.",
+    "file": "data/plants/aster.json",
+    "accent": "#be123c",
+    "surface": "#fff1f3",
+    "featured": false,
+    "status": "seed"
+  },
+  {
+    "title": "Avocado",
+    "slug": "avocado",
+    "category": "Fruit Tree",
+    "categorySlug": "fruit-plants",
+    "groups": [
+      "fruit-plants",
+      "trees-palms"
+    ],
+    "sci": "Persea americana",
+    "syn": [
+      "Alligator Pear",
+      "Avocado Tree"
+    ],
+    "image": "https://images.pexels.com/photos/31747250/pexels-photo-31747250.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "summary": "Avocado ( Persea americana ) is an evergreen tree cultivated for its creamy, nutrient-rich fruit. Unlike most familiar sweet fruits, avocado flesh is rich in oils and has a mild, buttery texture.",
+    "file": "data/plants/avocado.json",
+    "accent": "#c26b0c",
+    "surface": "#fef5e8",
+    "featured": false,
+    "status": "published"
+  },
+  {
+    "title": "Azalea",
+    "slug": "azalea",
+    "category": "Flowering Shrub",
+    "categorySlug": "flowering-plants",
+    "groups": [
+      "flowering-plants",
+      "herbs-shrubs"
+    ],
+    "sci": "Rhododendron simsii",
+    "syn": [
+      "Indian Azalea",
+      "Flame Azalea"
+    ],
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Rhododendron_simsii-bunga_2-Lany_pirna.jpg/960px-Rhododendron_simsii-bunga_2-Lany_pirna.jpg",
+    "summary": "Azalea (Rhododendron simsii) is a flowering shrub valued for its distinctive form and presence across gardens, landscapes, and natural ecosystems. A flowering shrub with abundant colourful blooms, commonly grown as an ornamental plant.",
+    "file": "data/plants/azalea.json",
+    "accent": "#be123c",
+    "surface": "#fff1f3",
+    "featured": false,
+    "status": "seed"
+  },
+  {
+    "title": "Bamboo",
+    "slug": "bamboo",
+    "category": "Grass",
+    "categorySlug": "herbs-shrubs",
+    "groups": [
+      "herbs-shrubs"
+    ],
+    "sci": "Bambusa vulgaris",
+    "syn": [
+      "Common Bamboo",
+      "Golden Bamboo"
+    ],
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Golden_Bamboo%28Bambusa_vulgaris%29_in_Hong_Kong.jpg/960px-Golden_Bamboo%28Bambusa_vulgaris%29_in_Hong_Kong.jpg",
+    "summary": "Bamboo (Bambusa vulgaris) is a grass valued for its distinctive form and presence across gardens, landscapes, and natural ecosystems. A fast-growing woody grass used for construction, crafts, food and landscaping.",
+    "file": "data/plants/bamboo.json",
+    "accent": "#166534",
+    "surface": "#edf7f0",
+    "featured": false,
+    "status": "seed"
+  },
+  {
+    "title": "Banana",
+    "slug": "banana",
+    "category": "Fruit Plant",
+    "categorySlug": "fruit-plants",
+    "groups": [
+      "fruit-plants"
+    ],
+    "sci": "Musa acuminata",
+    "syn": [
+      "Dessert Banana",
+      "Kola"
+    ],
+    "image": "https://images.pexels.com/photos/2168838/pexels-photo-2168838.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "summary": "Banana is one of the world’s most important tropical fruit crops. The plant is a giant herb rather than a woody tree, and its familiar trunk-like structure is formed by tightly wrapped leaf bases.",
+    "file": "data/plants/banana.json",
+    "accent": "#c26b0c",
+    "surface": "#fef5e8",
+    "featured": false,
+    "status": "published"
+  },
+  {
+    "title": "Banyan",
+    "slug": "banyan",
+    "category": "Tree",
+    "categorySlug": "trees-palms",
+    "groups": [
+      "trees-palms"
+    ],
+    "sci": "Ficus benghalensis",
+    "syn": [
+      "Banyan Tree",
+      "Indian Banyan"
+    ],
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Great_banyan_tree_kol.jpg/960px-Great_banyan_tree_kol.jpg",
+    "summary": "Banyan (Ficus benghalensis) is a tree valued for its distinctive form and presence across gardens, landscapes, and natural ecosystems. A massive tropical tree recognised by its spreading crown and aerial prop roots.",
+    "file": "data/plants/banyan.json",
+    "accent": "#166534",
+    "surface": "#edf7f0",
+    "featured": false,
+    "status": "seed"
+  },
+  {
+    "title": "Begonia",
+    "slug": "begonia",
+    "category": "Flowering Plant",
+    "categorySlug": "flowering-plants",
+    "groups": [
+      "flowering-plants"
+    ],
+    "sci": "Begonia semperflorens",
+    "syn": [
+      "Wax Begonia",
+      "Fibrous Begonia"
+    ],
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Begonia_cucullata_%2817996084090%29.jpg/960px-Begonia_cucullata_%2817996084090%29.jpg",
+    "summary": "Begonia (Begonia semperflorens) is a flowering plant valued for its distinctive form and presence across gardens, landscapes, and natural ecosystems. A diverse ornamental plant grown for its attractive foliage and colourful flowers.",
+    "file": "data/plants/begonia.json",
+    "accent": "#be123c",
+    "surface": "#fff1f3",
+    "featured": false,
+    "status": "seed"
+  },
+  {
+    "title": "Bird of Paradise",
+    "slug": "bird-of-paradise",
+    "category": "Flowering Plant",
+    "categorySlug": "flowering-plants",
+    "groups": [
+      "flowering-plants"
+    ],
+    "sci": "Strelitzia reginae",
+    "syn": [
+      "Crane Flower",
+      "Bird's Tongue Flower"
+    ],
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Ave-do-para%C3%ADso%2C_Strelitzia_reginae%2C_em_Bag%C3%A9%2C_Rio_Grande_do_Sul%2C_Brasil_-_55211233712.jpg/960px-Ave-do-para%C3%ADso%2C_Strelitzia_reginae%2C_em_Bag%C3%A9%2C_Rio_Grande_do_Sul%2C_Brasil_-_55211233712.jpg",
+    "summary": "Bird of Paradise (Strelitzia reginae) is a flowering plant valued for its distinctive form and presence across gardens, landscapes, and natural ecosystems. An exotic ornamental plant with flowers resembling the head of a tropical bird.",
+    "file": "data/plants/bird-of-paradise.json",
+    "accent": "#be123c",
+    "surface": "#fff1f3",
+    "featured": false,
+    "status": "seed"
+  },
+  {
+    "title": "Bougainvillea",
+    "slug": "bougainvillea",
+    "category": "Flowering Climber",
+    "categorySlug": "flowering-plants",
+    "groups": [
+      "flowering-plants",
+      "indoor-climbers"
+    ],
+    "sci": "Bougainvillea glabra",
+    "syn": [
+      "bougainvillea flower",
+      "bougainvillea plant",
+      "paper flower",
+      "boganbel"
+    ],
+    "image": "https://images.pexels.com/photos/14817403/pexels-photo-14817403.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "summary": "A woody ornamental climber known for its brilliant and colourful flower-like bracts.",
+    "file": "data/plants/bougainvillea.json",
+    "accent": "#be123c",
+    "surface": "#fff1f3",
+    "featured": false,
+    "status": "published"
+  },
+  {
+    "title": "Butterfly Pea",
+    "slug": "butterfly-pea",
+    "category": "Flowering Climber",
+    "categorySlug": "flowering-plants",
+    "groups": [
+      "flowering-plants",
+      "indoor-climbers"
+    ],
+    "sci": "Clitoria ternatea",
+    "syn": [
+      "Blue Pea",
+      "Aparajita",
+      "Shankhpushpi"
+    ],
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Asian_pigeonwings_in_Bhopal_04.jpg/960px-Asian_pigeonwings_in_Bhopal_04.jpg",
+    "summary": "A tropical climbing legume with vivid blue flowers used traditionally as a natural colouring agent.",
+    "file": "data/plants/butterfly-pea.json",
+    "accent": "#be123c",
+    "surface": "#fff1f3",
+    "featured": false,
+    "status": "seed"
+  },
+  {
+    "title": "Cactus",
+    "slug": "cactus",
+    "category": "Succulent Plant",
+    "categorySlug": "succulents-cacti",
+    "groups": [
+      "succulents-cacti"
+    ],
+    "sci": "Echinopsis oxygona",
+    "syn": [
+      "Easter Lily Cactus",
+      "Hedgehog Cactus"
+    ],
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Echinopsis_oxygona_%285%29.jpg/960px-Echinopsis_oxygona_%285%29.jpg",
+    "summary": "Cactus (Echinopsis oxygona) is a succulent plant valued for its distinctive form and presence across gardens, landscapes, and natural ecosystems. A spiny succulent adapted to dry environments, with specialised water-storing stems.",
+    "file": "data/plants/cactus.json",
+    "accent": "#b45309",
+    "surface": "#fdf4eb",
+    "featured": false,
+    "status": "seed"
+  },
+  {
+    "title": "Calendula",
+    "slug": "calendula",
+    "category": "Flowering Plant",
+    "categorySlug": "flowering-plants",
+    "groups": [
+      "flowering-plants"
+    ],
+    "sci": "Calendula officinalis",
+    "syn": [
+      "Pot Marigold",
+      "Common Marigold"
+    ],
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Calendula_officinalis%2C_pot_marigold.JPG/960px-Calendula_officinalis%2C_pot_marigold.JPG",
+    "summary": "An annual herb with bright orange or yellow flowers, grown ornamentally and traditionally used in herbal preparations.",
+    "file": "data/plants/calendula.json",
+    "accent": "#be123c",
+    "surface": "#fff1f3",
+    "featured": false,
+    "status": "seed"
+  },
+  {
+    "title": "Camellia",
+    "slug": "camellia",
+    "category": "Flowering Shrub",
+    "categorySlug": "flowering-plants",
+    "groups": [
+      "flowering-plants",
+      "herbs-shrubs"
+    ],
+    "sci": "Camellia japonica",
+    "syn": [
+      "Japanese Camellia",
+      "Tsubaki"
+    ],
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Camellia_japonica_%27Pink_Perfection%27.jpg/960px-Camellia_japonica_%27Pink_Perfection%27.jpg",
+    "summary": "Camellia (Camellia japonica) is a flowering shrub valued for its distinctive form and presence across gardens, landscapes, and natural ecosystems. An evergreen shrub producing large, elegant flowers in several colours.",
+    "file": "data/plants/camellia.json",
+    "accent": "#be123c",
+    "surface": "#fff1f3",
+    "featured": false,
+    "status": "seed"
+  },
+  {
+    "title": "Canna Lily",
+    "slug": "canna-lily",
+    "category": "Flowering Plant",
+    "categorySlug": "flowering-plants",
+    "groups": [
+      "flowering-plants"
+    ],
+    "sci": "Canna indica",
+    "syn": [
+      "Indian Shot",
+      "Canna"
+    ],
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Canna_indica_BW_1.JPG/960px-Canna_indica_BW_1.JPG",
+    "summary": "Canna Lily (Canna indica) is a flowering plant valued for its distinctive form and presence across gardens, landscapes, and natural ecosystems. A tropical perennial with large leaves and vivid flowers.",
+    "file": "data/plants/canna-lily.json",
+    "accent": "#be123c",
+    "surface": "#fff1f3",
+    "featured": false,
+    "status": "seed"
+  },
+  {
+    "title": "Celosia",
+    "slug": "celosia",
+    "category": "Flowering Plant",
+    "categorySlug": "flowering-plants",
+    "groups": [
+      "flowering-plants"
+    ],
+    "sci": "Celosia argentea",
+    "syn": [
+      "Cockscomb",
+      "Plumed Celosia"
+    ],
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Celosia_argentea_flowering_q1.jpg/960px-Celosia_argentea_flowering_q1.jpg",
+    "summary": "Celosia (Celosia argentea) is a flowering plant valued for its distinctive form and presence across gardens, landscapes, and natural ecosystems. An ornamental annual known for its unusual plume-shaped or crested flower heads.",
+    "file": "data/plants/celosia.json",
+    "accent": "#be123c",
+    "surface": "#fff1f3",
+    "featured": false,
+    "status": "seed"
+  },
+  {
+    "title": "Chrysanthemum",
+    "slug": "chrysanthemum",
+    "category": "Flowering Plant",
+    "categorySlug": "flowering-plants",
+    "groups": [
+      "flowering-plants"
+    ],
+    "sci": "Chrysanthemum × morifolium",
+    "syn": [
+      "chrysanthemum flower",
+      "chrysanthemum plant",
+      "mum",
+      "garden mum"
+    ],
+    "image": "https://images.pexels.com/photos/2795605/pexels-photo-2795605.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "summary": "Florist's chrysanthemum ( Chrysanthemum × morifolium ) is a major ornamental flowering plant in the daisy family, Asteraceae . It is grown for its abundant flower heads, wide range of colours and many decorative forms.",
+    "file": "data/plants/chrysanthemum.json",
+    "accent": "#be123c",
+    "surface": "#fff1f3",
+    "featured": false,
+    "status": "published"
+  },
+  {
+    "title": "Coconut",
+    "slug": "coconut",
+    "category": "Palm",
+    "categorySlug": "trees-palms",
+    "groups": [
+      "trees-palms"
+    ],
+    "sci": "Cocos nucifera",
+    "syn": [
+      "Coconut Palm",
+      "Narkel"
+    ],
+    "image": "https://images.pexels.com/photos/5008822/pexels-photo-5008822.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "summary": "Coconut ( Cocos nucifera ) is a tropical palm valued for its many useful parts. Its large fruit supplies drinking water, edible kernel, oil and fibre, making it an important multipurpose crop.",
+    "file": "data/plants/coconut.json",
+    "accent": "#166534",
+    "surface": "#edf7f0",
+    "featured": false,
+    "status": "published"
+  },
+  {
+    "title": "Coriander",
+    "slug": "coriander",
+    "category": "Herb",
+    "categorySlug": "herbs-shrubs",
+    "groups": [
+      "herbs-shrubs"
+    ],
+    "sci": "Coriandrum sativum",
+    "syn": [
+      "Cilantro",
+      "Dhania",
+      "Dhonia"
+    ],
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Coriander_Seeds.jpg/960px-Coriander_Seeds.jpg",
+    "summary": "Coriander (Coriandrum sativum) is a herb valued for its distinctive form and presence across gardens, landscapes, and natural ecosystems. An annual herb grown for its aromatic leaves and seeds, both widely used in cooking.",
+    "file": "data/plants/coriander.json",
+    "accent": "#15803d",
+    "surface": "#eef9f1",
+    "featured": false,
+    "status": "seed"
+  },
+  {
+    "title": "Cosmos",
+    "slug": "cosmos",
+    "category": "Flowering Plant",
+    "categorySlug": "flowering-plants",
+    "groups": [
+      "flowering-plants"
+    ],
+    "sci": "Cosmos bipinnatus",
+    "syn": [
+      "Garden Cosmos",
+      "Mexican Aster"
+    ],
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Cosmos_bipinnatus_pink%2C_Burdwan%2C_West_Bengal%2C_India_10_01_2013.jpg/960px-Cosmos_bipinnatus_pink%2C_Burdwan%2C_West_Bengal%2C_India_10_01_2013.jpg",
+    "summary": "Cosmos is a graceful annual flowering plant in the daisy family, Asteraceae. It is admired for finely divided foliage and simple, daisy-like flowers carried on slender stems.",
+    "file": "data/plants/cosmos.json",
+    "accent": "#be123c",
+    "surface": "#fff1f3",
+    "featured": false,
+    "status": "published"
+  },
+  {
+    "title": "Crown of Thorns",
+    "slug": "crown-of-thorns",
+    "category": "Succulent Shrub",
+    "categorySlug": "herbs-shrubs",
+    "groups": [
+      "herbs-shrubs",
+      "succulents-cacti"
+    ],
+    "sci": "Euphorbia milii",
+    "syn": [
+      "Christ Plant",
+      "Christ Thorn"
+    ],
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Euphorbia_Milii_flowers.jpg/960px-Euphorbia_Milii_flowers.jpg",
+    "summary": "Crown of Thorns (Euphorbia milii) is a succulent shrub valued for its distinctive form and presence across gardens, landscapes, and natural ecosystems. A thorny succulent shrub with small colourful bracts surrounding its flowers.",
+    "file": "data/plants/crown-of-thorns.json",
+    "accent": "#b45309",
+    "surface": "#fdf4eb",
+    "featured": false,
+    "status": "seed"
+  },
+  {
+    "title": "Curry Leaf",
+    "slug": "curry-leaf",
+    "category": "Herb",
+    "categorySlug": "herbs-shrubs",
+    "groups": [
+      "herbs-shrubs"
+    ],
+    "sci": "Bergera koenigii",
+    "syn": [
+      "Murraya koenigii",
+      "Curry Tree",
+      "Sweet Neem"
+    ],
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Curry_Trees.jpg/960px-Curry_Trees.jpg",
+    "summary": "Curry Leaf (Bergera koenigii) is a herb valued for its distinctive form and presence across gardens, landscapes, and natural ecosystems. A small aromatic tree whose leaves are widely used as a culinary seasoning.",
+    "file": "data/plants/curry-leaf.json",
+    "accent": "#15803d",
+    "surface": "#eef9f1",
+    "featured": false,
+    "status": "seed"
+  },
+  {
+    "title": "Daffodil",
+    "slug": "daffodil",
+    "category": "Flowering Plant",
+    "categorySlug": "flowering-plants",
+    "groups": [
+      "flowering-plants"
+    ],
+    "sci": "Narcissus pseudonarcissus",
+    "syn": [
+      "Wild Daffodil",
+      "Lent Lily"
+    ],
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Narcissus_pseudonarcissus_flower_300303.jpg/960px-Narcissus_pseudonarcissus_flower_300303.jpg",
+    "summary": "Daffodil (Narcissus pseudonarcissus) is a flowering plant valued for its distinctive form and presence across gardens, landscapes, and natural ecosystems. A spring-flowering bulbous plant with a distinctive trumpet-shaped central corona.",
+    "file": "data/plants/daffodil.json",
+    "accent": "#be123c",
+    "surface": "#fff1f3",
+    "featured": false,
+    "status": "seed"
+  },
+  {
+    "title": "Dahlia",
+    "slug": "dahlia",
+    "category": "Flowering Plant",
+    "categorySlug": "flowering-plants",
+    "groups": [
+      "flowering-plants"
+    ],
+    "sci": "Dahlia pinnata",
+    "syn": [
+      "dahlia flower",
+      "dahlia plant"
+    ],
+    "image": "https://images.pexels.com/photos/36449814/pexels-photo-36449814.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "summary": "Dahlia ( Dahlia pinnata ) is a tuberous perennial flowering plant in the daisy family, Asteraceae . It is cultivated for its showy flower heads, which occur in a remarkable range of sizes, shapes and colours.",
+    "file": "data/plants/dahlia.json",
+    "accent": "#be123c",
+    "surface": "#fff1f3",
+    "featured": false,
+    "status": "published"
+  },
+  {
+    "title": "Date Palm",
+    "slug": "date-palm",
+    "category": "Fruit Palm",
+    "categorySlug": "fruit-plants",
+    "groups": [
+      "fruit-plants",
+      "trees-palms"
+    ],
+    "sci": "Phoenix dactylifera",
+    "syn": [
+      "Date Tree",
+      "Khejur",
+      "Khejur Gach"
+    ],
+    "image": "https://images.pexels.com/photos/10067548/pexels-photo-10067548.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "summary": "Date palm ( Phoenix dactylifera ) is a tall palm cultivated for its sweet fruits, known as dates. It has been important in the agriculture, food traditions and economies of arid regions for thousands of years.",
+    "file": "data/plants/date-palm.json",
+    "accent": "#c26b0c",
+    "surface": "#fef5e8",
+    "featured": false,
+    "status": "published"
+  },
+  {
+    "title": "Desert Rose",
+    "slug": "desert-rose",
+    "category": "Succulent Shrub",
+    "categorySlug": "herbs-shrubs",
+    "groups": [
+      "herbs-shrubs",
+      "succulents-cacti"
+    ],
+    "sci": "Adenium obesum",
+    "syn": [
+      "Adenium",
+      "Sabi Star"
+    ],
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Adenium_obesum_socotranum_-_Morten_Ross_-_1859603.jpeg/960px-Adenium_obesum_socotranum_-_Morten_Ross_-_1859603.jpeg",
+    "summary": "Desert Rose (Adenium obesum) is a succulent shrub valued for its distinctive form and presence across gardens, landscapes, and natural ecosystems. A drought-tolerant succulent shrub with a swollen stem and attractive flowers.",
+    "file": "data/plants/desert-rose.json",
+    "accent": "#b45309",
+    "surface": "#fdf4eb",
+    "featured": false,
+    "status": "seed"
+  },
+  {
+    "title": "Dianthus",
+    "slug": "dianthus",
+    "category": "Flowering Plant",
+    "categorySlug": "flowering-plants",
+    "groups": [
+      "flowering-plants"
+    ],
+    "sci": "Dianthus caryophyllus",
+    "syn": [
+      "Carnation",
+      "Clove Pink"
+    ],
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/W_carnation4051.jpg/960px-W_carnation4051.jpg",
+    "summary": "Dianthus (Dianthus caryophyllus) is a flowering plant valued for its distinctive form and presence across gardens, landscapes, and natural ecosystems. A popular flowering plant with fragrant, often fringed petals.",
+    "file": "data/plants/dianthus.json",
+    "accent": "#be123c",
+    "surface": "#fff1f3",
+    "featured": false,
+    "status": "seed"
+  },
+  {
+    "title": "Dragon Fruit",
+    "slug": "dragon-fruit",
+    "category": "Fruit Cactus",
+    "categorySlug": "fruit-plants",
+    "groups": [
+      "fruit-plants",
+      "succulents-cacti"
+    ],
+    "sci": "Selenicereus undatus",
+    "syn": [
+      "Pitaya",
+      "Pitahaya",
+      "Strawberry Pear"
+    ],
+    "image": "https://images.pexels.com/photos/11760089/pexels-photo-11760089.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "summary": "Dragon fruit, also called pitaya, is produced by climbing cactus species in the genus Selenicereus . The fruit is recognised by its bright pink or red skin, leafy-looking scales and sweet flesh dotted with tiny black seeds.",
+    "file": "data/plants/dragon-fruit.json",
+    "accent": "#c26b0c",
+    "surface": "#fef5e8",
+    "featured": false,
+    "status": "published"
+  },
+  {
+    "title": "Drumstick Tree",
+    "slug": "drumstick-tree",
+    "category": "Medicinal Tree",
+    "categorySlug": "trees-palms",
+    "groups": [
+      "trees-palms"
+    ],
+    "sci": "Moringa oleifera",
+    "syn": [
+      "Moringa",
+      "Sajina",
+      "Horseradish Tree"
+    ],
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/DrumstickFlower.jpg/960px-DrumstickFlower.jpg",
+    "summary": "Drumstick Tree (Moringa oleifera) is a medicinal tree valued for its distinctive form and presence across gardens, landscapes, and natural ecosystems. A fast-growing tree whose leaves, flowers and pods are widely used as food.",
+    "file": "data/plants/drumstick-tree.json",
+    "accent": "#15803d",
+    "surface": "#eef9f1",
+    "featured": false,
+    "status": "seed"
+  },
+  {
+    "title": "Echeveria",
+    "slug": "echeveria",
+    "category": "Succulent Plant",
+    "categorySlug": "succulents-cacti",
+    "groups": [
+      "succulents-cacti"
+    ],
+    "sci": "Echeveria elegans",
+    "syn": [
+      "Mexican Snowball",
+      "White Mexican Rose"
+    ],
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Echeveria_elegans_-_1.png/960px-Echeveria_elegans_-_1.png",
+    "summary": "Echeveria (Echeveria elegans) is a succulent plant valued for its distinctive form and presence across gardens, landscapes, and natural ecosystems. A rosette-forming succulent widely cultivated for its attractive geometric appearance.",
+    "file": "data/plants/echeveria.json",
+    "accent": "#b45309",
+    "surface": "#fdf4eb",
+    "featured": false,
+    "status": "seed"
+  },
+  {
+    "title": "Fiddle-leaf Fig",
+    "slug": "fiddle-leaf-fig",
+    "category": "Indoor Plant",
+    "categorySlug": "indoor-climbers",
+    "groups": [
+      "indoor-climbers"
+    ],
+    "sci": "Ficus lyrata",
+    "syn": [
+      "Banjo Fig",
+      "Fiddle Leaf"
+    ],
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Starr_031108-0130_Ficus_lyrata.jpg/960px-Starr_031108-0130_Ficus_lyrata.jpg",
+    "summary": "Fiddle-leaf Fig (Ficus lyrata) is a indoor plant valued for its distinctive form and presence across gardens, landscapes, and natural ecosystems. A tropical evergreen tree with large, violin-shaped leaves.",
+    "file": "data/plants/fiddle-leaf-fig.json",
+    "accent": "#047857",
+    "surface": "#ecfaf4",
+    "featured": false,
+    "status": "seed"
+  },
+  {
+    "title": "Freesia",
+    "slug": "freesia",
+    "category": "Flowering Plant",
+    "categorySlug": "flowering-plants",
+    "groups": [
+      "flowering-plants"
+    ],
+    "sci": "Freesia refracta",
+    "syn": [
+      "Common Freesia"
+    ],
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/FreesiaRefracta1.JPG/960px-FreesiaRefracta1.JPG",
+    "summary": "Freesia (Freesia refracta) is a flowering plant valued for its distinctive form and presence across gardens, landscapes, and natural ecosystems. A bulbous flowering plant appreciated for its colourful and fragrant blooms.",
+    "file": "data/plants/freesia.json",
+    "accent": "#be123c",
+    "surface": "#fff1f3",
+    "featured": false,
+    "status": "seed"
+  },
+  {
+    "title": "Gaillardia",
+    "slug": "gaillardia",
+    "category": "Flowering Plant",
+    "categorySlug": "flowering-plants",
+    "groups": [
+      "flowering-plants"
+    ],
+    "sci": "Gaillardia pulchella",
+    "syn": [
+      "Firewheel",
+      "Indian Blanket"
+    ],
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Gaillardia_in_Aspen_%2891273%29.jpg/960px-Gaillardia_in_Aspen_%2891273%29.jpg",
+    "summary": "Gaillardia (Gaillardia pulchella) is a flowering plant valued for its distinctive form and presence across gardens, landscapes, and natural ecosystems. A drought-tolerant flowering plant with striking red and yellow daisy-like blooms.",
+    "file": "data/plants/gaillardia.json",
+    "accent": "#be123c",
+    "surface": "#fff1f3",
+    "featured": false,
+    "status": "seed"
+  },
+  {
+    "title": "Gardenia",
+    "slug": "gardenia",
+    "category": "Flowering Shrub",
+    "categorySlug": "flowering-plants",
+    "groups": [
+      "flowering-plants",
+      "herbs-shrubs"
+    ],
+    "sci": "Gardenia jasminoides",
+    "syn": [
+      "Cape Jasmine",
+      "Gandharaj"
+    ],
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Gardenia_jasminoides_flower_Argentina.jpg/960px-Gardenia_jasminoides_flower_Argentina.jpg",
+    "summary": "Gardenia (Gardenia jasminoides) is a flowering shrub valued for its distinctive form and presence across gardens, landscapes, and natural ecosystems. An evergreen shrub valued for its glossy leaves and intensely fragrant white flowers.",
+    "file": "data/plants/gardenia.json",
+    "accent": "#be123c",
+    "surface": "#fff1f3",
+    "featured": false,
+    "status": "seed"
+  },
+  {
+    "title": "Geranium",
+    "slug": "geranium",
+    "category": "Flowering Plant",
+    "categorySlug": "flowering-plants",
+    "groups": [
+      "flowering-plants"
+    ],
+    "sci": "Pelargonium zonale",
+    "syn": [
+      "Zonal Geranium",
+      "Garden Geranium"
+    ],
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Pelargonium_zonale_in_wild.jpg/960px-Pelargonium_zonale_in_wild.jpg",
+    "summary": "The familiar garden geranium is usually a member of the genus Pelargonium, rather than the true genus Geranium. Zonal pelargoniums are popular ornamental plants valued for rounded leaves and clusters of bright flowers.",
+    "file": "data/plants/geranium.json",
+    "accent": "#be123c",
+    "surface": "#fff1f3",
+    "featured": false,
+    "status": "published"
+  },
+  {
+    "title": "Gladiolus",
+    "slug": "gladiolus",
+    "category": "Flowering Plant",
+    "categorySlug": "flowering-plants",
+    "groups": [
+      "flowering-plants"
+    ],
+    "sci": "Gladiolus dalenii",
+    "syn": [
+      "Sword Lily",
+      "Gladiola"
+    ],
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Gladiolus_dalenii_1DS-II_1-7221.png/960px-Gladiolus_dalenii_1DS-II_1-7221.png",
+    "summary": "Gladiolus (Gladiolus dalenii) is a flowering plant valued for its distinctive form and presence across gardens, landscapes, and natural ecosystems. A corm-producing plant with tall flower spikes and striking blossoms.",
+    "file": "data/plants/gladiolus.json",
+    "accent": "#be123c",
+    "surface": "#fff1f3",
+    "featured": false,
+    "status": "seed"
+  },
+  {
+    "title": "Grape",
+    "slug": "grape",
+    "category": "Fruit Climber",
+    "categorySlug": "fruit-plants",
+    "groups": [
+      "fruit-plants",
+      "indoor-climbers"
+    ],
+    "sci": "Vitis vinifera",
+    "syn": [
+      "Grapevine",
+      "Common Grape",
+      "Angur"
+    ],
+    "image": "https://images.pexels.com/photos/28250975/pexels-photo-28250975.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "summary": "Grape ( Vitis vinifera ) is a woody climbing vine cultivated for clusters of edible berries. It is one of the oldest domesticated fruit crops and has a long history in food, trade and agriculture.",
+    "file": "data/plants/grape.json",
+    "accent": "#c26b0c",
+    "surface": "#fef5e8",
+    "featured": false,
+    "status": "published"
+  },
+  {
+    "title": "Guava",
+    "slug": "guava",
+    "category": "Fruit Tree",
+    "categorySlug": "fruit-plants",
+    "groups": [
+      "fruit-plants",
+      "trees-palms"
+    ],
+    "sci": "Psidium guajava",
+    "syn": [
+      "Common Guava",
+      "Peyara"
+    ],
+    "image": "https://images.pexels.com/photos/32650716/pexels-photo-32650716.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "summary": "Guava ( Psidium guajava ) is a small tropical fruit tree valued for its aromatic fruit, adaptability and nutritional importance. It is widely grown in home gardens and commercial orchards.",
+    "file": "data/plants/guava.json",
+    "accent": "#c26b0c",
+    "surface": "#fef5e8",
+    "featured": false,
+    "status": "published"
+  },
+  {
+    "title": "Hellebore",
+    "slug": "hellebore",
+    "category": "Flowering Plant",
+    "categorySlug": "flowering-plants",
+    "groups": [
+      "flowering-plants"
+    ],
+    "sci": "Helleborus niger",
+    "syn": [
+      "Christmas Rose",
+      "Black Hellebore"
+    ],
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Helleborus_niger_Kaiser.jpg/960px-Helleborus_niger_Kaiser.jpg",
+    "summary": "Hellebore (Helleborus niger) is a flowering plant valued for its distinctive form and presence across gardens, landscapes, and natural ecosystems. A shade-tolerant perennial with distinctive flowers that bloom in cooler seasons.",
+    "file": "data/plants/hellebore.json",
+    "accent": "#be123c",
+    "surface": "#fff1f3",
+    "featured": false,
+    "status": "seed"
+  },
+  {
+    "title": "Hibiscus",
+    "slug": "hibiscus",
+    "category": "Flowering Shrub",
+    "categorySlug": "flowering-plants",
+    "groups": [
+      "flowering-plants",
+      "herbs-shrubs"
+    ],
+    "sci": "Hibiscus rosa-sinensis",
+    "syn": [
+      "hibiscus flower",
+      "hibiscus plant",
+      "joba",
+      "china rose"
+    ],
+    "image": "./src/assets/images/species_hibiscus_1798024041572.jpg",
+    "summary": "An evergreen tropical shrub known for its large, colourful flowers.",
+    "file": "data/plants/hibiscus.json",
+    "accent": "#be123c",
+    "surface": "#fff1f3",
+    "featured": true,
+    "status": "published"
+  },
+  {
+    "title": "Holy Basil",
+    "slug": "holy-basil",
+    "category": "Medicinal Herb",
+    "categorySlug": "herbs-shrubs",
+    "groups": [
+      "herbs-shrubs"
+    ],
+    "sci": "Ocimum tenuiflorum",
+    "syn": [
+      "Tulsi",
+      "Sacred Basil"
+    ],
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Tulsi_or_Tulasi_Holy_basil.jpg/960px-Tulsi_or_Tulasi_Holy_basil.jpg",
+    "summary": "Holy Basil (Ocimum tenuiflorum) is a medicinal herb valued for its distinctive form and presence across gardens, landscapes, and natural ecosystems. An aromatic herb with a long history of traditional medicinal and cultural use.",
+    "file": "data/plants/holy-basil.json",
+    "accent": "#15803d",
+    "surface": "#eef9f1",
+    "featured": false,
+    "status": "seed"
+  },
+  {
+    "title": "Hydrangea",
+    "slug": "hydrangea",
+    "category": "Flowering Shrub",
+    "categorySlug": "flowering-plants",
+    "groups": [
+      "flowering-plants",
+      "herbs-shrubs"
+    ],
+    "sci": "Hydrangea macrophylla",
+    "syn": [
+      "Bigleaf Hydrangea",
+      "French Hydrangea"
+    ],
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Hydrangea_macrophylla_-_Hortensia_hydrangea.jpg/960px-Hydrangea_macrophylla_-_Hortensia_hydrangea.jpg",
+    "summary": "An ornamental shrub with large flower clusters whose colour can vary with soil conditions.",
+    "file": "data/plants/hydrangea.json",
+    "accent": "#be123c",
+    "surface": "#fff1f3",
+    "featured": false,
+    "status": "seed"
+  },
+  {
+    "title": "Impatiens",
+    "slug": "impatiens",
+    "category": "Flowering Plant",
+    "categorySlug": "flowering-plants",
+    "groups": [
+      "flowering-plants"
+    ],
+    "sci": "Impatiens walleriana",
+    "syn": [
+      "Busy Lizzie",
+      "Sultana"
+    ],
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/Impatienswalleriana.jpg/960px-Impatienswalleriana.jpg",
+    "summary": "Impatiens (Impatiens walleriana) is a flowering plant valued for its distinctive form and presence across gardens, landscapes, and natural ecosystems. A shade-tolerant flowering plant producing abundant blooms in many colours.",
+    "file": "data/plants/impatiens.json",
+    "accent": "#be123c",
+    "surface": "#fff1f3",
+    "featured": false,
+    "status": "seed"
+  },
+  {
+    "title": "Indian Gooseberry",
+    "slug": "indian-gooseberry",
+    "category": "Medicinal Tree",
+    "categorySlug": "trees-palms",
+    "groups": [
+      "trees-palms"
+    ],
+    "sci": "Phyllanthus emblica",
+    "syn": [
+      "Amla",
+      "Amalaki"
+    ],
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Phyllanthus_officinalis.jpg/960px-Phyllanthus_officinalis.jpg",
+    "summary": "A small deciduous tree producing sour fruits traditionally used in food and herbal preparations.",
+    "file": "data/plants/indian-gooseberry.json",
+    "accent": "#15803d",
+    "surface": "#eef9f1",
+    "featured": false,
+    "status": "seed"
+  },
+  {
+    "title": "Iris",
+    "slug": "iris",
+    "category": "Flowering Plant",
+    "categorySlug": "flowering-plants",
+    "groups": [
+      "flowering-plants"
+    ],
+    "sci": "Iris germanica",
+    "syn": [
+      "Bearded Iris",
+      "German Iris"
+    ],
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Iris_Germanica_2012-2.jpg/960px-Iris_Germanica_2012-2.jpg",
+    "summary": "Iris (Iris germanica) is a flowering plant valued for its distinctive form and presence across gardens, landscapes, and natural ecosystems. An ornamental perennial recognised by its distinctive three-part flowers.",
+    "file": "data/plants/iris.json",
+    "accent": "#be123c",
+    "surface": "#fff1f3",
+    "featured": false,
+    "status": "seed"
+  },
+  {
+    "title": "Ixora",
+    "slug": "ixora",
+    "category": "Flowering Shrub",
+    "categorySlug": "flowering-plants",
+    "groups": [
+      "flowering-plants",
+      "herbs-shrubs"
+    ],
+    "sci": "Ixora coccinea",
+    "syn": [
+      "jungle geranium",
+      "jungle flame",
+      "flame of the woods",
+      "rangan"
+    ],
+    "image": "./src/assets/images/species_ixora_1798024040807.jpg",
+    "summary": "Ixora is a genus of tropical flowering plants belonging to the family Rubiaceae . One of its best-known species is Ixora coccinea , commonly called jungle geranium, flame of the woods, or jungle flame.",
+    "file": "data/plants/ixora.json",
+    "accent": "#c2362b",
+    "surface": "#fdf1ef",
+    "featured": true,
+    "status": "published"
+  },
+  {
+    "title": "Jackfruit",
+    "slug": "jackfruit",
+    "category": "Fruit Tree",
+    "categorySlug": "fruit-plants",
+    "groups": [
+      "fruit-plants",
+      "trees-palms"
+    ],
+    "sci": "Artocarpus heterophyllus",
+    "syn": [
+      "Kathal",
+      "Kanthal"
+    ],
+    "image": "https://images.pexels.com/photos/37541294/pexels-photo-37541294.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "summary": "Jackfruit ( Artocarpus heterophyllus ) is a large tropical evergreen tree famous for producing very large fruits directly from its trunk and major branches. It is the national fruit of Bangladesh.",
+    "file": "data/plants/jackfruit.json",
+    "accent": "#c26b0c",
+    "surface": "#fef5e8",
+    "featured": false,
+    "status": "published"
+  },
+  {
+    "title": "Jade Plant",
+    "slug": "jade-plant",
+    "category": "Succulent Plant",
+    "categorySlug": "succulents-cacti",
+    "groups": [
+      "succulents-cacti"
+    ],
+    "sci": "Crassula ovata",
+    "syn": [
+      "Money Tree",
+      "Lucky Plant"
+    ],
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Crassula_ovata_700.jpg/960px-Crassula_ovata_700.jpg",
+    "summary": "Jade Plant (Crassula ovata) is a succulent plant valued for its distinctive form and presence across gardens, landscapes, and natural ecosystems. A succulent shrub with thick branches and fleshy oval leaves.",
+    "file": "data/plants/jade-plant.json",
+    "accent": "#b45309",
+    "surface": "#fdf4eb",
+    "featured": false,
+    "status": "seed"
+  },
+  {
+    "title": "Jamun",
+    "slug": "jamun",
+    "category": "Fruit Tree",
+    "categorySlug": "fruit-plants",
+    "groups": [
+      "fruit-plants",
+      "trees-palms"
+    ],
+    "sci": "Syzygium cumini",
+    "syn": [
+      "Java Plum",
+      "Black Plum",
+      "Indian Blackberry"
+    ],
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Syzygium_cumini_Bra30.png/960px-Syzygium_cumini_Bra30.png",
+    "summary": "Jamun (Syzygium cumini) is a fruit tree valued for its distinctive form and presence across gardens, landscapes, and natural ecosystems. A tropical evergreen tree producing dark purple edible fruits.",
+    "file": "data/plants/jamun.json",
+    "accent": "#c26b0c",
+    "surface": "#fef5e8",
+    "featured": false,
+    "status": "seed"
+  },
+  {
+    "title": "Jasmine",
+    "slug": "jasmine",
+    "category": "Flowering Shrub",
+    "categorySlug": "flowering-plants",
+    "groups": [
+      "flowering-plants",
+      "herbs-shrubs"
+    ],
+    "sci": "Jasminum sambac",
+    "syn": [
+      "jasmine flower",
+      "jasmine plant",
+      "beli",
+      "mogra",
+      "arabian jasmine"
+    ],
+    "image": "./src/assets/images/species_jasmine_1798025252423.jpg",
+    "summary": "A fragrant flowering shrub widely cultivated for its beautiful white flowers.",
+    "file": "data/plants/jasmine.json",
+    "accent": "#047857",
+    "surface": "#ecfdf5",
+    "featured": false,
+    "status": "published"
+  },
+  {
+    "title": "Jujube",
+    "slug": "jujube",
+    "category": "Fruit Tree",
+    "categorySlug": "fruit-plants",
+    "groups": [
+      "fruit-plants",
+      "trees-palms"
+    ],
+    "sci": "Ziziphus mauritiana",
+    "syn": [
+      "Indian Jujube",
+      "Ber",
+      "Boroi"
+    ],
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Ziziphus_mauritiana_-_Jujube.jpg/960px-Ziziphus_mauritiana_-_Jujube.jpg",
+    "summary": "Jujube (Ziziphus mauritiana) is a fruit tree valued for its distinctive form and presence across gardens, landscapes, and natural ecosystems. A hardy tropical tree producing sweet or sour edible fruits.",
+    "file": "data/plants/jujube.json",
+    "accent": "#c26b0c",
+    "surface": "#fef5e8",
+    "featured": false,
+    "status": "seed"
+  },
+  {
+    "title": "Kalanchoe",
+    "slug": "kalanchoe",
+    "category": "Succulent Plant",
+    "categorySlug": "succulents-cacti",
+    "groups": [
+      "succulents-cacti"
+    ],
+    "sci": "Kalanchoe blossfeldiana",
+    "syn": [
+      "Flaming Katy",
+      "Christmas Kalanchoe"
+    ],
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Kalanchoe_blossfeldiana_3.jpg/960px-Kalanchoe_blossfeldiana_3.jpg",
+    "summary": "Kalanchoe (Kalanchoe blossfeldiana) is a succulent plant valued for its distinctive form and presence across gardens, landscapes, and natural ecosystems. A compact succulent known for its clusters of long-lasting colourful flowers.",
+    "file": "data/plants/kalanchoe.json",
+    "accent": "#b45309",
+    "surface": "#fdf4eb",
+    "featured": false,
+    "status": "seed"
+  },
+  {
+    "title": "Lavender",
+    "slug": "lavender",
+    "category": "Herb",
+    "categorySlug": "herbs-shrubs",
+    "groups": [
+      "herbs-shrubs"
+    ],
+    "sci": "Lavandula angustifolia",
+    "syn": [
+      "English Lavender",
+      "Common Lavender"
+    ],
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/Lavandula_angustifolia_in_Sedovo_1.jpg/960px-Lavandula_angustifolia_in_Sedovo_1.jpg",
+    "summary": "Lavender is an aromatic evergreen subshrub in the mint family, Lamiaceae. It is recognised by its narrow grey-green leaves and spikes of small, usually violet-blue flowers.",
+    "file": "data/plants/lavender.json",
+    "accent": "#15803d",
+    "surface": "#eef9f1",
+    "featured": false,
+    "status": "published"
+  },
+  {
+    "title": "Lemon",
+    "slug": "lemon",
+    "category": "Fruit Tree",
+    "categorySlug": "fruit-plants",
+    "groups": [
+      "fruit-plants",
+      "trees-palms"
+    ],
+    "sci": "Citrus limon",
+    "syn": [
+      "Common Lemon",
+      "Kagzi Lebu"
+    ],
+    "image": "https://images.pexels.com/photos/2872846/pexels-photo-2872846.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "summary": "Lemon ( Citrus limon ) is a small evergreen citrus tree cultivated for its acidic, aromatic fruits. Its yellow fruits are used widely in cooking, beverages and food preservation.",
+    "file": "data/plants/lemon.json",
+    "accent": "#c26b0c",
+    "surface": "#fef5e8",
+    "featured": false,
+    "status": "published"
+  },
+  {
+    "title": "Lemongrass",
+    "slug": "lemongrass",
+    "category": "Herb",
+    "categorySlug": "herbs-shrubs",
+    "groups": [
+      "herbs-shrubs"
+    ],
+    "sci": "Cymbopogon citratus",
+    "syn": [
+      "West Indian Lemongrass",
+      "Citronella Grass"
+    ],
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Gardenology.org-IMG_2892_rbgs11jan.jpg/960px-Gardenology.org-IMG_2892_rbgs11jan.jpg",
+    "summary": "Lemongrass (Cymbopogon citratus) is a herb valued for its distinctive form and presence across gardens, landscapes, and natural ecosystems. A tropical aromatic grass cultivated for its lemon-scented leaves and culinary uses.",
+    "file": "data/plants/lemongrass.json",
+    "accent": "#15803d",
+    "surface": "#eef9f1",
+    "featured": false,
+    "status": "seed"
+  },
+  {
+    "title": "Lily",
+    "slug": "lily",
+    "category": "Flowering Plant",
+    "categorySlug": "flowering-plants",
+    "groups": [
+      "flowering-plants"
+    ],
+    "sci": "Lilium candidum",
+    "syn": [
+      "White Lily",
+      "Madonna Lily",
+      "True Lily"
+    ],
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/ShoshanTzachor-2-wiki-Zachi-Evenor.jpg/960px-ShoshanTzachor-2-wiki-Zachi-Evenor.jpg",
+    "summary": "True lilies are flowering plants in the genus Lilium , family Liliaceae . The Madonna lily, Lilium candidum , is a well-known species recognised by its fragrant white flowers and long history of cultivation.",
+    "file": "data/plants/lily.json",
+    "accent": "#be123c",
+    "surface": "#fff1f3",
+    "featured": false,
+    "status": "published"
+  },
+  {
+    "title": "Litchi",
+    "slug": "litchi",
+    "category": "Fruit Tree",
+    "categorySlug": "fruit-plants",
+    "groups": [
+      "fruit-plants",
+      "trees-palms"
+    ],
+    "sci": "Litchi chinensis",
+    "syn": [
+      "Lychee",
+      "Lichi"
+    ],
+    "image": "https://images.pexels.com/photos/2161935/pexels-photo-2161935.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "summary": "Litchi (Litchi chinensis) is a fruit tree valued for its distinctive form and presence across gardens, landscapes, and natural ecosystems. A subtropical evergreen tree cultivated for its sweet, juicy fruits.",
+    "file": "data/plants/litchi.json",
+    "accent": "#c26b0c",
+    "surface": "#fef5e8",
+    "featured": false,
+    "status": "seed"
+  },
+  {
+    "title": "Lotus",
+    "slug": "lotus",
+    "category": "Aquatic Plant",
+    "categorySlug": "flowering-plants",
+    "groups": [
+      "flowering-plants"
+    ],
+    "sci": "Nelumbo nucifera",
+    "syn": [
+      "Sacred Lotus",
+      "Indian Lotus",
+      "Padma"
+    ],
+    "image": "./src/assets/images/species_lotus_1798024041226.jpg",
+    "summary": "A beautiful aquatic plant with large floating leaves and distinctive flowers.",
+    "file": "data/plants/lotus.json",
+    "accent": "#0f766e",
+    "surface": "#effaf8",
+    "featured": true,
+    "status": "published"
+  },
+  {
+    "title": "Madhabilata",
+    "slug": "madhabilata",
+    "category": "Flowering Climber",
+    "categorySlug": "flowering-plants",
+    "groups": [
+      "flowering-plants",
+      "indoor-climbers"
+    ],
+    "sci": "Hiptage benghalensis",
+    "syn": [
+      "Helicopter Flower",
+      "Bengal Clock Vine"
+    ],
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Hiptage_benghalensis_011.JPG/960px-Hiptage_benghalensis_011.JPG",
+    "summary": "Madhabilata (Hiptage benghalensis) is a flowering climber valued for its distinctive form and presence across gardens, landscapes, and natural ecosystems. A tropical woody climber known for fragrant flowers and distinctive winged fruits.",
+    "file": "data/plants/madhabilata.json",
+    "accent": "#be123c",
+    "surface": "#fff1f3",
+    "featured": false,
+    "status": "seed"
+  },
+  {
+    "title": "Magnolia",
+    "slug": "magnolia",
+    "category": "Flowering Tree",
+    "categorySlug": "flowering-plants",
+    "groups": [
+      "flowering-plants",
+      "trees-palms"
+    ],
+    "sci": "Magnolia grandiflora",
+    "syn": [
+      "Southern Magnolia",
+      "Bull Bay"
+    ],
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Magn%C3%B2lia_a_Verbania.JPG/960px-Magn%C3%B2lia_a_Verbania.JPG",
+    "summary": "Magnolia (Magnolia grandiflora) is a flowering tree valued for its distinctive form and presence across gardens, landscapes, and natural ecosystems. A tree with large, fragrant flowers and glossy evergreen foliage.",
+    "file": "data/plants/magnolia.json",
+    "accent": "#166534",
+    "surface": "#edf7f0",
+    "featured": false,
+    "status": "seed"
+  },
+  {
+    "title": "Mango",
+    "slug": "mango",
+    "category": "Fruit Tree",
+    "categorySlug": "fruit-plants",
+    "groups": [
+      "fruit-plants",
+      "trees-palms"
+    ],
+    "sci": "Mangifera indica",
+    "syn": [
+      "mango tree",
+      "aam",
+      "mango plant"
+    ],
+    "image": "./src/assets/images/species_mango_1798024041105.jpg",
+    "summary": "The mango ( Mangifera indica ) is a tropical evergreen tree belonging to the family Anacardiaceae . It is cultivated for its sweet, fleshy fruits, which are eaten fresh and used in a wide variety of foods and beverages.",
+    "file": "data/plants/mango.json",
+    "accent": "#c26b0c",
+    "surface": "#fef5e8",
+    "featured": true,
+    "status": "published"
+  },
+  {
+    "title": "Marigold",
+    "slug": "marigold",
+    "category": "Flowering Plant",
+    "categorySlug": "flowering-plants",
+    "groups": [
+      "flowering-plants"
+    ],
+    "sci": "Tagetes",
+    "syn": [
+      "genda",
+      "genda phool",
+      "african marigold",
+      "tagetes"
+    ],
+    "image": "./src/assets/images/species_marigold_1798024041531.jpg",
+    "summary": "A popular flowering plant recognized for its bright orange and yellow flowers.",
+    "file": "data/plants/marigold.json",
+    "accent": "#d97706",
+    "surface": "#fffbeb",
+    "featured": true,
+    "status": "published"
+  },
+  {
+    "title": "Mint",
+    "slug": "mint",
+    "category": "Herb",
+    "categorySlug": "herbs-shrubs",
+    "groups": [
+      "herbs-shrubs"
+    ],
+    "sci": "Mentha spicata",
+    "syn": [
+      "Spearmint",
+      "Pudina"
+    ],
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Minze.jpg/960px-Minze.jpg",
+    "summary": "Mint (Mentha spicata) is a herb valued for its distinctive form and presence across gardens, landscapes, and natural ecosystems. An aromatic herb cultivated for its fragrant leaves and culinary uses.",
+    "file": "data/plants/mint.json",
+    "accent": "#15803d",
+    "surface": "#eef9f1",
+    "featured": false,
+    "status": "seed"
+  },
+  {
+    "title": "Money Plant",
+    "slug": "money-plant",
+    "category": "Indoor Plant",
+    "categorySlug": "indoor-climbers",
+    "groups": [
+      "indoor-climbers"
+    ],
+    "sci": "Epipremnum aureum",
+    "syn": [
+      "Golden Pothos",
+      "Devil's Ivy",
+      "Pothos"
+    ],
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Money_Plant_%28Epipremnum_aureum%29_4.jpg/960px-Money_Plant_%28Epipremnum_aureum%29_4.jpg",
+    "summary": "Money Plant (Epipremnum aureum) is a indoor plant valued for its distinctive form and presence across gardens, landscapes, and natural ecosystems. A popular trailing or climbing houseplant with attractive green and yellow leaves.",
+    "file": "data/plants/money-plant.json",
+    "accent": "#047857",
+    "surface": "#ecfaf4",
+    "featured": false,
+    "status": "seed"
+  },
+  {
+    "title": "Monstera",
+    "slug": "monstera",
+    "category": "Indoor Plant",
+    "categorySlug": "indoor-climbers",
+    "groups": [
+      "indoor-climbers"
+    ],
+    "sci": "Monstera deliciosa",
+    "syn": [
+      "Swiss Cheese Plant",
+      "Split-leaf Philodendron"
+    ],
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Monstera_deliciosa2.jpg/960px-Monstera_deliciosa2.jpg",
+    "summary": "Monstera (Monstera deliciosa) is a indoor plant valued for its distinctive form and presence across gardens, landscapes, and natural ecosystems. A tropical climbing plant known for its large leaves with natural splits and holes.",
+    "file": "data/plants/monstera.json",
+    "accent": "#047857",
+    "surface": "#ecfaf4",
+    "featured": false,
+    "status": "seed"
+  },
+  {
+    "title": "Morning Glory",
+    "slug": "morning-glory",
+    "category": "Flowering Climber",
+    "categorySlug": "flowering-plants",
+    "groups": [
+      "flowering-plants",
+      "indoor-climbers"
+    ],
+    "sci": "Ipomoea purpurea",
+    "syn": [
+      "Common Morning Glory",
+      "Purple Morning Glory"
+    ],
+    "image": "https://images.pexels.com/photos/16690234/pexels-photo-16690234.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "summary": "Common morning glory ( Ipomoea purpurea ) is a fast-growing annual vine known for its trumpet-shaped flowers that commonly open in the morning. It belongs to the morning glory family, Convolvulaceae .",
+    "file": "data/plants/morning-glory.json",
+    "accent": "#be123c",
+    "surface": "#fff1f3",
+    "featured": false,
+    "status": "published"
+  },
+  {
+    "title": "Neem",
+    "slug": "neem",
+    "category": "Medicinal Tree",
+    "categorySlug": "trees-palms",
+    "groups": [
+      "trees-palms"
+    ],
+    "sci": "Azadirachta indica",
+    "syn": [
+      "Indian Lilac",
+      "Margosa"
+    ],
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Neem_Tree_in_Rajasthan%2C_India.jpg/960px-Neem_Tree_in_Rajasthan%2C_India.jpg",
+    "summary": "Neem (Azadirachta indica) is a medicinal tree valued for its distinctive form and presence across gardens, landscapes, and natural ecosystems. A tropical evergreen tree valued for its traditional medicinal and agricultural uses.",
+    "file": "data/plants/neem.json",
+    "accent": "#15803d",
+    "surface": "#eef9f1",
+    "featured": false,
+    "status": "seed"
+  },
+  {
+    "title": "Night-blooming Jasmine",
+    "slug": "night-blooming-jasmine",
+    "category": "Flowering Shrub",
+    "categorySlug": "flowering-plants",
+    "groups": [
+      "flowering-plants",
+      "herbs-shrubs"
+    ],
+    "sci": "Cestrum nocturnum",
+    "syn": [
+      "Night Jasmine",
+      "Queen of the Night",
+      "Hasnahena"
+    ],
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Cestrum_nocturnum_%282464189820%29.jpg/960px-Cestrum_nocturnum_%282464189820%29.jpg",
+    "summary": "Night-blooming Jasmine (Cestrum nocturnum) is a flowering shrub valued for its distinctive form and presence across gardens, landscapes, and natural ecosystems. A tropical shrub famous for its powerful fragrance released mainly at night.",
+    "file": "data/plants/night-blooming-jasmine.json",
+    "accent": "#be123c",
+    "surface": "#fff1f3",
+    "featured": false,
+    "status": "seed"
+  },
+  {
+    "title": "Oleander",
+    "slug": "oleander",
+    "category": "Flowering Shrub",
+    "categorySlug": "flowering-plants",
+    "groups": [
+      "flowering-plants",
+      "herbs-shrubs"
+    ],
+    "sci": "Nerium oleander",
+    "syn": [
+      "Rose Bay",
+      "Kaner"
+    ],
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Nerium_oleander_flowers_leaves.jpg/960px-Nerium_oleander_flowers_leaves.jpg",
+    "summary": "Oleander (Nerium oleander) is a flowering shrub valued for its distinctive form and presence across gardens, landscapes, and natural ecosystems. An evergreen ornamental shrub with clusters of flowers; all parts are highly toxic.",
+    "file": "data/plants/oleander.json",
+    "accent": "#be123c",
+    "surface": "#fff1f3",
+    "featured": false,
+    "status": "seed"
+  },
+  {
+    "title": "Orange",
+    "slug": "orange",
+    "category": "Fruit Tree",
+    "categorySlug": "fruit-plants",
+    "groups": [
+      "fruit-plants",
+      "trees-palms"
+    ],
+    "sci": "Citrus × sinensis",
+    "syn": [
+      "Sweet Orange",
+      "Kamala",
+      "Orange Tree"
+    ],
+    "image": "https://images.pexels.com/photos/6342323/pexels-photo-6342323.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "summary": "Sweet orange ( Citrus × sinensis ) is one of the world’s most widely cultivated citrus fruits. The evergreen tree produces fragrant white blossoms followed by round fruits with a bright orange rind and juicy segments.",
+    "file": "data/plants/orange.json",
+    "accent": "#c26b0c",
+    "surface": "#fef5e8",
+    "featured": false,
+    "status": "published"
+  },
+  {
+    "title": "Orchid",
+    "slug": "orchid",
+    "category": "Flowering Plant",
+    "categorySlug": "flowering-plants",
+    "groups": [
+      "flowering-plants"
+    ],
+    "sci": "Phalaenopsis amabilis",
+    "syn": [
+      "Moth Orchid",
+      "Moon Orchid"
+    ],
+    "image": "https://images.pexels.com/photos/7412461/pexels-photo-7412461.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "summary": "Orchids are members of the large and diverse flowering-plant family Orchidaceae . The species Phalaenopsis amabilis , commonly known as the moon orchid, is an epiphytic orchid native to parts of maritime Southeast Asia.",
+    "file": "data/plants/orchid.json",
+    "accent": "#be123c",
+    "surface": "#fff1f3",
+    "featured": false,
+    "status": "published"
+  },
+  {
+    "title": "Pansy",
+    "slug": "pansy",
+    "category": "Flowering Plant",
+    "categorySlug": "flowering-plants",
+    "groups": [
+      "flowering-plants"
+    ],
+    "sci": "Viola × wittrockiana",
+    "syn": [
+      "Garden Pansy",
+      "Heartsease"
+    ],
+    "image": "https://images.pexels.com/photos/23961442/pexels-photo-23961442.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "summary": "The garden pansy ( Viola × wittrockiana ) is a popular cool-season ornamental hybrid valued for its large, colourful flowers and compact growth. Its blooms often have contrasting patches or markings that resemble a face.",
+    "file": "data/plants/pansy.json",
+    "accent": "#be123c",
+    "surface": "#fff1f3",
+    "featured": false,
+    "status": "published"
+  },
+  {
+    "title": "Papaya",
+    "slug": "papaya",
+    "category": "Fruit Plant",
+    "categorySlug": "fruit-plants",
+    "groups": [
+      "fruit-plants"
+    ],
+    "sci": "Carica papaya",
+    "syn": [
+      "Papaw",
+      "Pawpaw"
+    ],
+    "image": "https://images.pexels.com/photos/14100444/pexels-photo-14100444.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "summary": "Papaya ( Carica papaya ) is a fast-growing tropical fruit plant known for its large edible fruits and rapid production. It is widely cultivated in home gardens and commercial farms.",
+    "file": "data/plants/papaya.json",
+    "accent": "#c26b0c",
+    "surface": "#fef5e8",
+    "featured": false,
+    "status": "published"
+  },
+  {
+    "title": "Passion Flower",
+    "slug": "passion-flower",
+    "category": "Flowering Climber",
+    "categorySlug": "flowering-plants",
+    "groups": [
+      "flowering-plants",
+      "indoor-climbers"
+    ],
+    "sci": "Passiflora incarnata",
+    "syn": [
+      "Maypop",
+      "Purple Passionflower"
+    ],
+    "image": "https://images.pexels.com/photos/5943108/pexels-photo-5943108.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "summary": "Purple passionflower ( Passiflora incarnata ) is a perennial climbing vine recognised for its intricate flowers, coiling tendrils and edible fruit. It belongs to the passionflower family, Passifloraceae .",
+    "file": "data/plants/passion-flower.json",
+    "accent": "#be123c",
+    "surface": "#fff1f3",
+    "featured": false,
+    "status": "published"
+  },
+  {
+    "title": "Peace Lily",
+    "slug": "peace-lily",
+    "category": "Indoor Plant",
+    "categorySlug": "indoor-climbers",
+    "groups": [
+      "indoor-climbers"
+    ],
+    "sci": "Spathiphyllum wallisii",
+    "syn": [
+      "White Sails",
+      "Spathe Flower"
+    ],
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Peace_lily_-_1_-_cropped.jpg/960px-Peace_lily_-_1_-_cropped.jpg",
+    "summary": "Peace Lily (Spathiphyllum wallisii) is a indoor plant valued for its distinctive form and presence across gardens, landscapes, and natural ecosystems. A popular indoor plant with dark green foliage and elegant white flower spathes.",
+    "file": "data/plants/peace-lily.json",
+    "accent": "#047857",
+    "surface": "#ecfaf4",
+    "featured": false,
+    "status": "seed"
+  },
+  {
+    "title": "Peepal",
+    "slug": "peepal",
+    "category": "Tree",
+    "categorySlug": "trees-palms",
+    "groups": [
+      "trees-palms"
+    ],
+    "sci": "Ficus religiosa",
+    "syn": [
+      "Sacred Fig",
+      "Bodhi Tree",
+      "Ashvattha"
+    ],
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Ficus_religiosa_Bo.jpg/960px-Ficus_religiosa_Bo.jpg",
+    "summary": "Peepal (Ficus religiosa) is a tree valued for its distinctive form and presence across gardens, landscapes, and natural ecosystems. A large deciduous tree with distinctive heart-shaped leaves and cultural significance.",
+    "file": "data/plants/peepal.json",
+    "accent": "#166534",
+    "surface": "#edf7f0",
+    "featured": false,
+    "status": "seed"
+  },
+  {
+    "title": "Periwinkle",
+    "slug": "periwinkle",
+    "category": "Flowering Plant",
+    "categorySlug": "flowering-plants",
+    "groups": [
+      "flowering-plants"
+    ],
+    "sci": "Catharanthus roseus",
+    "syn": [
+      "sadabahar",
+      "vinca",
+      "madagascar periwinkle",
+      "nayantara"
+    ],
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Vinca_%28Catharanthus_roseus%29_cultivada_em_Bag%C3%A9%2C_RS%2C_Brasil_-_55231652268.jpg/960px-Vinca_%28Catharanthus_roseus%29_cultivada_em_Bag%C3%A9%2C_RS%2C_Brasil_-_55231652268.jpg",
+    "summary": "Madagascar periwinkle ( Catharanthus roseus ) is an evergreen flowering perennial plant belonging to the family Apocynaceae . It is widely grown as an ornamental plant because of its attractive flowers and ability to grow in warm climates.",
+    "file": "data/plants/periwinkle.json",
+    "accent": "#be123c",
+    "surface": "#fff1f3",
+    "featured": false,
+    "status": "published"
+  },
+  {
+    "title": "Petunia",
+    "slug": "petunia",
+    "category": "Flowering Plant",
+    "categorySlug": "flowering-plants",
+    "groups": [
+      "flowering-plants"
+    ],
+    "sci": "Petunia × atkinsiana",
+    "syn": [
+      "Garden Petunia"
+    ],
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/PetuniaFlower.JPG/960px-PetuniaFlower.JPG",
+    "summary": "Petunia is a widely cultivated flowering plant in the nightshade family, Solanaceae. Modern garden petunias are hybrid ornamentals prized for their trumpet-shaped flowers and wide range of colours.",
+    "file": "data/plants/petunia.json",
+    "accent": "#be123c",
+    "surface": "#fff1f3",
+    "featured": false,
+    "status": "published"
+  },
+  {
+    "title": "Pineapple",
+    "slug": "pineapple",
+    "category": "Fruit Plant",
+    "categorySlug": "fruit-plants",
+    "groups": [
+      "fruit-plants"
+    ],
+    "sci": "Ananas comosus",
+    "syn": [
+      "Ananas",
+      "Pineapple Plant"
+    ],
+    "image": "https://images.pexels.com/photos/17384546/pexels-photo-17384546.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "summary": "Pineapple ( Ananas comosus ) is a tropical fruit crop recognised by its tough, spiny leaves and distinctive compound fruit. It is one of the few major fruit crops produced by a herbaceous plant rather than a tree.",
+    "file": "data/plants/pineapple.json",
+    "accent": "#c26b0c",
+    "surface": "#fef5e8",
+    "featured": false,
+    "status": "published"
+  },
+  {
+    "title": "Plumeria",
+    "slug": "plumeria",
+    "category": "Flowering Tree",
+    "categorySlug": "flowering-plants",
+    "groups": [
+      "flowering-plants",
+      "trees-palms"
+    ],
+    "sci": "Plumeria rubra",
+    "syn": [
+      "Frangipani",
+      "Temple Tree",
+      "Kath Golap"
+    ],
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Champa_tree_with_pink_flowers_in_Islamabad%2C_Pakistan.jpg/960px-Champa_tree_with_pink_flowers_in_Islamabad%2C_Pakistan.jpg",
+    "summary": "Plumeria (Plumeria rubra) is a flowering tree valued for its distinctive form and presence across gardens, landscapes, and natural ecosystems. A tropical flowering tree famous for its fragrant, waxy flowers.",
+    "file": "data/plants/plumeria.json",
+    "accent": "#166534",
+    "surface": "#edf7f0",
+    "featured": false,
+    "status": "seed"
+  },
+  {
+    "title": "Pomegranate",
+    "slug": "pomegranate",
+    "category": "Fruit Shrub",
+    "categorySlug": "fruit-plants",
+    "groups": [
+      "fruit-plants",
+      "herbs-shrubs"
+    ],
+    "sci": "Punica granatum",
+    "syn": [
+      "Anar",
+      "Dalim"
+    ],
+    "image": "https://images.pexels.com/photos/13709622/pexels-photo-13709622.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "summary": "Pomegranate ( Punica granatum ) is a fruit-bearing shrub or small tree known for its leathery fruits filled with juicy seed coverings called arils. It is also cultivated as an ornamental plant for its bright flowers and attractive fruit.",
+    "file": "data/plants/pomegranate.json",
+    "accent": "#c26b0c",
+    "surface": "#fef5e8",
+    "featured": false,
+    "status": "published"
+  },
+  {
+    "title": "Poppy",
+    "slug": "poppy",
+    "category": "Flowering Plant",
+    "categorySlug": "flowering-plants",
+    "groups": [
+      "flowering-plants"
+    ],
+    "sci": "Papaver rhoeas",
+    "syn": [
+      "Corn Poppy",
+      "Common Poppy"
+    ],
+    "image": "https://images.pexels.com/photos/12433725/pexels-photo-12433725.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "summary": "The common poppy ( Papaver rhoeas ) is an annual flowering plant known for its delicate, papery petals and vivid red blooms. It is often associated with traditional agricultural landscapes and wildflower meadows.",
+    "file": "data/plants/poppy.json",
+    "accent": "#be123c",
+    "surface": "#fff1f3",
+    "featured": false,
+    "status": "published"
+  },
+  {
+    "title": "Portulaca",
+    "slug": "portulaca",
+    "category": "Succulent Plant",
+    "categorySlug": "succulents-cacti",
+    "groups": [
+      "succulents-cacti"
+    ],
+    "sci": "Portulaca grandiflora",
+    "syn": [
+      "Moss Rose",
+      "Sun Rose",
+      "Time Flower"
+    ],
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/PortulacaGrandiflora.jpg/960px-PortulacaGrandiflora.jpg",
+    "summary": "Portulaca (Portulaca grandiflora) is a succulent plant valued for its distinctive form and presence across gardens, landscapes, and natural ecosystems. A sun-loving succulent with colourful flowers and excellent drought tolerance.",
+    "file": "data/plants/portulaca.json",
+    "accent": "#b45309",
+    "surface": "#fdf4eb",
+    "featured": false,
+    "status": "seed"
+  },
+  {
+    "title": "Rangoon Creeper",
+    "slug": "rangoon-creeper",
+    "category": "Flowering Climber",
+    "categorySlug": "flowering-plants",
+    "groups": [
+      "flowering-plants",
+      "indoor-climbers"
+    ],
+    "sci": "Combretum indicum",
+    "syn": [
+      "Chinese Honeysuckle",
+      "Madhumalati"
+    ],
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Combretum_indicum_01.JPG/960px-Combretum_indicum_01.JPG",
+    "summary": "Rangoon Creeper (Combretum indicum) is a flowering climber valued for its distinctive form and presence across gardens, landscapes, and natural ecosystems. A vigorous tropical climber whose fragrant flowers change colour as they mature.",
+    "file": "data/plants/rangoon-creeper.json",
+    "accent": "#be123c",
+    "surface": "#fff1f3",
+    "featured": false,
+    "status": "seed"
+  },
+  {
+    "title": "Rhododendron",
+    "slug": "rhododendron",
+    "category": "Flowering Shrub",
+    "categorySlug": "flowering-plants",
+    "groups": [
+      "flowering-plants",
+      "herbs-shrubs"
+    ],
+    "sci": "Rhododendron arboreum",
+    "syn": [
+      "Tree Rhododendron",
+      "Burans"
+    ],
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Lali_Gurans.JPG/960px-Lali_Gurans.JPG",
+    "summary": "Rhododendron (Rhododendron arboreum) is a flowering shrub valued for its distinctive form and presence across gardens, landscapes, and natural ecosystems. A flowering shrub or small tree producing dense clusters of colourful flowers.",
+    "file": "data/plants/rhododendron.json",
+    "accent": "#be123c",
+    "surface": "#fff1f3",
+    "featured": false,
+    "status": "seed"
+  },
+  {
+    "title": "Rose",
+    "slug": "rose",
+    "category": "Flowering Shrub",
+    "categorySlug": "flowering-plants",
+    "groups": [
+      "flowering-plants",
+      "herbs-shrubs"
+    ],
+    "sci": "Rosa",
+    "syn": [
+      "roses",
+      "garden rose",
+      "rose plant"
+    ],
+    "image": "./src/assets/images/species_rose_1798025252402.jpg",
+    "summary": "The rose is a flowering plant belonging to the genus Rosa in the family Rosaceae . Roses are among the most widely cultivated ornamental plants in the world, admired for their attractive flowers, fragrance and variety of colours.",
+    "file": "data/plants/rose.json",
+    "accent": "#9f1239",
+    "surface": "#fff1f2",
+    "featured": true,
+    "status": "published"
+  },
+  {
+    "title": "Rosemary",
+    "slug": "rosemary",
+    "category": "Herb",
+    "categorySlug": "herbs-shrubs",
+    "groups": [
+      "herbs-shrubs"
+    ],
+    "sci": "Salvia rosmarinus",
+    "syn": [
+      "Rosmarinus officinalis",
+      "Garden Rosemary"
+    ],
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Rosemary_in_bloom.JPG/960px-Rosemary_in_bloom.JPG",
+    "summary": "Rosemary (Salvia rosmarinus) is a herb valued for its distinctive form and presence across gardens, landscapes, and natural ecosystems. An evergreen aromatic shrub used as a culinary herb and ornamental plant.",
+    "file": "data/plants/rosemary.json",
+    "accent": "#15803d",
+    "surface": "#eef9f1",
+    "featured": false,
+    "status": "seed"
+  },
+  {
+    "title": "Rubber Plant",
+    "slug": "rubber-plant",
+    "category": "Indoor Plant",
+    "categorySlug": "indoor-climbers",
+    "groups": [
+      "indoor-climbers"
+    ],
+    "sci": "Ficus elastica",
+    "syn": [
+      "Rubber Fig",
+      "Indian Rubber Tree"
+    ],
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Ficus_elastica_leaves_02.JPG/960px-Ficus_elastica_leaves_02.JPG",
+    "summary": "Rubber Plant (Ficus elastica) is a indoor plant valued for its distinctive form and presence across gardens, landscapes, and natural ecosystems. An evergreen tree commonly grown indoors for its large, glossy leaves.",
+    "file": "data/plants/rubber-plant.json",
+    "accent": "#047857",
+    "surface": "#ecfaf4",
+    "featured": false,
+    "status": "seed"
+  },
+  {
+    "title": "Salvia",
+    "slug": "salvia",
+    "category": "Flowering Plant",
+    "categorySlug": "flowering-plants",
+    "groups": [
+      "flowering-plants"
+    ],
+    "sci": "Salvia splendens",
+    "syn": [
+      "Scarlet Sage",
+      "Tropical Sage"
+    ],
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/Mudas_de_alegrias-de-jardim%2C_ou_s%C3%A1lvia_01.jpg/960px-Mudas_de_alegrias-de-jardim%2C_ou_s%C3%A1lvia_01.jpg",
+    "summary": "Salvia (Salvia splendens) is a flowering plant valued for its distinctive form and presence across gardens, landscapes, and natural ecosystems. An ornamental sage with upright spikes of bright flowers.",
+    "file": "data/plants/salvia.json",
+    "accent": "#be123c",
+    "surface": "#fff1f3",
+    "featured": false,
+    "status": "seed"
+  },
+  {
+    "title": "Snake Plant",
+    "slug": "snake-plant",
+    "category": "Indoor Plant",
+    "categorySlug": "indoor-climbers",
+    "groups": [
+      "indoor-climbers"
+    ],
+    "sci": "Dracaena trifasciata",
+    "syn": [
+      "Sansevieria",
+      "Mother-in-Law's Tongue"
+    ],
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/Snake_Plant_%28Sansevieria_trifasciata_%27Laurentii%27%29.jpg/960px-Snake_Plant_%28Sansevieria_trifasciata_%27Laurentii%27%29.jpg",
+    "summary": "Snake Plant (Dracaena trifasciata) is a indoor plant valued for its distinctive form and presence across gardens, landscapes, and natural ecosystems. A hardy foliage plant with upright, sword-shaped leaves and high drought tolerance.",
+    "file": "data/plants/snake-plant.json",
+    "accent": "#047857",
+    "surface": "#ecfaf4",
+    "featured": false,
+    "status": "seed"
+  },
+  {
+    "title": "Snapdragon",
+    "slug": "snapdragon",
+    "category": "Flowering Plant",
+    "categorySlug": "flowering-plants",
+    "groups": [
+      "flowering-plants"
+    ],
+    "sci": "Antirrhinum majus",
+    "syn": [
+      "Dragon Flower",
+      "Common Snapdragon"
+    ],
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Antirrhinum_majus_BCBG_%2802%29.jpg/960px-Antirrhinum_majus_BCBG_%2802%29.jpg",
+    "summary": "The garden snapdragon ( Antirrhinum majus ) is a flowering plant admired for its upright spikes of colourful, two-lipped flowers. Its common name refers to the flower’s resemblance to a small dragon’s mouth.",
+    "file": "data/plants/snapdragon.json",
+    "accent": "#be123c",
+    "surface": "#fff1f3",
+    "featured": false,
+    "status": "published"
+  },
+  {
+    "title": "Spider Plant",
+    "slug": "spider-plant",
+    "category": "Indoor Plant",
+    "categorySlug": "indoor-climbers",
+    "groups": [
+      "indoor-climbers"
+    ],
+    "sci": "Chlorophytum comosum",
+    "syn": [
+      "Airplane Plant",
+      "Ribbon Plant"
+    ],
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Malamadre_%28Chlorophytum_comosum%29.jpg/960px-Malamadre_%28Chlorophytum_comosum%29.jpg",
+    "summary": "Spider Plant (Chlorophytum comosum) is a indoor plant valued for its distinctive form and presence across gardens, landscapes, and natural ecosystems. A resilient houseplant with arching leaves and small plantlets that develop on runners.",
+    "file": "data/plants/spider-plant.json",
+    "accent": "#047857",
+    "surface": "#ecfaf4",
+    "featured": false,
+    "status": "seed"
+  },
+  {
+    "title": "Sunflower",
+    "slug": "sunflower",
+    "category": "Flowering Plant",
+    "categorySlug": "flowering-plants",
+    "groups": [
+      "flowering-plants"
+    ],
+    "sci": "Helianthus annuus",
+    "syn": [
+      "sun flower",
+      "common sunflower"
+    ],
+    "image": "./src/assets/images/species_sunflower_1798025252144.jpg",
+    "summary": "The sunflower ( Helianthus annuus ) is an annual flowering plant belonging to the family Asteraceae . It is widely recognized for its large flower heads, bright yellow ray florets and edible seeds.",
+    "file": "data/plants/sunflower.json",
+    "accent": "#ca8a04",
+    "surface": "#fefce8",
+    "featured": false,
+    "status": "published"
+  },
+  {
+    "title": "Sweet Pea",
+    "slug": "sweet-pea",
+    "category": "Flowering Climber",
+    "categorySlug": "flowering-plants",
+    "groups": [
+      "flowering-plants",
+      "indoor-climbers"
+    ],
+    "sci": "Lathyrus odoratus",
+    "syn": [
+      "Sweetpea",
+      "Garden Sweet Pea"
+    ],
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Sweet_Pea-7.jpg/960px-Sweet_Pea-7.jpg",
+    "summary": "Sweet Pea (Lathyrus odoratus) is a flowering climber valued for its distinctive form and presence across gardens, landscapes, and natural ecosystems. An annual climbing plant cultivated for its delicate and fragrant flowers.",
+    "file": "data/plants/sweet-pea.json",
+    "accent": "#be123c",
+    "surface": "#fff1f3",
+    "featured": false,
+    "status": "seed"
+  },
+  {
+    "title": "Tamarind",
+    "slug": "tamarind",
+    "category": "Fruit Tree",
+    "categorySlug": "fruit-plants",
+    "groups": [
+      "fruit-plants",
+      "trees-palms"
+    ],
+    "sci": "Tamarindus indica",
+    "syn": [
+      "Imli",
+      "Tetul"
+    ],
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Tamarindus_indica_pods.JPG/960px-Tamarindus_indica_pods.JPG",
+    "summary": "Tamarind (Tamarindus indica) is a fruit tree valued for its distinctive form and presence across gardens, landscapes, and natural ecosystems. A long-lived tropical tree producing brown pods with tangy edible pulp.",
+    "file": "data/plants/tamarind.json",
+    "accent": "#c26b0c",
+    "surface": "#fef5e8",
+    "featured": false,
+    "status": "seed"
+  },
+  {
+    "title": "Torenia",
+    "slug": "torenia",
+    "category": "Flowering Plant",
+    "categorySlug": "flowering-plants",
+    "groups": [
+      "flowering-plants"
+    ],
+    "sci": "Torenia fournieri",
+    "syn": [
+      "Wishbone Flower",
+      "Bluewings"
+    ],
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Torenia_fournieri_in_Kudayathoor.jpg/960px-Torenia_fournieri_in_Kudayathoor.jpg",
+    "summary": "Torenia (Torenia fournieri) is a flowering plant valued for its distinctive form and presence across gardens, landscapes, and natural ecosystems. A compact flowering plant suitable for shaded gardens and containers.",
+    "file": "data/plants/torenia.json",
+    "accent": "#be123c",
+    "surface": "#fff1f3",
+    "featured": false,
+    "status": "seed"
+  },
+  {
+    "title": "Tuberose",
+    "slug": "tuberose",
+    "category": "Flowering Plant",
+    "categorySlug": "flowering-plants",
+    "groups": [
+      "flowering-plants"
+    ],
+    "sci": "Agave amica",
+    "syn": [
+      "Polianthes tuberosa",
+      "Rajnigandha"
+    ],
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Tuberose_flower.jpg/960px-Tuberose_flower.jpg",
+    "summary": "Tuberose (Agave amica) is a flowering plant valued for its distinctive form and presence across gardens, landscapes, and natural ecosystems. A bulbous perennial cultivated for its tall spikes of intensely fragrant white flowers.",
+    "file": "data/plants/tuberose.json",
+    "accent": "#be123c",
+    "surface": "#fff1f3",
+    "featured": false,
+    "status": "seed"
+  },
+  {
+    "title": "Tulip",
+    "slug": "tulip",
+    "category": "Flowering Plant",
+    "categorySlug": "flowering-plants",
+    "groups": [
+      "flowering-plants"
+    ],
+    "sci": "Tulipa gesneriana",
+    "syn": [
+      "Garden Tulip"
+    ],
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/%D7%A6%D7%91%D7%A2%D7%95%D7%A0%D7%99%D7%9D.JPG/960px-%D7%A6%D7%91%D7%A2%D7%95%D7%A0%D7%99%D7%9D.JPG",
+    "summary": "A popular ornamental bulbous plant known for its colourful cup-shaped flowers.",
+    "file": "data/plants/tulip.json",
+    "accent": "#be123c",
+    "surface": "#fff1f3",
+    "featured": false,
+    "status": "published"
+  },
+  {
+    "title": "Verbena",
+    "slug": "verbena",
+    "category": "Flowering Plant",
+    "categorySlug": "flowering-plants",
+    "groups": [
+      "flowering-plants"
+    ],
+    "sci": "Verbena × hybrida",
+    "syn": [
+      "Garden Verbena",
+      "Hybrid Verbena"
+    ],
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Eisenkraut%2C_Passau.JPG/960px-Eisenkraut%2C_Passau.JPG",
+    "summary": "Verbena (Verbena × hybrida) is a flowering plant valued for its distinctive form and presence across gardens, landscapes, and natural ecosystems. A flowering ornamental plant producing clusters of small colourful blooms.",
+    "file": "data/plants/verbena.json",
+    "accent": "#be123c",
+    "surface": "#fff1f3",
+    "featured": false,
+    "status": "seed"
+  },
+  {
+    "title": "Water Lily",
+    "slug": "water-lily",
+    "category": "Aquatic Plant",
+    "categorySlug": "flowering-plants",
+    "groups": [
+      "flowering-plants"
+    ],
+    "sci": "Nymphaea nouchali",
+    "syn": [
+      "Blue Water Lily",
+      "Shapla",
+      "Nymphaea"
+    ],
+    "image": "https://images.pexels.com/photos/8175951/pexels-photo-8175951.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "summary": "An aquatic flowering plant with floating leaves and attractive flowers.",
+    "file": "data/plants/water-lily.json",
+    "accent": "#0f766e",
+    "surface": "#effaf8",
+    "featured": false,
+    "status": "published"
+  },
+  {
+    "title": "Watermelon",
+    "slug": "watermelon",
+    "category": "Fruit Plant",
+    "categorySlug": "fruit-plants",
+    "groups": [
+      "fruit-plants"
+    ],
+    "sci": "Citrullus lanatus",
+    "syn": [
+      "Tarbooz",
+      "Tormuj",
+      "Watermelon Vine"
+    ],
+    "image": "https://images.pexels.com/photos/5729895/pexels-photo-5729895.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "summary": "Watermelon ( Citrullus lanatus ) is a warm-season vine grown for its large, juicy fruits. The sweet flesh is mostly water, making the crop especially popular during hot weather.",
+    "file": "data/plants/watermelon.json",
+    "accent": "#c26b0c",
+    "surface": "#fef5e8",
+    "featured": false,
+    "status": "published"
+  },
+  {
+    "title": "Zinnia",
+    "slug": "zinnia",
+    "category": "Flowering Plant",
+    "categorySlug": "flowering-plants",
+    "groups": [
+      "flowering-plants"
+    ],
+    "sci": "Zinnia elegans",
+    "syn": [
+      "Common Zinnia",
+      "Youth-and-Age"
+    ],
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Zinnienbl%C3%BCte_Zinnia_elegans_stack15_20190722-RM-7222254.jpg/960px-Zinnienbl%C3%BCte_Zinnia_elegans_stack15_20190722-RM-7222254.jpg",
+    "summary": "Zinnia is a sun-loving annual in the daisy family, Asteraceae. It is widely grown for its vivid, long-lasting flower heads and its ability to provide colour through warm growing seasons.",
+    "file": "data/plants/zinnia.json",
+    "accent": "#be123c",
+    "surface": "#fff1f3",
+    "featured": false,
+    "status": "published"
+  },
+  {
+    "title": "ZZ Plant",
+    "slug": "zz-plant",
+    "category": "Indoor Plant",
+    "categorySlug": "indoor-climbers",
+    "groups": [
+      "indoor-climbers"
+    ],
+    "sci": "Zamioculcas zamiifolia",
+    "syn": [
+      "Zanzibar Gem",
+      "Zuzu Plant"
+    ],
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Zamioculcas_zamiifolia_1.jpg/960px-Zamioculcas_zamiifolia_1.jpg",
+    "summary": "ZZ Plant (Zamioculcas zamiifolia) is a indoor plant valued for its distinctive form and presence across gardens, landscapes, and natural ecosystems. A drought-tolerant tropical foliage plant with glossy, dark green leaves.",
+    "file": "data/plants/zz-plant.json",
+    "accent": "#047857",
+    "surface": "#ecfaf4",
+    "featured": false,
+    "status": "seed"
+  }
+]
