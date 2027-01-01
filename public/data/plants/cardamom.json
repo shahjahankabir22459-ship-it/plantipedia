@@ -1,0 +1,169 @@
+{
+  "schemaVersion": "2.0",
+  "slug": "cardamom",
+  "legacyId": 369,
+  "status": "published",
+  "inMyGarden": false,
+  "updatedAt": "2027-01-01",
+  "names": {
+    "common": "Cardamom",
+    "scientific": "Elettaria cardamomum",
+    "synonyms": [
+      "elach",
+      "green cardamom"
+    ]
+  },
+  "classification": {
+    "Kingdom": "Plantae",
+    "Clade": "Monocots",
+    "Order": "Zingiberales",
+    "Family": "Zingiberaceae",
+    "Genus": "Elettaria",
+    "Species": "Elettaria cardamomum"
+  },
+  "category": "Herb",
+  "groups": [
+    "herbs-shrubs"
+  ],
+  "featured": false,
+  "summary": "Cardamom, sometimes cardamon or cardamum, is a spice made from the seeds of several plants in the genera Elettaria and Amomum in the family Zingiberaceae. Both genera are native to the Indian subcontinent and Indonesia.",
+  "theme": {
+    "accent": "#15803d",
+    "surface": "#eef9f1",
+    "ink": "#0b3d1e"
+  },
+  "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Cardamom_plant.jpg/960px-Cardamom_plant.jpg",
+  "images": [
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Cardamom_pods_-_Green_BNC.jpg/960px-Cardamom_pods_-_Green_BNC.jpg",
+      "alt": "Cardamom (Elettaria cardamomum) — Cardamom pods - Green BNC",
+      "caption": "Cardamom pods - Green BNC"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/ElettariaCardamomum.jpg/960px-ElettariaCardamomum.jpg",
+      "alt": "Cardamom (Elettaria cardamomum) — Elettaria Cardamomum",
+      "caption": "Elettaria Cardamomum"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Flower_CardamomP1030443.JPG/960px-Flower_CardamomP1030443.JPG",
+      "alt": "Cardamom (Elettaria cardamomum) — Flower Cardamom P1030443",
+      "caption": "Flower Cardamom P1030443"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Black_and_green_cardamom.jpg/960px-Black_and_green_cardamom.jpg",
+      "alt": "Cardamom (Elettaria cardamomum) — Black and green cardamom",
+      "caption": "Black and green cardamom"
+    }
+  ],
+  "quickFacts": {
+    "Family": "Zingiberaceae",
+    "Plant type": "Herbaceous plant",
+    "Native range": "Eastern Himalayas and mostly cultivated in Eastern Nepal, Sikkim",
+    "Genus": "Elettaria",
+    "Scientific name": "Elettaria cardamomum",
+    "Known aliases": "elach, green cardamom"
+  },
+  "sections": [
+    {
+      "id": "introduction",
+      "heading": "Introduction",
+      "paragraphs": [
+        "Cardamom, sometimes cardamon or cardamum, is a spice made from the seeds of several plants in the genera Elettaria and Amomum in the family Zingiberaceae. Both genera are native to the Indian subcontinent and Indonesia. They are recognized by their small seed pods: triangular in cross-section and spindle-shaped, with a thin, papery outer shell and small, black seeds; Elettaria pods are light green and smaller, while Amomum pods are dark brown and larger.",
+        "Species used for cardamom are native throughout tropical and subtropical Asia. The first references to cardamom are found in Sumer, and in Ayurveda. In the 21st century, it is cultivated mainly in India, Indonesia, and Guatemala."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "description",
+      "heading": "Botanical description",
+      "paragraphs": [
+        "Species used for cardamom are native throughout tropical and subtropical Asia. The first references to cardamom are found in Sumer, and in Ayurveda. In the 21st century, it is cultivated mainly in India, Indonesia, and Guatemala."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "classification",
+      "heading": "Scientific classification",
+      "paragraphs": [
+        "Cardamom (Elettaria cardamomum) belongs to the family Zingiberaceae in the order Zingiberales. Its scientific classification is listed below."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "habitat",
+      "heading": "Habitat and distribution",
+      "paragraphs": [
+        "True or green cardamom (or white cardamom when bleached) comes from the species Elettaria cardamomum and is distributed from India to Malaysia.",
+        "Black cardamom, also known as brown, greater, large, longer, or Nepal cardamom, comes from the species Amomum subulatum and is native to the eastern Himalayas and mostly cultivated in Eastern Nepal, Sikkim, and parts of Darjeeling district in West Bengal of India, and southern Bhutan.",
+        "Other related culinary plants known as cardamom:",
+        "Siam cardamom, Wurfbainia vera, often referred to as white cardamon."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Atlas",
+        "buttonLabel": "Full Habitat & Distribution guide for Cardamom",
+        "url": "https://atlas.plantipedia.org/species/cardamom",
+        "live": false,
+        "summary": "Native range maps, climate suitability zones, soil ecology, and global distribution history for Cardamom."
+      }
+    },
+    {
+      "id": "uses",
+      "heading": "Uses and importance",
+      "paragraphs": [
+        "All the above-listed types of cardamom are used as flavorings and/or cooking spices in food and drink. E. cardamomum (green cardamom) is used as a spice, a masticatory, or is smoked.",
+        "Cardamom has a strong taste, with an aromatic, resinous fragrance. Black cardamom has a more smoky – though not bitter – aroma, with a coolness comparable to mint."
+      ],
+      "bullets": [
+        "Green cardamom is one of the most expensive spices by weight, but little is needed to impart flavor.",
+        "It is best stored in the pod, as exposed or ground seeds quickly lose their flavor.",
+        "Grinding the pods and seeds together lowers both the quality and the price.",
+        "For recipes requiring whole cardamom pods, a generally accepted equivalent is 10 pods equal 1+1⁄2 teaspoons (7.4 ml (0.26 imp fl oz; 0.25 US fl oz)) of ground cardamom.",
+        "Cardamom is a common ingredient in Indian cooking."
+      ],
+      "topicLink": {
+        "siteName": "Herbal & Uses",
+        "buttonLabel": "Full Uses & Ethnobotany article on Cardamom",
+        "url": "https://uses.plantipedia.org/species/cardamom",
+        "live": false,
+        "summary": "Cultural history, horticultural roles, documented traditional uses, and practical safety guidance for Cardamom."
+      }
+    },
+    {
+      "id": "cultivation",
+      "heading": "Cultivation and care",
+      "paragraphs": [
+        "In 1873 and 1874, Ceylon (now Sri Lanka) exported about 4,100 kg (9,000 lb) each year. In 1877, Ceylon exported 5,039 kg (11,108 lb), in 1879, 8,043 kg (17,732 lb), and in the 1881–82 season, 10,490 kg (23,127 lb) In 1903, 1,600 hectares (4,000 acres) of cardamom growing areas were owned by European planters. The produce of the Travancore plantations was given as 290,000 kg (650,000 lb), or just a little under that of Ceylon. The yield of the Mysore plantations was approximately 91,000 kg (200,000 lb), and the cultivation was mainly in Kadur district. The volume for 1903–04 stated the value of the cardamoms exported to have been Rs.",
+        "In 1979–1980, Guatemala surpassed India in worldwide production. Guatemala cultivates Elettaria cardamomum, which is native to the Malabar Coast of India. Alta Verapaz Department produces 70 percent of Guatemala's cardamom. Cardamom was introduced to Guatemala before World War I by the German coffee planter Oscar Majus Kloeffer. After World War II, production was increased to 13,000 to 14,000 tons annually."
+      ],
+      "bullets": [
+        "The average annual income for a plantation-owning household in 1998 was US$3,408.",
+        "Although the typical harvest requires over 210 days of labor per year, most cardamom farmers are better off than many other agricultural workers, and there are a significant number of those from the upper strata of society involved in the cultivation process."
+      ],
+      "topicLink": {
+        "siteName": "Plantipedia Grow",
+        "buttonLabel": "Full Cultivation & Care guide for Cardamom",
+        "url": "https://grow.plantipedia.org/species/cardamom",
+        "live": false,
+        "summary": "Detailed watering cadence, soil recipes, fertilizer schedules, pruning calendars, and propagation methods for Cardamom."
+      }
+    },
+    {
+      "id": "facts",
+      "heading": "Interesting facts",
+      "paragraphs": [],
+      "bullets": [
+        "The word cardamom is derived from the Latin cardamōmum, as a Latinisation of the Greek καρδάμωμον (kardámōmon), a compound of κάρδαμον (kárdamon, \"cress\") and ἄμωμον (ámōmon), of unknown origin.",
+        "The earliest attested form of the word κάρδαμον signifying \"cress\" is the Mycenaean Greek ka-da-mi-ja, written in Linear B syllabic script, in the list of flavorings on the spice tablets found among palace archives in the House of the Sphinxes in Mycenae.",
+        "The modern genus name Elettaria is derived from the root ēlam attested in Dravidian languages.",
+        "Cardamom has been used in flavorings and food over centuries.",
+        "During the Middle Ages, cardamom dominated the trade industry."
+      ]
+    }
+  ],
+  "relatedSlugs": [
+    "sage",
+    "tarragon",
+    "wheat"
+  ]
+}

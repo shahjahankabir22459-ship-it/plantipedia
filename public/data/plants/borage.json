@@ -1,0 +1,177 @@
+{
+  "schemaVersion": "2.0",
+  "slug": "borage",
+  "legacyId": 365,
+  "status": "published",
+  "inMyGarden": false,
+  "updatedAt": "2027-01-01",
+  "names": {
+    "common": "Borage",
+    "scientific": "Borago officinalis",
+    "synonyms": [
+      "starflower"
+    ]
+  },
+  "classification": {
+    "Kingdom": "Plantae",
+    "Clade": "Eudicots",
+    "Order": "Boraginales",
+    "Family": "Boraginaceae",
+    "Genus": "Borago",
+    "Species": "Borago officinalis"
+  },
+  "category": "Herb",
+  "groups": [
+    "herbs-shrubs",
+    "flowering-plants"
+  ],
+  "featured": false,
+  "summary": "Borage ( or; Borago officinalis), also known as starflower, is an annual herb in the flowering plant family Boraginaceae native to the Mediterranean region. Although the plant contains small amounts of pyrrolizidine alkaloids, some parts are edible and its seeds provide oil.",
+  "theme": {
+    "accent": "#15803d",
+    "surface": "#eef9f1",
+    "ink": "#0b3d1e"
+  },
+  "heroImage": "https://upload.wikimedia.org/wikipedia/commons/c/cc/Borage-aragonese_style600.JPG",
+  "images": [
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Borage_starflower_Rohtopurasruoho_02.jpg/960px-Borage_starflower_Rohtopurasruoho_02.jpg",
+      "alt": "Borage (Borago officinalis) — Borage starflower Rohtopurasruoho",
+      "caption": "Borage starflower Rohtopurasruoho"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Borago_officinalis%2C_two_blossoms.jpg/960px-Borago_officinalis%2C_two_blossoms.jpg",
+      "alt": "Borage (Borago officinalis) — Borago officinalis, two blossoms",
+      "caption": "Borago officinalis, two blossoms"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Borago_officinalis_%282025%29.jpg/960px-Borago_officinalis_%282025%29.jpg",
+      "alt": "Borage (Borago officinalis) — Borago officinalis",
+      "caption": "Borago officinalis"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Borago_officinalis_white_flower.jpg/960px-Borago_officinalis_white_flower.jpg",
+      "alt": "Borage (Borago officinalis) — Borago officinalis white flower",
+      "caption": "Borago officinalis white flower"
+    }
+  ],
+  "quickFacts": {
+    "Family": "Boraginaceae",
+    "Plant type": "Herbaceous plant",
+    "Native range": "Mediterranean region, though it has become naturalized in many",
+    "Genus": "Borago",
+    "Scientific name": "Borago officinalis",
+    "Known aliases": "starflower"
+  },
+  "sections": [
+    {
+      "id": "introduction",
+      "heading": "Introduction",
+      "paragraphs": [
+        "Borage ( or; Borago officinalis), also known as starflower, is an annual herb in the flowering plant family Boraginaceae native to the Mediterranean region. Although the plant contains small amounts of pyrrolizidine alkaloids, some parts are edible and its seeds provide oil."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "description",
+      "heading": "Botanical description",
+      "paragraphs": [
+        "B. officinalis grows to a height of 60 centimetres (2 feet), and is bristly or hairy all over the stems and leaves; the leaves are alternate, simple, and 5–15 cm (2–6 inches) long.",
+        "The flowers are complete, perfect with five narrow, triangular-pointed petals. Flowers are most often blue, although pink flowers are sometimes observed. White-flowered types are also cultivated, but the blue flower is genetically dominant over them. The flowers arise along scorpioid cymes to form large floral displays with multiple flowers blooming simultaneously, suggesting that borage has a high degree of geitonogamy (intraplant pollination). It has an indeterminate growth habit. In temperate climates such as in the United Kingdom, its flowering season is relatively long, from June to September. In milder climates, it blooms continuously for most of the year."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "classification",
+      "heading": "Scientific classification",
+      "paragraphs": [
+        "Borage (Borago officinalis) belongs to the family Boraginaceae in the order Boraginales. Its scientific classification is listed below."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "habitat",
+      "heading": "Habitat and distribution",
+      "paragraphs": [
+        "Borage is native to the Mediterranean region, though it has become naturalized in many other locales. It grows satisfactorily in gardens in most of Europe, such as Denmark, France, Germany, Ireland, and the UK. Although an annual, it will persist in the garden from year to year through ready self-seeding."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Atlas",
+        "buttonLabel": "Full Habitat & Distribution guide for Borage",
+        "url": "https://atlas.plantipedia.org/species/borage",
+        "live": false,
+        "summary": "Native range maps, climate suitability zones, soil ecology, and global distribution history for Borage."
+      }
+    },
+    {
+      "id": "ecology",
+      "heading": "Ecology and reproduction",
+      "paragraphs": [
+        "The flowers produce copious nectar, which is used by honeybees to make a light and delicate honey."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Origins",
+        "buttonLabel": "Explore Evolution & Ecology of Borage",
+        "url": "https://shahjahankabir22459-ship-it.github.io/plantipedia-origin/",
+        "live": true,
+        "summary": "Pollination relationships, ecological niches, and the deep evolutionary story connecting Borage to early plant lineages."
+      }
+    },
+    {
+      "id": "uses",
+      "heading": "Uses and importance",
+      "paragraphs": [
+        "The seeds consist of 26–38% borage seed oil, of which 17–28% is gamma-linolenic acid (GLA, an omega-6 fatty acid), making borage seed oil the richest known source of GLA. The oil also contains the fatty acids palmitic acid (10–11%), stearic acid (3.5–4.5%), oleic acid (16–20%), linoleic acid (35–38%), eicosenoic acid (3.5–5.5%), erucic acid (1.5–3.5%), and nervonic acid (1.5%).",
+        "The leaves contain small amounts (2–10 ppm in the dried herb) of the liver-toxic pyrrolizidine alkaloids (PA) intermedine, lycopsamine, amabiline, and supinine and the nontoxic saturated PA thesinine. PAs are also present in borage seed oil, but may be removed by processing."
+      ],
+      "bullets": [
+        "There has been a single reported case of status epilepticus associated with borage oil ingestion.",
+        "Borage was traditionally cultivated for culinary and medicinal uses, but its modern commercial cultivation is mainly as an oilseed.",
+        "Borage is also used as either a fresh vegetable or a dried herb.",
+        "As fresh borage has a cucumber-like taste, it is often used in salads or as a garnish.",
+        "The flower has a sweet, honey-like taste and may be used to decorate desserts and cocktails, and is sometimes frozen inside ice cubes."
+      ],
+      "topicLink": {
+        "siteName": "Herbal & Uses",
+        "buttonLabel": "Full Uses & Ethnobotany article on Borage",
+        "url": "https://uses.plantipedia.org/species/borage",
+        "live": false,
+        "summary": "Cultural history, horticultural roles, documented traditional uses, and practical safety guidance for Borage."
+      }
+    },
+    {
+      "id": "cultivation",
+      "heading": "Cultivation and care",
+      "paragraphs": [
+        "Borage is used in companion planting. It is said to protect or nurse legumes, spinach, brassicas, and strawberries. It is also employed as a trap crop for tomatoes as it confuses female tomato hornworm and manduca moths during egg-laying. Claims that borage improves tomato growth and taste remain unsubstantiated."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Grow",
+        "buttonLabel": "Full Cultivation & Care guide for Borage",
+        "url": "https://grow.plantipedia.org/species/borage",
+        "live": false,
+        "summary": "Detailed watering cadence, soil recipes, fertilizer schedules, pruning calendars, and propagation methods for Borage."
+      }
+    },
+    {
+      "id": "facts",
+      "heading": "Interesting facts",
+      "paragraphs": [],
+      "bullets": [
+        "Pliny the Elder and Dioscorides said that borage was the nepenthe mentioned in Homer, which caused forgetfulness when mixed with wine.",
+        "King Henry VIII's last wife, Catherine Parr, used borage in a concoction to treat melancholy.",
+        "Francis Bacon thought that borage had \"an excellent spirit to repress the fuliginous vapour of dusky melancholie\".",
+        "John Gerard's Herball mentions an old verse concerning the plant: Ego Borago, Gaudia semper ago ('I, Borage, bring always joys').",
+        "Those of our time do use the flowers in salads to exhilerate and make the mind glad."
+      ]
+    }
+  ],
+  "relatedSlugs": [
+    "parsley",
+    "rosemary",
+    "sweet-potato"
+  ]
+}

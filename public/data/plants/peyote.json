@@ -1,0 +1,161 @@
+{
+  "schemaVersion": "2.0",
+  "slug": "peyote",
+  "legacyId": 451,
+  "status": "published",
+  "inMyGarden": false,
+  "updatedAt": "2027-01-01",
+  "names": {
+    "common": "Peyote",
+    "scientific": "Lophophora williamsii",
+    "synonyms": [
+      "spineless button cactus"
+    ]
+  },
+  "classification": {
+    "Kingdom": "Plantae",
+    "Clade": "Eudicots",
+    "Order": "Caryophyllales",
+    "Family": "Cactaceae",
+    "Genus": "Lophophora",
+    "Species": "Lophophora williamsii"
+  },
+  "category": "Succulent Plant",
+  "groups": [
+    "succulents-cacti"
+  ],
+  "featured": false,
+  "summary": "Peyote, also known as Lophophora williamsii, is a small, spineless cactus which contains psychoactive alkaloids, particularly mescaline. Peyote is a Spanish word derived from the Nahuatl peyōtl, meaning \"caterpillar cocoon\", from a root peyōni, \"to glisten\".",
+  "theme": {
+    "accent": "#b45309",
+    "surface": "#fdf4eb",
+    "ink": "#572804"
+  },
+  "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Distribuci%C3%B3n_del_Peyote.jpg/960px-Distribuci%C3%B3n_del_Peyote.jpg",
+  "images": [
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Dried_Peyote.jpg/960px-Dried_Peyote.jpg",
+      "alt": "Peyote (Lophophora williamsii) — Dried Peyote",
+      "caption": "Dried Peyote"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Lophophora_williamsii.jpg/960px-Lophophora_williamsii.jpg",
+      "alt": "Peyote (Lophophora williamsii) — Lophophora williamsii",
+      "caption": "Lophophora williamsii"
+    },
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/4/4e/Lophophora_williamsii_ies.jpg",
+      "alt": "Peyote (Lophophora williamsii) — Lophophora williamsii ies",
+      "caption": "Lophophora williamsii ies"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Peyote_Cactus.jpg/960px-Peyote_Cactus.jpg",
+      "alt": "Peyote (Lophophora williamsii) — Peyote Cactus",
+      "caption": "Peyote Cactus"
+    }
+  ],
+  "quickFacts": {
+    "Family": "Cactaceae",
+    "Plant type": "Succulent plant",
+    "Native range": "Southern North America, mainly distributed in Mexico",
+    "Genus": "Lophophora",
+    "Scientific name": "Lophophora williamsii",
+    "Known aliases": "spineless button cactus"
+  },
+  "sections": [
+    {
+      "id": "introduction",
+      "heading": "Introduction",
+      "paragraphs": [
+        "Peyote, also known as Lophophora williamsii, is a small, spineless cactus which contains psychoactive alkaloids, particularly mescaline. Peyote is a Spanish word derived from the Nahuatl peyōtl, meaning \"caterpillar cocoon\", from a root peyōni, \"to glisten\".",
+        "It is native to southern North America, primarily found in desert scrub and limestone-rich areas of northern Mexico and south Texas, particularly in the Chihuahuan Desert at elevations of 100–1,500 m (330–4,920 ft). It flowers from March to May, and sometimes as late as September. Its flowers are pink or white, with thigmotactic anthers (like Opuntia). It is a small, spineless cactus that grows in clusters, produces edible fruits, and contains psychoactive alkaloids—primarily mescaline—at concentrations of about 0.4% when fresh and up to 6% when dried.",
+        "Peyote is a slow-growing cactus that can be cultivated more rapidly through techniques such as grafting. While wild populations in regions like south Texas have declined due to harvesting, cultivation and the use of alternatives like San Pedro are being explored as potential conservation approaches."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "description",
+      "heading": "Botanical description",
+      "paragraphs": [
+        "The various species of the genus Lophophora grow low to the ground and they often form groups with numerous, crowded shoots. The blue-green, yellow-green or sometimes reddish-green shoots are mostly flattened spheres with sunken shoot tips. They can reach heights of 2 to 7 cm (1 to 3 in) and diameters of 4 to 12 cm (2 to 5 in). There are often significant, vertical ribs consisting of low and rounded or hump-like bumps. From the cusp areoles arises a tuft of soft, yellowish or whitish woolly hairs. Spines are absent. Flowers are pink or white to slightly yellowish, sometimes reddish. They open during the day, are from 1 to 2.4 cm (0.4 to 0.9 in) long, and reach a diameter from 1 to 2.2 cm (0.4 to 0.9 in).",
+        "The cactus produces flowers sporadically; these are followed by small edible pink fruit. The club-shaped to elongated, fleshy fruits are bare and more or less rosy colored. At maturity, they are brownish-white and dry. The fruits do not burst open on their own and they are between 1.5 to 2 cm (0.6 to 0.8 in) long. They contain black, pear-shaped seeds that are 1 to 1.5 mm long and 1 mm wide. The seeds require hot and humid conditions to germinate. Peyote contains a large spectrum of phenethylamine alkaloids. The principal one is mescaline for which the content of Lophophora williamsii is about 0.4% fresh (undried) and 3–6% dried."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "classification",
+      "heading": "Scientific classification",
+      "paragraphs": [
+        "Peyote (Lophophora williamsii) belongs to the family Cactaceae in the order Caryophyllales. Its scientific classification is listed below.",
+        "French botanist Charles Antoine Lemaire described the species as Echinocactus williamsii in 1845. It was placed in the new genus Lophophora in 1894 by American botanist John Merle Coulter."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "habitat",
+      "heading": "Habitat and distribution",
+      "paragraphs": [
+        "L. williamsii is native to southern North America, mainly distributed in Mexico. In the United States, it grows in southern Texas. A 1970 field study described a population about 6 miles (9.7 km) south of Shafter, in Presidio County, as the northernmost and westernmost known occurrence. A later survey treated the Shafter population as the northwestern limit of the documented range and recorded vouchers in three herbaria. In Mexico, it grows in the states of Chihuahua, Coahuila, Nuevo León, and Tamaulipas in the north to San Luis Potosí and Zacatecas.",
+        "In Tamaulipas, peyote commonly grows beneath other plants. A 2022 field study found 97.7% of sampled individuals under the foliage of facilitator species, with honey mesquite (Prosopis glandulosa) among the principal associated species.",
+        "Peyote is considered sacramental and sacred in the Native American Church, also known as Peyotism. It is used in rituals for \"a closer understanding of the spiritual world\" and to commune with God and the spirits (including the deceased) in order to receive spiritual power, guidance, reproof, and healing. To many followers, peyote itself is personified as \"Peyote Spirit\", considered to be either God's equivalent for the Indians to Jesus for mainstream Christians, or Jesus himself.",
+        "Peyote is consumed during an all-night healing ceremony inside a hogan, a traditional Navajo building, or a tipi. The ritual starts around 8 P.M Saturday, and includes prayer, singing, sacramental eating of peyote, water rites, and contemplation. It concludes with a communion breakfast on Sunday morning."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Atlas",
+        "buttonLabel": "Full Habitat & Distribution guide for Peyote",
+        "url": "https://atlas.plantipedia.org/species/peyote",
+        "live": false,
+        "summary": "Native range maps, climate suitability zones, soil ecology, and global distribution history for Peyote."
+      }
+    },
+    {
+      "id": "uses",
+      "heading": "Uses and importance",
+      "paragraphs": [
+        "When used for its psychoactive properties, common doses for pure mescaline range from roughly 200 to 400 mg. This translates to a dose of roughly 10 to 20 g of dried peyote buttons of average potency; however, potency varies considerably between samples, making it difficult to measure doses accurately without first extracting the mescaline. The concentration of mescaline is typically highest at the sides of the peyote button. The effects last about 10 to 12 hours. Peyote is reported to trigger rich visual or auditory effects (see synesthesia) and spiritual or philosophical insights.",
+        "In addition to psychoactive use, some Native American tribes use the plant in folk medicine. They employ peyote for varied ailments. Although uncommon, use of peyote and mescaline has been associated with poisoning. Peyote also contains other alkaloids such as hordenine."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Herbal & Uses",
+        "buttonLabel": "Full Uses & Ethnobotany article on Peyote",
+        "url": "https://uses.plantipedia.org/species/peyote",
+        "live": false,
+        "summary": "Cultural history, horticultural roles, documented traditional uses, and practical safety guidance for Peyote."
+      }
+    },
+    {
+      "id": "cultivation",
+      "heading": "Cultivation and care",
+      "paragraphs": [
+        "Peyote grows slowly and can take up to ten years to mature. Grafting can accelerate growth and crown production and can be performed on both seedlings and mature plants. Growers commonly use Pereskiopsis for seedlings, while larger plants can be grafted onto columnar cacti such as San Pedro, Peruvian torch, and Bolivian torch. When grafted to Pereskiopsis, seedlings can flower and produce seed within two years. Wild peyote experiences long periods of drought and heat stress."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Grow",
+        "buttonLabel": "Full Cultivation & Care guide for Peyote",
+        "url": "https://grow.plantipedia.org/species/peyote",
+        "live": false,
+        "summary": "Detailed watering cadence, soil recipes, fertilizer schedules, pruning calendars, and propagation methods for Peyote."
+      }
+    },
+    {
+      "id": "facts",
+      "heading": "Interesting facts",
+      "paragraphs": [],
+      "bullets": [
+        "In 2005, researchers used radiocarbon dating and alkaloid analysis to study two specimens of peyote buttons found in archaeological digs from a site called Shumla Cave No. 5 on the Rio Grande in Texas.",
+        "The results dated the specimens to between 3780 and 3660 BCE.",
+        "Alkaloid extraction yielded approximately 2% of the alkaloids including mescaline in both samples.",
+        "This indicates that native North Americans were likely to have used peyote since at least 5500 years ago.",
+        "Specimens from a burial cave in west central Coahuila, Mexico have been similarly analyzed and dated to 810 to 1070 CE."
+      ]
+    }
+  ],
+  "relatedSlugs": [
+    "barrel-cactus",
+    "fairy-castle-cactus",
+    "jade-plant"
+  ]
+}

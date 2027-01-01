@@ -1,0 +1,166 @@
+{
+  "schemaVersion": "2.0",
+  "slug": "mallow",
+  "legacyId": 182,
+  "status": "published",
+  "inMyGarden": false,
+  "updatedAt": "2027-01-01",
+  "names": {
+    "common": "Mallow",
+    "scientific": "Malva sylvestris",
+    "synonyms": [
+      "common mallow",
+      "high mallow"
+    ]
+  },
+  "classification": {
+    "Kingdom": "Plantae",
+    "Clade": "Eudicots",
+    "Order": "Malvales",
+    "Family": "Malvaceae",
+    "Genus": "Malva",
+    "Species": "Malva sylvestris"
+  },
+  "category": "Flowering Plant",
+  "groups": [
+    "flowering-plants",
+    "herbs-shrubs"
+  ],
+  "featured": false,
+  "summary": "Malva sylvestris is a species of the mallow genus Malva, of which it the type species.",
+  "theme": {
+    "accent": "#be123c",
+    "surface": "#fff1f3",
+    "ink": "#59081d"
+  },
+  "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Common_mallow_closeup.jpg/960px-Common_mallow_closeup.jpg",
+  "images": [
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Mallow_January_2008-1.jpg/960px-Mallow_January_2008-1.jpg",
+      "alt": "Mallow (Malva sylvestris) — Mallow January 2008-1",
+      "caption": "Mallow January 2008-1"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Malva_sylvestris_%281%29.jpg/960px-Malva_sylvestris_%281%29.jpg",
+      "alt": "Mallow (Malva sylvestris) — Malva sylvestris",
+      "caption": "Malva sylvestris"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Malva_sylvestris_in_Antalya_by_David_Merrick_01.jpg/960px-Malva_sylvestris_in_Antalya_by_David_Merrick_01.jpg",
+      "alt": "Mallow (Malva sylvestris) — Malva sylvestris in Antalya by David Merrick",
+      "caption": "Malva sylvestris in Antalya by David Merrick"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/Malva_sylvestris_in_Antalya_by_David_Merrick_02.jpg/960px-Malva_sylvestris_in_Antalya_by_David_Merrick_02.jpg",
+      "alt": "Mallow (Malva sylvestris) — Malva sylvestris in Antalya by David Merrick",
+      "caption": "Malva sylvestris in Antalya by David Merrick"
+    }
+  ],
+  "quickFacts": {
+    "Family": "Malvaceae",
+    "Plant type": "Flowering perennial or annual herb",
+    "Genus": "Malva",
+    "Scientific name": "Malva sylvestris",
+    "Known aliases": "common mallow, high mallow"
+  },
+  "sections": [
+    {
+      "id": "introduction",
+      "heading": "Introduction",
+      "paragraphs": [
+        "Malva sylvestris is a species of the mallow genus Malva, of which it the type species. Known as common mallow to English-speaking Europeans, it acquired the common names of cheeses, high mallow and tall mallow (mauve des bois by the French) as it migrated from its native home in Western Europe, North Africa and Asia through the English-speaking world.",
+        "M. sylvestris is a vigorous plant with showy flowers of bright mauve-purple, with dark veins, standing 0.91–1.22 metres (3–4 ft) high and growing freely in meadows, hedgerows and in fallow fields."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "description",
+      "heading": "Botanical description",
+      "paragraphs": [
+        "Common mallow is a herbaceous perennial with an erect or decumbent branched stem up to 1.5 metres (5 ft) tall. The minutely ridged stems are covered with fine soft hairs, sometimes with a slightly bulbous base. The leaves are alternate, with a petiole up to 20 centimetres (8 in) long, simple but palmate, up to 7 cm long by 10 cm wide, with stellate hairs (i.e. several strands radiating from a common center) and prominent veins on the underside.",
+        "The flowers are reddish-purple with dark stripes and occur in axillary clusters of 2 to 4 along the main stem with the flowers at the base opening first. There are 5 petals, each being up to 2 cm (3⁄4 in) long, and 5 sepals, 3–6 mm long, which are fused in the lower half, and have broadly triangular lobes. There is also an epicalyx (or false calyx) with oblong segments, two-thirds as long as calyx lobes (2–3 mm long x 1.5 mm wide).",
+        "Nutlets strongly reticulate (10–12 mericarps, usually without hair, with sharp angle between dorsal and lateral surfaces, 5–6 mm in diameter.",
+        "Also called 'cheeses', the seeds are brown to brownish green when ripe, about 2.5 mm long and wide."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "classification",
+      "heading": "Scientific classification",
+      "paragraphs": [
+        "Mallow (Malva sylvestris) belongs to the family Malvaceae in the order Malvales. Its scientific classification is listed below."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "habitat",
+      "heading": "Habitat and distribution",
+      "paragraphs": [
+        "Malva sylvestris spreads itself on waste and rough ground, by roads and railways throughout lowland England, Wales and Channel Islands, Siberia and scattered elsewhere. One of the major areas that it grows in is northeast and central Iran. It is also found in North Africa and grows as a biennial in the Mediterranean; it grows as a perennial elsewhere. It has been introduced to and has become naturalised in eastern Australia, in the United States, Canada, and Mexico as an invasive species."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Atlas",
+        "buttonLabel": "Full Habitat & Distribution guide for Mallow",
+        "url": "https://atlas.plantipedia.org/species/mallow",
+        "live": false,
+        "summary": "Native range maps, climate suitability zones, soil ecology, and global distribution history for Mallow."
+      }
+    },
+    {
+      "id": "uses",
+      "heading": "Uses and importance",
+      "paragraphs": [
+        "M. sylvestris contains malvin and malonylmalvin. It also contains the naphthoquinone malvone A, which is also a phytoalexin.",
+        "The young leaves and shoots are edible raw or cooked. M. sylvestris has traditionally been used around the world as a wild food plant, from the Mediterranean and Middle East, including Palestine and Italy, to the Caucasus. In Morocco, Tunisia and Palestine, Malva leaves are steamed with garlic and tomatoes, and eaten as an appetizer or salad. In Egypt, the leaves are made into a stew-like vegetable dish, especially in winter, known as khobeiza, which is similar to Molokheia."
+      ],
+      "bullets": [
+        "The boiled young leaves are a vegetable eaten in several parts of Europe in the 19th century.",
+        "In traditional medicine, M. sylvestris has been used in herbalism.",
+        "Mucilage is present in many of the family Malvaceae including M. sylvestris, especially the fruit.",
+        "The seeds are used internally in a decoction or herbal tea as a demulcent, and the leaves may be used in poultices as an emollient for external applications.",
+        "The species has long been used as a natural yellow dye, and dyes of various yellow-green colors can be obtained from the plant and its seeds."
+      ],
+      "topicLink": {
+        "siteName": "Herbal & Uses",
+        "buttonLabel": "Full Uses & Ethnobotany article on Mallow",
+        "url": "https://uses.plantipedia.org/species/mallow",
+        "live": false,
+        "summary": "Cultural history, horticultural roles, documented traditional uses, and practical safety guidance for Mallow."
+      }
+    },
+    {
+      "id": "cultivation",
+      "heading": "Cultivation and care",
+      "paragraphs": [
+        "It is often grown as an ornamental plant for its attractive flowers, produced for a long period through the summer. Numerous cultivars have been selected and named.",
+        "Cultivars of Malva sylvestris include: 'Annita', 'Aurora', 'Bardsey Blue', 'Blue Fountain', 'Brave Heart', 'Cottenham Blue', 'Gibbortello', 'Harry Hay', 'Highnam', 'Inky Stripe', 'Knockout', 'Magic Hollyhock', 'Mest', 'Mystic Merlin', 'Perry's Blue', 'Purple Satin', 'Richard Perry', 'Tournai', 'Windsor Castle', 'Zebrina' (soft lavender-purple striped with deep maroon veins)"
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Grow",
+        "buttonLabel": "Full Cultivation & Care guide for Mallow",
+        "url": "https://grow.plantipedia.org/species/mallow",
+        "live": false,
+        "summary": "Detailed watering cadence, soil recipes, fertilizer schedules, pruning calendars, and propagation methods for Mallow."
+      }
+    },
+    {
+      "id": "facts",
+      "heading": "Interesting facts",
+      "paragraphs": [],
+      "bullets": [
+        "It is one of several species of different genera sometimes referred to as Creeping Charlie, a term more commonly applied to Glechoma hederacea (ground ivy).",
+        "Malva sylvestris L. Mauritiana group: Swedish: mauretansk rödmalva, Estonian: mauri kassinaeris, Slovene: Mavretanski slezenovec, Hungarian: mórmályva.",
+        "Malva mauritiana used to be recognized as a species whose range is Iberia, Italy and Algeria.",
+        "Garden plants are often called Malva sylvestris var. mauritiana and they make a cultivar group that includes:",
+        "Malva sylvestris L. Eriocarpa group: Hairy seeds and hairy stems found between Italy and the Himalayas, Central Asia and China."
+      ]
+    }
+  ],
+  "relatedSlugs": [
+    "zinnia",
+    "amaryllis",
+    "baby-breath"
+  ]
+}

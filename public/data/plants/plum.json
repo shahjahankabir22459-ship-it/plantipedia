@@ -1,0 +1,134 @@
+{
+  "schemaVersion": "2.0",
+  "slug": "plum",
+  "legacyId": 265,
+  "status": "published",
+  "inMyGarden": false,
+  "updatedAt": "2027-01-01",
+  "names": {
+    "common": "Plum",
+    "scientific": "Prunus domestica",
+    "synonyms": [
+      "European plum",
+      "garden plum"
+    ]
+  },
+  "classification": {
+    "Kingdom": "Plantae",
+    "Clade": "Eudicots",
+    "Order": "Rosales",
+    "Family": "Rosaceae",
+    "Genus": "Prunus",
+    "Species": "Prunus domestica"
+  },
+  "category": "Fruit Tree",
+  "groups": [
+    "fruit-plants",
+    "trees-palms"
+  ],
+  "featured": false,
+  "summary": "A plum is a fruit of some species in Prunus subg. Dried plums are usually called prunes.",
+  "theme": {
+    "accent": "#c26b0c",
+    "surface": "#fef5e8",
+    "ink": "#5c2f05"
+  },
+  "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Fruits_Prunus_domestica.jpg/960px-Fruits_Prunus_domestica.jpg",
+  "images": [
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/970718-DriedGoldenPlum-IMG_7527-2.jpg/960px-970718-DriedGoldenPlum-IMG_7527-2.jpg",
+      "alt": "Plum (Prunus domestica) — 970718-Dried Golden Plum--2",
+      "caption": "970718-Dried Golden Plum--2"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Black_Amber_Plum_DS.jpg/960px-Black_Amber_Plum_DS.jpg",
+      "alt": "Plum (Prunus domestica) — Black Amber Plum DS",
+      "caption": "Black Amber Plum DS"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Cherry_plums.jpg/960px-Cherry_plums.jpg",
+      "alt": "Plum (Prunus domestica) — Cherry plums",
+      "caption": "Cherry plums"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Closeup_of_blackthorn_aka_sloe_aka_prunus_spinosa_sweden_20050924.jpg/960px-Closeup_of_blackthorn_aka_sloe_aka_prunus_spinosa_sweden_20050924.jpg",
+      "alt": "Plum (Prunus domestica) — Closeup of blackthorn aka sloe aka prunus spinosa sweden",
+      "caption": "Closeup of blackthorn aka sloe aka prunus spinosa sweden"
+    }
+  ],
+  "quickFacts": {
+    "Family": "Rosaceae",
+    "Plant type": "Fruit-bearing tree",
+    "Genus": "Prunus",
+    "Scientific name": "Prunus domestica",
+    "Known aliases": "European plum, garden plum"
+  },
+  "sections": [
+    {
+      "id": "introduction",
+      "heading": "Introduction",
+      "paragraphs": [
+        "A plum is a fruit of some species in Prunus subg. Prunus. Dried plums are usually called prunes.",
+        "Plums are likely to have been one of the first fruits domesticated by humans, with origins in Eastern Europe, the Caucasus Mountains and China. They were brought to Britain from Asia, and their cultivation has been documented in Andalusia, southern Spain. Plums are a diverse group of species, with trees reaching a height of 5–6 metres (16–20 ft) when pruned. The fruit is a drupe, with a firm and juicy flesh. Plums can be eaten fresh, dried to make prunes, used in jams, or fermented into wine and distilled into brandy. Plum seeds (also called kernels) contain the cyanide-like poison, amygdalin, a cyanogenic glycoside.",
+        "In 2023, China produced 55% of the world total of plums. Japanese or Chinese plums dominate the fresh fruit market, while European plums are also common in some regions."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "description",
+      "heading": "Botanical description",
+      "paragraphs": [
+        "Plums are a diverse group of species. The commercially important plum trees are medium-sized, usually pruned to 5–6 metres (16–20 ft) height. The tree is of medium hardiness. Without pruning, the trees can reach 12 metres (39 ft) in height and spread across 10 metres (33 ft). They blossom in different months in different parts of the world; for example, in about January in Taiwan and early April in the United Kingdom.",
+        "Fruits are usually of medium size, between 2–7 centimetres (0.79–2.76 in) in diameter, globose to oval. The flesh is firm and juicy. The fruit's peel is smooth, with a natural waxy surface that adheres to the flesh. The plum is a drupe, meaning its fleshy fruit surrounds a single hard fruitstone which encloses the fruit's seed."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "classification",
+      "heading": "Scientific classification",
+      "paragraphs": [
+        "Plum (Prunus domestica) belongs to the family Rosaceae in the order Rosales. Its scientific classification is listed below."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "uses",
+      "heading": "Uses and importance",
+      "paragraphs": [
+        "Japanese or Chinese plums are large and juicy with a long shelf life and therefore dominate the fresh fruit market. They are usually clingstone and not suitable for making prunes. They are cultivars of Prunus salicina or its hybrids. The cultivars developed in the US are mostly hybrids of P. salicina with P. simonii and P. cerasifera. Although these cultivars are often called Japanese plums, two of the three parents (P. salicina and P. simonii) originated from China and one (P. cerasifera) from Eurasia.",
+        "In some parts of Europe, European plum (Prunus domestica) is also common in fresh fruit market. It has both dessert (eating) or culinary (cooking) cultivars, which include:"
+      ],
+      "bullets": [
+        "Damson (purple or black skin, green flesh, clingstone, astringent)",
+        "Prune plum (usually oval, freestone, sweet, fresh eaten or used to make prunes)",
+        "Greengage (firm, green flesh and skin even when ripe)",
+        "In 2023, world production of plums (data combined with sloes) was 12.5 million tonnes, led by China with 55% of the total, and Romania and Chile as the next largest producers (table).",
+        "Raw plums are 87% water, 11% carbohydrates, 1% protein, and less than 1% fat (table)."
+      ],
+      "topicLink": {
+        "siteName": "Herbal & Uses",
+        "buttonLabel": "Full Uses & Ethnobotany article on Plum",
+        "url": "https://uses.plantipedia.org/species/plum",
+        "live": false,
+        "summary": "Cultural history, horticultural roles, documented traditional uses, and practical safety guidance for Plum."
+      }
+    },
+    {
+      "id": "facts",
+      "heading": "Interesting facts",
+      "paragraphs": [],
+      "bullets": [
+        "Plums are likely to have been one of the first fruits domesticated by humans.",
+        "Three of the most abundantly cultivated species are not found in the wild, only around human settlements: Prunus domestica has been traced to East European and Caucasian mountains, while Prunus salicina and Prunus simonii originated in China.",
+        "Plum remains have been found in Neolithic age archaeological sites along with olives, grapes and figs.",
+        "According to Ken Albala, plums originated in Iran.",
+        "They were brought to Britain from Asia."
+      ]
+    }
+  ],
+  "relatedSlugs": [
+    "huckleberry",
+    "langsat",
+    "mandarin"
+  ]
+}

@@ -1,0 +1,184 @@
+{
+  "schemaVersion": "2.0",
+  "slug": "cloudberry",
+  "legacyId": 235,
+  "status": "published",
+  "inMyGarden": false,
+  "updatedAt": "2027-01-01",
+  "names": {
+    "common": "Cloudberry",
+    "scientific": "Rubus chamaemorus",
+    "synonyms": [
+      "bakeapple",
+      "knotberry"
+    ]
+  },
+  "classification": {
+    "Kingdom": "Plantae",
+    "Clade": "Eudicots",
+    "Order": "Rosales",
+    "Family": "Rosaceae",
+    "Genus": "Rubus",
+    "Species": "Rubus chamaemorus"
+  },
+  "category": "Fruit Plant",
+  "groups": [
+    "fruit-plants"
+  ],
+  "featured": false,
+  "summary": "Rubus chamaemorus is a species of flowering plant in the genus Rubus (which also includes blackberries and raspberries, among others).",
+  "theme": {
+    "accent": "#c26b0c",
+    "surface": "#fef5e8",
+    "ink": "#5c2f05"
+  },
+  "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Rubus_chamaemorus_0001.jpg/960px-Rubus_chamaemorus_0001.jpg",
+  "images": [
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Skyr_made_from_peach_and_cloudberry.jpg/960px-Skyr_made_from_peach_and_cloudberry.jpg",
+      "alt": "Cloudberry (Rubus chamaemorus) — Skyr made from peach and cloudberry",
+      "caption": "Skyr made from peach and cloudberry"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Mead_and_cloudberry_pakka.jpg/960px-Mead_and_cloudberry_pakka.jpg",
+      "alt": "Cloudberry (Rubus chamaemorus) — Mead and cloudberry pakka",
+      "caption": "Mead and cloudberry pakka"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Rubus_chamaemorus%2C_from_Troms%C3%B8%2C_August_2020.jpeg/960px-Rubus_chamaemorus%2C_from_Troms%C3%B8%2C_August_2020.jpeg",
+      "alt": "Cloudberry (Rubus chamaemorus) — Rubus chamaemorus, from Tromsø, August 2020",
+      "caption": "Rubus chamaemorus, from Tromsø, August 2020"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Rubus_chamaemorus_LC0151.jpg/960px-Rubus_chamaemorus_LC0151.jpg",
+      "alt": "Cloudberry (Rubus chamaemorus) — Rubus chamaemorus LC0151",
+      "caption": "Rubus chamaemorus LC0151"
+    }
+  ],
+  "quickFacts": {
+    "Family": "Rosaceae",
+    "Plant type": "Fruit-bearing plant",
+    "Native range": "Cool temperate regions, alpine and Arctic tundra",
+    "Genus": "Rubus",
+    "Scientific name": "Rubus chamaemorus",
+    "Known aliases": "bakeapple, knotberry"
+  },
+  "sections": [
+    {
+      "id": "introduction",
+      "heading": "Introduction",
+      "paragraphs": [
+        "Rubus chamaemorus is a species of flowering plant in the genus Rubus (which also includes blackberries and raspberries, among others). It has numerous common names varying by region, such as cloudberry, Nordic berry, Arctic berry, bakeapple, knotberry, aqpik, and lowbush salmonberry.",
+        "A herbaceous perennial, it produces amber-colored fruit similar in structure to the blackberry. It is native to cool temperate regions, alpine and Arctic tundra, and boreal forest. Although not cultivated commercially, the fruit is picked in the wild, and is versatile for use in various confectionery dishes, desserts, and beverages."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "description",
+      "heading": "Botanical description",
+      "paragraphs": [
+        "Unlike most Rubus species, the cloudberry is dioecious, and fruit production by a female plant requires pollination from a male plant. The plant germinates from seeds spread by animals that consumed the fruit, then reproduces locally by rhizomes. Vegetative growth can be extensive, with rhizomes growing 10 meters (33 feet) or longer.",
+        "The cloudberry grows 10–25 centimetres (4–10 in) high. The short stems are unbranched and have 1-3 leaves. The leaves have five to seven handlike (palmate) lobes. After pollination, the white (sometimes reddish-tipped) flowers form raspberry-sized aggregate fruits, which are more plentiful in wooded rather than sun-exposed habitats. Consisting of between five and 25 drupelets, each fruit is initially pale red, ripening into an amber color in early autumn. After pollination the sepals close around the developing fruit, opening again when the fruit is ripe."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "classification",
+      "heading": "Scientific classification",
+      "paragraphs": [
+        "Cloudberry (Rubus chamaemorus) belongs to the family Rosaceae in the order Rosales. Its scientific classification is listed below."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "habitat",
+      "heading": "Habitat and distribution",
+      "paragraphs": [
+        "Cloudberries are a circumpolar boreal plant, occurring naturally throughout the Northern Hemisphere from 78°N, south to about 55°N, and are scattered south to 44°N mainly in mountainous areas and moorlands. In Europe, they grow in the Nordic countries, but are rare in the Baltic states (Estonia, Latvia, and Lithuania) and Poland. They are present in the English Pennines and the Scottish Highlands, while a single, fragile site exists in the Sperrin Mountains of Northern Ireland. They occur across northern Russia east towards the Pacific Ocean as far south as Japan in the island of Hokkaido.",
+        "In North America, cloudberries grow wild across Greenland, most of northern Canada, Saint-Pierre And Miquelon, Alaska, northern Minnesota, New Hampshire, Maine, and New York.",
+        "Wide distribution occurs due to the excretion of the indigestible seeds by birds and mammals. Further distribution arises through its rhizomes, which are up to 10 m (33 ft) long and grow about 10–15 cm (4–6 in) below the soil surface, developing extensive and dense berry patches. Cuttings of these taken in May or August are successful in producing a genetic clone of the parent plant. The cloudberry grows in bogs, marshes, wet meadows, and tundra, and at elevations of 1,743 m (5,719 ft) above sea level in Norway, requiring acidic ground (between 3.5 and 5.0 pH).",
+        "The plant occurs in the wild across several geographic zones, and is not considered \"vulnerable\", but rather is listed as having \"least concern\" by the International Union for Conservation of Nature. Cloudberry grows profusely in sphagnum moss and on soils with high moisture content, both in open areas and under tree canopies, particularly those of the black spruce."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Atlas",
+        "buttonLabel": "Full Habitat & Distribution guide for Cloudberry",
+        "url": "https://atlas.plantipedia.org/species/cloudberry",
+        "live": false,
+        "summary": "Native range maps, climate suitability zones, soil ecology, and global distribution history for Cloudberry."
+      }
+    },
+    {
+      "id": "ecology",
+      "heading": "Ecology and reproduction",
+      "paragraphs": [
+        "Cloudberry leaves are food for caterpillars of several Lepidoptera species. The larvae of the moth Coleophora thulea has no other known food plants."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Origins",
+        "buttonLabel": "Explore Evolution & Ecology of Cloudberry",
+        "url": "https://shahjahankabir22459-ship-it.github.io/plantipedia-origin/",
+        "live": true,
+        "summary": "Pollination relationships, ecological niches, and the deep evolutionary story connecting Cloudberry to early plant lineages."
+      }
+    },
+    {
+      "id": "uses",
+      "heading": "Uses and importance",
+      "paragraphs": [
+        "Cloudberries are rich in vitamin C, citric acid, malic acid, α-tocopherol, anthocyanins, and the provitamin A carotenoid, β-carotene in contents that differ across regions of Finland due to sunlight exposure, rainfall, and temperature. The ellagitannins lambertianin C and sanguiin H-6 are also present. Genotype of cloudberry variants may also affect polyphenol composition, particularly for ellagitannins, sanguiin H-6, anthocyanins and quercetin.",
+        "When ripe, cloudberry fruits are golden-yellow, soft, and juicy, and are rich in vitamin C. When eaten fresh, cloudberries have a distinctive tart taste. They are often made into jams, juices, tarts, and liqueurs. In Finland, the berries are eaten with heated leipäjuusto (a local cheese; the name translates to \"bread-cheese\"), as well as cream and sugar. In Sweden, cloudberries (hjortron, also known in northern Sweden as snattren) and cloudberry jam are used as a topping for ice cream, pancakes, and waffles."
+      ],
+      "bullets": [
+        "In Norway, they are often mixed with whipped cream and sugar to be served as a dessert called moltekrem (cloudberry cream), as a jam or as an ingredient in homemade ice cream.",
+        "Cloudberry yoghurt—molte- or multeyoughurt—is a supermarket item in Norway.",
+        "In Newfoundland and Labrador, Canada, cloudberries are used to make bakeapple pie, jams, jellies, fruit wines, and toppings for cheesecakes and ice cream.",
+        "Arctic Yup'ik and Inupiat mix the berries with seal oil, reindeer or caribou fat (which is diced and made fluffy with seal oil) and sugar to make \"Eskimo ice cream\" or akutaq.",
+        "Along the Yukon and Kuskokwim River areas, white fish (pike) along with shortening and sugar are used."
+      ],
+      "topicLink": {
+        "siteName": "Herbal & Uses",
+        "buttonLabel": "Full Uses & Ethnobotany article on Cloudberry",
+        "url": "https://uses.plantipedia.org/species/cloudberry",
+        "live": false,
+        "summary": "Cultural history, horticultural roles, documented traditional uses, and practical safety guidance for Cloudberry."
+      }
+    },
+    {
+      "id": "cultivation",
+      "heading": "Cultivation and care",
+      "paragraphs": [
+        "As mainly a tundra species, cloudberries grow in the wild, and are not cultivated on a commercial scale. In northern Alberta, agriculture, energy and industrial footprints reduce habitat suitability.",
+        "In some northern European countries, such as in Norway's counties of Nordland, Troms and Finnmark, a common-use policy on non-wood forest products allows anyone to pick cloudberries on public property and eat them on location, but only local residents may transport them from that location. Transporting ripe cloudberries from the harvest location is permitted in many countries."
+      ],
+      "bullets": [
+        "Harvesting unripe cloudberries in Norway was illegal between 1970 and 2004.",
+        "Many people believe that it is still illegal to harvest unripe cloudberries in Norway, but that law is no longer in effect."
+      ],
+      "topicLink": {
+        "siteName": "Plantipedia Grow",
+        "buttonLabel": "Full Cultivation & Care guide for Cloudberry",
+        "url": "https://grow.plantipedia.org/species/cloudberry",
+        "live": false,
+        "summary": "Detailed watering cadence, soil recipes, fertilizer schedules, pruning calendars, and propagation methods for Cloudberry."
+      }
+    },
+    {
+      "id": "facts",
+      "heading": "Interesting facts",
+      "paragraphs": [],
+      "bullets": [
+        "The cloudberry appears on the Finnish version of the 2 euro coin.",
+        "The name of the hill Beinn nan Oighreag in Breadalbane in the Scottish Highlands means \"Hill of the Cloudberries\" in Scottish Gaelic.",
+        "In Norrland cloudberries are known as Norrland's gold.",
+        "In Newfoundland and Labrador, several communities, including Garnish and Forteau, host festivals celebrating the harvest of cloudberries."
+      ]
+    }
+  ],
+  "relatedSlugs": [
+    "salak",
+    "walnut",
+    "apricot"
+  ]
+}

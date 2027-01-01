@@ -1,0 +1,161 @@
+{
+  "schemaVersion": "2.0",
+  "slug": "valerian",
+  "legacyId": 429,
+  "status": "published",
+  "inMyGarden": false,
+  "updatedAt": "2027-01-01",
+  "names": {
+    "common": "Valerian",
+    "scientific": "Valeriana officinalis",
+    "synonyms": [
+      "garden valerian"
+    ]
+  },
+  "classification": {
+    "Kingdom": "Plantae",
+    "Clade": "Eudicots",
+    "Order": "Dipsacales",
+    "Family": "Caprifoliaceae",
+    "Genus": "Valeriana",
+    "Species": "Valeriana officinalis"
+  },
+  "category": "Medicinal Herb",
+  "groups": [
+    "herbs-shrubs"
+  ],
+  "featured": false,
+  "summary": "Valerian (Valeriana officinalis) is an herbaceous perennial flowering plant in the family Caprifoliaceae, native to Europe and southwestern Asia. It is the type species of the genus Valeriana.",
+  "theme": {
+    "accent": "#15803d",
+    "surface": "#eef9f1",
+    "ink": "#0b3d1e"
+  },
+  "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Spotted_longhorn_%28Rutpela_maculata%29_female_on_common_valerian_%28Valeriana_officinalis%29_Ruggeller_Riet.jpg/960px-Spotted_longhorn_%28Rutpela_maculata%29_female_on_common_valerian_%28Valeriana_officinalis%29_Ruggeller_Riet.jpg",
+  "images": [
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/d/d2/Valeriana_officinalis.jpg",
+      "alt": "Valerian (Valeriana officinalis) — Valeriana officinalis",
+      "caption": "Valeriana officinalis"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Valeriana_officinalis_inflorescence_-_Niitv%C3%A4lja.jpg/960px-Valeriana_officinalis_inflorescence_-_Niitv%C3%A4lja.jpg",
+      "alt": "Valerian (Valeriana officinalis) — Valeriana officinalis inflorescence - Niitvälja",
+      "caption": "Valeriana officinalis inflorescence - Niitvälja"
+    },
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/7/73/156_Valeriana_officinalis_L.jpg",
+      "alt": "Valerian (Valeriana officinalis) — 156 Valeriana officinalis",
+      "caption": "156 Valeriana officinalis"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Valeriana_officinalis_-_Niitv%C3%A4lja.jpg/960px-Valeriana_officinalis_-_Niitv%C3%A4lja.jpg",
+      "alt": "Valerian (Valeriana officinalis) — Valeriana officinalis - Niitvälja",
+      "caption": "Valeriana officinalis - Niitvälja"
+    }
+  ],
+  "quickFacts": {
+    "Family": "Caprifoliaceae",
+    "Plant type": "Medicinal herb",
+    "Native range": "Europe and southwestern Asia",
+    "Genus": "Valeriana",
+    "Scientific name": "Valeriana officinalis",
+    "Known aliases": "garden valerian"
+  },
+  "sections": [
+    {
+      "id": "introduction",
+      "heading": "Introduction",
+      "paragraphs": [
+        "Valerian (Valeriana officinalis) is an herbaceous perennial flowering plant in the family Caprifoliaceae, native to Europe and southwestern Asia. It is the type species of the genus Valeriana."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "description",
+      "heading": "Botanical description",
+      "paragraphs": [
+        "It grows up to 1.5 m (5 ft) tall, rarely to 2 m (7 ft). The stems are erect, usually unbranched, with pinnately divided leaves up to 20 cm long, the leaflets with irregularly toothed to toothless margins. The flowers are produced from June to August, and are 2.5–5 mm diameter with a five-lobed corolla, sweetly scented, pale pink, occasionally white, grouped in both compound and secondary clusters."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "classification",
+      "heading": "Scientific classification",
+      "paragraphs": [
+        "Valerian (Valeriana officinalis) belongs to the family Caprifoliaceae in the order Dipsacales. Its scientific classification is listed below."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "habitat",
+      "heading": "Habitat and distribution",
+      "paragraphs": [
+        "It is native from Iceland south to Portugal, north to central Scandinavia, east to European Russia, and southeast to Iran. The plant is typically found in wet and dry meadows, wet woodlands, and marshes; plants adapted to drier chalk grassland soils are sometimes distinguished as V. o. subsp. collina.",
+        "Valerian has concern as an invasive species in many locations outside of its natural range, being considered potentially invasive by the US state of Connecticut where it is officially banned, and in New Brunswick, Canada, where it is listed as a plant of concern."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Atlas",
+        "buttonLabel": "Full Habitat & Distribution guide for Valerian",
+        "url": "https://atlas.plantipedia.org/species/valerian",
+        "live": false,
+        "summary": "Native range maps, climate suitability zones, soil ecology, and global distribution history for Valerian."
+      }
+    },
+    {
+      "id": "ecology",
+      "heading": "Ecology and reproduction",
+      "paragraphs": [
+        "The flowers attract many fly species, especially hoverflies of the genus Eristalis. The plant is consumed as food by the larvae of some Lepidoptera (butterfly and moth) species, including the grey pug."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Origins",
+        "buttonLabel": "Explore Evolution & Ecology of Valerian",
+        "url": "https://shahjahankabir22459-ship-it.github.io/plantipedia-origin/",
+        "live": true,
+        "summary": "Pollination relationships, ecological niches, and the deep evolutionary story connecting Valerian to early plant lineages."
+      }
+    },
+    {
+      "id": "uses",
+      "heading": "Uses and importance",
+      "paragraphs": [
+        "Crude extracts of valerian root may have sedative and anxiolytic effects; however, evidence for this is mixed and debated. It is commonly sold as a dietary supplement to promote sleep. A dry ethanol extract of valerian root has been recognised as a medicine for adults for relieving mild nervous tension and sleep disorders by the European Medicines Agency. It produces a catnip-like response in cats.",
+        "Known compounds detected in valerian include:"
+      ],
+      "bullets": [
+        "Alkaloids: actinidine, chatinine, shyanthine, valerianine, and valerine",
+        "Isovaleramide may be created in the extraction process.",
+        "Sesquiterpenes (contained in the volatile oil): valerenic acid, hydroxyvalerenic acid and acetoxyvalerenic acid",
+        "Flavanones: hesperidin, 6-methylapigenin, and linarin",
+        "Valerian is a common traditional medicine used for treating insomnia."
+      ],
+      "topicLink": {
+        "siteName": "Herbal & Uses",
+        "buttonLabel": "Full Uses & Ethnobotany article on Valerian",
+        "url": "https://uses.plantipedia.org/species/valerian",
+        "live": false,
+        "summary": "Cultural history, horticultural roles, documented traditional uses, and practical safety guidance for Valerian."
+      }
+    },
+    {
+      "id": "facts",
+      "heading": "Interesting facts",
+      "paragraphs": [],
+      "bullets": [
+        "The name of the herb is derived from the personal name Valeria and the Latin verb valere (to be strong, healthy).",
+        "Valeriana phu is also known as garden valerian.",
+        "Valeriana rubra, red valerian, often grown in gardens, is also sometimes referred to as \"valerian\", but is a different species.",
+        "Valerian is also called cat's love due to its catnip-like effects.",
+        "Valerian has been used in traditional herbal medicine since at least the times of ancient Greece and Rome."
+      ]
+    }
+  ],
+  "relatedSlugs": [
+    "borage",
+    "celery",
+    "coriander"
+  ]
+}

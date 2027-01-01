@@ -1,0 +1,179 @@
+{
+  "schemaVersion": "2.0",
+  "slug": "elderberry",
+  "legacyId": 239,
+  "status": "published",
+  "inMyGarden": false,
+  "updatedAt": "2027-01-01",
+  "names": {
+    "common": "Elderberry",
+    "scientific": "Sambucus nigra",
+    "synonyms": [
+      "black elder",
+      "European elder"
+    ]
+  },
+  "classification": {
+    "Kingdom": "Plantae",
+    "Clade": "Eudicots",
+    "Order": "Dipsacales",
+    "Family": "Viburnaceae",
+    "Genus": "Sambucus",
+    "Species": "Sambucus nigra"
+  },
+  "category": "Fruit Shrub",
+  "groups": [
+    "fruit-plants",
+    "herbs-shrubs"
+  ],
+  "featured": false,
+  "summary": "Sambucus is a genus of between 20 and 30 species of flowering plants in the family Viburnaceae. The various species are commonly referred to as elder, with the flowers as elderflower, and the fruit as elderberry.",
+  "theme": {
+    "accent": "#c26b0c",
+    "surface": "#fef5e8",
+    "ink": "#5c2f05"
+  },
+  "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Baden-Baden-Sambucus_nigra-Schwarzer_Holunder-22-2021-gje.jpg/960px-Baden-Baden-Sambucus_nigra-Schwarzer_Holunder-22-2021-gje.jpg",
+  "images": [
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Sambucus_nigra2.jpg/960px-Sambucus_nigra2.jpg",
+      "alt": "Elderberry (Sambucus nigra) — Sambucus nigra2",
+      "caption": "Sambucus nigra2"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Sambucus_nigra_004.jpg/960px-Sambucus_nigra_004.jpg",
+      "alt": "Elderberry (Sambucus nigra) — Sambucus nigra 004",
+      "caption": "Sambucus nigra 004"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Sambucus_nigra_RF.jpg/960px-Sambucus_nigra_RF.jpg",
+      "alt": "Elderberry (Sambucus nigra) — Sambucus nigra RF",
+      "caption": "Sambucus nigra RF"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Sambucus-berries.jpg/960px-Sambucus-berries.jpg",
+      "alt": "Elderberry (Sambucus nigra) — Sambucus-berries",
+      "caption": "Sambucus-berries"
+    }
+  ],
+  "quickFacts": {
+    "Family": "Viburnaceae",
+    "Plant type": "Fruit-bearing shrub",
+    "Native range": "Most parts of the world",
+    "Genus": "Sambucus",
+    "Scientific name": "Sambucus nigra",
+    "Known aliases": "black elder, European elder"
+  },
+  "sections": [
+    {
+      "id": "introduction",
+      "heading": "Introduction",
+      "paragraphs": [
+        "Sambucus is a genus of between 20 and 30 species of flowering plants in the family Viburnaceae. The various species are commonly referred to as elder, with the flowers as elderflower, and the fruit as elderberry. The genus is represented by species native to temperate and subtropical climates in most parts of the world, including Eurasia, the Americas, Africa and Australia, and has been introduced to other regions of similar climates."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "description",
+      "heading": "Botanical description",
+      "paragraphs": [
+        "Elders are mostly fast-growing shrubs or small trees 3–10 m (9.8–32.8 ft) (rarely to 14 m (46 ft)) tall, with a few species being herbaceous plants 1–2 m (3 ft 3 in – 6 ft 7 in) tall. The oppositely arranged leaves are pinnate with 5–9 leaflets (or, rarely, 3 or 11). Each leaf is 5–30 centimetres (2–12 in) long, and the leaflets have serrated margins. They bear large clusters of small white or cream-coloured flowers in late spring or early summer; these are followed by clusters of small berries that are green when immature, ripening black, blue-black, or red (rarely yellow or white)."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "classification",
+      "heading": "Scientific classification",
+      "paragraphs": [
+        "Elderberry (Sambucus nigra) belongs to the family Viburnaceae in the order Dipsacales. Its scientific classification is listed below.",
+        "The genus name comes from the Ancient Greek word σαμβύκη (sambū́kē) referring to an ancient wind instrument, relating to the removal of the twigs' pith to make it."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "habitat",
+      "heading": "Habitat and distribution",
+      "paragraphs": [
+        "The genus is represented by species native to most parts of the world, including Eurasia, the Americas, Africa and Australia, and has been distributed to other temperate and subtropical climates. It is more widespread in the Northern Hemisphere, with its Southern Hemisphere occurrence restricted to parts of Australasia and South America. Many species are widely cultivated for their ornamental leaves, flowers, and fruit.",
+        "Elder commonly grows near farms and homesteads. It is a nitrogen-tolerant plant and thus is often found near places of organic waste disposal. Elders are often grown as a hedgerow plant in Britain since they take very fast, can be bent into shape easily, and grow quite profusely, thus having gained the reputation of being an \"instant hedge\". It is not generally affected by soil type or pH level and will grow virtually anywhere sufficient sunlight is available."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Atlas",
+        "buttonLabel": "Full Habitat & Distribution guide for Elderberry",
+        "url": "https://atlas.plantipedia.org/species/elderberry",
+        "live": false,
+        "summary": "Native range maps, climate suitability zones, soil ecology, and global distribution history for Elderberry."
+      }
+    },
+    {
+      "id": "ecology",
+      "heading": "Ecology and reproduction",
+      "paragraphs": [
+        "The berries are consumed by birds and mammals. In Northern California, elderberries are eaten by migrating band-tailed pigeons. Elders are used as food plants by the larvae of some Lepidoptera species including brown-tail, buff ermine, dot moth, emperor moth, engrailed moth, swallow-tailed moth and the V-pug. The crushed foliage and immature fruit have a strong fetid smell. Valley elderberry longhorn beetles in California are very often found around red or blue elderberry bushes. Females lay their eggs on the bark. Strong-scented flowers in wild populations of European elder (S. nigra) attract numerous, minute flower thrips which may contribute to the transfer of pollen between inflorescences."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Origins",
+        "buttonLabel": "Explore Evolution & Ecology of Elderberry",
+        "url": "https://shahjahankabir22459-ship-it.github.io/plantipedia-origin/",
+        "live": true,
+        "summary": "Pollination relationships, ecological niches, and the deep evolutionary story connecting Elderberry to early plant lineages."
+      }
+    },
+    {
+      "id": "uses",
+      "heading": "Uses and importance",
+      "paragraphs": [
+        "Some species of the Sambucus genus produce toxic berries, leaves, roots, and stems. Leaves, twigs, branches, seeds, roots, flowers, and berries of some Sambucus plants produce cyanogenic glycosides, which have toxic properties. Ingesting a sufficient quantity of cyanogenic glycosides from berry juice, flower tea, or beverages made from fresh leaves, branches, and fruit has been shown to cause illness, including nausea, vomiting, abdominal cramps, diarrhea, and weakness. In August 1983, a group of 25 people in Monterey County, California, became ill after ingesting elderberry juice pressed from fresh, uncooked S. mexicana berries, leaves, and stems.",
+        "The berries and leaves of the species Sambucus nigra subsp. canadensis have been shown to lack cyanogenic glycosides. In a 2021 scientific analysis, commercial elderberry juice made from Sambucus nigra subsp. canadensis in Illinois, USA, had no trace of those glycosides. The authors also point out that the 1983 \"poisoning\" event in California which coincided with consumption of Sambucus cerulea, rather than Sambucus mexicana, was not caused by cyanide."
+      ],
+      "bullets": [
+        "The seeds of Sambucus racemosa are reported to be poisonous and may cause vomiting or diarrhea.",
+        "The cooked berries (pulp and skin) of most species of Sambucus are edible.",
+        "Raw elderberries are 80% water, 18% carbohydrates, and less than 1% each of protein and fat (table).",
+        "In a reference amount of 100 grams (3.5 oz), elderberries supply 73 calories of food energy, and are a rich source of vitamin C, providing 40% of the Daily Value (DV).",
+        "Elderberries have a moderate content of vitamin B6, with no other micronutrients in significant content (table)."
+      ],
+      "topicLink": {
+        "siteName": "Herbal & Uses",
+        "buttonLabel": "Full Uses & Ethnobotany article on Elderberry",
+        "url": "https://uses.plantipedia.org/species/elderberry",
+        "live": false,
+        "summary": "Cultural history, horticultural roles, documented traditional uses, and practical safety guidance for Elderberry."
+      }
+    },
+    {
+      "id": "cultivation",
+      "heading": "Cultivation and care",
+      "paragraphs": [
+        "Traditional uses of Sambucus involved berries, seeds, leaves, and flowers or component extracts. Ornamental varieties of Sambucus are grown in gardens for their showy flowers, fruits and lacy foliage which support habitat for wildlife. Of the many native species, three are used as ornamentals: S. canadensis, S. nigra, and S. racemosa."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Grow",
+        "buttonLabel": "Full Cultivation & Care guide for Elderberry",
+        "url": "https://grow.plantipedia.org/species/elderberry",
+        "live": false,
+        "summary": "Detailed watering cadence, soil recipes, fertilizer schedules, pruning calendars, and propagation methods for Elderberry."
+      }
+    },
+    {
+      "id": "facts",
+      "heading": "Interesting facts",
+      "paragraphs": [],
+      "bullets": [
+        "Folklore related to elder trees is extensive and can vary according to region.",
+        "In some traditions, the elder tree is thought to ward off evil and give protection from witches, while other beliefs say that witches often congregate under the plant, especially when it is full of fruit.",
+        "If an elder tree was cut down, a spirit known as the Elder Mother would be released and take her revenge.",
+        "The tree could only safely be cut while chanting a rhyme to the Elder Mother.",
+        "Romani people believe burning elder wood brings bad luck."
+      ]
+    }
+  ],
+  "relatedSlugs": [
+    "blueberry",
+    "clementine",
+    "feijoa"
+  ]
+}

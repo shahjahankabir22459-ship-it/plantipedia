@@ -1,0 +1,132 @@
+{
+  "schemaVersion": "2.0",
+  "slug": "stock",
+  "legacyId": 207,
+  "status": "published",
+  "inMyGarden": false,
+  "updatedAt": "2027-01-01",
+  "names": {
+    "common": "Stock",
+    "scientific": "Matthiola incana",
+    "synonyms": [
+      "hoary stock",
+      "ten-week stock"
+    ]
+  },
+  "classification": {
+    "Kingdom": "Plantae",
+    "Clade": "Eudicots",
+    "Order": "Brassicales",
+    "Family": "Brassicaceae",
+    "Genus": "Matthiola",
+    "Species": "Matthiola incana"
+  },
+  "category": "Flowering Plant",
+  "groups": [
+    "flowering-plants"
+  ],
+  "featured": false,
+  "summary": "Stocks (also capital stock, or sometimes interchangeably, shares) consist of all the shares by which ownership of a corporation or company is divided. A single share of the stock means fractional ownership of the corporation in proportion to the total number of shares.",
+  "theme": {
+    "accent": "#be123c",
+    "surface": "#fff1f3",
+    "ink": "#59081d"
+  },
+  "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/2006-10-18Matthiola01.jpg/960px-2006-10-18Matthiola01.jpg",
+  "images": [
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/2006-11-16Matthiola06.JPG/960px-2006-11-16Matthiola06.JPG",
+      "alt": "Stock (Matthiola incana) — Matthiola06",
+      "caption": "Matthiola06"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/2006-12-01Matthiola05.jpg/960px-2006-12-01Matthiola05.jpg",
+      "alt": "Stock (Matthiola incana) — Matthiola05",
+      "caption": "Matthiola05"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Matthiola_incana7.jpg/960px-Matthiola_incana7.jpg",
+      "alt": "Stock (Matthiola incana) — Matthiola incana7",
+      "caption": "Matthiola incana7"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Matthiola_incana_002.JPG/960px-Matthiola_incana_002.JPG",
+      "alt": "Stock (Matthiola incana) — Matthiola incana 002",
+      "caption": "Matthiola incana 002"
+    }
+  ],
+  "quickFacts": {
+    "Family": "Brassicaceae",
+    "Plant type": "Flowering perennial or annual herb",
+    "Genus": "Matthiola",
+    "Scientific name": "Matthiola incana",
+    "Known aliases": "hoary stock, ten-week stock"
+  },
+  "sections": [
+    {
+      "id": "introduction",
+      "heading": "Introduction",
+      "paragraphs": [
+        "Stocks (also capital stock, or sometimes interchangeably, shares) consist of all the shares by which ownership of a corporation or company is divided. A single share of the stock means fractional ownership of the corporation in proportion to the total number of shares. This typically entitles the shareholder (stockholder) to that fraction of the company's earnings, proceeds from liquidation of assets (after discharge of all senior claims such as secured and unsecured debt), or voting power, often dividing these up in proportion to the number of like shares each stockholder owns.",
+        "Stock can be bought and sold privately or on stock exchanges. Transactions of the former are closely overseen by governments and regulatory bodies to prevent fraud, protect investors, and benefit the larger economy. As new shares are issued by a company, the ownership and rights of existing shareholders are diluted in return for cash to sustain or grow the business. Companies can also buy back stock, which often lets investors recoup the initial investment plus capital gains from subsequent rises in stock price. Stock options issued by many companies as part of employee compensation do not represent ownership, but represent the right to buy ownership at a future time at a specified price.",
+        "Stock bought and sold in private markets fall within the private equity realm of finance."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "description",
+      "heading": "Botanical description",
+      "paragraphs": [
+        "Stock can be bought and sold privately or on stock exchanges. Transactions of the former are closely overseen by governments and regulatory bodies to prevent fraud, protect investors, and benefit the larger economy. As new shares are issued by a company, the ownership and rights of existing shareholders are diluted in return for cash to sustain or grow the business. Companies can also buy back stock, which often lets investors recoup the initial investment plus capital gains from subsequent rises in stock price. Stock options issued by many companies as part of employee compensation do not represent ownership, but represent the right to buy ownership at a future time at a specified price."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "classification",
+      "heading": "Scientific classification",
+      "paragraphs": [
+        "Stock (Matthiola incana) belongs to the family Brassicaceae in the order Brassicales. Its scientific classification is listed below."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "uses",
+      "heading": "Uses and importance",
+      "paragraphs": [
+        "The owners of a private company may want additional capital to invest in new projects within the company. They may also simply wish to reduce their holding, freeing up capital for their own private use. They can achieve these goals by selling shares in the company to the general public, through a sale on a stock exchange. This process is called an initial public offering, or IPO.",
+        "By selling shares they can sell part or all of the company to many part-owners. The purchase of one share entitles the owner of that share to literally share in the ownership of the company, a fraction of the decision-making power, and potentially a fraction of the profits, which the company may issue as dividends. The owner may also inherit debt and even litigation."
+      ],
+      "bullets": [
+        "In the common case of a publicly traded corporation, where there may be thousands of shareholders, it is impractical to have all of them making the daily decisions required to run a company.",
+        "Thus, the shareholders will use their shares as votes in the election of members of the board of directors of the company.",
+        "In a typical case, each share constitutes one vote.",
+        "Corporations may, however, issue different classes of shares, which may have different voting rights.",
+        "Owning the majority of the shares allows other shareholders to be out-voted – effective control rests with the majority shareholder (or shareholders acting in concert)."
+      ],
+      "topicLink": {
+        "siteName": "Herbal & Uses",
+        "buttonLabel": "Full Uses & Ethnobotany article on Stock",
+        "url": "https://uses.plantipedia.org/species/stock",
+        "live": false,
+        "summary": "Cultural history, horticultural roles, documented traditional uses, and practical safety guidance for Stock."
+      }
+    },
+    {
+      "id": "facts",
+      "heading": "Interesting facts",
+      "paragraphs": [],
+      "bullets": [
+        "During the Roman Republic, the state contracted (leased) out many of its services to private companies.",
+        "These government contractors were called publicani, or societas publicanorum as individual companies.",
+        "These companies were similar to modern corporations, or joint-stock companies more specifically, in a couple of aspects.",
+        "They issued shares called partes (for large cooperatives) and particulae which were small shares that acted like today's over-the-counter shares.",
+        "Polybius mentions that \"almost every citizen\" participated in the government leases."
+      ]
+    }
+  ],
+  "relatedSlugs": [
+    "impatiens",
+    "lantana",
+    "lotus"
+  ]
+}

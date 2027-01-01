@@ -1,0 +1,137 @@
+{
+  "schemaVersion": "2.0",
+  "slug": "fuchsia",
+  "legacyId": 156,
+  "status": "published",
+  "inMyGarden": false,
+  "updatedAt": "2027-01-01",
+  "names": {
+    "common": "Fuchsia",
+    "scientific": "Fuchsia magellanica",
+    "synonyms": [
+      "hardy fuchsia",
+      "hummingbird fuchsia"
+    ]
+  },
+  "classification": {
+    "Kingdom": "Plantae",
+    "Clade": "Eudicots",
+    "Order": "Myrtales",
+    "Family": "Onagraceae",
+    "Genus": "Fuchsia",
+    "Species": "Fuchsia magellanica"
+  },
+  "category": "Flowering Shrub",
+  "groups": [
+    "flowering-plants",
+    "herbs-shrubs"
+  ],
+  "featured": false,
+  "summary": "Fuchsia is a genus of flowering plants that consists mostly of shrubs or small trees.",
+  "theme": {
+    "accent": "#be123c",
+    "surface": "#fff1f3",
+    "ink": "#59081d"
+  },
+  "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/Fuchsia_de_Magellan_.JPG/960px-Fuchsia_de_Magellan_.JPG",
+  "images": [
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Fuchsia_2008.jpg/960px-Fuchsia_2008.jpg",
+      "alt": "Fuchsia (Fuchsia magellanica) — Fuchsia 2008",
+      "caption": "Fuchsia 2008"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Fuchsia_hybrida_-_flower_view_01.jpg/960px-Fuchsia_hybrida_-_flower_view_01.jpg",
+      "alt": "Fuchsia (Fuchsia magellanica) — Fuchsia hybrida - flower view",
+      "caption": "Fuchsia hybrida - flower view"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Fuchsia_perscandens_12023450.jpg/960px-Fuchsia_perscandens_12023450.jpg",
+      "alt": "Fuchsia (Fuchsia magellanica) — Fuchsia perscandens",
+      "caption": "Fuchsia perscandens"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Fuchsia_regia_-_blossom_%28aka%29.jpg/960px-Fuchsia_regia_-_blossom_%28aka%29.jpg",
+      "alt": "Fuchsia (Fuchsia magellanica) — Fuchsia regia - blossom (aka)",
+      "caption": "Fuchsia regia - blossom (aka)"
+    }
+  ],
+  "quickFacts": {
+    "Family": "Onagraceae",
+    "Plant type": "Flowering shrub",
+    "Native range": "South America, but a few occur north through Central Am",
+    "Genus": "Fuchsia",
+    "Scientific name": "Fuchsia magellanica",
+    "Known aliases": "hardy fuchsia, hummingbird fuchsia"
+  },
+  "sections": [
+    {
+      "id": "introduction",
+      "heading": "Introduction",
+      "paragraphs": [
+        "Fuchsia is a genus of flowering plants that consists mostly of shrubs or small trees.",
+        "Almost 110 species of Fuchsia are recognized; the vast majority are native to South America, but a few occur north through Central America to Mexico, and also several from New Zealand to Tahiti. One species, F. magellanica, extends as far as the southern tip of South America, occurring on Tierra del Fuego in the cool temperate zone, but the majority are tropical or subtropical."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "description",
+      "heading": "Botanical description",
+      "paragraphs": [
+        "Fuchsias prefer climates with cool temperatures all year round with no frost; they prefer partial shade and warm temperatures in the morning in most other areas. They need plenty of watering to grow well.",
+        "Most fuchsias are shrubs from 0.2 to 4 m (8 in to 13 ft 1 in) tall, but one New Zealand species, the kōtukutuku (F. excorticata), is unusual in the genus in being a tree, growing up to 12–15 m (39–49 ft) tall. Fuchsia leaves are opposite or in whorls of three to five, simple lanceolate, and usually have serrated margins (entire in some species), 1–25 cm long, and can be either deciduous or evergreen, depending on the species.",
+        "The flowers are very decorative; they have a pendulous teardrop shape and are displayed in profusion from late spring throughout the summer and early autumn in 12 weeks, and all year in tropical species. They have four long, slender sepals and four shorter, broader petals; in many species, the sepals are bright red and the petals purple (colours that attract the hummingbirds that pollinate them), but the colours can vary from white to dark red, purple-blue, and orange or salmon. A few have yellowish tones. The ovary is inferior.",
+        "The fruit is a small (5–25 mm) dark reddish green, deep red, or deep purple berry, containing numerous very small seeds. The fruit of the berry of F. splendens is reportedly among the best-tasting with a flavor is reminiscent of citrus and black pepper, and it can be made into jam. F. excorticata fruit have a pleasant sweet taste with a slight astringency. Fruit of some other fuchsias however are flavorless or leave a bad aftertaste."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "classification",
+      "heading": "Scientific classification",
+      "paragraphs": [
+        "Fuchsia (Fuchsia magellanica) belongs to the family Onagraceae in the order Myrtales. Its scientific classification is listed below.",
+        "The first to be scientifically described, Fuchsia triphylla, was discovered on the Caribbean island of Hispaniola (Haiti and the Dominican Republic) about 1696–1697 by the French Minim friar and botanist, Charles Plumier, during his third expedition to the Greater Antilles. He named the new genus after German botanist Leonhart Fuchs."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "cultivation",
+      "heading": "Cultivation and care",
+      "paragraphs": [
+        "Fuchsias are popular garden shrubs, and once planted can live for years with a minimal amount of care. The British Fuchsia Society maintains a list of hardy fuchsias that have been proven to survive a number of winters throughout Britain and to be back in flower each year by July. Enthusiasts report that hundreds and even thousands of hybrids survive and prosper throughout Britain. In the United States, the Northwest Fuchsia Society maintains an extensive list of fuchsias that have proven hardy in members' gardens in the Pacific Northwest over at least three winters.",
+        "Fuchsias from sections Quelusia (F. magellanica, F. regia), Encliandra, Skinnera (F. excorticata, F. perscandens) and Procumbentes (F. procumbens) have especially proven to be hardy in widespread areas of Britain and Ireland, as well as in many other countries such as New Zealand (aside from its native species) or the Pacific Northwest region of the United States and Canada. A number of species will easily survive outdoors in agreeable mild temperate areas. Though some may not always flower in the average British summer, they will often perform well in other favorable climatic zones. Even in somewhat colder regions, a number of the hardier species will often survive as herbaceous perennials, dying back and reshooting from below ground in the spring."
+      ],
+      "bullets": [
+        "Due to the favorably mild, temperate climate created by the North Atlantic Current fuchsias grow abundantly in the West Kerry and West Cork region of Ireland and in the Isles of Scilly, even colonising wild areas there.",
+        "While F. magellanica is not widespread in Scotland it has been known to grow wild in sheltered areas, such as the banks of local streams in Fife.",
+        "In the Pacific Northwest region of the United States, F. magellanica also easily survives regional winters.",
+        "Fuchsias are eaten by the caterpillars of some Lepidoptera, such as the elephant hawk-moth (Deilephila elpenor) and the black-lyre leafroller moth (\"Cnephasia\" jactatana).",
+        "Other major insect pests include aphids, mirid bugs such as Lygocoris, Lygus and Plesiocoris spp., vine weevils (Otiorhynchus spp.), and greenhouse whitefly (Trialeurodes vaporariorum)."
+      ],
+      "topicLink": {
+        "siteName": "Plantipedia Grow",
+        "buttonLabel": "Full Cultivation & Care guide for Fuchsia",
+        "url": "https://grow.plantipedia.org/species/fuchsia",
+        "live": false,
+        "summary": "Detailed watering cadence, soil recipes, fertilizer schedules, pruning calendars, and propagation methods for Fuchsia."
+      }
+    },
+    {
+      "id": "facts",
+      "heading": "Interesting facts",
+      "paragraphs": [],
+      "bullets": [
+        "In the UK, 60 cultivated varieties of fuchsia have gained the Royal Horticultural Society's Award of Garden Merit, including:-",
+        "'Alice Hoffman' (pink sepals, white petals – hardy)",
+        "'Dollar Prinzessin' (cerise sepals, purple petals – hardy)",
+        "'Garden News' (light pink sepals, double magenta petals – hardy)",
+        "'Lady Thumb' (compact, pink sepals, white petals)"
+      ]
+    }
+  ],
+  "relatedSlugs": [
+    "verbena",
+    "zinnia",
+    "amaryllis"
+  ]
+}

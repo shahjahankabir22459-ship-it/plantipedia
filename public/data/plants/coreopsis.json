@@ -1,0 +1,153 @@
+{
+  "schemaVersion": "2.0",
+  "slug": "coreopsis",
+  "legacyId": 141,
+  "status": "published",
+  "inMyGarden": false,
+  "updatedAt": "2027-01-01",
+  "names": {
+    "common": "Coreopsis",
+    "scientific": "Coreopsis lanceolata",
+    "synonyms": [
+      "tickseed",
+      "lanceleaf coreopsis"
+    ]
+  },
+  "classification": {
+    "Kingdom": "Plantae",
+    "Clade": "Eudicots",
+    "Order": "Asterales",
+    "Family": "Asteraceae",
+    "Genus": "Coreopsis",
+    "Species": "Coreopsis lanceolata"
+  },
+  "category": "Flowering Plant",
+  "groups": [
+    "flowering-plants"
+  ],
+  "featured": false,
+  "summary": "Coreopsis is a genus of flowering plants in the family Asteraceae. Common names include calliopsis and tickseed, a name shared with various other plants.",
+  "theme": {
+    "accent": "#be123c",
+    "surface": "#fff1f3",
+    "ink": "#59081d"
+  },
+  "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Bee_on_Coreopsis_lanceolata_%E2%80%94_Stilgherrian_002.jpg/960px-Bee_on_Coreopsis_lanceolata_%E2%80%94_Stilgherrian_002.jpg",
+  "images": [
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Coreopsis_lanceolata_Arkansas.jpg/960px-Coreopsis_lanceolata_Arkansas.jpg",
+      "alt": "Coreopsis (Coreopsis lanceolata) — Coreopsis lanceolata Arkansas",
+      "caption": "Coreopsis lanceolata Arkansas"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Coreopsis_lanceolata_Sterntaler.JPG/960px-Coreopsis_lanceolata_Sterntaler.JPG",
+      "alt": "Coreopsis (Coreopsis lanceolata) — Coreopsis lanceolata Sterntaler",
+      "caption": "Coreopsis lanceolata Sterntaler"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Lanceleaf_Coreopsis_flowers.jpg/960px-Lanceleaf_Coreopsis_flowers.jpg",
+      "alt": "Coreopsis (Coreopsis lanceolata) — Lanceleaf Coreopsis flowers",
+      "caption": "Lanceleaf Coreopsis flowers"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Coreopsisgigantea.jpg/960px-Coreopsisgigantea.jpg",
+      "alt": "Coreopsis (Coreopsis lanceolata) — Coreopsisgigantea",
+      "caption": "Coreopsisgigantea"
+    }
+  ],
+  "quickFacts": {
+    "Family": "Asteraceae",
+    "Plant type": "Flowering perennial or annual herb",
+    "Genus": "Coreopsis",
+    "Scientific name": "Coreopsis lanceolata",
+    "Known aliases": "tickseed, lanceleaf coreopsis"
+  },
+  "sections": [
+    {
+      "id": "introduction",
+      "heading": "Introduction",
+      "paragraphs": [
+        "Coreopsis is a genus of flowering plants in the family Asteraceae. Common names include calliopsis and tickseed, a name shared with various other plants."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "description",
+      "heading": "Botanical description",
+      "paragraphs": [
+        "These plants range from 46–120 centimetres (18–47 inches) in height. The flowers are usually yellow with a toothed tip, but can also be yellow-and-red bicolor or pink. They have showy flower heads with involucral bracts in two distinct series of eight each, the outer being commonly connate at the base. The flat fruits are small and dry and look like insects.",
+        "There are nearly 40 species of Coreopsis, all of which are native to North, Central, and South America. The name Coreopsis is derived from the Ancient Greek words κόρις (transl. grc – transl. koris), meaning \"bedbug\", and ὄψις (transl. grc – transl. opsis), meaning \"view\", referring to the shape of the achene."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "classification",
+      "heading": "Scientific classification",
+      "paragraphs": [
+        "Coreopsis (Coreopsis lanceolata) belongs to the family Asteraceae in the order Asterales. Its scientific classification is listed below.",
+        "Coreopsis is a variable genus closely related to Bidens. In fact, neither Coreopsis nor Bidens, as defined in the 20th century, is strictly monophyletic. Coreopsis is best described as paraphyletic. Previously (1936), Coreopsis was classified into 11 sections and 114 species, but the African species were subsequently reclassified as Bidens, leaving the North and South American species, some 75–80 in all, under Coreopsis. 45 species are in the 11 North American sections, and the remaining 35 are in the South American section Pseudoagarista. The North American species fall into two broad groups, with 5 sections and 12 species in Mexico and North America and the remaining 5 sections and 26 species in Eastern North America."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "habitat",
+      "heading": "Habitat and distribution",
+      "paragraphs": [
+        "North American Coreopsis can be found in two habitats in the wild, growing along roadsides and open fields throughout the Eastern United States and Canada. In this environment the plant will self-sow."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Atlas",
+        "buttonLabel": "Full Habitat & Distribution guide for Coreopsis",
+        "url": "https://atlas.plantipedia.org/species/coreopsis",
+        "live": false,
+        "summary": "Native range maps, climate suitability zones, soil ecology, and global distribution history for Coreopsis."
+      }
+    },
+    {
+      "id": "ecology",
+      "heading": "Ecology and reproduction",
+      "paragraphs": [
+        "Coreopsis species are a source of nectar and pollen for insects. The species is known to provide food to caterpillars of some Lepidoptera species, including Coleophora acamtopappi."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Origins",
+        "buttonLabel": "Explore Evolution & Ecology of Coreopsis",
+        "url": "https://shahjahankabir22459-ship-it.github.io/plantipedia-origin/",
+        "live": true,
+        "summary": "Pollination relationships, ecological niches, and the deep evolutionary story connecting Coreopsis to early plant lineages."
+      }
+    },
+    {
+      "id": "cultivation",
+      "heading": "Cultivation and care",
+      "paragraphs": [
+        "Coreopsis can grow in a garden as a border plant, or in a container, preferring well-drained soil. Deadheading the flowers ensures it does not become weedy. Using the U.S. Department of Agriculture (USDA) hardiness zones will identify what soil and climate is preferred for different cultivars or species. Notable species found in cultivation are C. grandiflora and C. verticillata, as well as their various cultivars.",
+        "The sunny, summer-blooming, daisy-like flowers are popularly planted in gardens to attract butterflies. Both annual and perennial types are grown in the home garden (USDA hardiness zone 7a/6b). In the Mid-Atlantic region, insects such as bees, hover flies, and wasps are often observed visiting the flowers."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Grow",
+        "buttonLabel": "Full Cultivation & Care guide for Coreopsis",
+        "url": "https://grow.plantipedia.org/species/coreopsis",
+        "live": false,
+        "summary": "Detailed watering cadence, soil recipes, fertilizer schedules, pruning calendars, and propagation methods for Coreopsis."
+      }
+    },
+    {
+      "id": "facts",
+      "heading": "Interesting facts",
+      "paragraphs": [],
+      "bullets": [
+        "All Coreopsis species were designated the state wildflower of the U.S. state of Florida in 1991.",
+        "In the language of flowers, Coreopsis means to be always cheerful, while Coreopsis arkansas in particular stands for love at first sight."
+      ]
+    }
+  ],
+  "relatedSlugs": [
+    "dahlia",
+    "flame-of-the-forest",
+    "gaillardia"
+  ]
+}

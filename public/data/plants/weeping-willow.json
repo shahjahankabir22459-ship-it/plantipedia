@@ -1,0 +1,145 @@
+{
+  "schemaVersion": "2.0",
+  "slug": "weeping-willow",
+  "legacyId": 349,
+  "status": "published",
+  "inMyGarden": false,
+  "updatedAt": "2027-01-01",
+  "names": {
+    "common": "Weeping Willow",
+    "scientific": "Salix babylonica",
+    "synonyms": [
+      "Babylon willow"
+    ]
+  },
+  "classification": {
+    "Kingdom": "Plantae",
+    "Clade": "Eudicots",
+    "Order": "Malpighiales",
+    "Family": "Salicaceae",
+    "Genus": "Salix",
+    "Species": "Salix babylonica"
+  },
+  "category": "Tree",
+  "groups": [
+    "trees-palms"
+  ],
+  "featured": false,
+  "summary": "Salix babylonica (Babylon willow or weeping willow; Chinese: 垂柳; pinyin: chuí liǔ) is a species of willow native to dry areas of northern China, Korea, Mongolia, Japan, and Siberia but cultivated for millennia elsewhere in Asia, being traded along the Silk Road to southwest Asia and Europe.",
+  "theme": {
+    "accent": "#166534",
+    "surface": "#edf7f0",
+    "ink": "#0c3b1e"
+  },
+  "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Salix_babylonica2.jpg/960px-Salix_babylonica2.jpg",
+  "images": [
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Wollman_Weeping_Willows_turning_jeh.jpg/960px-Wollman_Weeping_Willows_turning_jeh.jpg",
+      "alt": "Weeping Willow (Salix babylonica) — Wollman Weeping Willows turning jeh",
+      "caption": "Wollman Weeping Willows turning jeh"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Claude_Monet%2C_Weeping_Willow.JPG/960px-Claude_Monet%2C_Weeping_Willow.JPG",
+      "alt": "Weeping Willow (Salix babylonica) — Claude Monet, Weeping Willow",
+      "caption": "Claude Monet, Weeping Willow"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/SalixBabylonicaLeaf.jpg/960px-SalixBabylonicaLeaf.jpg",
+      "alt": "Weeping Willow (Salix babylonica) — Salix Babylonica Leaf",
+      "caption": "Salix Babylonica Leaf"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Willow_Salix_babylonica.jpg/960px-Willow_Salix_babylonica.jpg",
+      "alt": "Weeping Willow (Salix babylonica) — Willow Salix babylonica",
+      "caption": "Willow Salix babylonica"
+    }
+  ],
+  "quickFacts": {
+    "Family": "Salicaceae",
+    "Plant type": "Woody tree",
+    "Native range": "Dry areas of northern China, Korea",
+    "Genus": "Salix",
+    "Scientific name": "Salix babylonica",
+    "Known aliases": "Babylon willow"
+  },
+  "sections": [
+    {
+      "id": "introduction",
+      "heading": "Introduction",
+      "paragraphs": [
+        "Salix babylonica (Babylon willow or weeping willow; Chinese: 垂柳; pinyin: chuí liǔ) is a species of willow native to dry areas of northern China, Korea, Mongolia, Japan, and Siberia but cultivated for millennia elsewhere in Asia, being traded along the Silk Road to southwest Asia and Europe."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "description",
+      "heading": "Botanical description",
+      "paragraphs": [
+        "Salix babylonica is a medium- to large-sized deciduous tree, growing up to 20–25 m (66–82 ft) tall. It grows rapidly, but has a short lifespan, between 40 and 75 years. The shoots are yellowish-brown, with small buds. The leaves are alternate and spirally arranged, narrow, light green, 4–16 cm (1.6–6.3 in) long and 0.5–2 cm (0.2–0.8 in) broad, with finely serrate margins and long acuminate tips; they turn a gold-yellow in autumn. The flowers are arranged in catkins produced early in the spring; it is dioecious, with the male and female catkins on separate trees."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "classification",
+      "heading": "Scientific classification",
+      "paragraphs": [
+        "Weeping Willow (Salix babylonica) belongs to the family Salicaceae in the order Malpighiales. Its scientific classification is listed below.",
+        "Salix babylonica was described and named scientifically by Carl Linnaeus in 1736, who knew the species as the pendulous-branched (\"weeping\") variant then recently introduced into the Clifford garden in Hartekamp in The Netherlands."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "uses",
+      "heading": "Uses and importance",
+      "paragraphs": [
+        "Peking willow is a popular ornamental tree in northern China, and is also grown for wood production and shelterbelts there, being particularly important around the oases of the Gobi Desert, protecting agricultural land from desert winds.",
+        "Weeping willow tea has been reported successfully used for rooting a wide variety of plants including but not limited to; goji, Himalayan raspberry, limequat, honeyberry, lemon verbena."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Herbal & Uses",
+        "buttonLabel": "Full Uses & Ethnobotany article on Weeping Willow",
+        "url": "https://uses.plantipedia.org/species/weeping-willow",
+        "live": false,
+        "summary": "Cultural history, horticultural roles, documented traditional uses, and practical safety guidance for Weeping Willow."
+      }
+    },
+    {
+      "id": "cultivation",
+      "heading": "Cultivation and care",
+      "paragraphs": [
+        "Early Chinese cultivar selections include the original weeping willow, Salix babylonica 'Pendula', in which the branches and twigs are strongly pendulous, which was presumably spread along ancient trade routes. These distinctive trees were subsequently introduced into England from Aleppo in northern Syria in 1730, and have rapidly become naturalised, growing well along rivers and in parks. These plants are all females, readily propagated vegetatively, and capable of hybridizing with various other kinds of willows, but not breeding true from seed. This type of tree is grown very easily through plant propagation.",
+        "Two cultivated hybrids between pendulous Salix babylonica and other species of Salix willows also have pendulous branchlets, and are more commonly planted than S. babylonica itself:"
+      ],
+      "bullets": [
+        "Salix × pendulina, a hybrid with S. babylonica accepted as the female parent, but with the male parent unidentified, probably being either S. euxina or S. × fragilis, but perhaps S. pentandra.",
+        "Of these possibilities, S. × fragilis is itself a hybrid, with S. alba and S. euxina as parental species.",
+        "Salix × sepulcralis, is a hybrid between S. alba and S. babylonica.",
+        "Cultivars derived from either of these hybrids are generally better adapted than S. babylonica to the more humid climates of most heavily populated regions of Europe and North America.",
+        "In the more humid climates of much of Europe and eastern North America, it is susceptible to a canker disease, willow anthracnose (Marssonina salicicola), which makes infected trees very short-lived and unsightly."
+      ],
+      "topicLink": {
+        "siteName": "Plantipedia Grow",
+        "buttonLabel": "Full Cultivation & Care guide for Weeping Willow",
+        "url": "https://grow.plantipedia.org/species/weeping-willow",
+        "live": false,
+        "summary": "Detailed watering cadence, soil recipes, fertilizer schedules, pruning calendars, and propagation methods for Weeping Willow."
+      }
+    },
+    {
+      "id": "facts",
+      "heading": "Interesting facts",
+      "paragraphs": [],
+      "bullets": [
+        "Salix babylonica (Babylon willow) has many cultivars, including:",
+        "'Babylon' (synonym: 'Napoleon') is the most widely grown cultivar of S. babylonica, with its typical weeping branches.",
+        "'Crispa' (synonym: 'Annularis') is a mutant of 'Babylon', with spirally curled leaves.",
+        "Various cultivars of Salix matsudana (Chinese willow) are now often included within Salix babylonica, treated more broadly, including:",
+        "'Pendula' is a weeping tree, with a silvery shine, hardier, and more disease resistant."
+      ]
+    }
+  ],
+  "relatedSlugs": [
+    "alder"
+  ]
+}

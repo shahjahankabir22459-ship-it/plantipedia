@@ -1,0 +1,177 @@
+{
+  "schemaVersion": "2.0",
+  "slug": "apple",
+  "legacyId": 220,
+  "status": "published",
+  "inMyGarden": false,
+  "updatedAt": "2027-01-01",
+  "names": {
+    "common": "Apple",
+    "scientific": "Malus domestica",
+    "synonyms": [
+      "orchard apple",
+      "common apple"
+    ]
+  },
+  "classification": {
+    "Kingdom": "Plantae",
+    "Clade": "Eudicots",
+    "Order": "Rosales",
+    "Family": "Rosaceae",
+    "Genus": "Malus",
+    "Species": "Malus domestica"
+  },
+  "category": "Fruit Tree",
+  "groups": [
+    "fruit-plants",
+    "trees-palms"
+  ],
+  "featured": false,
+  "summary": "An apple is the round, edible fruit of an apple tree (Malus spp.). Fruit trees of the orchard or domestic apple (Malus domestica), the most widely grown in the genus, are cultivated worldwide.",
+  "theme": {
+    "accent": "#c26b0c",
+    "surface": "#fef5e8",
+    "ink": "#5c2f05"
+  },
+  "heroImage": "https://upload.wikimedia.org/wikipedia/commons/9/92/95apple.jpeg",
+  "images": [
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Apple_Blossom_%40_Manali.jpg/960px-Apple_Blossom_%40_Manali.jpg",
+      "alt": "Apple (Malus domestica) — Apple Blossom @ Manali",
+      "caption": "Apple Blossom @ Manali"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/Christmas_apples_at_FamilyMart_Beijing_West_Railway_Station_store_%2820171224194116%29.jpg/960px-Christmas_apples_at_FamilyMart_Beijing_West_Railway_Station_store_%2820171224194116%29.jpg",
+      "alt": "Apple (Malus domestica) — Christmas apples at Family Mart Beijing West Railway Station store",
+      "caption": "Christmas apples at Family Mart Beijing West Railway Station store"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Golden_Delicious%2C_SweeTango%2C_Granny_Smith%2C_and_Gala_apples_3.JPG/960px-Golden_Delicious%2C_SweeTango%2C_Granny_Smith%2C_and_Gala_apples_3.JPG",
+      "alt": "Apple (Malus domestica) — Golden Delicious, Swee Tango, Granny Smith, and Gala apples",
+      "caption": "Golden Delicious, Swee Tango, Granny Smith, and Gala apples"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Lobo_%28apple%29_%28cropped%29.jpg/960px-Lobo_%28apple%29_%28cropped%29.jpg",
+      "alt": "Apple (Malus domestica) — Lobo (apple) (cropped)",
+      "caption": "Lobo (apple) (cropped)"
+    }
+  ],
+  "quickFacts": {
+    "Family": "Rosaceae",
+    "Plant type": "Fruit-bearing tree",
+    "Native range": "Central Asia",
+    "Genus": "Malus",
+    "Scientific name": "Malus domestica",
+    "Known aliases": "orchard apple, common apple"
+  },
+  "sections": [
+    {
+      "id": "introduction",
+      "heading": "Introduction",
+      "paragraphs": [
+        "An apple is the round, edible fruit of an apple tree (Malus spp.). Fruit trees of the orchard or domestic apple (Malus domestica), the most widely grown in the genus, are cultivated worldwide. The tree originated in Central Asia, where its wild ancestor, Malus sieversii, is still found. Apples have been grown for thousands of years in Eurasia before they were introduced to the Americas by European colonists. Apples have cultural significance in many mythologies (including Norse and Greek) and religions (such as Christianity in Europe).",
+        "Apples grown from seeds tend to be very different from those of their parents, and the resultant fruit frequently lacks desired characteristics. For commercial purposes, including botanical evaluation, apple cultivars are propagated by clonal grafting onto rootstocks. Apple trees grown without rootstocks tend to be larger and much slower to fruit after planting. Rootstocks are used to control the speed of growth and the size of the resulting tree, allowing for easier harvesting.",
+        "There are more than 7,500 cultivars of apples. Different cultivars are bred for various tastes and uses, including cooking, eating raw, and cider or apple juice production. Trees and fruit are prone to fungal, bacterial, and pest problems, which can be controlled by a number of organic and non-organic means. In 2010, the fruit's genome was sequenced as part of research on disease control and selective breeding in apple production."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "description",
+      "heading": "Botanical description",
+      "paragraphs": [
+        "The apple tree is deciduous, generally standing from 2 to 4.5 metres (6 to 15 feet) tall in cultivation and up to 15 m (49 ft) in the wild, though more typically 2 to 10 m (6.5 to 33 ft). When cultivated, the size, shape and branch density are determined by rootstock selection and trimming method. Apple trees may naturally have a rounded to erect crown with a dense canopy of leaves. The bark of the trunk is dark gray or gray-brown, but young branches are reddish or dark-brown with a smooth texture. Young twigs are covered in fine downy hairs; they become hairless when older.",
+        "The buds are egg-shaped and dark red or purple in color; they range in size from 3 to 5mm, but are usually less than 4mm. The bud scales have very hairy edges. When emerging from the buds, the leaves are convolute, meaning that their edges overlap each other. Leaves can be simple ovals (elliptic), medium or wide in width, somewhat egg-shaped with the wider portion toward their base (ovate), or even with sides that are more parallel to each other instead of curved (oblong) with a narrow pointed end. The edges have broadly-angled teeth, but do not have lobes.",
+        "Blossoms are produced in spring simultaneously with the budding of the leaves and are produced on spurs and some long shoots. When the flower buds first begin to open the petals are rose-pink and fade to white or light pink when fully open with each flower 3 to 4 centimeters (1 to 1+1⁄2 inches) in diameter. The five-petaled flowers are group in an inflorescence consisting of a cyme with 3–7 flowers. The central flower of the inflorescence is called the \"king bloom\"; it opens first and can develop a larger fruit. Open apple blossoms are damaged by even brief exposures to temperatures −2 °C (28 °F) or less, although the overwintering wood and buds are hardy down to −40 °C (−40 °F).",
+        "The fruit is a pome that matures in late summer or autumn. The true fruits or carpels are the harder interior chambers inside the apple's core. There are usually five carpels inside an apple, but there may be as few as three. Each of the chambers contains one or two seeds. The edible flesh is formed from the receptacle at the base of the flower."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "classification",
+      "heading": "Scientific classification",
+      "paragraphs": [
+        "Apple (Malus domestica) belongs to the family Rosaceae in the order Rosales. Its scientific classification is listed below.",
+        "The apple as a species has more than 100 alternative scientific names, or synonyms. In modern times, Malus pumila and Malus domestica are the two main names in use. M. pumila is the older name, but M. domestica has become much more commonly used starting in the 21st century, especially in the western world. Two proposals were made to make M. domestica a conserved name: the earlier proposal was voted down by the Committee for Vascular Plants of the IAPT in 2014, but in April 2017 the Committee decided, with a narrow majority, that the newly popular name should be conserved. The General Committee of the IAPT decided in June 2017 to approve this change, officially conserving M. domestica."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "ecology",
+      "heading": "Ecology and reproduction",
+      "paragraphs": [
+        "Apples are self-incompatible; they must cross-pollinate to develop fruit. During the flowering each season, apple growers often utilize pollinators to carry pollen. Honey bees are most commonly used. Orchard mason bees are also used as supplemental pollinators in commercial orchards. Bumblebee queens are sometimes present in orchards, but not usually in sufficient number to be significant pollinators.",
+        "Cultivars are sometimes classified by the day of peak bloom in the average 30-day blossom period, with pollinizers selected from cultivars within a 6-day overlap period. There are four to seven pollination groups in apples, depending on climate:",
+        "Group A – Early flowering, 1 to 3 May in England ('Gravenstein', 'Red Astrachan')"
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Origins",
+        "buttonLabel": "Explore Evolution & Ecology of Apple",
+        "url": "https://shahjahankabir22459-ship-it.github.io/plantipedia-origin/",
+        "live": true,
+        "summary": "Pollination relationships, ecological niches, and the deep evolutionary story connecting Apple to early plant lineages."
+      }
+    },
+    {
+      "id": "uses",
+      "heading": "Uses and importance",
+      "paragraphs": [
+        "Important volatile compounds in apples that contribute to their scent and flavour include acetaldehyde, ethyl acetate, 1-butanal, ethanol, 2-methylbutanal, 3-methylbutanal, ethyl propionate, ethyl 2-methylpropionate, ethyl butyrate, ethyl 2-methyl butyrate, hexanal, 1-butanol, 3-methylbutyl acetate, 2-methylbutyl acetate, 1-propyl butyrate, ethyl pentanoate, amyl acetate, 2-methyl-1-butanol, trans-2-hexenal, ethyl hexanoate, hexanol.",
+        "In 2024, world production of apples was 98 million tonnes, with China producing 52% of the total (table). Secondary producers were the United States, Turkey, and Poland."
+      ],
+      "bullets": [
+        "A raw apple is 86% water and 14% carbohydrates, with negligible content of fat and protein (table).",
+        "A reference serving of a raw apple with skin weighing 100 g (3.5 oz) provides 52 calories and a moderate content of dietary fiber (table).",
+        "Otherwise, there is low content of micronutrients, which are all below 10% of the Daily Value (table).",
+        "Apple varieties can be grouped as cooking apples, eating apples, and cider apples, the last so astringent as to be \"almost inedible\".",
+        "Apples are consumed as juice, raw in salads, baked in pies, cooked into sauces and apple butter, or baked."
+      ],
+      "topicLink": {
+        "siteName": "Herbal & Uses",
+        "buttonLabel": "Full Uses & Ethnobotany article on Apple",
+        "url": "https://uses.plantipedia.org/species/apple",
+        "live": false,
+        "summary": "Cultural history, horticultural roles, documented traditional uses, and practical safety guidance for Apple."
+      }
+    },
+    {
+      "id": "cultivation",
+      "heading": "Cultivation and care",
+      "paragraphs": [
+        "Cultivars vary in their yield and the ultimate size of the tree, even when grown on the same rootstock. Some cultivars, if left unpruned, grow very large—letting them bear more fruit, but making harvesting more difficult. Depending on tree density (number of trees planted per unit surface area), mature trees typically bear 40–200 kg (90–440 lb) of apples each year, though productivity can be close to zero in poor years. Apples are harvested using three-point ladders that are designed to fit amongst the branches. Trees grafted on dwarfing rootstocks bear about 10–80 kg (20–180 lb) of fruit per year.",
+        "Some farms with apple orchards open them to the public so consumers can pick their own apples."
+      ],
+      "bullets": [
+        "Crops ripen at different times of the year according to the cultivar.",
+        "Cultivars that yield their crop in the summer include 'Sweet Bough' and 'Duchess'; fall producers include 'Blenheim'; winter producers include 'King', 'Swayzie', and 'Tolman Sweet'.",
+        "A wide range of pests and diseases can affect the plant, including:",
+        "Mildew is characterized by light grey powdery patches appearing on the leaves, shoots and flowers, normally in spring.",
+        "The flowers turn a creamy yellow color and do not develop correctly."
+      ],
+      "topicLink": {
+        "siteName": "Plantipedia Grow",
+        "buttonLabel": "Full Cultivation & Care guide for Apple",
+        "url": "https://grow.plantipedia.org/species/apple",
+        "live": false,
+        "summary": "Detailed watering cadence, soil recipes, fertilizer schedules, pruning calendars, and propagation methods for Apple."
+      }
+    },
+    {
+      "id": "facts",
+      "heading": "Interesting facts",
+      "paragraphs": [],
+      "bullets": [
+        "The word apple is derived from Old English æppel, meaning \"fruit\", not specifically the apple.",
+        "Central Asia is generally considered the center of origin for apples due to the genetic variability in specimens there.",
+        "The wild ancestor of Malus domestica was Malus sieversii, found growing wild in the mountains of Central Asia in southern Kazakhstan, Kyrgyzstan, Tajikistan, and northwestern China.",
+        "Cultivation of the species, most likely beginning on the forested flanks of the Tian Shan mountains, progressed over a long period of time and permitted secondary introgression of genes from other species into the open-pollinated seeds.",
+        "Significant exchange with Malus sylvestris, the crabapple, resulted in populations of apples being more related to crabapples than to the more morphologically similar progenitor Malus sieversii."
+      ]
+    }
+  ],
+  "relatedSlugs": [
+    "surinam-cherry",
+    "almond",
+    "blackberry"
+  ]
+}

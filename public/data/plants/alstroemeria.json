@@ -1,0 +1,154 @@
+{
+  "schemaVersion": "2.0",
+  "slug": "alstroemeria",
+  "legacyId": 111,
+  "status": "published",
+  "inMyGarden": false,
+  "updatedAt": "2027-01-01",
+  "names": {
+    "common": "Alstroemeria",
+    "scientific": "Alstroemeria aurea",
+    "synonyms": [
+      "Peruvian lily",
+      "lily of the Incas"
+    ]
+  },
+  "classification": {
+    "Kingdom": "Plantae",
+    "Clade": "Monocots",
+    "Order": "Liliales",
+    "Family": "Alstroemeriaceae",
+    "Genus": "Alstroemeria",
+    "Species": "Alstroemeria aurea"
+  },
+  "category": "Flowering Plant",
+  "groups": [
+    "flowering-plants"
+  ],
+  "featured": false,
+  "summary": "Alstroemeria, commonly called the Peruvian lily or lily of the Incas, is a genus of flowering plants in the family Alstroemeriaceae.",
+  "theme": {
+    "accent": "#be123c",
+    "surface": "#fff1f3",
+    "ink": "#59081d"
+  },
+  "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Alstroemeria_aurea_Graham_%28AM_AK348212-5%29.jpg/960px-Alstroemeria_aurea_Graham_%28AM_AK348212-5%29.jpg",
+  "images": [
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Alstroemeria_aurea_in_Jardin_des_Plantes_de_Paris-2.jpg/960px-Alstroemeria_aurea_in_Jardin_des_Plantes_de_Paris-2.jpg",
+      "alt": "Alstroemeria (Alstroemeria aurea) — Alstroemeria aurea in Jardin des Plantes de Paris-2",
+      "caption": "Alstroemeria aurea in Jardin des Plantes de Paris-2"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Alstroemeria_aurea_kz2.jpg/960px-Alstroemeria_aurea_kz2.jpg",
+      "alt": "Alstroemeria (Alstroemeria aurea) — Alstroemeria aurea kz2",
+      "caption": "Alstroemeria aurea kz2"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Alstroemeria_aurantiaca.jpg/960px-Alstroemeria_aurantiaca.jpg",
+      "alt": "Alstroemeria (Alstroemeria aurea) — Alstroemeria aurantiaca",
+      "caption": "Alstroemeria aurantiaca"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Alstroemeria_aurea_%27Saturne%27.jpg/960px-Alstroemeria_aurea_%27Saturne%27.jpg",
+      "alt": "Alstroemeria (Alstroemeria aurea) — Alstroemeria aurea 'Saturne'",
+      "caption": "Alstroemeria aurea 'Saturne'"
+    }
+  ],
+  "quickFacts": {
+    "Family": "Alstroemeriaceae",
+    "Plant type": "Flowering perennial or annual herb",
+    "Genus": "Alstroemeria",
+    "Scientific name": "Alstroemeria aurea",
+    "Known aliases": "Peruvian lily, lily of the Incas"
+  },
+  "sections": [
+    {
+      "id": "introduction",
+      "heading": "Introduction",
+      "paragraphs": [
+        "Alstroemeria, commonly called the Peruvian lily or lily of the Incas, is a genus of flowering plants in the family Alstroemeriaceae. They are all native to South America, although some have become naturalized in the United States, Mexico, Australia, New Zealand, Madeira and the Canary Islands. Almost all of the species are restricted to one of two distinct centers of diversity: one in central Chile and southern Argentina, the other in eastern Brazil. Species of Alstroemeria from Patagonia are winter-growing plants, while those of Brazil are summer growing. All are long-lived perennials except A. graminea, a diminutive annual from the Atacama Desert of Chile."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "description",
+      "heading": "Botanical description",
+      "paragraphs": [
+        "Plants of this genus grow from a cluster of tubers. They send up fertile and sterile stems, the fertile stems of some species reaching 1.5 meters (4.9 feet) in height. The leaves are alternately arranged and resupinate, twisted on the petioles so that the undersides face up. The leaves are variable in shape and the blades have smooth edges. The flowers are solitary or borne in umbels."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "classification",
+      "heading": "Scientific classification",
+      "paragraphs": [
+        "Alstroemeria (Alstroemeria aurea) belongs to the family Alstroemeriaceae in the order Liliales. Its scientific classification is listed below.",
+        "The genus was described by Johan Peter Falk and his thesis supervisor Carl Linnaeus in his 1762 dissertation Planta Alströmeria. Linnaeus bears the botanical authority (L.)."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "habitat",
+      "heading": "Habitat and distribution",
+      "paragraphs": [
+        "The genus Alstroemeria is exclusively native to South America, with various species found ranging from Venezuela (3° north of the Equator), to Tierra del Fuego, Argentina (53° South). Within this range of the entire genus, two centers of species diversity are recognized, one in Brazil and one in Chile.",
+        "In Chile, Alstroemeria is amongst the most diverse genera of vascular monocotyledons, with more than 50 recognized or accepted taxa (species, subspecies and varieties). Of these taxa, roughly 80% are endemic to the Mediterranean matorral zone of central Chile.",
+        "In Brazil, which is home to more than 40 species, most Alstroemeria species are found outside of the Amazonian region, and are concentrated towards the south and east of the country. Alstroemeria can be found in almost all types of habitat, from forests to savannahs, caatingas to swamps, and commonly, high altitude grasslands and rocky outcrops, with typical altitudes ranging from 300m in the Amazon, to 2300m in the Itatiaia National Park. Most Brazilian species have relatively restricted distributions."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Atlas",
+        "buttonLabel": "Full Habitat & Distribution guide for Alstroemeria",
+        "url": "https://atlas.plantipedia.org/species/alstroemeria",
+        "live": false,
+        "summary": "Native range maps, climate suitability zones, soil ecology, and global distribution history for Alstroemeria."
+      }
+    },
+    {
+      "id": "ecology",
+      "heading": "Ecology and reproduction",
+      "paragraphs": [
+        "Some alstroemerias have escaped cultivation and become weeds, such as Alstroemeria pulchella. and A. aurea, which are now weeds in Australia."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Origins",
+        "buttonLabel": "Explore Evolution & Ecology of Alstroemeria",
+        "url": "https://shahjahankabir22459-ship-it.github.io/plantipedia-origin/",
+        "live": true,
+        "summary": "Pollination relationships, ecological niches, and the deep evolutionary story connecting Alstroemeria to early plant lineages."
+      }
+    },
+    {
+      "id": "uses",
+      "heading": "Uses and importance",
+      "paragraphs": [
+        "Many hybrids and at least 190 cultivars have been developed, featuring many markings and colors, including white, yellow, orange, apricot, pink, red, purple, and lavender. The most popular and showy hybrids commonly grown today result from crosses between species from Chile (winter-growing) with species from Brazil (summer-growing). This strategy has overcome the florists' problem of seasonal dormancy and resulted in plants that are evergreen, or nearly so, and flower for most of the year. This breeding work derives mainly from trials that began in the United States in the 1980s; the main breeding is done nowadays by companies in the Netherlands.",
+        "Most cultivars available for the home garden will bloom in the late spring and early summer. The roots are hardy to a temperature of 23 °F (−5 °C). The plant requires at least six hours of morning sunlight, regular water, and well-drained soil."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Herbal & Uses",
+        "buttonLabel": "Full Uses & Ethnobotany article on Alstroemeria",
+        "url": "https://uses.plantipedia.org/species/alstroemeria",
+        "live": false,
+        "summary": "Cultural history, horticultural roles, documented traditional uses, and practical safety guidance for Alstroemeria."
+      }
+    },
+    {
+      "id": "facts",
+      "heading": "Interesting facts",
+      "paragraphs": [],
+      "bullets": [
+        "The genus was named after the Swedish baron Clas Alströmer (1736–1794), a friend of Linnaeus.",
+        "The family name Alströmer is itself a botanical one: Swedish al (\"alder\") + ström (\"stream\").",
+        "The following cultivars have gained the Royal Horticultural Society's Award of Garden Merit, all with a hardiness rating of H4 (Hardy – average winter −10 to −5 °C (14 to 23 °F)) apart from 'Friendship' (H5: Hardy – cold winter −15 to −10 °C (5 to 14 °F)):"
+      ]
+    }
+  ],
+  "relatedSlugs": [
+    "crocus",
+    "gulmohar"
+  ]
+}

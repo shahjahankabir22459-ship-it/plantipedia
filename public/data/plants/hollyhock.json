@@ -1,0 +1,147 @@
+{
+  "schemaVersion": "2.0",
+  "slug": "hollyhock",
+  "legacyId": 167,
+  "status": "published",
+  "inMyGarden": false,
+  "updatedAt": "2027-01-01",
+  "names": {
+    "common": "Hollyhock",
+    "scientific": "Alcea rosea",
+    "synonyms": [
+      "common hollyhock"
+    ]
+  },
+  "classification": {
+    "Kingdom": "Plantae",
+    "Clade": "Eudicots",
+    "Order": "Malvales",
+    "Family": "Malvaceae",
+    "Genus": "Alcea",
+    "Species": "Alcea rosea"
+  },
+  "category": "Flowering Plant",
+  "groups": [
+    "flowering-plants"
+  ],
+  "featured": false,
+  "summary": "Alcea rosea, the common hollyhock, is an ornamental dicot flowering plant in the family Malvaceae. It was imported into Europe from southwestern China during, or possibly before, the 15th century.",
+  "theme": {
+    "accent": "#be123c",
+    "surface": "#fff1f3",
+    "ink": "#59081d"
+  },
+  "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/%27Blacknight%27_hollyhock_IMG_9621.jpg/960px-%27Blacknight%27_hollyhock_IMG_9621.jpg",
+  "images": [
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/2021-06-06_Althaea_rosea_%E3%82%BF%E3%83%81%E3%82%A2%E3%82%AA%E3%82%A4%EF%BC%88%E7%AB%8B%E8%91%B5%E3%80%81%E5%AD%A6%E5%90%8D%EF%BC%9AAlthaea_rosea%E3%80%81%E3%82%B7%E3%83%8E%E3%83%8B%E3%83%A0%EF%BC%9AAlcea_rosea%EF%BC%89DSCF3025.jpg/960px-2021-06-06_Althaea_rosea_%E3%82%BF%E3%83%81%E3%82%A2%E3%82%AA%E3%82%A4%EF%BC%88%E7%AB%8B%E8%91%B5%E3%80%81%E5%AD%A6%E5%90%8D%EF%BC%9AAlthaea_rosea%E3%80%81%E3%82%B7%E3%83%8E%E3%83%8B%E3%83%A0%EF%BC%9AAlcea_rosea%EF%BC%89DSCF3025.jpg",
+      "alt": "Hollyhock (Alcea rosea) — Althaea rosea タチアオイ（立葵、学名：Althaea rosea、シノニム：Alcea rosea）DSCF3025",
+      "caption": "Althaea rosea タチアオイ（立葵、学名：Althaea rosea、シノニム：Alcea rosea）DSCF3025"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/ALCEA_ROSEA_spring_celebrities_white.jpg/960px-ALCEA_ROSEA_spring_celebrities_white.jpg",
+      "alt": "Hollyhock (Alcea rosea) — ALCEA ROSEA spring celebrities white",
+      "caption": "ALCEA ROSEA spring celebrities white"
+    },
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/8/8f/Alcea_rosea01.jpg",
+      "alt": "Hollyhock (Alcea rosea) — Alcea rosea01",
+      "caption": "Alcea rosea01"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Alcea_rosea_nigra.JPG/960px-Alcea_rosea_nigra.JPG",
+      "alt": "Hollyhock (Alcea rosea) — Alcea rosea nigra",
+      "caption": "Alcea rosea nigra"
+    }
+  ],
+  "quickFacts": {
+    "Family": "Malvaceae",
+    "Plant type": "Flowering perennial or annual herb",
+    "Genus": "Alcea",
+    "Scientific name": "Alcea rosea",
+    "Known aliases": "common hollyhock"
+  },
+  "sections": [
+    {
+      "id": "introduction",
+      "heading": "Introduction",
+      "paragraphs": [
+        "Alcea rosea, the common hollyhock, is an ornamental dicot flowering plant in the family Malvaceae. It was imported into Europe from southwestern China during, or possibly before, the 15th century. William Turner, a herbalist of the time, gave it the name \"holyoke\" from which the English name derives."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "description",
+      "heading": "Botanical description",
+      "paragraphs": [
+        "Alcea rosea is a 2.4 metres (8 feet) tall plant with large flowers around 13 centimetres (5 in) in diameter. Its leaves are large and heart-shaped."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "classification",
+      "heading": "Scientific classification",
+      "paragraphs": [
+        "Hollyhock (Alcea rosea) belongs to the family Malvaceae in the order Malvales. Its scientific classification is listed below."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "ecology",
+      "heading": "Ecology and reproduction",
+      "paragraphs": [
+        "The flowers attract hummingbirds in the Americas, and butterflies."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Origins",
+        "buttonLabel": "Explore Evolution & Ecology of Hollyhock",
+        "url": "https://shahjahankabir22459-ship-it.github.io/plantipedia-origin/",
+        "live": true,
+        "summary": "Pollination relationships, ecological niches, and the deep evolutionary story connecting Hollyhock to early plant lineages."
+      }
+    },
+    {
+      "id": "uses",
+      "heading": "Uses and importance",
+      "paragraphs": [
+        "Hollyhock petals, especially those of the dark purple nigra variant (Alcea rosea var. nigra), have been used to produce textile and printing dyes in various shades of purple. The dye is composed of the glucosides of cyanidin, delphinidin, and malvidin; the 3,5-diglucosides of cyanidin, delphinidin, and malvidin; and the flavonol derivatives of quercetin and kaempferol."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Herbal & Uses",
+        "buttonLabel": "Full Uses & Ethnobotany article on Hollyhock",
+        "url": "https://uses.plantipedia.org/species/hollyhock",
+        "live": false,
+        "summary": "Cultural history, horticultural roles, documented traditional uses, and practical safety guidance for Hollyhock."
+      }
+    },
+    {
+      "id": "cultivation",
+      "heading": "Cultivation and care",
+      "paragraphs": [
+        "The leaves are vulnerable to rust, leaf spot and anthracnose. Pest problems include Japanese beetle and spider mites; though damage to the leaves can be extensive, the flowers are rarely affected. In contrast, females of the hollyhock weevil (Rhopalapion longirostre) bore holes into the flower calyx of the plants in which they lay their eggs. The larvae that hatch then feed upon the developing seeds, leaving each resulting pod full of desiccated husks of the seeds.",
+        "Alcea rosea is variously described as a biennial (having a two-year life cycle), as an annual, or as a short-lived perennial. It frequently self-sows, which may create a perception that the plants are perennial. The plant may flower during its first year when sown early. It will grow in a wide range of soils, and can easily reach a height of 2.4 m (8 ft)"
+      ],
+      "bullets": [
+        "The flowers are in a range of colours from white to dark red, including pink, yellow and orange.",
+        "Different colours prefer different soils.",
+        "The darker red variety seems to favour sandy soils, while the lighter colour seems to favour clay soils.",
+        "The plants are easily grown from seed, and readily self-seed.",
+        "However, tender plants, whether young from seed or from old stock, may be wiped out by slugs and snails."
+      ],
+      "topicLink": {
+        "siteName": "Plantipedia Grow",
+        "buttonLabel": "Full Cultivation & Care guide for Hollyhock",
+        "url": "https://grow.plantipedia.org/species/hollyhock",
+        "live": false,
+        "summary": "Detailed watering cadence, soil recipes, fertilizer schedules, pruning calendars, and propagation methods for Hollyhock."
+      }
+    }
+  ],
+  "relatedSlugs": [
+    "muscari",
+    "osteospermum",
+    "pincushion-flower"
+  ]
+}

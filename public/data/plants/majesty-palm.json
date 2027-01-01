@@ -1,0 +1,88 @@
+{
+  "schemaVersion": "2.0",
+  "slug": "majesty-palm",
+  "legacyId": 329,
+  "status": "published",
+  "inMyGarden": false,
+  "updatedAt": "2027-01-01",
+  "names": {
+    "common": "Majesty Palm",
+    "scientific": "Ravenea rivularis",
+    "synonyms": [
+      "majestic palm"
+    ]
+  },
+  "classification": {
+    "Kingdom": "Plantae",
+    "Clade": "Monocots",
+    "Order": "Arecales",
+    "Family": "Arecaceae",
+    "Genus": "Ravenea",
+    "Species": "Ravenea rivularis"
+  },
+  "category": "Palm",
+  "groups": [
+    "trees-palms",
+    "indoor-climbers"
+  ],
+  "featured": false,
+  "summary": "Ravenea rivularis, the majestic palm, or majesty palm, is a species of tree in the family Arecaceae.",
+  "theme": {
+    "accent": "#166534",
+    "surface": "#edf7f0",
+    "ink": "#0c3b1e"
+  },
+  "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Ravenearivularis.jpg/960px-Ravenearivularis.jpg",
+  "images": [
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Large_majesty_palm_houseplant_outdoors.jpg/960px-Large_majesty_palm_houseplant_outdoors.jpg",
+      "alt": "Majesty Palm (Ravenea rivularis) — Large majesty palm houseplant outdoors",
+      "caption": "Large majesty palm houseplant outdoors"
+    },
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/5/5b/AdultMajestyPalmFlorida.png",
+      "alt": "Majesty Palm (Ravenea rivularis) — Adult Majesty Palm Florida",
+      "caption": "Adult Majesty Palm Florida"
+    }
+  ],
+  "quickFacts": {
+    "Family": "Arecaceae",
+    "Plant type": "Palm tree",
+    "Native range": "Madagascar",
+    "Genus": "Ravenea",
+    "Scientific name": "Ravenea rivularis",
+    "Known aliases": "majestic palm"
+  },
+  "sections": [
+    {
+      "id": "introduction",
+      "heading": "Introduction",
+      "paragraphs": [
+        "Ravenea rivularis, the majestic palm, or majesty palm, is a species of tree in the family Arecaceae. They generally grow to 10 to 12 feet tall and are often marketed in stores as a \"houseplant\" in a pot, in its natural state, the majesty palm may sometimes grow to 98 feet (30 meters) tall.",
+        "The palm has upward-arching leaves divided into long, thin fingers.",
+        "It is native to Madagascar; however, it is believed only about 900 plants are currently alive in the wild according to an assessment conducted in 2010. The species grows in several regions of Madagascar, but because those regions are totally surrounded and separated by desert, the natural spread of the species is limited."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "description",
+      "heading": "Botanical description",
+      "paragraphs": [
+        "The palm has upward-arching leaves divided into long, thin fingers."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "classification",
+      "heading": "Scientific classification",
+      "paragraphs": [
+        "Majesty Palm (Ravenea rivularis) belongs to the family Arecaceae in the order Arecales. Its scientific classification is listed below."
+      ],
+      "bullets": []
+    }
+  ],
+  "relatedSlugs": [
+    "dragon-tree",
+    "arjun-tree"
+  ]
+}

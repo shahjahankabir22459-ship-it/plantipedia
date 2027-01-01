@@ -1,0 +1,131 @@
+{
+  "schemaVersion": "2.0",
+  "slug": "aspen",
+  "legacyId": 286,
+  "status": "published",
+  "inMyGarden": false,
+  "updatedAt": "2027-01-01",
+  "names": {
+    "common": "Aspen",
+    "scientific": "Populus tremula",
+    "synonyms": [
+      "European aspen",
+      "quaking aspen"
+    ]
+  },
+  "classification": {
+    "Kingdom": "Plantae",
+    "Clade": "Eudicots",
+    "Order": "Malpighiales",
+    "Family": "Salicaceae",
+    "Genus": "Populus",
+    "Species": "Populus tremula"
+  },
+  "category": "Tree",
+  "groups": [
+    "trees-palms"
+  ],
+  "featured": false,
+  "summary": "Aspen is a common name for certain tree species in the Populus sect. Populus, of the Populus (poplar) genus.",
+  "theme": {
+    "accent": "#166534",
+    "surface": "#edf7f0",
+    "ink": "#0c3b1e"
+  },
+  "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/PopulusTremula001.JPG/960px-PopulusTremula001.JPG",
+  "images": [
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Arctic-Norway-aspen-Ofotfjord.jpg/960px-Arctic-Norway-aspen-Ofotfjord.jpg",
+      "alt": "Aspen (Populus tremula) — Arctic-Norway-aspen-Ofotfjord",
+      "caption": "Arctic-Norway-aspen-Ofotfjord"
+    },
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/6/6d/Aspen-leaves.jpg",
+      "alt": "Aspen (Populus tremula) — Aspen-leaves",
+      "caption": "Aspen-leaves"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Aspfr%C3%B6n_-_Aspen_seeds_-_2025.jpg/960px-Aspfr%C3%B6n_-_Aspen_seeds_-_2025.jpg",
+      "alt": "Aspen (Populus tremula) — Aspfrön - Aspen seeds - 2025",
+      "caption": "Aspfrön - Aspen seeds - 2025"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Snowbowlaspens.jpg/960px-Snowbowlaspens.jpg",
+      "alt": "Aspen (Populus tremula) — Snowbowlaspens",
+      "caption": "Snowbowlaspens"
+    }
+  ],
+  "quickFacts": {
+    "Family": "Salicaceae",
+    "Plant type": "Woody tree",
+    "Native range": "Cold regions with cool summers, in the north of the northern hemisphere",
+    "Genus": "Populus",
+    "Scientific name": "Populus tremula",
+    "Known aliases": "European aspen, quaking aspen"
+  },
+  "sections": [
+    {
+      "id": "introduction",
+      "heading": "Introduction",
+      "paragraphs": [
+        "Aspen is a common name for certain tree species in the Populus sect. Populus, of the Populus (poplar) genus.",
+        "Aspens were referred to as \"asps\" in earlier forms of English."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "description",
+      "heading": "Botanical description",
+      "paragraphs": [
+        "Aspens were referred to as \"asps\" in earlier forms of English."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "classification",
+      "heading": "Scientific classification",
+      "paragraphs": [
+        "Aspen (Populus tremula) belongs to the family Salicaceae in the order Malpighiales. Its scientific classification is listed below."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "habitat",
+      "heading": "Habitat and distribution",
+      "paragraphs": [
+        "Aspen trees are all native to cold regions with cool summers, in the north of the northern hemisphere, extending south at high-altitude areas such as mountains or high plains. They are all medium-sized deciduous trees reaching 15–30 m (50–100 ft) tall. In North America, the aspen is referred to as quaking aspen or trembling aspen because the leaves \"quake\" or tremble in the wind. This is due to their flattened petioles which reduce aerodynamic drag on the trunk and branches.",
+        "Aspens typically grow in environments that are otherwise dominated by coniferous tree species, and which are often lacking other large deciduous tree species. Aspens have evolved several adaptations that aid their survival in such environments. One is the flattened leaf petiole, which reduces aerodynamic drag during high winds and decreases the likelihood of trunk or branch damage. Dropping leaves in the winter (like most but not all other deciduous plants) also helps to prevent damage from heavy winter snow. Additionally, the bark is photosynthetic, meaning that growth is still possible after the leaves have been dropped.",
+        "Aspens are also aided by the rhizomatic nature of their root systems. Most aspens grow in large clonal colonies, derived from a single seedling, and spread by means of root suckers; new stems in the colony may appear at up to 30–40 m (100–130 ft) from the parent tree. Each individual tree can live for 40–150 years above ground, but the root system of the colony is long-lived. In some cases, this is for thousands of years, sending up new trunks as the older trunks die off above ground. For this reason, it is considered to be an indicator of ancient woodlands.",
+        "Aspen seedlings do not thrive in the shade, and it is difficult for seedlings to establish in an already mature aspen stand. Fire indirectly benefits aspen trees, since it allows the saplings to flourish in open sunlight in the burned landscape, devoid of other competing tree species. Aspens have increased in popularity as a forestry cultivation species, mostly because of their fast growth rate and ability to regenerate from sprouts. This lowers the cost of reforestation after harvesting since no planting or sowing is required."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Atlas",
+        "buttonLabel": "Full Habitat & Distribution guide for Aspen",
+        "url": "https://atlas.plantipedia.org/species/aspen",
+        "live": false,
+        "summary": "Native range maps, climate suitability zones, soil ecology, and global distribution history for Aspen."
+      }
+    },
+    {
+      "id": "uses",
+      "heading": "Uses and importance",
+      "paragraphs": [
+        "Aspen wood is white and soft, but fairly strong, and has low flammability. It has a number of uses, notably for making matches and paper where its low flammability makes it safer to use than most other woods. Shredded aspen wood is used for packing and stuffing, sometimes called excelsior (wood wool). Aspen flakes are the most common species of wood used to make oriented strand boards. It is also a popular animal bedding, since it lacks the phenols associated with pine and juniper, which are thought to cause respiratory system ailments in some animals."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Herbal & Uses",
+        "buttonLabel": "Full Uses & Ethnobotany article on Aspen",
+        "url": "https://uses.plantipedia.org/species/aspen",
+        "live": false,
+        "summary": "Cultural history, horticultural roles, documented traditional uses, and practical safety guidance for Aspen."
+      }
+    }
+  ],
+  "relatedSlugs": [
+    "european-larch",
+    "holly",
+    "kapok-tree"
+  ]
+}

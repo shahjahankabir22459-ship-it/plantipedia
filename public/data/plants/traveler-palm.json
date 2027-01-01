@@ -1,0 +1,148 @@
+{
+  "schemaVersion": "2.0",
+  "slug": "traveler-palm",
+  "legacyId": 347,
+  "status": "published",
+  "inMyGarden": false,
+  "updatedAt": "2027-01-01",
+  "names": {
+    "common": "Traveler Palm",
+    "scientific": "Ravenala madagascariensis",
+    "synonyms": [
+      "traveller tree"
+    ]
+  },
+  "classification": {
+    "Kingdom": "Plantae",
+    "Clade": "Monocots",
+    "Order": "Zingiberales",
+    "Family": "Strelitziaceae",
+    "Genus": "Ravenala",
+    "Species": "Ravenala madagascariensis"
+  },
+  "category": "Palm",
+  "groups": [
+    "trees-palms"
+  ],
+  "featured": false,
+  "summary": "Ravenala madagascariensis, commonly known as the traveller's tree, fan palm, traveller's palm or East-West palm, is a species of monocotyledonous flowering plant found in Madagascar. It is not a true palm but a member of the family Strelitziaceae.",
+  "theme": {
+    "accent": "#166534",
+    "surface": "#edf7f0",
+    "ink": "#0c3b1e"
+  },
+  "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Ravenala%2C_travellers_palms%2C_on_Maui.jpg/960px-Ravenala%2C_travellers_palms%2C_on_Maui.jpg",
+  "images": [
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Ravenala.JPG/960px-Ravenala.JPG",
+      "alt": "Traveler Palm (Ravenala madagascariensis) — Ravenala",
+      "caption": "Ravenala"
+    },
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/2/20/Ravenala_madagascariensis2.jpg",
+      "alt": "Traveler Palm (Ravenala madagascariensis) — Ravenala madagascariensis2",
+      "caption": "Ravenala madagascariensis2"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Ravenala_madagascariensis3.jpg/960px-Ravenala_madagascariensis3.jpg",
+      "alt": "Traveler Palm (Ravenala madagascariensis) — Ravenala madagascariensis3",
+      "caption": "Ravenala madagascariensis3"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Ravenala_madagascariensis_A.jpg/960px-Ravenala_madagascariensis_A.jpg",
+      "alt": "Traveler Palm (Ravenala madagascariensis) — Ravenala madagascariensis",
+      "caption": "Ravenala madagascariensis"
+    }
+  ],
+  "quickFacts": {
+    "Family": "Strelitziaceae",
+    "Plant type": "Palm tree",
+    "Genus": "Ravenala",
+    "Scientific name": "Ravenala madagascariensis",
+    "Known aliases": "traveller tree"
+  },
+  "sections": [
+    {
+      "id": "introduction",
+      "heading": "Introduction",
+      "paragraphs": [
+        "Ravenala madagascariensis, commonly known as the traveller's tree, fan palm, traveller's palm or East-West palm, is a species of monocotyledonous flowering plant found in Madagascar. It is not a true palm but a member of the family Strelitziaceae. In tropical and subtropical regions, the plant is widely cultivated for its distinctive habit and foliage."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "description",
+      "heading": "Botanical description",
+      "paragraphs": [
+        "The enormous paddle-shaped leaves are borne on long petioles, in a distinctive fan shape aligned in a single plane (distichous). The foliar fan consists of 30 to 45 leaves for mature specimens, each as much as 36 feet (11 metres) in length. As the plant grows older, it progressively loses the lowest or oldest leaves and reveals a sturdy grey trunk. Of the four forms, varieties or subspecies, the largest is the \"Bemavo\", from the hills of eastern Madagascar, which can be 100 feet (30 metres) in height with a trunk 2 feet (60 cm) thick.",
+        "The large white flowers are structurally similar to those of its relatives, the bird-of-paradise flowers Strelitzia reginae and Strelitzia nicolai, but are generally considered less attractive, with a green bract. These flowers, upon being pollinated, produce brilliant blue seeds."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "classification",
+      "heading": "Scientific classification",
+      "paragraphs": [
+        "Traveler Palm (Ravenala madagascariensis) belongs to the family Strelitziaceae in the order Zingiberales. Its scientific classification is listed below."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "habitat",
+      "heading": "Habitat and distribution",
+      "paragraphs": [
+        "Ravenala madagascariensis is widespread in Madagascar, including humid lowland forests, montane forests, grassland, and rocky areas, from sea level to 1,500 meters elevation."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Atlas",
+        "buttonLabel": "Full Habitat & Distribution guide for Traveler Palm",
+        "url": "https://atlas.plantipedia.org/species/traveler-palm",
+        "live": false,
+        "summary": "Native range maps, climate suitability zones, soil ecology, and global distribution history for Traveler Palm."
+      }
+    },
+    {
+      "id": "ecology",
+      "heading": "Ecology and reproduction",
+      "paragraphs": [
+        "Ruffed lemurs are a known pollinator of this plant and given the size and structure of the inflorescences, as well as the lemur's selectivity, method of feeding, and long muzzle, this relationship is thought to have coevolved."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Origins",
+        "buttonLabel": "Explore Evolution & Ecology of Traveler Palm",
+        "url": "https://shahjahankabir22459-ship-it.github.io/plantipedia-origin/",
+        "live": true,
+        "summary": "Pollination relationships, ecological niches, and the deep evolutionary story connecting Traveler Palm to early plant lineages."
+      }
+    },
+    {
+      "id": "cultivation",
+      "heading": "Cultivation and care",
+      "paragraphs": [
+        "The plant requires a sunny spot (not full sun until it is larger). It responds well to fertilizer, especially if it is high in nitrogen during the growing season. This produces better growth and foliage. The plant grows to an average height of 7 m (23 ft) and requires moderate water."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Grow",
+        "buttonLabel": "Full Cultivation & Care guide for Traveler Palm",
+        "url": "https://grow.plantipedia.org/species/traveler-palm",
+        "live": false,
+        "summary": "Detailed watering cadence, soil recipes, fertilizer schedules, pruning calendars, and propagation methods for Traveler Palm."
+      }
+    },
+    {
+      "id": "facts",
+      "heading": "Interesting facts",
+      "paragraphs": [],
+      "bullets": [
+        "It has been given the name \"traveller's palm\" because the sheaths of the stems hold rainwater, which supposedly could be used as an emergency drinking supply for needy travellers.",
+        "Another plausible reason for its name is that the fan tends to grow on an east–west line, providing a crude compass."
+      ]
+    }
+  ],
+  "relatedSlugs": [
+    "giant-sequoia"
+  ]
+}

@@ -1,0 +1,143 @@
+{
+  "schemaVersion": "2.0",
+  "slug": "golden-rain-tree",
+  "legacyId": 161,
+  "status": "published",
+  "inMyGarden": false,
+  "updatedAt": "2027-01-01",
+  "names": {
+    "common": "Golden Rain Tree",
+    "scientific": "Cassia fistula",
+    "synonyms": [
+      "amaltas",
+      "Indian laburnum",
+      "pudding pipe tree"
+    ]
+  },
+  "classification": {
+    "Kingdom": "Plantae",
+    "Clade": "Eudicots",
+    "Order": "Fabales",
+    "Family": "Fabaceae",
+    "Genus": "Cassia",
+    "Species": "Cassia fistula"
+  },
+  "category": "Flowering Tree",
+  "groups": [
+    "flowering-plants",
+    "trees-palms"
+  ],
+  "featured": false,
+  "summary": "Cassia fistula, also known as golden shower, purging cassia, Indian laburnum, kani konna, or pudding-pipe tree, is a flowering plant in the family Fabaceae. The species is native to the Indian subcontinent and adjacent regions of Southeast Asia.",
+  "theme": {
+    "accent": "#be123c",
+    "surface": "#fff1f3",
+    "ink": "#59081d"
+  },
+  "heroImage": "https://upload.wikimedia.org/wikipedia/commons/1/1d/Amaltas_%28Cassia_fistula%29_leaves_in_Hyderabad%2C_AP_W_289.jpg",
+  "images": [
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Cassia.jpg/960px-Cassia.jpg",
+      "alt": "Golden Rain Tree (Cassia fistula) — Cassia",
+      "caption": "Cassia"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Cassia_fistula_%28Golden_shower_tree%29_in_Malappuram.jpg/960px-Cassia_fistula_%28Golden_shower_tree%29_in_Malappuram.jpg",
+      "alt": "Golden Rain Tree (Cassia fistula) — Cassia fistula (Golden shower tree) in Malappuram",
+      "caption": "Cassia fistula (Golden shower tree) in Malappuram"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Golden_Shower_Seeds.jpg/960px-Golden_Shower_Seeds.jpg",
+      "alt": "Golden Rain Tree (Cassia fistula) — Golden Shower Seeds",
+      "caption": "Golden Shower Seeds"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Pollen_grains_of_Cassia_fistula.jpg/960px-Pollen_grains_of_Cassia_fistula.jpg",
+      "alt": "Golden Rain Tree (Cassia fistula) — Pollen grains of Cassia fistula",
+      "caption": "Pollen grains of Cassia fistula"
+    }
+  ],
+  "quickFacts": {
+    "Family": "Fabaceae",
+    "Plant type": "Flowering tree",
+    "Native range": "Indian subcontinent and adjacent regions of Southeast Asia",
+    "Genus": "Cassia",
+    "Scientific name": "Cassia fistula",
+    "Known aliases": "amaltas, Indian laburnum, pudding pipe tree"
+  },
+  "sections": [
+    {
+      "id": "introduction",
+      "heading": "Introduction",
+      "paragraphs": [
+        "Cassia fistula, also known as golden shower, purging cassia, Indian laburnum, kani konna, or pudding-pipe tree, is a flowering plant in the family Fabaceae. The species is native to the Indian subcontinent and adjacent regions of Southeast Asia. It is the national tree and flower of Thailand and the state flower of Kerala state in India. It is also a popular ornamental plant and is also used in herbal medicine."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "description",
+      "heading": "Botanical description",
+      "paragraphs": [
+        "The golden shower tree is a medium-sized tree, growing to 10–20 m (33–66 ft) tall with fast growth. The leaves are deciduous, 15–60 cm (6–24 in) long, and pinnate with three to eight pairs of leaflets, each leaflet 7–21 cm (3–8 in) long and 4–9 cm (1+1⁄2–3+1⁄2 in) broad.",
+        "The flowers are produced in pendulous racemes 20–40 cm (8–16 in) long, each flower 4–7 cm (1+5⁄8–2+3⁄4 in) diameter with five yellow petals of equal size and shape. The fruit is a legume, 30–60 cm (12–24 in) long and 1.5–2.5 cm (9⁄16–1 in) broad, with a pungent odor and containing several seeds.",
+        "The tree has strong and very durable wood, and has been used to construct \"Ehela Kanuwa\", a site at Adam's Peak, Sri Lanka, which is made of C. fistula (ahala, ehela, or aehaela, ඇහැල in Sinhala) heartwood. The golden shower tree is not a nitrogen fixer.",
+        "Various species of bees and butterflies are known to be pollinators of C. fistula flowers, especially carpenter bees (Xylocopa sp.). In 1911, Robert Scott Troup conducted an experiment to determine how the seeds of C. fistula are dispersed. He found that golden jackals feed on the fruits and help in seed dispersal."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "classification",
+      "heading": "Scientific classification",
+      "paragraphs": [
+        "Golden Rain Tree (Cassia fistula) belongs to the family Fabaceae in the order Fabales. Its scientific classification is listed below."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "uses",
+      "heading": "Uses and importance",
+      "paragraphs": [
+        "It is used in Vishu festivals as a traditional trademark in Kerala.",
+        "In India, flowers of the golden shower tree are sometimes eaten by people. The leaves have also been used to supplement the diets of cattle, sheep, and goats fed with low-quality forages."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Herbal & Uses",
+        "buttonLabel": "Full Uses & Ethnobotany article on Golden Rain Tree",
+        "url": "https://uses.plantipedia.org/species/golden-rain-tree",
+        "live": false,
+        "summary": "Cultural history, horticultural roles, documented traditional uses, and practical safety guidance for Golden Rain Tree."
+      }
+    },
+    {
+      "id": "cultivation",
+      "heading": "Cultivation and care",
+      "paragraphs": [
+        "Cassia fistula is widely grown as an ornamental plant in tropical and subtropical areas. It blooms in late spring/early summer in hot, dry weather. Flowering is profuse, with trees being covered with yellow flowers, many times with almost no visible leaves. It grows well in dry climates. Growth for this tree is best in full sun on well-drained soil; it is relatively drought-tolerant and slightly salt-tolerant. It will tolerate light brief frost, but can get damaged if the cold persists. It can be subject to mildew or leaf spot, especially during the second half of the growing season. The tree blooms better with pronounced differences between summer and winter temperatures."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Grow",
+        "buttonLabel": "Full Cultivation & Care guide for Golden Rain Tree",
+        "url": "https://grow.plantipedia.org/species/golden-rain-tree",
+        "live": false,
+        "summary": "Detailed watering cadence, soil recipes, fertilizer schedules, pruning calendars, and propagation methods for Golden Rain Tree."
+      }
+    },
+    {
+      "id": "facts",
+      "heading": "Interesting facts",
+      "paragraphs": [],
+      "bullets": [
+        "Cassia fistula is both the national tree and national flower of Thailand – in Thai ratchaphruek (Thai: ราชพฤกษ์) and the blossoms are commonly referred to as dok khun (Thai: ดอกคูน).",
+        "Its yellow flowers symbolize Thai royalty.",
+        "A 2006–2007 flower festival, the Royal Flora Ratchaphruek, was named after the tree.",
+        "Cassia fistula is also featured on a 2003 joint Canadian-Thai design for a 48-cent stamp, part of a series featuring national emblems.",
+        "The Indian laburnum is the state flower of Kerala."
+      ]
+    }
+  ],
+  "relatedSlugs": [
+    "sunflower"
+  ]
+}

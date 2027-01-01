@@ -1,0 +1,135 @@
+{
+  "schemaVersion": "2.0",
+  "slug": "baby-breath",
+  "legacyId": 117,
+  "status": "published",
+  "inMyGarden": false,
+  "updatedAt": "2027-01-01",
+  "names": {
+    "common": "Baby Breath",
+    "scientific": "Gypsophila paniculata",
+    "synonyms": [
+      "common gypsophila",
+      "maiden breath"
+    ]
+  },
+  "classification": {
+    "Kingdom": "Plantae",
+    "Clade": "Eudicots",
+    "Order": "Caryophyllales",
+    "Family": "Caryophyllaceae",
+    "Genus": "Gypsophila",
+    "Species": "Gypsophila paniculata"
+  },
+  "category": "Flowering Plant",
+  "groups": [
+    "flowering-plants"
+  ],
+  "featured": false,
+  "summary": "Gypsophila paniculata, the baby's breath, common gypsophila or panicled baby's-breath, is a species of flowering plant in the family Caryophyllaceae, native to central and eastern Europe.",
+  "theme": {
+    "accent": "#be123c",
+    "surface": "#fff1f3",
+    "ink": "#59081d"
+  },
+  "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Gypsophila_paniculata_sl17.jpg/960px-Gypsophila_paniculata_sl17.jpg",
+  "images": [
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/9/9f/Close-up_of_2_baby%27s_breath_%28Gypsophila_paniculata%29_flowers.jpg",
+      "alt": "Baby Breath (Gypsophila paniculata) — Close-up of 2 baby's breath (Gypsophila paniculata) flowers",
+      "caption": "Close-up of 2 baby's breath (Gypsophila paniculata) flowers"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Schleierkraut_und_rote_Rose.jpg/960px-Schleierkraut_und_rote_Rose.jpg",
+      "alt": "Baby Breath (Gypsophila paniculata) — Schleierkraut und rote Rose",
+      "caption": "Schleierkraut und rote Rose"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Gypsophila_paniculata.jpg/960px-Gypsophila_paniculata.jpg",
+      "alt": "Baby Breath (Gypsophila paniculata) — Gypsophila paniculata",
+      "caption": "Gypsophila paniculata"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Gypsophila_paniculata_%C5%81yszczec_wiechowaty_2020-09-20_02.jpg/960px-Gypsophila_paniculata_%C5%81yszczec_wiechowaty_2020-09-20_02.jpg",
+      "alt": "Baby Breath (Gypsophila paniculata) — Gypsophila paniculata Łyszczec wiechowaty 2020-09-20",
+      "caption": "Gypsophila paniculata Łyszczec wiechowaty 2020-09-20"
+    }
+  ],
+  "quickFacts": {
+    "Family": "Caryophyllaceae",
+    "Plant type": "Flowering perennial or annual herb",
+    "Native range": "Central and eastern Europe",
+    "Genus": "Gypsophila",
+    "Scientific name": "Gypsophila paniculata",
+    "Known aliases": "common gypsophila, maiden breath"
+  },
+  "sections": [
+    {
+      "id": "introduction",
+      "heading": "Introduction",
+      "paragraphs": [
+        "Gypsophila paniculata, the baby's breath, common gypsophila or panicled baby's-breath, is a species of flowering plant in the family Caryophyllaceae, native to central and eastern Europe. It is an herbaceous perennial growing to 1.2 m (4 ft) tall and wide, with mounds of branching stems covered in clouds of tiny white flowers in summer (hence the common name \"baby's breath\"). Another possible source of this name is its scent, which has been described as sour milk, like a baby's \"spit-up\". Its natural habitat is on the Steppes in dry, sandy and stony places, often on calcareous soils (gypsophila = \"chalk-loving\"). Specimens of this plant were first sent to Linnaeus from St. Petersburg by the Swiss-Russian botanist Johann Amman."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "classification",
+      "heading": "Scientific classification",
+      "paragraphs": [
+        "Baby Breath (Gypsophila paniculata) belongs to the family Caryophyllaceae in the order Caryophyllales. Its scientific classification is listed below."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "habitat",
+      "heading": "Habitat and distribution",
+      "paragraphs": [
+        "Gypsophila paniculata is now widely distributed in North America. It is classed as an invasive species in places around the Great Lakes, such as the Sleeping Bear Dunes National Lakeshore and the Chicago region, in the Pacific Northwest, and California where it is a declared noxious weed."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Atlas",
+        "buttonLabel": "Full Habitat & Distribution guide for Baby Breath",
+        "url": "https://atlas.plantipedia.org/species/baby-breath",
+        "live": false,
+        "summary": "Native range maps, climate suitability zones, soil ecology, and global distribution history for Baby Breath."
+      }
+    },
+    {
+      "id": "uses",
+      "heading": "Uses and importance",
+      "paragraphs": [
+        "Gypsophila paniculata is toxic to humans, and can cause contact dermatitis."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Herbal & Uses",
+        "buttonLabel": "Full Uses & Ethnobotany article on Baby Breath",
+        "url": "https://uses.plantipedia.org/species/baby-breath",
+        "live": false,
+        "summary": "Cultural history, horticultural roles, documented traditional uses, and practical safety guidance for Baby Breath."
+      }
+    },
+    {
+      "id": "cultivation",
+      "heading": "Cultivation and care",
+      "paragraphs": [
+        "It is a popular ornamental garden subject, and thrives in well-drained alkaline to neutral soils in full sun. Numerous cultivars have been selected, of which 'Rosenschleier' (with pale pink double flowers) has gained the Royal Horticultural Society's Award of Garden Merit.",
+        "Root development is completely inhibited by Pantoea agglomerans pv. glysophilae. Both Pag and Pantoea agglomerans pv. betae cause gall formation. Pag is a problem for the floral industry, for example in the Israeli industry."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Grow",
+        "buttonLabel": "Full Cultivation & Care guide for Baby Breath",
+        "url": "https://grow.plantipedia.org/species/baby-breath",
+        "live": false,
+        "summary": "Detailed watering cadence, soil recipes, fertilizer schedules, pruning calendars, and propagation methods for Baby Breath."
+      }
+    }
+  ],
+  "relatedSlugs": [
+    "pansy",
+    "tecoma",
+    "bird-cherry"
+  ]
+}

@@ -1,0 +1,155 @@
+{
+  "schemaVersion": "2.0",
+  "slug": "agave",
+  "legacyId": 435,
+  "status": "published",
+  "inMyGarden": false,
+  "updatedAt": "2027-01-01",
+  "names": {
+    "common": "Agave",
+    "scientific": "Agave americana",
+    "synonyms": [
+      "century plant",
+      "maguey"
+    ]
+  },
+  "classification": {
+    "Kingdom": "Plantae",
+    "Clade": "Monocots",
+    "Order": "Asparagales",
+    "Family": "Asparagaceae",
+    "Genus": "Agave",
+    "Species": "Agave americana"
+  },
+  "category": "Succulent Plant",
+  "groups": [
+    "succulents-cacti"
+  ],
+  "featured": false,
+  "summary": "Agave (also UK:; Anglo-Hispanic, also US: ) is a genus of monocots native to the arid regions of the Americas. The genus is primarily known for its succulent and xerophytic species that typically form large rosettes of strong, fleshy leaves.",
+  "theme": {
+    "accent": "#b45309",
+    "surface": "#fdf4eb",
+    "ink": "#572804"
+  },
+  "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Agave_americana_%27Medio-Picta%27_Plant_3264px.jpg/960px-Agave_americana_%27Medio-Picta%27_Plant_3264px.jpg",
+  "images": [
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Maguey_Agave_Blossoms.JPG/960px-Maguey_Agave_Blossoms.JPG",
+      "alt": "Agave (Agave americana) — Maguey Agave Blossoms",
+      "caption": "Maguey Agave Blossoms"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Variegated_Century_Plant_--_Agave_americana_%27Marginata%27.jpg/960px-Variegated_Century_Plant_--_Agave_americana_%27Marginata%27.jpg",
+      "alt": "Agave (Agave americana) — Variegated Century Plant -- Agave americana 'Marginata'",
+      "caption": "Variegated Century Plant -- Agave americana 'Marginata'"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Agave_americana_R01.jpg/960px-Agave_americana_R01.jpg",
+      "alt": "Agave (Agave americana) — Agave americana R01",
+      "caption": "Agave americana R01"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/AgaveFibers.JPG/960px-AgaveFibers.JPG",
+      "alt": "Agave (Agave americana) — Agave Fibers",
+      "caption": "Agave Fibers"
+    }
+  ],
+  "quickFacts": {
+    "Family": "Asparagaceae",
+    "Plant type": "Succulent plant",
+    "Native range": "Arid regions of the Americas",
+    "Genus": "Agave",
+    "Scientific name": "Agave americana",
+    "Known aliases": "century plant, maguey"
+  },
+  "sections": [
+    {
+      "id": "introduction",
+      "heading": "Introduction",
+      "paragraphs": [
+        "Agave (also UK:; Anglo-Hispanic, also US: ) is a genus of monocots native to the arid regions of the Americas. The genus is primarily known for its succulent and xerophytic species that typically form large rosettes of strong, fleshy leaves.",
+        "Many plants in this genus may be considered perennial, because they require several to many years to mature and flower. However, most Agave species are more accurately described as monocarpic rosettes or multiannuals, since each individual rosette flowers only once and then dies; a small number of Agave species are polycarpic.",
+        "Along with plants from the closely related genera Yucca, Hesperoyucca, and Hesperaloe, various Agave species are popular ornamental plants in hot, dry climates, as they require very little supplemental water to survive. Most Agave species grow very slowly. Some Agave species are known by the common name \"century plant\"."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "description",
+      "heading": "Botanical description",
+      "paragraphs": [
+        "The succulent leaves of most Agave species have sharp marginal teeth, an extremely sharp terminal spine, and are very fibrous inside. The stout stem is usually extremely short, which may make the plant appear as though it is stemless.",
+        "Agave rosettes are mostly monocarpic, though some species are polycarpic. During flowering, a tall stem or \"mast\" (\"quiote\" in Mexico), which can grow to be 12 metres (40 feet) high, and Agave salmiana can be significantly taller. The panicle grows apically from the center of the rosette and bears a large number of short, tubular flowers and sometimes vegetatively produced bulbils (a form of asexual reproduction). After pollination/fertilization and subsequent fruit development, in monocarpic species, the original rosette dies. However, throughout the lifetime of many Agave species, rhizomatous suckers develop above the roots at the base of the rosette.",
+        "Agaves can be confused with cacti, aloes, or stonecrops, but although these plants all share similar morphological adaptations to arid environments (e.g. succulence), each group belongs to a different plant family and probably experienced convergent evolution. Further, cactus (Cactaceae) and stonecrop (Crassulaceae) lineages are eudicots, while aloes (Asphodelaceae) and agaves (Asparagaceae) are monocots."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "classification",
+      "heading": "Scientific classification",
+      "paragraphs": [
+        "Agave (Agave americana) belongs to the family Asparagaceae in the order Asparagales. Its scientific classification is listed below.",
+        "Agave was natively known among the Aztecs are called metl."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "ecology",
+      "heading": "Ecology and reproduction",
+      "paragraphs": [
+        "Agave species are used as food plants by the larvae of some Lepidoptera (butterfly and moth) species, including Batrachedra striolata, which has been recorded on A. shawii."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Origins",
+        "buttonLabel": "Explore Evolution & Ecology of Agave",
+        "url": "https://shahjahankabir22459-ship-it.github.io/plantipedia-origin/",
+        "live": true,
+        "summary": "Pollination relationships, ecological niches, and the deep evolutionary story connecting Agave to early plant lineages."
+      }
+    },
+    {
+      "id": "uses",
+      "heading": "Uses and importance",
+      "paragraphs": [
+        "Some species contain components in their juice which can cause dermatitis for some people.",
+        "The ethnobotany of the agave was described by William H. Prescott in 1843:"
+      ],
+      "bullets": [
+        "But the miracle of nature was the great Mexican aloe, or maguey, whose clustering pyramids of flowers, towering above their dark coronals of leaves, were seen sprinkled over many a broad acre of the table-land.",
+        "The four major edible parts of the agave are the flowers, the leaves, the stalks or basal rosettes, and the sap (in Spanish: aguamiel, meaning \"honey water\").",
+        "The sap of some species can also be used as soap.",
+        "Each agave plant produces several pounds of edible flowers during its final season.",
+        "The stalks, which are ready during the summer, before the blossom, weigh several pounds each."
+      ],
+      "topicLink": {
+        "siteName": "Herbal & Uses",
+        "buttonLabel": "Full Uses & Ethnobotany article on Agave",
+        "url": "https://uses.plantipedia.org/species/agave",
+        "live": false,
+        "summary": "Cultural history, horticultural roles, documented traditional uses, and practical safety guidance for Agave."
+      }
+    },
+    {
+      "id": "cultivation",
+      "heading": "Cultivation and care",
+      "paragraphs": [
+        "Some commonly grown species include Agave americana, A. angustifolia, A. attenuata, A. murpheyi, A. palmeri, A. parryi, A. parviflora, A. tequilana, A. victoriae-reginae, and A. vilmoriniana.",
+        "In the UK the Plant Heritage collection is held by Ian Mills of Harold Wood in Essex, with 123 species, 76 cultivars and 217 taxa."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Grow",
+        "buttonLabel": "Full Cultivation & Care guide for Agave",
+        "url": "https://grow.plantipedia.org/species/agave",
+        "live": false,
+        "summary": "Detailed watering cadence, soil recipes, fertilizer schedules, pruning calendars, and propagation methods for Agave."
+      }
+    }
+  ],
+  "relatedSlugs": [
+    "bear-paw",
+    "flapjack-plant",
+    "kalanchoe"
+  ]
+}

@@ -1,0 +1,123 @@
+{
+  "schemaVersion": "2.0",
+  "slug": "hens-and-chicks",
+  "legacyId": 447,
+  "status": "published",
+  "inMyGarden": false,
+  "updatedAt": "2027-01-01",
+  "names": {
+    "common": "Hens and Chicks",
+    "scientific": "Sempervivum tectorum",
+    "synonyms": [
+      "common houseleek"
+    ]
+  },
+  "classification": {
+    "Kingdom": "Plantae",
+    "Clade": "Eudicots",
+    "Order": "Saxifragales",
+    "Family": "Crassulaceae",
+    "Genus": "Sempervivum",
+    "Species": "Sempervivum tectorum"
+  },
+  "category": "Succulent Plant",
+  "groups": [
+    "succulents-cacti"
+  ],
+  "featured": false,
+  "summary": "Sempervivum tectorum, the common houseleek, is a species of flowering plant in the family Crassulaceae, native to the mountains of southern Europe, cultivated in the whole of Europe for its appearance and a Roman-era tradition claiming that it protects buildings against lightning strikes.",
+  "theme": {
+    "accent": "#b45309",
+    "surface": "#fdf4eb",
+    "ink": "#572804"
+  },
+  "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/SempervivumTectorum.jpg/960px-SempervivumTectorum.jpg",
+  "images": [
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Sempervivum_Tectorum_Greenii%2C_Huntington.jpg/960px-Sempervivum_Tectorum_Greenii%2C_Huntington.jpg",
+      "alt": "Hens and Chicks (Sempervivum tectorum) — Sempervivum Tectorum Greenii, Huntington",
+      "caption": "Sempervivum Tectorum Greenii, Huntington"
+    },
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/b/b6/Sempervivum_tectorum_%281%29_1_%28ex_Pyrenees%29.JPG",
+      "alt": "Hens and Chicks (Sempervivum tectorum) — Sempervivum tectorum 1 (ex Pyrenees)",
+      "caption": "Sempervivum tectorum 1 (ex Pyrenees)"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Sempervivum_tectorum_%28diameter_15_cm%29.jpg/960px-Sempervivum_tectorum_%28diameter_15_cm%29.jpg",
+      "alt": "Hens and Chicks (Sempervivum tectorum) — Sempervivum tectorum (diameter 15 cm)",
+      "caption": "Sempervivum tectorum (diameter 15 cm)"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Sempervivum_tectorum_Almindelig_Husl%C3%B8g.jpg/960px-Sempervivum_tectorum_Almindelig_Husl%C3%B8g.jpg",
+      "alt": "Hens and Chicks (Sempervivum tectorum) — Sempervivum tectorum Almindelig Husløg",
+      "caption": "Sempervivum tectorum Almindelig Husløg"
+    }
+  ],
+  "quickFacts": {
+    "Family": "Crassulaceae",
+    "Plant type": "Succulent plant",
+    "Native range": "Mountains of southern Europe, cultivated in the whole of Europe for it",
+    "Genus": "Sempervivum",
+    "Scientific name": "Sempervivum tectorum",
+    "Known aliases": "common houseleek"
+  },
+  "sections": [
+    {
+      "id": "introduction",
+      "heading": "Introduction",
+      "paragraphs": [
+        "Sempervivum tectorum, the common houseleek, is a species of flowering plant in the family Crassulaceae, native to the mountains of southern Europe, cultivated in the whole of Europe for its appearance and a Roman-era tradition claiming that it protects buildings against lightning strikes."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "description",
+      "heading": "Botanical description",
+      "paragraphs": [
+        "Growing to 15 cm (6 in) tall by 50 cm (20 in) broad, it is a rosette-forming succulent evergreen perennial, spreading by offsets. It has grey-green, tufted, sessile leaves, 4–10 cm (2–4 in) in diameter, which are often suffused with rose-red. In summer it bears clusters of reddish-purple flowers, in multiples of 8–16, on hairy erect flat-topped stems. The species is highly variable, in part because hundreds of cultivars have been propagated, sold, and traded for nearly 200 years.",
+        "Sempervivum tectorum was described in 1753 by Linnaeus, who noted that its leaves are ciliate, that is, fringed with hairs."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "classification",
+      "heading": "Scientific classification",
+      "paragraphs": [
+        "Hens and Chicks (Sempervivum tectorum) belongs to the family Crassulaceae in the order Saxifragales. Its scientific classification is listed below."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "cultivation",
+      "heading": "Cultivation and care",
+      "paragraphs": [
+        "Sempervivum tectorum is one of several houseleek species to be cultivated. It is valued as groundcover for hot, dry places. It has gained the Royal Horticultural Society's Award of Garden Merit.",
+        "Sempervivum tectorum multiplies horizontally by propagation of underground roots. Propagation occurs in the spring, when budding occurs. From each mother plant up to four or, on good days, ten new ones can be harvested. They come off easily when taking care not to break the roots. Seed propagation works in spring."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Grow",
+        "buttonLabel": "Full Cultivation & Care guide for Hens and Chicks",
+        "url": "https://grow.plantipedia.org/species/hens-and-chicks",
+        "live": false,
+        "summary": "Detailed watering cadence, soil recipes, fertilizer schedules, pruning calendars, and propagation methods for Hens and Chicks."
+      }
+    },
+    {
+      "id": "facts",
+      "heading": "Interesting facts",
+      "paragraphs": [],
+      "bullets": [
+        "This plant has been known to humans for thousands of years, and has attracted many common names and traditions.",
+        "In addition to common houseleek, names include variations of the following:",
+        "Welcome-home-husband-though-never-so-drunk—a name it sometimes shares with Sedum acre.",
+        "hen and chicks - a name shared with several other plants",
+        "The specific epithet tectorum means \"of house roofs\", referring to a traditional location for these plants."
+      ]
+    }
+  ],
+  "relatedSlugs": [
+    "aeonium"
+  ]
+}

@@ -1,0 +1,188 @@
+{
+  "schemaVersion": "2.0",
+  "slug": "crocus",
+  "legacyId": 143,
+  "status": "published",
+  "inMyGarden": false,
+  "updatedAt": "2027-01-01",
+  "names": {
+    "common": "Crocus",
+    "scientific": "Crocus vernus",
+    "synonyms": [
+      "spring crocus",
+      "Dutch crocus"
+    ]
+  },
+  "classification": {
+    "Kingdom": "Plantae",
+    "Clade": "Monocots",
+    "Order": "Asparagales",
+    "Family": "Iridaceae",
+    "Genus": "Crocus",
+    "Species": "Crocus vernus"
+  },
+  "category": "Flowering Plant",
+  "groups": [
+    "flowering-plants"
+  ],
+  "featured": false,
+  "summary": "Crocus (plural: crocuses or croci) is a genus of seasonal flowering plants in the family Iridaceae (iris family) comprising about 100 species of perennials growing from corms.",
+  "theme": {
+    "accent": "#be123c",
+    "surface": "#fff1f3",
+    "ink": "#59081d"
+  },
+  "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Crocus_group.jpg/960px-Crocus_group.jpg",
+  "images": [
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/0/05/Crocus_vernus_bgiu.jpg",
+      "alt": "Crocus (Crocus vernus) — Crocus vernus bgiu",
+      "caption": "Crocus vernus bgiu"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Crocus_vernus_with_bee.jpg/960px-Crocus_vernus_with_bee.jpg",
+      "alt": "Crocus (Crocus vernus) — Crocus vernus with bee",
+      "caption": "Crocus vernus with bee"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Inkpen_crocus_field.jpg/960px-Inkpen_crocus_field.jpg",
+      "alt": "Crocus (Crocus vernus) — Inkpen crocus field",
+      "caption": "Inkpen crocus field"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Purple_and_white_crocus_vernus.jpg/960px-Purple_and_white_crocus_vernus.jpg",
+      "alt": "Crocus (Crocus vernus) — Purple and white crocus vernus",
+      "caption": "Purple and white crocus vernus"
+    }
+  ],
+  "quickFacts": {
+    "Family": "Iridaceae",
+    "Plant type": "Flowering perennial or annual herb",
+    "Native range": "Woodland, scrub",
+    "Genus": "Crocus",
+    "Scientific name": "Crocus vernus",
+    "Known aliases": "spring crocus, Dutch crocus"
+  },
+  "sections": [
+    {
+      "id": "introduction",
+      "heading": "Introduction",
+      "paragraphs": [
+        "Crocus (plural: crocuses or croci) is a genus of seasonal flowering plants in the family Iridaceae (iris family) comprising about 100 species of perennials growing from corms.",
+        "They are low growing plants, whose flower stems remain underground, that bear relatively large white, yellow, orange or purple flowers and then become dormant after flowering. Many are cultivated for their flowers, appearing in autumn, winter, or spring. The flowers close at night and in overcast weather conditions.",
+        "The crocus has been known throughout recorded history, mainly as the source of saffron. Saffron is obtained from the dried stigma of Crocus sativus, an autumn-blooming species. It is valued as a spice and dyestuff, and is one of the most expensive spices in the world. Iran is the center of saffron production."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "description",
+      "heading": "Botanical description",
+      "paragraphs": [
+        "Plants produce several basal linear bifacial green leaves that arise from the corms. These are adaxially (upper surface facing axis) flat or channelled with pale median stripes, while the opposite (abaxial) surface is strongly keeled, with two grooves on either side. The leaves have a distinctive shape in cross-section, being boat-shaped with two lateral arms with margins recurved inwardly towards the central ridged keel, forming the sides of the \"boat\". The keel may be square or rectangular, but is lacking in C. carpetanus. The pale central stripe is caused by parenchymatous cells which lack chloroplasts and may contain air spaces.",
+        "The number of peduncles (flower stems) vary from one to several and remain underground, emerging only at the fruiting stage, bearing flowers that are solitary or several, so that a true scape is absent. The flowers are pedicellate (attached to the peduncle by a short subterranean pedicel stalk). The pedicel is sometimes subtended (below pedicel) by a membranous, sheathing prophyll (leaf-like structure).",
+        "The showy, salver to cup-shaped, single or clustered actinomorphic flowers taper off into a narrow tube; the flowers emerge from the ground, and can be white, yellow, lilac to dark purple, or variegated in cultivars. The flower tube is long, cylindrical and slender, expanding apically. The floral tube is long and narrow with 6 lobes in 2 whorls. The perianth is 3+3 (3 sepals+3 petals) and gamophyllous (with fused segments). The tepal whorls are similar, equal or subequal with a smaller inner whorl, and cupped to outspread. The bracts are membranous, but the inner ones are sometimes lacking.",
+        "The 3 stamens are erect and linear and inserted in the throat of the perianth tube, with anthers shorter than the filaments. Pollen grains are inaperturate (apertures absent) but sometimes spiraperturate (spiral shaped). Each flower has a single style which is exserted (projecting beyond the corolla tube) and slender distally with three to many branches. The branches are highly variable, being short or long, and simple, bifurcate (dividing in two) or multifid and sometimes distally flattened. The inferior ovary has 3 carpels with axile placentation. It remains underground, and as the seeds ripen, the pedicel (stem of the flower) grows longer so the fruit is above the soil surface."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "classification",
+      "heading": "Scientific classification",
+      "paragraphs": [
+        "Crocus (Crocus vernus) belongs to the family Iridaceae in the order Asparagales. Its scientific classification is listed below.",
+        "The genus Crocus belongs to the monocot family Iridaceae (iris family), specifically the large subfamily Crocoideae. Within that subfamily, crocus is placed on the tribe, Ixieae (synonym Croceae), one of five. The Ixieae are then subdivided into subtribes, with the genera Crocus, Romulea and Syringodea forming subtribe Romuleinae. The Romuleinae have been characterised within the Ixieae by progressively reduced aerial stems. solitary flowers on the stem branches and woody tunics on the corms. They also often have divided style branches."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "habitat",
+      "heading": "Habitat and distribution",
+      "paragraphs": [
+        "Crocuses are distributed from the Mediterranean, from the Iberian peninsula and North Africa, through central and southern Europe, the islands of the Aegean, the Middle East and across central and southwest Asia to Xinjiang in western China, but most species are restricted to Turkey and Asia Minor and the Balkans, with the Balkan Peninsula having the largest number of species (at least 31), forming the centre of diversity, however they are widely introduced. The distribution of species is described over five contiguous areas from west to east (see map).",
+        "Habitats range from sea level to as high as subalpine altitudes, and in a wide range of habitats from woodlands to meadows and deserts, often on stony mountain slopes with good drainage. The majority of species are native to areas with cold winters and hot summers with little rain, and active growth is typically from fall to mid-spring. The natural habitats of crocus species are threatened by human activities, including urbanization, industrialization, and other land disturbances and recreational uses. They are negatively impacted by uncontrolled gathering and heavy grazing by livestock."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Atlas",
+        "buttonLabel": "Full Habitat & Distribution guide for Crocus",
+        "url": "https://atlas.plantipedia.org/species/crocus",
+        "live": false,
+        "summary": "Native range maps, climate suitability zones, soil ecology, and global distribution history for Crocus."
+      }
+    },
+    {
+      "id": "ecology",
+      "heading": "Ecology and reproduction",
+      "paragraphs": [
+        "The life cycle of Crocus species begins with the seed, germinating to a seedling, and a mature plant in 3–5 years, however seeds may remain dormant in the soil for several years. The germination stages were first described and illustrated by Maw in his 1886 monograph. In its first year, the crocus produces only a single leaf and creates a corm covered by a thin tunic, about 5–8 mm in size, dependent on the species. In the northern hemisphere, the autumnal crocuses flower between September and November. The vernal (spring) crocuses flowering time depends both on climate and habitat, but is usually mid-winter to spring.",
+        "At night and in overcast weather, the perianth closes. The ovary produces nectar which attracts bees (particularly female bumblebees) and Lepidoptera."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Origins",
+        "buttonLabel": "Explore Evolution & Ecology of Crocus",
+        "url": "https://shahjahankabir22459-ship-it.github.io/plantipedia-origin/",
+        "live": true,
+        "summary": "Pollination relationships, ecological niches, and the deep evolutionary story connecting Crocus to early plant lineages."
+      }
+    },
+    {
+      "id": "uses",
+      "heading": "Uses and importance",
+      "paragraphs": [
+        "The Iridaceae contain a wide range of phenolic compounds. However, 6-hydroxyflavones are found only in Crocus, which is also characterised by the presence of crocins, water-soluble yellow carotenoids, in the floral tissues. Crocin is a diester of crocetin, responsible for the colour of the styles and stigma of C. sativus, and hence saffron. A few species contain mangiferin, a glucosylxanthone.",
+        "While the flowers may vary dramatically between species, there is little variation in the leaves, but sufficient variability in corm tunics that they may be used as an aid in differentiating taxa."
+      ],
+      "bullets": [
+        "The corms of crocuses have been used as foodstuffs in Syria.",
+        "The carotenoids found in the styles of Crocus species, particularly C. sativus have been shown to inhibit cancer cell proliferation, and have led to interest in potential pharmaceutical applications."
+      ],
+      "topicLink": {
+        "siteName": "Herbal & Uses",
+        "buttonLabel": "Full Uses & Ethnobotany article on Crocus",
+        "url": "https://uses.plantipedia.org/species/crocus",
+        "live": false,
+        "summary": "Cultural history, horticultural roles, documented traditional uses, and practical safety guidance for Crocus."
+      }
+    },
+    {
+      "id": "cultivation",
+      "heading": "Cultivation and care",
+      "paragraphs": [
+        "Cultivated plants may have their corms consumed by mice and other rodents, including voles, squirrels, and chipmunks. They are also attacked by mildew, gray mold, botrytis, and fusarium rot. Root rot may also occur, caused by Stromatinia gladioli and Pythium species. The nematode Pratylenchus penetrans may also cause root rot. Viruses that are known to infect Crocus spp include: Potyviruses, especially bean yellow mosaic virus and also tobacco rattle virus, tobaccos necrosis virus, and cucumber mosaic virus. The foliage may experience rot, rust, and scab diseases and be fed upon by aphids, mites, snails, and slugs. The foliage is eaten by hares, rabbits, and deer; the flowers are sometimes removed by birds, including crows, jackdaws, and magpies.",
+        "Crocuses were described in Turkish gardens in the early sixteenth century, gathered from the far reaches of the Ottoman Empire, where they were seen by visiting European botanists and explorers, among the first of whom was Pierre Belon who arrived in Constantinople in 1547. The first crocus seen in the Netherlands, where crocus species were not native, were from corms brought to Vienna in 1562 from Constantinople by the Holy Roman Emperor's ambassador to the Sublime Porte, Ogier Ghiselin de Busbecq. A few corms were forwarded to Carolus Clusius at the botanical garden in Leiden. These were almost certainly cultivated varieties rather than wild species. European visitors to Turkey continued to bring back specimens for gardens in their own country."
+      ],
+      "bullets": [
+        "Crocuses are among the most important ornamental geophytes in the global flower industry, ranking sixth in terms of Dutch bulb production (2003–2008) with 463–668 ha under cultivation.",
+        "The crocus is one of the most popular flowers found in the garden in the late winter and early spring.",
+        "About 30 of the species are cultivated, among the most popular being C. chrysanthus, C. flavus, C. sieberi, C. tommasinianus and C. vernus, together with hundreds of cultivars derived from them.",
+        "Both fall and spring blooming crocuses are cultivated for their flowers.",
+        "The varieties cultivated for decoration in gardens and pots mainly represent six species: C. vernus, C. chrysanthus, C. flavus, C. sieberi, C. speciosus and C. tommasinianus."
+      ],
+      "topicLink": {
+        "siteName": "Plantipedia Grow",
+        "buttonLabel": "Full Cultivation & Care guide for Crocus",
+        "url": "https://grow.plantipedia.org/species/crocus",
+        "live": false,
+        "summary": "Detailed watering cadence, soil recipes, fertilizer schedules, pruning calendars, and propagation methods for Crocus."
+      }
+    },
+    {
+      "id": "facts",
+      "heading": "Interesting facts",
+      "paragraphs": [],
+      "bullets": [
+        "The crocus was well known to the ancients, being described at least as early as Theophrastus (c. 371 – c. 287 BC), and was introduced into Britain by the Romans, where the saffron crocus was used as a dyestuff.",
+        "It was reintroduced into Western Europe by the Crusaders.",
+        "The crocus is mentioned in mediaeval and later herbals, one of the earliest being the 14th century Tractatus de Herbis.",
+        "William Turner (1548) states that the crocus is referred to as saffron in English, implying that only C. sativus was known at that time.",
+        "However, by 1597 John Gerard writes of \"sundry sorts\" and uses the term saffron and crocus as interchangeable."
+      ]
+    }
+  ],
+  "relatedSlugs": [
+    "calendula",
+    "celosia",
+    "columbine"
+  ]
+}

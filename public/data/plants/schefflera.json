@@ -1,0 +1,144 @@
+{
+  "schemaVersion": "2.0",
+  "slug": "schefflera",
+  "legacyId": 493,
+  "status": "published",
+  "inMyGarden": false,
+  "updatedAt": "2027-01-01",
+  "names": {
+    "common": "Schefflera",
+    "scientific": "Heptapleurum arboricola",
+    "synonyms": [
+      "dwarf umbrella tree"
+    ]
+  },
+  "classification": {
+    "Kingdom": "Plantae",
+    "Clade": "Eudicots",
+    "Order": "Apiales",
+    "Family": "Araliaceae",
+    "Genus": "Heptapleurum",
+    "Species": "Heptapleurum arboricola"
+  },
+  "category": "Indoor Plant",
+  "groups": [
+    "indoor-climbers"
+  ],
+  "featured": false,
+  "summary": "Heptapleurum arboricola (syn. Schefflera arboricola, Chinese: 鹅掌藤; pinyin: ézhǎng téng; lit. 'goose-sole vine') is a flowering plant in the family Araliaceae, native to Hainan Province, China and Taiwan.",
+  "theme": {
+    "accent": "#0f766e",
+    "surface": "#effaf8",
+    "ink": "#073c38"
+  },
+  "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Schefflera_arboricola_seedling.jpg/960px-Schefflera_arboricola_seedling.jpg",
+  "images": [
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/f/fa/Schefflera_bonsai_1.jpg",
+      "alt": "Schefflera (Heptapleurum arboricola) — Schefflera bonsai",
+      "caption": "Schefflera bonsai"
+    },
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/4/46/Schefflera_bonsai_2_%281%29.jpg",
+      "alt": "Schefflera (Heptapleurum arboricola) — Schefflera bonsai 2",
+      "caption": "Schefflera bonsai 2"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Schefflera_sp.%2C_Gran_Canaria.jpg/960px-Schefflera_sp.%2C_Gran_Canaria.jpg",
+      "alt": "Schefflera (Heptapleurum arboricola) — Schefflera sp., Gran Canaria",
+      "caption": "Schefflera sp., Gran Canaria"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Starr_020108-0006_Schefflera_arboricola.jpg/960px-Starr_020108-0006_Schefflera_arboricola.jpg",
+      "alt": "Schefflera (Heptapleurum arboricola) — Schefflera arboricola",
+      "caption": "Schefflera arboricola"
+    }
+  ],
+  "quickFacts": {
+    "Family": "Araliaceae",
+    "Plant type": "Ornamental foliage plant",
+    "Native range": "Taiwan",
+    "Genus": "Heptapleurum",
+    "Scientific name": "Heptapleurum arboricola",
+    "Known aliases": "dwarf umbrella tree"
+  },
+  "sections": [
+    {
+      "id": "introduction",
+      "heading": "Introduction",
+      "paragraphs": [
+        "Heptapleurum arboricola (syn. Schefflera arboricola, Chinese: 鹅掌藤; pinyin: ézhǎng téng; lit. 'goose-sole vine') is a flowering plant in the family Araliaceae, native to Hainan Province, China and Taiwan. Its common name is dwarf umbrella tree, as it resembles a smaller version of the umbrella tree, Heptapleurum actinophyllum."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "description",
+      "heading": "Botanical description",
+      "paragraphs": [
+        "It is an evergreen shrub growing to 8–9 m tall, free-standing, or clinging to the trunks of other trees as an epiphyte. The leaves are palmately compound, with 7–9 leaflets, the leaflets 9–20 cm long and 4–10 cm broad (though often smaller in cultivation) with a wedge-shaped base, entire margin, and an obtuse or acute apex, sometimes emarginate. The leaves are leathery in texture, shiny green, glabrous on the upper surface and somewhat lighter and matte on the underside. Young plants have smaller leaves and fewer leaflets. Each leaflet has a central rib that divides it into two halves, with between four and six ribs clearly visible up to the third order. The stipules merge with the petiole, the length of which is 12-15 cm.",
+        "Appearing from midsummer to early autumn, the flowers are produced in a 20 cm panicle of small umbels, each umbel 7–10 mm in diameter with 5–10 flowers. The flowers are hermaphroditic, having a colour ranging from yellow to green and a double perianth radial symmetry. They are composed of an entire annular calyx, five almost fully developed sepals, a corolla with five petals 2.5 mm long, with five stamens and five or six carpels that enclose the ovary. The style is not recognizable and the stigma is established.",
+        "The fruits have an almost spherical oval drupe, with a diameter of about 5 mm. The endocarp contains five seeds. The fruits ripen from late summer to early winter. They begin as orange glandular points. At maturity, they become red-violet. The fruits are inedible to humans, but may be consumed (and spread elsewhere) by various birds or other animals."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "classification",
+      "heading": "Scientific classification",
+      "paragraphs": [
+        "Schefflera (Heptapleurum arboricola) belongs to the family Araliaceae in the order Apiales. Its scientific classification is listed below."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "habitat",
+      "heading": "Habitat and distribution",
+      "paragraphs": [
+        "This species is indigenous to Taiwan and has been introduced to the Ryukyu Islands, Hawaii, Florida, Bermuda, and Jamaica."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Atlas",
+        "buttonLabel": "Full Habitat & Distribution guide for Schefflera",
+        "url": "https://atlas.plantipedia.org/species/schefflera",
+        "live": false,
+        "summary": "Native range maps, climate suitability zones, soil ecology, and global distribution history for Schefflera."
+      }
+    },
+    {
+      "id": "uses",
+      "heading": "Uses and importance",
+      "paragraphs": [
+        "Heptapleurum arboricola is commonly grown as a houseplant, popular for its tolerance of neglect and poor growing conditions. It is also grown as a landscape (garden) plant in milder climates where frosts are not severe. Numerous cultivars have been selected for variations in leaf colour and pattern, often variegated with creamy-white to yellow edges or centres, and dwarf forms. The cultivar 'Gold Capella' has gained the Royal Horticultural Society's Award of Garden Merit.",
+        "All parts of the plant contain calcium oxalate crystals, saponins and terpenoids, toxic compounds which are irritants for cats and dogs. They can cause swelling (in some cases leading to breathing difficulties), burning of the mouth, difficulty swallowing, vomiting, diarrhoea, and itching. For humans, the plant is low-severity poison and a skin irritant which can cause contact dermatitits."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Herbal & Uses",
+        "buttonLabel": "Full Uses & Ethnobotany article on Schefflera",
+        "url": "https://uses.plantipedia.org/species/schefflera",
+        "live": false,
+        "summary": "Cultural history, horticultural roles, documented traditional uses, and practical safety guidance for Schefflera."
+      }
+    },
+    {
+      "id": "cultivation",
+      "heading": "Cultivation and care",
+      "paragraphs": [
+        "The plant prefers bright indirect light, but can adapt to a wide variety of light levels. As a tropical plant, it prefers moisture and humidity, but soil should be well-drained and allowed to dry out between waterings. Allowing the plant to sit in water can cause root rot. The plant can be propagated through cuttings, which will develop roots when placed in soil or water."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Grow",
+        "buttonLabel": "Full Cultivation & Care guide for Schefflera",
+        "url": "https://grow.plantipedia.org/species/schefflera",
+        "live": false,
+        "summary": "Detailed watering cadence, soil recipes, fertilizer schedules, pruning calendars, and propagation methods for Schefflera."
+      }
+    }
+  ],
+  "relatedSlugs": [
+    "heartleaf-philodendron",
+    "norfolk-fern",
+    "prayer-plant"
+  ]
+}

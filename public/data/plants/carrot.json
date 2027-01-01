@@ -1,0 +1,159 @@
+{
+  "schemaVersion": "2.0",
+  "slug": "carrot",
+  "legacyId": 370,
+  "status": "published",
+  "inMyGarden": false,
+  "updatedAt": "2027-01-01",
+  "names": {
+    "common": "Carrot",
+    "scientific": "Daucus carota",
+    "synonyms": [
+      "gajor",
+      "garden carrot"
+    ]
+  },
+  "classification": {
+    "Kingdom": "Plantae",
+    "Clade": "Eudicots",
+    "Order": "Apiales",
+    "Family": "Apiaceae",
+    "Genus": "Daucus",
+    "Species": "Daucus carota"
+  },
+  "category": "Vegetable Plant",
+  "groups": [
+    "herbs-shrubs"
+  ],
+  "featured": false,
+  "summary": "The carrot (Daucus carota subsp. sativus) is a root vegetable in the umbellifer family Apiaceae. Carrots are typically orange in colour due to their beta-carotene content, which makes them a rich source of vitamin A. Heirloom variants may be white, yellow, red, purple, or black.",
+  "theme": {
+    "accent": "#15803d",
+    "surface": "#eef9f1",
+    "ink": "#0b3d1e"
+  },
+  "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/2023-08-11_Wild_Carrot%2C_Rising_Sun_CP%2C_Northumberland_1.jpg/960px-2023-08-11_Wild_Carrot%2C_Rising_Sun_CP%2C_Northumberland_1.jpg",
+  "images": [
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/2023-08-11_Wild_Carrot%2C_Rising_Sun_CP%2C_Northumberland_2.jpg/960px-2023-08-11_Wild_Carrot%2C_Rising_Sun_CP%2C_Northumberland_2.jpg",
+      "alt": "Carrot (Daucus carota) — Wild Carrot, Rising Sun CP, Northumberland",
+      "caption": "Wild Carrot, Rising Sun CP, Northumberland"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/2023-08-11_Wild_Carrot%2C_Rising_Sun_CP%2C_Northumberland_3.jpg/960px-2023-08-11_Wild_Carrot%2C_Rising_Sun_CP%2C_Northumberland_3.jpg",
+      "alt": "Carrot (Daucus carota) — Wild Carrot, Rising Sun CP, Northumberland",
+      "caption": "Wild Carrot, Rising Sun CP, Northumberland"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Daucus_carota_%2830506289945%29.jpg/960px-Daucus_carota_%2830506289945%29.jpg",
+      "alt": "Carrot (Daucus carota) — Daucus carota",
+      "caption": "Daucus carota"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Daucus_carota_Aberystwyth_2024_Far.jpg/960px-Daucus_carota_Aberystwyth_2024_Far.jpg",
+      "alt": "Carrot (Daucus carota) — Daucus carota Aberystwyth 2024 Far",
+      "caption": "Daucus carota Aberystwyth 2024 Far"
+    }
+  ],
+  "quickFacts": {
+    "Family": "Apiaceae",
+    "Plant type": "Cultivated vegetable plant",
+    "Native range": "Europe and Southwestern Asia",
+    "Genus": "Daucus",
+    "Scientific name": "Daucus carota",
+    "Known aliases": "gajor, garden carrot"
+  },
+  "sections": [
+    {
+      "id": "introduction",
+      "heading": "Introduction",
+      "paragraphs": [
+        "The carrot (Daucus carota subsp. sativus) is a root vegetable in the umbellifer family Apiaceae. Carrots are typically orange in colour due to their beta-carotene content, which makes them a rich source of vitamin A. Heirloom variants may be white, yellow, red, purple, or black. They are biennial plants.",
+        "The vegetable is a domesticated form of the wild carrot, native to Europe and Southwestern Asia. The domesticated plant probably originated in Iran where it was cultivated for its leaves and seeds. In 2022, world production of carrots (combined with turnips) topped 42 million tonnes, with China producing 44% of the total.",
+        "During the Second World War, a myth that carrots help people see in the dark was spread as propaganda to explain British pilots' ability to fight in the dark; the real explanation was the introduction of radar."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "description",
+      "heading": "Botanical description",
+      "paragraphs": [
+        "Daucus carota is a biennial plant. In the first year, energy is stored in the taproot to enable the plant to flower in its second year.",
+        "Soon after germination, carrot seedlings show a distinct demarcation between taproot and stem: the stem is thicker and lacks lateral roots. At the upper end of the stem is the seed leaf. The first true leaf appears about 10–15 days after germination. Subsequent leaves are alternate (with a single leaf attached to a node), spirally arranged, and pinnately compound, with leaf bases sheathing the stem. As the plant grows, the bases of the seed leaves, near the taproot, are pushed apart.",
+        "Most of the taproot consists of a pulpy outer cortex (phloem) and an inner core (xylem). High-quality carrots have a large proportion of cortex compared to core. Although a carrot completely lacking xylem is not possible, some cultivars have small and deeply pigmented cores; the taproot can appear to lack a core when the colour of the cortex and core are similar in intensity. Taproots are typically long and conical, although cylindrical and nearly spherical cultivars are available. The root diameter can range from 1 cm (3⁄8 in) to as much as 10 cm (4 in) at the widest part. The root length ranges from 5 to 50 cm (2 to 20 in), although most are between 10 and 25 cm (4 and 10 in).",
+        "Flower development begins when the flat meristem changes from producing leaves to an uplifted, conical meristem capable of producing stem elongation and a cluster of flowers. The cluster is a compound umbel, and each umbel contains several smaller umbels (umbellets). The first (primary) umbel occurs at the end of the main floral stem; smaller secondary umbels grow from the main branch, and these further branch into third, fourth, and even later-flowering umbels."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "classification",
+      "heading": "Scientific classification",
+      "paragraphs": [
+        "Carrot (Daucus carota) belongs to the family Apiaceae in the order Apiales. Its scientific classification is listed below.",
+        "Both written history and molecular genetic studies indicate that the domestic carrot has a single origin in Central Asia. Its wild ancestors probably originated in Greater Persia, which remains the centre of diversity for the wild carrot. Carl Linnaeus described the wild species as Daucus carota in 1753 in his Species Plantarum. Wild carrots were presumably bred selectively in the region of origin over the centuries to reduce bitterness, increase sweetness and minimise the woody core. This process produced the familiar garden vegetable."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "uses",
+      "heading": "Uses and importance",
+      "paragraphs": [
+        "Polyacetylenes can be found in Apiaceae vegetables like carrots where they show cytotoxic activities. Falcarinol and falcarindiol (cis-heptadeca-1,9-diene-4,6-diyne-3,8-diol) are such compounds. This latter compound shows antifungal activity towards Mycocentrospora acerina and Cladosporium cladosporioides. Falcarindiol is the main compound responsible for bitterness in carrots.",
+        "Other compounds include pyrrolidine present in the leaves and 6-hydroxymellein."
+      ],
+      "bullets": [
+        "In 2024, world production of carrots (combined with turnips) was 45 million tonnes, led by China with 42% of the total.",
+        "Uzbekistan, Russia, and the United States were the only other countries producing over 1 million tonnes annually (table).",
+        "A raw carrot is 88% water, 10% carbohydrates, 1% protein, and contains negligible fat (table).",
+        "As a common source of beta-carotene in diets, carrots are a provitamin A source; an enzyme converts beta-carotene into vitamin A in the small intestine.",
+        "Carrots can be eaten in a variety of ways."
+      ],
+      "topicLink": {
+        "siteName": "Herbal & Uses",
+        "buttonLabel": "Full Uses & Ethnobotany article on Carrot",
+        "url": "https://uses.plantipedia.org/species/carrot",
+        "live": false,
+        "summary": "Cultural history, horticultural roles, documented traditional uses, and practical safety guidance for Carrot."
+      }
+    },
+    {
+      "id": "cultivation",
+      "heading": "Cultivation and care",
+      "paragraphs": [
+        "Carrots are grown from seed and can take up to four months (120 days) to mature, but most cultivars mature within 70 to 80 days under the right conditions. They grow best in full sun but tolerate some shade. The optimum temperature is 16 to 21 °C (61 to 70 °F). The ideal soil is deep, loose and well-drained, sandy or loamy, with a pH of 6.3 to 6.8.",
+        "Fertiliser should be applied according to soil type because the crop requires low levels of nitrogen, moderate phosphate and high potash. Rich or rocky soils should be avoided, as these will cause the roots to become hairy and/or misshapen. Irrigation is applied when needed to keep the soil moist. After sprouting, the crop is eventually thinned to a spacing of 8 to 10 cm (3 to 4 in) and weeded to prevent competition beneath the soil."
+      ],
+      "bullets": [
+        "Among pests of carrot crops is the carrot fly (Chamaepsila rosae), a dipteran fly in the family Psilidae.",
+        "Its maggot larvae eat the outside of the root, damaging the crop.",
+        "There are several diseases that can reduce the yield and market value of carrots.",
+        "The most devastating carrot disease is Alternaria leaf blight, which has been known to eradicate entire crops.",
+        "A bacterial leaf blight caused by Xanthomonas campestris can also be destructive in warm, humid areas."
+      ],
+      "topicLink": {
+        "siteName": "Plantipedia Grow",
+        "buttonLabel": "Full Cultivation & Care guide for Carrot",
+        "url": "https://grow.plantipedia.org/species/carrot",
+        "live": false,
+        "summary": "Detailed watering cadence, soil recipes, fertilizer schedules, pruning calendars, and propagation methods for Carrot."
+      }
+    },
+    {
+      "id": "facts",
+      "heading": "Interesting facts",
+      "paragraphs": [],
+      "bullets": [
+        "The word is first recorded in English around 1530, borrowed from the Middle French carotte, itself from the Latin carōta, from the ancient Greek καρωτόν (karōtón), originally from the Proto-Indo-European root *ker- ('horn'), due to its horn-like shape.",
+        "In Old English, the word moru, more (compare German Möhre) was used for both carrots and parsnips, which at the time were both \"of whitish colour, thin and rather woody\".",
+        "The word's use as a colour name in English was first recorded around 1670, originally referring to yellowish-red hair.",
+        "When first cultivated, carrots were grown for their aromatic leaves and seeds rather than their roots.",
+        "Carrot seeds have been found in Switzerland and Southern Germany dating back to 2000–3000 BC."
+      ]
+    }
+  ],
+  "relatedSlugs": [
+    "tarragon",
+    "wheat",
+    "artichoke"
+  ]
+}

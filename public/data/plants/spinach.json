@@ -1,0 +1,131 @@
+{
+  "schemaVersion": "2.0",
+  "slug": "spinach",
+  "legacyId": 420,
+  "status": "published",
+  "inMyGarden": false,
+  "updatedAt": "2027-01-01",
+  "names": {
+    "common": "Spinach",
+    "scientific": "Spinacia oleracea",
+    "synonyms": [
+      "palong shak"
+    ]
+  },
+  "classification": {
+    "Kingdom": "Plantae",
+    "Clade": "Eudicots",
+    "Order": "Caryophyllales",
+    "Family": "Amaranthaceae",
+    "Genus": "Spinacia",
+    "Species": "Spinacia oleracea"
+  },
+  "category": "Vegetable Plant",
+  "groups": [
+    "herbs-shrubs"
+  ],
+  "featured": false,
+  "summary": "Spinach (Spinacia oleracea) is a leafy green flowering plant native to Central and Western Asia. It is of the order Caryophyllales, family Amaranthaceae, subfamily Chenopodioideae.",
+  "theme": {
+    "accent": "#15803d",
+    "surface": "#eef9f1",
+    "ink": "#0b3d1e"
+  },
+  "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Spinach_seeds_round.jpg/960px-Spinach_seeds_round.jpg",
+  "images": [
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Spinach_seeds_spiky.jpg/960px-Spinach_seeds_spiky.jpg",
+      "alt": "Spinach (Spinacia oleracea) — Spinach seeds spiky",
+      "caption": "Spinach seeds spiky"
+    },
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/3/37/Spinacia_oleracea_Spinazie_bloeiend.jpg",
+      "alt": "Spinach (Spinacia oleracea) — Spinacia oleracea Spinazie bloeiend",
+      "caption": "Spinacia oleracea Spinazie bloeiend"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Spinacia_oleracea_female_flowers%2C_spinazie_vrouwelijke_bloemen.jpg/960px-Spinacia_oleracea_female_flowers%2C_spinazie_vrouwelijke_bloemen.jpg",
+      "alt": "Spinach (Spinacia oleracea) — Spinacia oleracea female flowers, spinazie vrouwelijke bloemen",
+      "caption": "Spinacia oleracea female flowers, spinazie vrouwelijke bloemen"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Spinacia_oleracea_male_flowers%2C_spinazie_mannelijke_bloemen.jpg/960px-Spinacia_oleracea_male_flowers%2C_spinazie_mannelijke_bloemen.jpg",
+      "alt": "Spinach (Spinacia oleracea) — Spinacia oleracea male flowers, spinazie mannelijke bloemen",
+      "caption": "Spinacia oleracea male flowers, spinazie mannelijke bloemen"
+    }
+  ],
+  "quickFacts": {
+    "Family": "Amaranthaceae",
+    "Plant type": "Cultivated vegetable plant",
+    "Native range": "Central and Western Asia",
+    "Genus": "Spinacia",
+    "Scientific name": "Spinacia oleracea",
+    "Known aliases": "palong shak"
+  },
+  "sections": [
+    {
+      "id": "introduction",
+      "heading": "Introduction",
+      "paragraphs": [
+        "Spinach (Spinacia oleracea) is a leafy green flowering plant native to Central and Western Asia. It is of the order Caryophyllales, family Amaranthaceae, subfamily Chenopodioideae. Its leaves are a common vegetable consumed either fresh, cooked or after storage (using preservation techniques like canning, freezing, or dehydration). The taste differs considerably between cooked and raw: the high oxalate content may be reduced by blanching.",
+        "It is an annual plant (rarely biennial), growing as tall as 30 cm (1 ft). Spinach may overwinter in temperate regions. The leaves are alternate, simple, ovate to triangular, and very variable in size: 2–30 cm (1–12 in) long and 1–15 cm (1⁄2–6 in) broad, with larger leaves at the base of the plant and small leaves higher on the flowering stem. The flowers are inconspicuous, yellow-green, 3–4 mm (1⁄8–5⁄32 in) in diameter, and mature into a small, hard, dry, lumpy fruit cluster 5–10 mm (1⁄4–3⁄8 in) across containing several seeds.",
+        "In 2024, world production of spinach was 31 million tonnes, with China alone accounting for 92% of the total."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "description",
+      "heading": "Botanical description",
+      "paragraphs": [
+        "As opposed to most flowering plants used as vegetables, spinach is a dioecious plant, meaning different plants can have either female or male flowers.",
+        "The flowers are small, green and wind pollinated."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "classification",
+      "heading": "Scientific classification",
+      "paragraphs": [
+        "Spinach (Spinacia oleracea) belongs to the family Amaranthaceae in the order Caryophyllales. Its scientific classification is listed below.",
+        "Common spinach (S. oleracea) was long considered to be in the family Chenopodiaceae, but in 2003 that family was merged into the Amaranthaceae in the order Caryophyllales. Within the family Amaranthaceae sensu lato, Spinach belongs to the subfamily Chenopodioideae."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "uses",
+      "heading": "Uses and importance",
+      "paragraphs": [
+        "Spinach contains oxalates, which may inhibit absorption of calcium and iron in the stomach and small intestine. Cooked spinach, such as by blanching, has lower levels of oxalates, allowing some micronutrients to be absorbed more completely.",
+        "Cooking spinach significantly decreases its vitamin C concentration, as vitamin C is degraded by heating. Folate levels may also be decreased, as folate tends to leach into cooking liquid."
+      ],
+      "bullets": [
+        "Spinach is rich in nitrates and nitrites, which may exceed safe levels if spinach is over-consumed.",
+        "In 2024, world production of spinach was 31 million tonnes, with China alone accounting for 92% of the total (table)."
+      ],
+      "topicLink": {
+        "siteName": "Herbal & Uses",
+        "buttonLabel": "Full Uses & Ethnobotany article on Spinach",
+        "url": "https://uses.plantipedia.org/species/spinach",
+        "live": false,
+        "summary": "Cultural history, horticultural roles, documented traditional uses, and practical safety guidance for Spinach."
+      }
+    },
+    {
+      "id": "facts",
+      "heading": "Interesting facts",
+      "paragraphs": [],
+      "bullets": [
+        "The English word 'spinach' appeared in the late 14th century from the Old French word espinache.",
+        "The name derived from medieval Latin spinagium, borrowed from Andalusian Arabic, isbinakh, which in turn derived from Persian aspānāḵ.",
+        "Spinach may have originated about 2,000 years ago in parts of Iran and Indian subcontinent from where it was introduced to ancient China via Nepal.",
+        "In 827 CE, the Arabs introduced spinach to Sicily.",
+        "The first written evidence of spinach in the Mediterranean region was recorded in three 10th-century works: work by al-Rāzī (known as Rhazes in the West) and in two agricultural treatises by Ibn Waḥshīyah and Qusṭus al-Rūmī."
+      ]
+    }
+  ],
+  "relatedSlugs": [
+    "basil",
+    "brahmi",
+    "chamomile"
+  ]
+}

@@ -1,0 +1,133 @@
+{
+  "schemaVersion": "2.0",
+  "slug": "chinese-lantern",
+  "legacyId": 135,
+  "status": "published",
+  "inMyGarden": false,
+  "updatedAt": "2027-01-01",
+  "names": {
+    "common": "Chinese Lantern",
+    "scientific": "Alkekengi officinarum",
+    "synonyms": [
+      "winter cherry",
+      "bladder cherry"
+    ]
+  },
+  "classification": {
+    "Kingdom": "Plantae",
+    "Clade": "Eudicots",
+    "Order": "Solanales",
+    "Family": "Solanaceae",
+    "Genus": "Alkekengi",
+    "Species": "Alkekengi officinarum"
+  },
+  "category": "Flowering Plant",
+  "groups": [
+    "flowering-plants"
+  ],
+  "featured": false,
+  "summary": "Alkekengi is a monotypic genus of flowering plants in the nightshade family Solanaceae with a single species Alkekengi officinarum. This species is native to the regions covering Southern Europe to South Asia and Northeast Asia.",
+  "theme": {
+    "accent": "#be123c",
+    "surface": "#fff1f3",
+    "ink": "#59081d"
+  },
+  "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Physalis_alkekengi_005.JPG/960px-Physalis_alkekengi_005.JPG",
+  "images": [
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Physalis_alkekengi_R0015041.JPG/960px-Physalis_alkekengi_R0015041.JPG",
+      "alt": "Chinese Lantern (Alkekengi officinarum) — Physalis alkekengi R0015041",
+      "caption": "Physalis alkekengi R0015041"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Sensouji_hoozukiichi.jpg/960px-Sensouji_hoozukiichi.jpg",
+      "alt": "Chinese Lantern (Alkekengi officinarum) — Sensouji hoozukiichi",
+      "caption": "Sensouji hoozukiichi"
+    }
+  ],
+  "quickFacts": {
+    "Family": "Solanaceae",
+    "Plant type": "Flowering perennial or annual herb",
+    "Native range": "Regions covering Southern Europe to South Asia and Northeast",
+    "Genus": "Alkekengi",
+    "Scientific name": "Alkekengi officinarum",
+    "Known aliases": "winter cherry, bladder cherry"
+  },
+  "sections": [
+    {
+      "id": "introduction",
+      "heading": "Introduction",
+      "paragraphs": [
+        "Alkekengi is a monotypic genus of flowering plants in the nightshade family Solanaceae with a single species Alkekengi officinarum. This species is native to the regions covering Southern Europe to South Asia and Northeast Asia.",
+        "It is commonly known as the bladder cherry, Chinese lantern, Japanese-lantern, strawberry groundcherry, winter cherry, alchechengi berry, or Klabuster cherry.",
+        "It is a close relative of the new world Calliphysalis carpenteri (Carpenter's groundcherry) and a somewhat more distant relative to the members of the Physalis genus."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "description",
+      "heading": "Botanical description",
+      "paragraphs": [
+        "It is easily identifiable by the large, bright orange to red papery calyx covering over its fruit, which resembles paper lanterns. It is a perennial herbaceous plant growing to 40–60 cm (16–24 in) tall, with spirally arranged leaves 6–12 cm (2+1⁄2–4+1⁄2 in) long and 4–9 cm (1+1⁄2–3+1⁄2 in) broad. The flowers are white, with a five-lobed corolla 10–15 mm (3⁄8–5⁄8 in) across, with an inflated basal calyx which matures into the papery orange fruit covering, 4–5 cm (1+1⁄2–2 in) long and broad. And it has one variety, Alkekengi officinarum var. franchetii.",
+        "Research has shown Calliphysalis carpenteri (formerly classified as Physalis carpenteri) to be among the most closely related species to Physalis alkekengi."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "classification",
+      "heading": "Scientific classification",
+      "paragraphs": [
+        "Chinese Lantern (Alkekengi officinarum) belongs to the family Solanaceae in the order Solanales. Its scientific classification is listed below.",
+        "Alkekengi officinarum was previously included in the genus Physalis until molecular and genetic evidence placed it as the type species of a new genus."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "uses",
+      "heading": "Uses and importance",
+      "paragraphs": [
+        "The dried fruit is called the golden flower in the Unani system of medicine, and used as a diuretic, antiseptic, liver corrective, and sedative.",
+        "In Chinese medicine, Alkekengi is used to treat such conditions as abscesses, coughs, fevers, and sore throat. The extinct Dacian language has left few traces, but in De Materia Medica by Pedanius Dioscorides, a plant called Strychnos alikakabos (Στρύχνος άλικακάβος) is discussed, which was called kykolis (or cycolis) by the Dacians. Some have considered this plant to be Alkekengi officinarum, but the name more likely refers to ashwagandha (Withania somnifera)."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Herbal & Uses",
+        "buttonLabel": "Full Uses & Ethnobotany article on Chinese Lantern",
+        "url": "https://uses.plantipedia.org/species/chinese-lantern",
+        "live": false,
+        "summary": "Cultural history, horticultural roles, documented traditional uses, and practical safety guidance for Chinese Lantern."
+      }
+    },
+    {
+      "id": "cultivation",
+      "heading": "Cultivation and care",
+      "paragraphs": [
+        "It is a popular ornamental plant, widely cultivated in temperate regions of the world, and very hardy to below −20 °C (−4 °F). It can be invasive with its wide-spreading root system sending up new shoots some distance from where it was originally planted. In various places around the world, it has escaped from cultivation.",
+        "In the United Kingdom it has been given the Royal Horticultural Society's Award of Garden Merit."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Grow",
+        "buttonLabel": "Full Cultivation & Care guide for Chinese Lantern",
+        "url": "https://grow.plantipedia.org/species/chinese-lantern",
+        "live": false,
+        "summary": "Detailed watering cadence, soil recipes, fertilizer schedules, pruning calendars, and propagation methods for Chinese Lantern."
+      }
+    },
+    {
+      "id": "facts",
+      "heading": "Interesting facts",
+      "paragraphs": [],
+      "bullets": [
+        "Physalis alkekengi has been used for a wide range of purposes in traditional medicine for around two millennia.",
+        "It was used, purportedly to heal fever, induce mental serenity, and assist in childbirth, according to ancient Chinese books including the Erya and Shen Nong Ben Cao Jing.",
+        "Its usage in reducing heat, boosting energy, and aiding in diuresis was also mentioned in Li Shizhen's Ming dynasty Compendium of Materia Medica.",
+        "The plant's juice was thought to be useful in treating jaundice.",
+        "The English herbalist John Gerard describes a plant known as red winter cherries in his late 16th-century herbal, which may refer to Alkekengi officinarum."
+      ]
+    }
+  ],
+  "relatedSlugs": [
+    "heliconia"
+  ]
+}

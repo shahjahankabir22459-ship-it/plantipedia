@@ -1,0 +1,117 @@
+{
+  "schemaVersion": "2.0",
+  "slug": "fenugreek",
+  "legacyId": 386,
+  "status": "published",
+  "inMyGarden": false,
+  "updatedAt": "2027-01-01",
+  "names": {
+    "common": "Fenugreek",
+    "scientific": "Trigonella foenum-graecum",
+    "synonyms": [
+      "methi"
+    ]
+  },
+  "classification": {
+    "Kingdom": "Plantae",
+    "Clade": "Eudicots",
+    "Order": "Fabales",
+    "Family": "Fabaceae",
+    "Genus": "Trigonella",
+    "Species": "Trigonella foenum-graecum"
+  },
+  "category": "Herb",
+  "groups": [
+    "herbs-shrubs"
+  ],
+  "featured": false,
+  "summary": "Fenugreek (Trigonella foenum-graecum) is an annual plant in the family Fabaceae, which includes beans, peas, and peanuts. It is distinguished by its three small obovate to oblong shaped leaflets.",
+  "theme": {
+    "accent": "#15803d",
+    "surface": "#eef9f1",
+    "ink": "#0b3d1e"
+  },
+  "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/2017_0102_fenugreek_seeds.jpg/960px-2017_0102_fenugreek_seeds.jpg",
+  "images": [
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Aesthetic_bunch_of_fenugreek_greens.jpg/960px-Aesthetic_bunch_of_fenugreek_greens.jpg",
+      "alt": "Fenugreek (Trigonella foenum-graecum) — Aesthetic bunch of fenugreek greens",
+      "caption": "Aesthetic bunch of fenugreek greens"
+    }
+  ],
+  "quickFacts": {
+    "Family": "Fabaceae",
+    "Plant type": "Herbaceous plant",
+    "Native range": "Near East",
+    "Genus": "Trigonella",
+    "Scientific name": "Trigonella foenum-graecum",
+    "Known aliases": "methi"
+  },
+  "sections": [
+    {
+      "id": "introduction",
+      "heading": "Introduction",
+      "paragraphs": [
+        "Fenugreek (Trigonella foenum-graecum) is an annual plant in the family Fabaceae, which includes beans, peas, and peanuts. It is distinguished by its three small obovate to oblong shaped leaflets.",
+        "Most likely originating in the Near East, fenugreek is cultivated worldwide as a semiarid crop. Its leaves and seeds have been used as a culinary ingredient since ancient times, and are common ingredients in dishes from the Indian subcontinent. Its use as a food ingredient in small quantities is safe.",
+        "Although a common dietary supplement, no significant clinical evidence suggests that fenugreek has therapeutic properties. Commonly used in traditional medicine, fenugreek can increase the risk of serious adverse effects, including allergic reactions."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "description",
+      "heading": "Botanical description",
+      "paragraphs": [
+        "Most likely originating in the Near East, fenugreek is cultivated worldwide as a semiarid crop. Its leaves and seeds have been used as a culinary ingredient since ancient times, and are common ingredients in dishes from the Indian subcontinent. Its use as a food ingredient in small quantities is safe."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "classification",
+      "heading": "Scientific classification",
+      "paragraphs": [
+        "Fenugreek (Trigonella foenum-graecum) belongs to the family Fabaceae in the order Fabales. Its scientific classification is listed below."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "uses",
+      "heading": "Uses and importance",
+      "paragraphs": [
+        "India is the world's largest producer of fenugreek, with over 80% of its output coming from the state of Rajasthan.",
+        "Fenugreek is used as a herb (dried or fresh leaves), spice (seeds), and vegetable (fresh leaves, sprouts, and microgreens). Sotolon is the chemical responsible for the distinctive maple syrup smell of fenugreek."
+      ],
+      "bullets": [
+        "Cuboid, yellow- to amber-coloured fenugreek seeds are frequently encountered in the cuisines of the Indian subcontinent.",
+        "Whether whole or powdered, fenugreek seed is used in the preparation of pickles, vegetable dishes, dal, and spice mixes such as panch phoron and sambar powder.",
+        "The seeds are often roasted whole before grinding, to reduce their inherent bitterness and enhance flavour (Maillard browning).",
+        "Fresh fenugreek leaves are an ingredient in some curries, such as with potatoes in Indian cuisines to make aloo methi (potato fenugreek) curry.",
+        "In Armenian cuisine, fenugreek seed powder is used to make a paste that is an important ingredient to cover dried and cured beef to make basturma."
+      ],
+      "topicLink": {
+        "siteName": "Herbal & Uses",
+        "buttonLabel": "Full Uses & Ethnobotany article on Fenugreek",
+        "url": "https://uses.plantipedia.org/species/fenugreek",
+        "live": false,
+        "summary": "Cultural history, horticultural roles, documented traditional uses, and practical safety guidance for Fenugreek."
+      }
+    },
+    {
+      "id": "facts",
+      "heading": "Interesting facts",
+      "paragraphs": [],
+      "bullets": [
+        "Fenugreek is believed to have been brought into cultivation in the Near East; it is uncertain which wild strain of the genus Trigonella gave rise to domesticated fenugreek.",
+        "Charred fenugreek seeds have been recovered from Tell Halal, Iraq (carbon dated to 4000 BC), Bronze Age levels of Lachish, and desiccated seeds from the tomb of Tutankhamun.",
+        "Cato the Elder lists fenugreek with clover and vetch as crops grown to feed cattle.",
+        "In one first-century AD recipe, the Romans flavoured wine with fenugreek.",
+        "In the first century AD, in Galilee, it was grown as a staple food, as Josephus mentions in his book, the Wars of the Jews."
+      ]
+    }
+  ],
+  "relatedSlugs": [
+    "gotu-kola",
+    "indigo",
+    "licorice"
+  ]
+}

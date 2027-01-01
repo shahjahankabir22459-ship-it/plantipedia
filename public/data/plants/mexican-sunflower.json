@@ -1,0 +1,124 @@
+{
+  "schemaVersion": "2.0",
+  "slug": "mexican-sunflower",
+  "legacyId": 183,
+  "status": "published",
+  "inMyGarden": false,
+  "updatedAt": "2027-01-01",
+  "names": {
+    "common": "Mexican Sunflower",
+    "scientific": "Tithonia rotundifolia",
+    "synonyms": [
+      "red sunflower",
+      "tithonia"
+    ]
+  },
+  "classification": {
+    "Kingdom": "Plantae",
+    "Clade": "Eudicots",
+    "Order": "Asterales",
+    "Family": "Asteraceae",
+    "Genus": "Tithonia",
+    "Species": "Tithonia rotundifolia"
+  },
+  "category": "Flowering Plant",
+  "groups": [
+    "flowering-plants"
+  ],
+  "featured": false,
+  "summary": "Tithonia rotundifolia, the red sunflower or Mexican sunflower, is a plant in the family Asteraceae whose native range is Mexico to Central America and which grows primarily in the seasonally dry tropical biome.",
+  "theme": {
+    "accent": "#be123c",
+    "surface": "#fff1f3",
+    "ink": "#59081d"
+  },
+  "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Mexican_Sunflower_Tithonia_rotundifolia_Plants_3008px.jpg/960px-Mexican_Sunflower_Tithonia_rotundifolia_Plants_3008px.jpg",
+  "images": [
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/Starr-090803-3642-Tithonia_rotundifolia-flower_and_leaves-Wailuku-Maui_%2824944757296%29.jpg/960px-Starr-090803-3642-Tithonia_rotundifolia-flower_and_leaves-Wailuku-Maui_%2824944757296%29.jpg",
+      "alt": "Mexican Sunflower (Tithonia rotundifolia) — -Tithonia rotundifolia-flower and leaves-Wailuku-Maui",
+      "caption": "-Tithonia rotundifolia-flower and leaves-Wailuku-Maui"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Tithonia_rotundifolia_%281217996568%29.jpg/960px-Tithonia_rotundifolia_%281217996568%29.jpg",
+      "alt": "Mexican Sunflower (Tithonia rotundifolia) — Tithonia rotundifolia",
+      "caption": "Tithonia rotundifolia"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Tithonia_rotundifolia_mexican_sunflower.JPG/960px-Tithonia_rotundifolia_mexican_sunflower.JPG",
+      "alt": "Mexican Sunflower (Tithonia rotundifolia) — Tithonia rotundifolia mexican sunflower",
+      "caption": "Tithonia rotundifolia mexican sunflower"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Starr-090803-3643-Tithonia_rotundifolia-flower_and_leaves-Wailuku-Maui_%2824877745931%29.jpg/960px-Starr-090803-3643-Tithonia_rotundifolia-flower_and_leaves-Wailuku-Maui_%2824877745931%29.jpg",
+      "alt": "Mexican Sunflower (Tithonia rotundifolia) — -Tithonia rotundifolia-flower and leaves-Wailuku-Maui",
+      "caption": "-Tithonia rotundifolia-flower and leaves-Wailuku-Maui"
+    }
+  ],
+  "quickFacts": {
+    "Family": "Asteraceae",
+    "Plant type": "Flowering perennial or annual herb",
+    "Genus": "Tithonia",
+    "Scientific name": "Tithonia rotundifolia",
+    "Known aliases": "red sunflower, tithonia"
+  },
+  "sections": [
+    {
+      "id": "introduction",
+      "heading": "Introduction",
+      "paragraphs": [
+        "Tithonia rotundifolia, the red sunflower or Mexican sunflower, is a plant in the family Asteraceae whose native range is Mexico to Central America and which grows primarily in the seasonally dry tropical biome."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "description",
+      "heading": "Botanical description",
+      "paragraphs": [
+        "Plants are perennial in the native habitat, up to 4 m tall with orange or red flowers (in cultivation only 0.8 to 1.5 meters). In USDA zones cooler than Zone 10 it is an annual. Leaves, despite the epithet, are deltoid to lanceolate, occasionally lobed (or broadly heart-shaped) up to 38 cm long and 30 cm wide, with subentire, crenate or serrated margin. The lower ones are usually three-lobed. The petiole is up to 40 centimeters long. The upper side of the leaves is gray, the underside is hairy."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "classification",
+      "heading": "Scientific classification",
+      "paragraphs": [
+        "Mexican Sunflower (Tithonia rotundifolia) belongs to the family Asteraceae in the order Asterales. Its scientific classification is listed below."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "habitat",
+      "heading": "Habitat and distribution",
+      "paragraphs": [
+        "It occurs in Colorado, Florida, Louisiana, Mexico, Central America, Thailand, and the West Indies on fields, in woody plants and ruderally at altitudes below 1000 meters on the edges of roads and highways, as well as in other disturbed areas. Outside its native region it is sometimes grown as an ornamental and has become naturalized in some of these locales. In Africa it has been recorded up to an altitude of 1,580 m above sea level."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Atlas",
+        "buttonLabel": "Full Habitat & Distribution guide for Mexican Sunflower",
+        "url": "https://atlas.plantipedia.org/species/mexican-sunflower",
+        "live": false,
+        "summary": "Native range maps, climate suitability zones, soil ecology, and global distribution history for Mexican Sunflower."
+      }
+    },
+    {
+      "id": "cultivation",
+      "heading": "Cultivation and care",
+      "paragraphs": [
+        "Due to its characteristics, it is usually used in hedges to form a background for other smaller plants. It requires poor to average, well-drained soil in an area protected from the wind to prevent its brittle stems from bending or breaking. It is propagated from seeds. Seedlings are planted 30–50 centimeters apart. It requires a sunny plant site and fresh, nutrient-rich soil with plenty of humus. It tolerates drought well, but it still needs water during long periods of drought. The plant produces flowers from mid-summer until frost."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Grow",
+        "buttonLabel": "Full Cultivation & Care guide for Mexican Sunflower",
+        "url": "https://grow.plantipedia.org/species/mexican-sunflower",
+        "live": false,
+        "summary": "Detailed watering cadence, soil recipes, fertilizer schedules, pruning calendars, and propagation methods for Mexican Sunflower."
+      }
+    }
+  ],
+  "relatedSlugs": [
+    "pansy"
+  ]
+}

@@ -1,0 +1,169 @@
+{
+  "schemaVersion": "2.0",
+  "slug": "mimosa",
+  "legacyId": 184,
+  "status": "published",
+  "inMyGarden": false,
+  "updatedAt": "2027-01-01",
+  "names": {
+    "common": "Mimosa",
+    "scientific": "Mimosa pudica",
+    "synonyms": [
+      "sensitive plant",
+      "touch-me-not",
+      "lajjabati"
+    ]
+  },
+  "classification": {
+    "Kingdom": "Plantae",
+    "Clade": "Eudicots",
+    "Order": "Fabales",
+    "Family": "Fabaceae",
+    "Genus": "Mimosa",
+    "Species": "Mimosa pudica"
+  },
+  "category": "Flowering Plant",
+  "groups": [
+    "flowering-plants",
+    "herbs-shrubs"
+  ],
+  "featured": false,
+  "summary": "Mimosa pudica (also called sensitive plant, sleepy grass, sleepy plant, action plant, humble plant, touch-me-not, touch-and-die, shame plant or shy plant) is a creeping annual or perennial flowering plant of the pea/legume family Fabaceae.",
+  "theme": {
+    "accent": "#be123c",
+    "surface": "#fff1f3",
+    "ink": "#59081d"
+  },
+  "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/JfAngat0192Mimosapudicafvf_17.JPG/960px-JfAngat0192Mimosapudicafvf_17.JPG",
+  "images": [
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Mimosa_pudica_MHNT.BOT.2004.0.0.495.jpg/960px-Mimosa_pudica_MHNT.BOT.2004.0.0.495.jpg",
+      "alt": "Mimosa (Mimosa pudica) — Mimosa pudica MHNT.BOT.2004.0.0.495",
+      "caption": "Mimosa pudica MHNT.BOT.2004.0.0.495"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Mimosa_pudica_in_September_month.jpg/960px-Mimosa_pudica_in_September_month.jpg",
+      "alt": "Mimosa (Mimosa pudica) — Mimosa pudica in September month",
+      "caption": "Mimosa pudica in September month"
+    },
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/c/cc/Pollen_of_Mimosa_pudica.jpg",
+      "alt": "Mimosa (Mimosa pudica) — Pollen of Mimosa pudica",
+      "caption": "Pollen of Mimosa pudica"
+    },
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/3/33/Fabales_-_Mimosa_scabrella_1.jpg",
+      "alt": "Mimosa (Mimosa pudica) — Fabales - Mimosa scabrella",
+      "caption": "Fabales - Mimosa scabrella"
+    }
+  ],
+  "quickFacts": {
+    "Family": "Fabaceae",
+    "Plant type": "Flowering perennial or annual herb",
+    "Native range": "Tropical Americas",
+    "Genus": "Mimosa",
+    "Scientific name": "Mimosa pudica",
+    "Known aliases": "sensitive plant, touch-me-not, lajjabati"
+  },
+  "sections": [
+    {
+      "id": "introduction",
+      "heading": "Introduction",
+      "paragraphs": [
+        "Mimosa pudica (also called sensitive plant, sleepy grass, sleepy plant, action plant, humble plant, touch-me-not, touch-and-die, shame plant or shy plant) is a creeping annual or perennial flowering plant of the pea/legume family Fabaceae. It is often grown for its curiosity value: the sensitive compound leaves quickly fold inward and droop when touched or shaken and re-open a few minutes later. For this reason, this species is commonly cited as an example of rapid plant movement. Like a number of other plant species, it undergoes changes in leaf orientation termed \"sleep\" or nyctinastic movement. The foliage closes during darkness and reopens in light.",
+        "The species is native to the Caribbean and South and Central America, but is now a pantropical weed, and can now be found in the Southern United States, South Asia, East Asia, Southeast Asia, Micronesia, Australia, South Africa, and West Africa as well. It is not shade-tolerant and is primarily found on soils with low nutrient concentrations."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "description",
+      "heading": "Botanical description",
+      "paragraphs": [
+        "The stem is erect in young plants but becomes creeping or trailing with age. It can hang very low and become floppy. The stem is slender, branching, and sparsely to densely prickly, growing to a length of 1.5 m (5 ft). The erect height of M. pudica usually reaches around ~30 cm (~1 ft).",
+        "The leaves are bipinnately compound, with one or two pinnae pairs, and 10–26 leaflets per pinna. The petioles are also prickly. Pedunculate (stalked) pale pink or purple flower heads arise from the leaf axils in mid-summer with more and more flowers as the plant gets older. A single flower survives for less than a day, and usually dies completely by the next day. Flowers of M. pudica are very brittle and soft. The globose to ovoid heads are 8–10 mm (0.3–0.4 in) in diameter (excluding the stamens). On close examination, it is seen that the floret petals are red in their upper part and the filaments are pink to lavender. Pollens are circular with approximately 8 microns in diameter.",
+        "The fruit consists of clusters of two to eight pods from 1–2 cm (0.4–0.8 in) long each, these being prickly on the margins. The pods break into two to five segments and contain pale brown seeds about 2.5 mm (0.1 in) long. The flowers are insect-pollinated and wind-pollinated. The seeds have hard seed coats which restrict germination and make osmotic pressure and soil acidity less significant hindrances. High temperatures are the main stimuli that cause the seeds to end dormancy.",
+        "The roots of Mimosa pudica produce carbon disulfide, an antifeedant that prevents certain pathogenic and mycorrhizal fungi from growing within the plant's rhizosphere. This allows the formation of nodules on the roots of the plant that contain endosymbiotic diazotrophs, which fix nitrogen."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "classification",
+      "heading": "Scientific classification",
+      "paragraphs": [
+        "Mimosa (Mimosa pudica) belongs to the family Fabaceae in the order Fabales. Its scientific classification is listed below.",
+        "Mimosa pudica was first formally described by Carl Linnaeus in Species Plantarum in 1753. The species epithet, pudīca, is Latin for \"modest\", \"bashful\", or \"shrinking\", alluding to its shrinking reaction to contact."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "habitat",
+      "heading": "Habitat and distribution",
+      "paragraphs": [
+        "Mimosa pudica is native to the tropical Americas. It can also be found in Asian countries such as Singapore, Bangladesh, Thailand, India, Nepal, Indonesia, Taiwan, Malaysia, the Philippines, Vietnam, Cambodia, Laos, Japan, and Sri Lanka. It has been introduced to many other regions and is regarded as an invasive species in Tanzania, South and Southeast Asia, and many Pacific islands. It is regarded as invasive in parts of Australia and is a declared weed in the Northern Territory, and Western Australia although not naturalized there. Control is recommended in Queensland.",
+        "It has also been introduced to Uganda, Ghana, Nigeria, Seychelles, Mauritius and East Asia but is not regarded as invasive in those places. In the United States, it grows in Louisiana, Florida, Hawaii, Tennessee, Virginia, Maryland, Puerto Rico, Texas, Alabama, Arkansas, Mississippi, North Carolina, Georgia, the territory of Guam, and the Virgin Islands."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Atlas",
+        "buttonLabel": "Full Habitat & Distribution guide for Mimosa",
+        "url": "https://atlas.plantipedia.org/species/mimosa",
+        "live": false,
+        "summary": "Native range maps, climate suitability zones, soil ecology, and global distribution history for Mimosa."
+      }
+    },
+    {
+      "id": "ecology",
+      "heading": "Ecology and reproduction",
+      "paragraphs": [
+        "Mimosa pudica has several natural predators, such as the spider mite and mimosa webworm. Both of these insects wrap the leaflets in webs that hinder the responsive closing. Webbed leaves are noticeable as they become brown fossilized remnants after an attack. The Mimosa webworm is composed of two generations that arise at different seasons. This makes prevention difficult and requires proper timing of insecticides to avoid aiding other predators. Once the larvae become steel-gray moths, they are harmless to the plant but lay more eggs."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Origins",
+        "buttonLabel": "Explore Evolution & Ecology of Mimosa",
+        "url": "https://shahjahankabir22459-ship-it.github.io/plantipedia-origin/",
+        "live": true,
+        "summary": "Pollination relationships, ecological niches, and the deep evolutionary story connecting Mimosa to early plant lineages."
+      }
+    },
+    {
+      "id": "cultivation",
+      "heading": "Cultivation and care",
+      "paragraphs": [
+        "The leaflets close when stimulated in various ways, such as warming, touching, blowing, and shaking, which are all encapsulated within mechanical or electrical stimulation. Movements in response to these stimuli have been termed seismonastic movements. This reflex may have evolved as a defense mechanism to disincentivize predators, or alternatively to shade the plant in order to reduce water loss due to evaporation. The main structure mechanistically responsible for the drooping of the leaves is the pulvinus. The stimulus is transmitted as an action potential from a stimulated leaflet to the leaflet's swollen base (pulvinus), and from there to the pulvini of the other leaflets, which run along the length of the leaf's rachis.",
+        "Similar to the Venus flytrap's trigger hairs, M. pudica's leaves are hypersensitive to touch. In line with the touch-sensing function used for tasks such as defense or nutrient maintenance, these parts have mechanoreceptors linked to mechanosensitive channels that can conduct calcium ions and indirectly relative anions upon touch stimulation, giving rise to depolarization and the initiation of an action potential (AP). They also have voltage-sensitive potassium channels that promote hyperpolarization and turgor formation. Such sensitive plants fire all-or-nothing type APs, similar to those seen in animals."
+      ],
+      "bullets": [
+        "This movement of folding inwards is energetically costly for the plant and also interferes with the process of photosynthesis.",
+        "In cultivation, this plant is most often grown as an indoor short lived perennial but is also grown for groundcover.",
+        "Germination should take place in 2-3 weeks.",
+        "Mimosa pudica grows most effectively in nutrient-poor soil that allows for substantial water drainage.",
+        "However, this plant is also shown to grow in scalped and eroded subsoils."
+      ],
+      "topicLink": {
+        "siteName": "Plantipedia Grow",
+        "buttonLabel": "Full Cultivation & Care guide for Mimosa",
+        "url": "https://grow.plantipedia.org/species/mimosa",
+        "live": false,
+        "summary": "Detailed watering cadence, soil recipes, fertilizer schedules, pruning calendars, and propagation methods for Mimosa."
+      }
+    },
+    {
+      "id": "facts",
+      "heading": "Interesting facts",
+      "paragraphs": [],
+      "bullets": [
+        "The species can be a weed for tropical crops, particularly when fields are hand-cultivated.",
+        "Crops it tends to affect are corn, coconuts, tomatoes, cotton, coffee, bananas, soybeans, papaya, and sugar cane.",
+        "Dry thickets may become a fire hazard.",
+        "In some cases, it has become a forage plant although the variety in Hawaii is reported to be toxic to livestock.",
+        "In addition, Mimosa pudica can change the physico-chemical properties of the soil it invades; total nitrogen and potassium, for example, have been seen to increase in significantly invaded areas."
+      ]
+    }
+  ],
+  "relatedSlugs": [
+    "heliconia",
+    "hyacinth",
+    "jasmine"
+  ]
+}

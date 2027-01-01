@@ -1,0 +1,148 @@
+{
+  "schemaVersion": "2.0",
+  "slug": "camphor-tree",
+  "legacyId": 298,
+  "status": "published",
+  "inMyGarden": false,
+  "updatedAt": "2027-01-01",
+  "names": {
+    "common": "Camphor Tree",
+    "scientific": "Cinnamomum camphora",
+    "synonyms": [
+      "karpur",
+      "camphor laurel"
+    ]
+  },
+  "classification": {
+    "Kingdom": "Plantae",
+    "Clade": "Eudicots",
+    "Order": "Laurales",
+    "Family": "Lauraceae",
+    "Genus": "Cinnamomum",
+    "Species": "Cinnamomum camphora"
+  },
+  "category": "Medicinal Tree",
+  "groups": [
+    "trees-palms",
+    "herbs-shrubs"
+  ],
+  "featured": false,
+  "summary": "Camphora officinarum is a species of evergreen tree indigenous to warm temperate and subtropical regions of East Asia including Japan, Korea and southern China down to Vietnam. It is known by various names, most notably the camphor tree, camphorwood or camphor laurel.",
+  "theme": {
+    "accent": "#166534",
+    "surface": "#edf7f0",
+    "ink": "#0c3b1e"
+  },
+  "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Camphor_Grove_Sha_Tau_Kok.jpg/960px-Camphor_Grove_Sha_Tau_Kok.jpg",
+  "images": [
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/Cinnamomum_camphora_-_Botanic_Gardens.jpg/960px-Cinnamomum_camphora_-_Botanic_Gardens.jpg",
+      "alt": "Camphor Tree (Cinnamomum camphora) — Cinnamomum camphora - Botanic Gardens",
+      "caption": "Cinnamomum camphora - Botanic Gardens"
+    },
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/a/a2/Cinnamomum_camphora_Turramurra_railway.jpg",
+      "alt": "Camphor Tree (Cinnamomum camphora) — Cinnamomum camphora Turramurra railway",
+      "caption": "Cinnamomum camphora Turramurra railway"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/Keihan_Kayashima_Station_%2801%29_IMG_5431_20130707.JPG/960px-Keihan_Kayashima_Station_%2801%29_IMG_5431_20130707.JPG",
+      "alt": "Camphor Tree (Cinnamomum camphora) — Keihan Kayashima Station",
+      "caption": "Keihan Kayashima Station"
+    }
+  ],
+  "quickFacts": {
+    "Family": "Lauraceae",
+    "Plant type": "Aromatic and medicinal tree",
+    "Native range": "China, south of the Yangtze River",
+    "Genus": "Cinnamomum",
+    "Scientific name": "Cinnamomum camphora",
+    "Known aliases": "karpur, camphor laurel"
+  },
+  "sections": [
+    {
+      "id": "introduction",
+      "heading": "Introduction",
+      "paragraphs": [
+        "Camphora officinarum is a species of evergreen tree indigenous to warm temperate and subtropical regions of East Asia including Japan, Korea and southern China down to Vietnam. It is known by various names, most notably the camphor tree, camphorwood or camphor laurel."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "description",
+      "heading": "Botanical description",
+      "paragraphs": [
+        "Camphora officinarum grows up to 20–30 m (66–98 ft) tall. In Japan, where the tree is called kusunoki, five camphor trees are known with a trunk circumference above 20 m (66 ft), with the largest individual, Kamō no Ōkusu (蒲生の大楠; \"Great camphor of Kamō\"), reaching 24.22 m (79+1⁄2 ft).",
+        "The leaves have a glossy, waxy appearance and smell of camphor when crushed. In spring, it produces bright green foliage with masses of very small white fragrant flowers from which its common namesake \"smells good tree\" in Chinese 香樟 xiang zhang was given. It produces clusters of black, berry-like fruit around 1 cm (3⁄8 in) in diameter. Its pale bark is very rough and fissured vertically."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "classification",
+      "heading": "Scientific classification",
+      "paragraphs": [
+        "Camphor Tree (Cinnamomum camphora) belongs to the family Lauraceae in the order Laurales. Its scientific classification is listed below."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "habitat",
+      "heading": "Habitat and distribution",
+      "paragraphs": [
+        "The species is native to China, south of the Yangtze River, Japan, Korea, the Ryukyu Islands, and Taiwan. It has been introduced to the Himalayas, Bangladesh, Cambodia, Laos, Vietnam, eastern Australia, the southeastern United States, and many other countries."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Atlas",
+        "buttonLabel": "Full Habitat & Distribution guide for Camphor Tree",
+        "url": "https://atlas.plantipedia.org/species/camphor-tree",
+        "live": false,
+        "summary": "Native range maps, climate suitability zones, soil ecology, and global distribution history for Camphor Tree."
+      }
+    },
+    {
+      "id": "ecology",
+      "heading": "Ecology and reproduction",
+      "paragraphs": [
+        "In Australia, the larval stages of two native butterflies, the purple brown-eye and common red-eye feed on camphor despite it being an introduced plant."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Origins",
+        "buttonLabel": "Explore Evolution & Ecology of Camphor Tree",
+        "url": "https://shahjahankabir22459-ship-it.github.io/plantipedia-origin/",
+        "live": true,
+        "summary": "Pollination relationships, ecological niches, and the deep evolutionary story connecting Camphor Tree to early plant lineages."
+      }
+    },
+    {
+      "id": "uses",
+      "heading": "Uses and importance",
+      "paragraphs": [
+        "The species is cultivated for camphor and timber production. The production and shipment of camphor, in a solid, waxy form, was a major industry in Taiwan prior to and during the Japanese colonial era (1895–1945). It was used medicinally and was also an important ingredient in the production of smokeless gunpowder and celluloid. Primitive stills were set up in the mountainous areas in which the tree is usually found. The wood was chipped; these chips were steamed in a retort, allowing the camphor to crystallize on the inside of a crystallization box after the vapour had passed through a cooling chamber."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Herbal & Uses",
+        "buttonLabel": "Full Uses & Ethnobotany article on Camphor Tree",
+        "url": "https://uses.plantipedia.org/species/camphor-tree",
+        "live": false,
+        "summary": "Cultural history, horticultural roles, documented traditional uses, and practical safety guidance for Camphor Tree."
+      }
+    },
+    {
+      "id": "facts",
+      "heading": "Interesting facts",
+      "paragraphs": [],
+      "bullets": [
+        "Certain trees in Japan are considered sacred.",
+        "An example of the importance of a sacred tree is the enshrined 700-year old camphor growing in the middle of Kayashima Station.",
+        "Locals protested against moving the tree when the railway station had to be expanded, so the station was built around it."
+      ]
+    }
+  ],
+  "relatedSlugs": [
+    "hornbeam",
+    "black-walnut"
+  ]
+}

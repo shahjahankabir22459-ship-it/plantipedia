@@ -1,0 +1,177 @@
+{
+  "schemaVersion": "2.0",
+  "slug": "primrose",
+  "legacyId": 196,
+  "status": "published",
+  "inMyGarden": false,
+  "updatedAt": "2027-01-01",
+  "names": {
+    "common": "Primrose",
+    "scientific": "Primula vulgaris",
+    "synonyms": [
+      "common primrose",
+      "English primrose"
+    ]
+  },
+  "classification": {
+    "Kingdom": "Plantae",
+    "Clade": "Eudicots",
+    "Order": "Ericales",
+    "Family": "Primulaceae",
+    "Genus": "Primula",
+    "Species": "Primula vulgaris"
+  },
+  "category": "Flowering Plant",
+  "groups": [
+    "flowering-plants"
+  ],
+  "featured": false,
+  "summary": "Primula vulgaris is a species of flowering plant in the family Primulaceae, native to Eurasia. The common name of this plant is primrose, or occasionally common primrose or English primrose to distinguish it from other Primula species referred to as primroses.",
+  "theme": {
+    "accent": "#be123c",
+    "surface": "#fff1f3",
+    "ink": "#59081d"
+  },
+  "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Primrose_pin.jpg/960px-Primrose_pin.jpg",
+  "images": [
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Primrose_thrum.JPG/960px-Primrose_thrum.JPG",
+      "alt": "Primrose (Primula vulgaris) — Primrose thrum",
+      "caption": "Primrose thrum"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Primula%2C_from_Riza_DSC071156565.JPG/960px-Primula%2C_from_Riza_DSC071156565.JPG",
+      "alt": "Primrose (Primula vulgaris) — Primula, from Riza",
+      "caption": "Primula, from Riza"
+    },
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/3/3a/Primula-vulgaris.jpg",
+      "alt": "Primrose (Primula vulgaris) — Primula-vulgaris",
+      "caption": "Primula-vulgaris"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Primula_E1.jpg/960px-Primula_E1.jpg",
+      "alt": "Primrose (Primula vulgaris) — Primula E1",
+      "caption": "Primula E1"
+    }
+  ],
+  "quickFacts": {
+    "Family": "Primulaceae",
+    "Plant type": "Flowering perennial or annual herb",
+    "Native range": "Eurasia",
+    "Genus": "Primula",
+    "Scientific name": "Primula vulgaris",
+    "Known aliases": "common primrose, English primrose"
+  },
+  "sections": [
+    {
+      "id": "introduction",
+      "heading": "Introduction",
+      "paragraphs": [
+        "Primula vulgaris is a species of flowering plant in the family Primulaceae, native to Eurasia. The common name of this plant is primrose, or occasionally common primrose or English primrose to distinguish it from other Primula species referred to as primroses."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "description",
+      "heading": "Botanical description",
+      "paragraphs": [
+        "Primula vulgaris is a perennial growing 10–30 centimetres (4–12 inches) tall, with a basal rosette of leaves which are more-or-less evergreen in favoured habitats. The leaves are 5–25 cm (2–10 in) long and 2–6 cm (1–2+1⁄2 in) broad, often heavily wrinkled, with an irregularly crenate to dentate margin. The leaf blade is gradually attenuated towards the base and unevenly toothed. The single stem, extremely short, is hidden in the centre of the leaf rosette.",
+        "Blooming in early spring in the Northern Hemisphere (February–April), the delicately scented flowers are 2–4 cm in diameter, borne singly on short slender stems. They are typically pale yellow, though white or pink forms are often seen in nature. The flowers are actinomorphic with a superior ovary which later forms a capsule opening by valves to release the small black seeds. The flowers are hermaphrodite but heterostylous; individual plants bear either pin flowers (longuistylous flower: with the capita of the style prominent) or thrum flowers (brevistylous flower: with the stamens prominent). Fertilisation can only take place between pin and thrum flowers. Pin-to-pin and thrum-to-thrum pollination is ineffective.",
+        "The seeds have an elaiosome and are spread by ants (myrmecochory). Small mammals also feed on and transport the seeds."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "classification",
+      "heading": "Scientific classification",
+      "paragraphs": [
+        "Primrose (Primula vulgaris) belongs to the family Primulaceae in the order Ericales. Its scientific classification is listed below."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "habitat",
+      "heading": "Habitat and distribution",
+      "paragraphs": [
+        "The native range of P. vulgaris encompasses western and southern Europe. In the north, the distribution area extends from central Norway near the Faroe Islands via the British Isles, Denmark, northern Germany, the Netherlands, Belgium and France to southern Portugal in the south and the tip of North Africa in Algeria. To the east, the range extends through the southern European peninsulas to the Crimea, Balkans, Syria, Turkey, and Armenia.",
+        "In appropriate conditions, P. vulgaris can cover the ground in open woods and shaded hedgerows. It is found mainly by streams, under bushes, in orchards and clear, moist deciduous forests. Occasionally it also appears in meadows. In Central Europe plants thrive best on nutrient-rich, but lime-poor, humus-rich, loose and often stony loam soils in winter-mild situations. In more populated areas it has sometimes suffered from over-collection and theft so that few natural displays of primroses in abundance can now be found."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Atlas",
+        "buttonLabel": "Full Habitat & Distribution guide for Primrose",
+        "url": "https://atlas.plantipedia.org/species/primrose",
+        "live": false,
+        "summary": "Native range maps, climate suitability zones, soil ecology, and global distribution history for Primrose."
+      }
+    },
+    {
+      "id": "ecology",
+      "heading": "Ecology and reproduction",
+      "paragraphs": [
+        "Most (90%) individuals are heterostylous, the minority monostylous. The flowers of the species are visited by a variety of insects, including butterflies (Lepidoptera), Hymenoptera, beetles (Coleoptera) and Diptera. Which visitors pollinate plants is not fully established. However, good pollinators are said to be bumblebees and hairy flies of the genus Bombylius. However, the most common visitors to the flowers are small beetles of the genus Meligethes – often there are up to 12 or more pollen-covered individuals in a single flower. The beetles also fly from flower to flower and, at least theoretically, are well suited as pollinators."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Origins",
+        "buttonLabel": "Explore Evolution & Ecology of Primrose",
+        "url": "https://shahjahankabir22459-ship-it.github.io/plantipedia-origin/",
+        "live": true,
+        "summary": "Pollination relationships, ecological niches, and the deep evolutionary story connecting Primrose to early plant lineages."
+      }
+    },
+    {
+      "id": "uses",
+      "heading": "Uses and importance",
+      "paragraphs": [
+        "Both flowers and leaves are edible, the flavour ranging between mild lettuce and more bitter salad greens. The leaves can be cooked in soup but preferably with other plants because they are sometimes a little strong. The leaves can also be used for tea, and the young flowers can be made into primrose wine. In the past the whole plant and especially the root were considered to have analgesic, anti-spasmodic, diuretic and expectorant properties. It contains small amounts of saponins, and was given for colds.",
+        "P. vulgaris foliage contains significant amounts of vitamin C."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Herbal & Uses",
+        "buttonLabel": "Full Uses & Ethnobotany article on Primrose",
+        "url": "https://uses.plantipedia.org/species/primrose",
+        "live": false,
+        "summary": "Cultural history, horticultural roles, documented traditional uses, and practical safety guidance for Primrose."
+      }
+    },
+    {
+      "id": "cultivation",
+      "heading": "Cultivation and care",
+      "paragraphs": [
+        "The wild primrose is a staple of cottage garden plantings, and is widely available as seeds or young plants. It grows best in moist but well-drained soil in light shade. It is increased by seed and division. The throat is usually coloured rich yellow.",
+        "Primrose breeding of named coloured varieties became popular in the nineteenth and early twentieth century. Numerous cultivars have been selected for garden planting, often derived from subsp. sibthorpii or hybrids between the subspecies; these and other garden hybrids are available in a wide range of colours, including white, yellow and red, or brown and red in all gradations as well as dark red, pink, purple, dark brown and dark blue, and with an extended flowering season."
+      ],
+      "bullets": [
+        "The term Polyanthus, or Primula × polyantha, refers to various tall-stemmed and multi-coloured strains of P. vulgaris × P. veris hybrids.",
+        "Though perennial, they may be short-lived and are typically grown from seed or from young plants as biennials."
+      ],
+      "topicLink": {
+        "siteName": "Plantipedia Grow",
+        "buttonLabel": "Full Cultivation & Care guide for Primrose",
+        "url": "https://grow.plantipedia.org/species/primrose",
+        "live": false,
+        "summary": "Detailed watering cadence, soil recipes, fertilizer schedules, pruning calendars, and propagation methods for Primrose."
+      }
+    },
+    {
+      "id": "facts",
+      "heading": "Interesting facts",
+      "paragraphs": [],
+      "bullets": [
+        "The scientific name Primula is a diminutive of the Latin primus 'prime', alluding to the fact that this flower is among the first to appear in spring.",
+        "The vernacular name has the same meaning: primrose derives from a late Latin form prima rosa, consisting of prima 'first' (feminine), and rosa 'rose'.",
+        "The Latin specific epithet vulgaris means \"common\", in the sense of \"widespread\".",
+        "The following have received the Royal Horticultural Society's Award of Garden Merit:",
+        "Primula vulgaris subsp. sibthorpii (Sibthorp primrose)"
+      ]
+    }
+  ],
+  "relatedSlugs": [
+    "daffodil",
+    "evening-primrose",
+    "fuchsia"
+  ]
+}

@@ -1,0 +1,128 @@
+{
+  "schemaVersion": "2.0",
+  "slug": "wood-apple",
+  "legacyId": 280,
+  "status": "published",
+  "inMyGarden": false,
+  "updatedAt": "2027-01-01",
+  "names": {
+    "common": "Wood Apple",
+    "scientific": "Limonia acidissima",
+    "synonyms": [
+      "elephant apple",
+      "kodbel"
+    ]
+  },
+  "classification": {
+    "Kingdom": "Plantae",
+    "Clade": "Eudicots",
+    "Order": "Sapindales",
+    "Family": "Rutaceae",
+    "Genus": "Limonia",
+    "Species": "Limonia acidissima"
+  },
+  "category": "Fruit Tree",
+  "groups": [
+    "fruit-plants",
+    "trees-palms"
+  ],
+  "featured": false,
+  "summary": "Limonia acidissima is the only species within the monotypic genus Limonia. Common names for this South Asian species in English include wood-apple, elephant-apple, and kapittha.",
+  "theme": {
+    "accent": "#c26b0c",
+    "surface": "#fef5e8",
+    "ink": "#5c2f05"
+  },
+  "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Limonia_acidissima_of_Salem.jpg/960px-Limonia_acidissima_of_Salem.jpg",
+  "images": [
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Wood-apple_dec2007.jpg/960px-Wood-apple_dec2007.jpg",
+      "alt": "Wood Apple (Limonia acidissima) — Wood-apple dec2007",
+      "caption": "Wood-apple dec2007"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Wood-apple_tree.JPG/960px-Wood-apple_tree.JPG",
+      "alt": "Wood Apple (Limonia acidissima) — Wood-apple tree",
+      "caption": "Wood-apple tree"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Woodapple_juice_14.jpg/960px-Woodapple_juice_14.jpg",
+      "alt": "Wood Apple (Limonia acidissima) — Woodapple juice",
+      "caption": "Woodapple juice"
+    }
+  ],
+  "quickFacts": {
+    "Family": "Rutaceae",
+    "Plant type": "Fruit-bearing tree",
+    "Native range": "India (",
+    "Genus": "Limonia",
+    "Scientific name": "Limonia acidissima",
+    "Known aliases": "elephant apple, kodbel"
+  },
+  "sections": [
+    {
+      "id": "introduction",
+      "heading": "Introduction",
+      "paragraphs": [
+        "Limonia acidissima is the only species within the monotypic genus Limonia. Common names for this South Asian species in English include wood-apple, elephant-apple, and kapittha. It is sometimes also called monkey fruit."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "description",
+      "heading": "Botanical description",
+      "paragraphs": [
+        "Limonia acidissima is a large tree growing to 9 metres (30 ft) tall with rough, spiny bark. The leaves are pinnate, with 5–7 leaflets, each leaflet 25–35 mm long and 10–20 mm broad, with a citrus-scent when crushed. The flowers are white and have five petals. The large fruit is a berry 5–9 cm diameter, and may be sweet or sour. It has a very hard rind similar to a rock, which can be cracked open. It appears greenish-brown on the outside, and contains sticky brown pulp and small white seeds. The fruit looks similar in appearance to the bael fruit (Aegle marmelos)."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "classification",
+      "heading": "Scientific classification",
+      "paragraphs": [
+        "Wood Apple (Limonia acidissima) belongs to the family Rutaceae in the order Sapindales. Its scientific classification is listed below.",
+        "A number of other species formerly included in the genus are now treated in the related genera Atalantia, Citropsis, Citrus, Glycosmis, Luvunga, Murraya, Micromelum, Naringi, Pamburus, Pleiospermium, Severinia, Skimmia, Swinglea, and Triphasia."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "habitat",
+      "heading": "Habitat and distribution",
+      "paragraphs": [
+        "Limonia acidissima is native to India (including the Andaman Islands), Bangladesh, and Sri Lanka. The species has also been introduced to Indochina and Malesia; the Book of Sui records of khāpittha (in Middle Chinese: 歌畢他 ka.pjit.tha) sighted in one \"Zhenla\" in the latter Indochina region dated to 616 AD, this is reflected in the Khmer loan ខ្វិត khvit found in toponyms dating to the Angkorean era."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Atlas",
+        "buttonLabel": "Full Habitat & Distribution guide for Wood Apple",
+        "url": "https://atlas.plantipedia.org/species/wood-apple",
+        "live": false,
+        "summary": "Native range maps, climate suitability zones, soil ecology, and global distribution history for Wood Apple."
+      }
+    },
+    {
+      "id": "uses",
+      "heading": "Uses and importance",
+      "paragraphs": [
+        "The fruit is used to make a fruit juice with astringent properties and jams. Ripe fruit can be used as a pickle (mashed with green chili pepper, sugar and salt only).",
+        "In some parts of India, mainly Gujarat, the fruit pulp is used to make chutney, which is then used as a main condiment in and on top of meals, especially in winter. The wood apple is ubiquitous in Tamil Nadu, where the ripe fruit is eaten mixed with sugar or another sweetener. The name of the wood apple (vilam) is used as the canonical example of a two-syllable prosodic foot in traditional Tamil song. It is used in Indian folk medicine for treating diarrhea, urinary infections, dysentery and piles."
+      ],
+      "bullets": [
+        "In Myanmar, the wood is used to make the distinctive local face cream thanaka.",
+        "The fruit contains a considerable amount of protein, carbohydrate, iron, fat, calcium, and vitamins B and C."
+      ],
+      "topicLink": {
+        "siteName": "Herbal & Uses",
+        "buttonLabel": "Full Uses & Ethnobotany article on Wood Apple",
+        "url": "https://uses.plantipedia.org/species/wood-apple",
+        "live": false,
+        "summary": "Cultural history, horticultural roles, documented traditional uses, and practical safety guidance for Wood Apple."
+      }
+    }
+  ],
+  "relatedSlugs": [
+    "fig",
+    "jabuticaba",
+    "lemon"
+  ]
+}

@@ -1,0 +1,151 @@
+{
+  "schemaVersion": "2.0",
+  "slug": "bergamot",
+  "legacyId": 362,
+  "status": "published",
+  "inMyGarden": false,
+  "updatedAt": "2027-01-01",
+  "names": {
+    "common": "Bergamot",
+    "scientific": "Monarda didyma",
+    "synonyms": [
+      "crimson beebalm",
+      "Oswego tea"
+    ]
+  },
+  "classification": {
+    "Kingdom": "Plantae",
+    "Clade": "Eudicots",
+    "Order": "Lamiales",
+    "Family": "Lamiaceae",
+    "Genus": "Monarda",
+    "Species": "Monarda didyma"
+  },
+  "category": "Herb",
+  "groups": [
+    "herbs-shrubs",
+    "flowering-plants"
+  ],
+  "featured": false,
+  "summary": "Monarda didyma, the scarlet beebalm, crimson beebalm, scarlet monarda, Eau-de-Cologne plant, Oswego tea, or bergamot, is a North American aromatic herb in the family Lamiaceae.",
+  "theme": {
+    "accent": "#15803d",
+    "surface": "#eef9f1",
+    "ink": "#0b3d1e"
+  },
+  "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Monarda_didyma_inflorescence_and_upper_cauline_leaves.jpg/960px-Monarda_didyma_inflorescence_and_upper_cauline_leaves.jpg",
+  "images": [
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Monarda_didyma_scenic.jpg/960px-Monarda_didyma_scenic.jpg",
+      "alt": "Bergamot (Monarda didyma) — Monarda didyma scenic",
+      "caption": "Monarda didyma scenic"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Bee_balm_seedhead_%2870424%29.jpg/960px-Bee_balm_seedhead_%2870424%29.jpg",
+      "alt": "Bergamot (Monarda didyma) — Bee balm seedhead",
+      "caption": "Bee balm seedhead"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/RubyThroatedHummingbird%28Crop%29.jpg/960px-RubyThroatedHummingbird%28Crop%29.jpg",
+      "alt": "Bergamot (Monarda didyma) — Ruby Throated Hummingbird(Crop)",
+      "caption": "Ruby Throated Hummingbird(Crop)"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/Indianernessel_-_Goldmelisse.JPG/960px-Indianernessel_-_Goldmelisse.JPG",
+      "alt": "Bergamot (Monarda didyma) — Indianernessel - Goldmelisse",
+      "caption": "Indianernessel - Goldmelisse"
+    }
+  ],
+  "quickFacts": {
+    "Family": "Lamiaceae",
+    "Plant type": "Herbaceous plant",
+    "Genus": "Monarda",
+    "Scientific name": "Monarda didyma",
+    "Known aliases": "crimson beebalm, Oswego tea"
+  },
+  "sections": [
+    {
+      "id": "introduction",
+      "heading": "Introduction",
+      "paragraphs": [
+        "Monarda didyma, the scarlet beebalm, crimson beebalm, scarlet monarda, Eau-de-Cologne plant, Oswego tea, or bergamot, is a North American aromatic herb in the family Lamiaceae."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "description",
+      "heading": "Botanical description",
+      "paragraphs": [
+        "Monarda didyma is a perennial plant that grows to 0.6–1.2 metres (2–4 feet) in height and spreads 0.4–0.6 m (1+1⁄2–2 ft). The medium to deep green leaves are 7–15 centimetres (3–6 inches) long, shaped ovate to ovate-lanceolate, with serrate margins, placed opposite on square, hollow stems. The leaves are minty fragrant when crushed. The plant's odor is similar to that of the bergamot orange (used to flavor Earl Grey tea).",
+        "The bright and red flowers are ragged, tubular and 3–4 cm (1–1+1⁄2 in) long, borne on showy heads of about 30 together, with reddish bracts. It grows in dense clusters along stream banks, moist thickets, and ditches, blooming for about 8 weeks from early to late summer."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "classification",
+      "heading": "Scientific classification",
+      "paragraphs": [
+        "Bergamot (Monarda didyma) belongs to the family Lamiaceae in the order Lamiales. Its scientific classification is listed below.",
+        "The genus name comes from Nicolas Monardes, the first European to describe the American flora, in 1569."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "habitat",
+      "heading": "Habitat and distribution",
+      "paragraphs": [
+        "The species is native to eastern North America from Maine west to Ontario and Michigan, and south to northern Georgia. It is naturalized further west in the United States and in parts of Europe."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Atlas",
+        "buttonLabel": "Full Habitat & Distribution guide for Bergamot",
+        "url": "https://atlas.plantipedia.org/species/bergamot",
+        "live": false,
+        "summary": "Native range maps, climate suitability zones, soil ecology, and global distribution history for Bergamot."
+      }
+    },
+    {
+      "id": "ecology",
+      "heading": "Ecology and reproduction",
+      "paragraphs": [
+        "This plant attracts pollinators, including bees, butterflies and hummingbirds. It is a larval host to the hermit sphinx, raspberry pyrausta, and orange mint moth."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Origins",
+        "buttonLabel": "Explore Evolution & Ecology of Bergamot",
+        "url": "https://shahjahankabir22459-ship-it.github.io/plantipedia-origin/",
+        "live": true,
+        "summary": "Pollination relationships, ecological niches, and the deep evolutionary story connecting Bergamot to early plant lineages."
+      }
+    },
+    {
+      "id": "uses",
+      "heading": "Uses and importance",
+      "paragraphs": [
+        "Scarlet beebalm is extensively grown as an ornamental plant, both within and outside its native range. It grows best in full sun, but tolerates light shade and thrives in any moist, but well-drained soil. Several cultivars have been selected for different flower color, ranging from white through pink to dark red and purple.",
+        "Monarda didyma has a long history of use as a medicinal plant by many Native Americans, including the Blackfoot. The Blackfoot people recognized this plant's strong antiseptic action, and used poultices of the plant for skin infections and minor wounds. In traditional medicine, preparations of the plant have been used for digestive and respiratory complaints. Monarda didyma contains the antiseptic thymol. Thymol is one of the active ingredients in some commercial mouthwash formulas containing essential oils."
+      ],
+      "bullets": [
+        "The leaves and flowers are used to prepare herbal tea and syrups.",
+        "Fresh leaves and flowers are also used to flavor salads.",
+        "The leaves contain the flavonoids didymin and linarin.",
+        "The essential oil contains thymol and carvacrol, with its composition varying between chemotypes and growing conditions.",
+        "Laboratory studies have examined the biological activity of the essential oil."
+      ],
+      "topicLink": {
+        "siteName": "Herbal & Uses",
+        "buttonLabel": "Full Uses & Ethnobotany article on Bergamot",
+        "url": "https://uses.plantipedia.org/species/bergamot",
+        "live": false,
+        "summary": "Cultural history, horticultural roles, documented traditional uses, and practical safety guidance for Bergamot."
+      }
+    }
+  ],
+  "relatedSlugs": [
+    "tarragon",
+    "wheat",
+    "artichoke"
+  ]
+}

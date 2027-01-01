@@ -1,0 +1,153 @@
+{
+  "schemaVersion": "2.0",
+  "slug": "persimmon",
+  "legacyId": 262,
+  "status": "published",
+  "inMyGarden": false,
+  "updatedAt": "2027-01-01",
+  "names": {
+    "common": "Persimmon",
+    "scientific": "Diospyros kaki",
+    "synonyms": [
+      "Japanese persimmon",
+      "sharon fruit"
+    ]
+  },
+  "classification": {
+    "Kingdom": "Plantae",
+    "Clade": "Eudicots",
+    "Order": "Ericales",
+    "Family": "Ebenaceae",
+    "Genus": "Diospyros",
+    "Species": "Diospyros kaki"
+  },
+  "category": "Fruit Tree",
+  "groups": [
+    "fruit-plants",
+    "trees-palms"
+  ],
+  "featured": false,
+  "summary": "The persimmon is the edible fruit of a number of species of trees in the genus Diospyros. The most widely cultivated of these is the Chinese, Korean, and Japanese kaki persimmon, Diospyros kaki.",
+  "theme": {
+    "accent": "#c26b0c",
+    "surface": "#fef5e8",
+    "ink": "#5c2f05"
+  },
+  "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/Persimmon%28Koushu-Hyakume%29.jpg/960px-Persimmon%28Koushu-Hyakume%29.jpg",
+  "images": [
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Persimmon_%28fuyu%29.jpg/960px-Persimmon_%28fuyu%29.jpg",
+      "alt": "Persimmon (Diospyros kaki) — Persimmon (fuyu)",
+      "caption": "Persimmon (fuyu)"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Persimmons_yamagata_2005-10.JPG/960px-Persimmons_yamagata_2005-10.JPG",
+      "alt": "Persimmon (Diospyros kaki) — Persimmons yamagata 2005-10",
+      "caption": "Persimmons yamagata 2005-10"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Fuyu_persimmon_fruits%2C_one_cut_open.jpg/960px-Fuyu_persimmon_fruits%2C_one_cut_open.jpg",
+      "alt": "Persimmon (Diospyros kaki) — Fuyu persimmon fruits, one cut open",
+      "caption": "Fuyu persimmon fruits, one cut open"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Caucasian_persimmon_-_Diospyros_lotus_06.jpg/960px-Caucasian_persimmon_-_Diospyros_lotus_06.jpg",
+      "alt": "Persimmon (Diospyros kaki) — Caucasian persimmon - Diospyros lotus",
+      "caption": "Caucasian persimmon - Diospyros lotus"
+    }
+  ],
+  "quickFacts": {
+    "Family": "Ebenaceae",
+    "Plant type": "Fruit-bearing tree",
+    "Genus": "Diospyros",
+    "Scientific name": "Diospyros kaki",
+    "Known aliases": "Japanese persimmon, sharon fruit"
+  },
+  "sections": [
+    {
+      "id": "introduction",
+      "heading": "Introduction",
+      "paragraphs": [
+        "The persimmon is the edible fruit of a number of species of trees in the genus Diospyros. The most widely cultivated of these is the Chinese, Korean, and Japanese kaki persimmon, Diospyros kaki. In 2023, China produced 80% of the world's persimmons."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "description",
+      "heading": "Botanical description",
+      "paragraphs": [
+        "Like the tomato, the persimmon is not a berry in the general culinary sense, but is one in the botanical sense due to its morphology as a single fleshy fruit derived from the ovary of a single flower. Diospyros kaki is the most widely cultivated species of persimmon.",
+        "Typically the tree reaches 4.5 to 18 metres (15 to 60 feet) in height and is round-topped. It usually stands erect, but sometimes can be crooked or have a willowy appearance. The leaves are 7–15 centimetres (3–6 inches) long, and are oblong in shape with brown-hairy petioles 2 cm (3⁄4 in) in length. They are leathery and glossy on the upper surface, brown and silky underneath. The leaves are deciduous and bluish-green in color. In autumn, they turn to yellow, orange, or red.",
+        "Persimmon trees are typically dioecious, meaning male and female flowers are produced on separate trees. Some trees have both male and female flowers and in rare cases may bear a perfect flower, which contains both male and female reproductive organs in one flower. Male flowers are pink and appear in groups of three. They have a four-parted calyx, a corolla, and 24 stamens in two rows. Female flowers are creamy-white and appear singly. They have a large calyx, a four-parted, yellow corolla, eight undeveloped stamens, and a rounded ovary bearing the style and stigma. 'Perfect' flowers are a cross between the two.",
+        "Persimmon fruit matures late in the autumn and can stay on the tree until winter. In color, the ripe fruit of the cultivated strains range from glossy light yellow-orange to dark red-orange depending on the species and variety. They similarly vary in size from 1.5 to 9 cm (1⁄2 to 3+1⁄2 in) in diameter, and in shape the varieties may be spherical, acorn-, or pumpkin-shaped. The flesh is astringent until fully ripe and is yellow, orange, or dark-brown in color. The calyx generally remains attached to the fruit after harvesting, but becomes easy to remove once the fruit is ripe. The ripe fruit is high in sugars, mainly sucrose, fructose and glucose, and is sweet in taste."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "classification",
+      "heading": "Scientific classification",
+      "paragraphs": [
+        "Persimmon (Diospyros kaki) belongs to the family Ebenaceae in the order Ericales. Its scientific classification is listed below."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "uses",
+      "heading": "Uses and importance",
+      "paragraphs": [
+        "Persimmon fruits contain the phytochemicals catechin, gallocatechin, and betulinic acid.",
+        "Unripe persimmons contain the soluble tannin shibuol, which, upon contact with a weak acid, polymerizes in the stomach and forms a gluey coagulum, a \"foodball\" or phytobezoar, that can affix with other stomach matter. These phytobezoars are often hard and almost woody in consistency. More than 85% of phytobezoars are caused by ingestion of unripened persimmons. Persimmon bezoars (diospyrobezoars) often occur in epidemics in regions where the fruit is grown."
+      ],
+      "bullets": [
+        "A raw Japanese persimmon is 80% water and 19% carbohydrates, with negligible content of protein and fat (table).",
+        "In a reference amount of 100 g (3.5 oz), a raw persimmon supplies 70 calories and is a moderate source (15% of the Daily Value) of manganese, with no other micronutrients in significant content (table).",
+        "Persimmons have higher levels of dietary fiber and some dietary minerals than apples.",
+        "Persimmons are eaten fresh, dried, raw or cooked.",
+        "When eaten fresh, they are usually eaten whole like an apple in bite-size slices and may be peeled, although the skin is edible."
+      ],
+      "topicLink": {
+        "siteName": "Herbal & Uses",
+        "buttonLabel": "Full Uses & Ethnobotany article on Persimmon",
+        "url": "https://uses.plantipedia.org/species/persimmon",
+        "live": false,
+        "summary": "Cultural history, horticultural roles, documented traditional uses, and practical safety guidance for Persimmon."
+      }
+    },
+    {
+      "id": "cultivation",
+      "heading": "Cultivation and care",
+      "paragraphs": [
+        "In 2023, world production of persimmons was 5 million tonnes, led by China with 80% of the total (table).",
+        "On the basis of yield, Israel was the most productive country in 2023, producing 27,778 kg (61,240 lb) per hectare (ha, or 2.5 acres) followed by Uzbekistan with 23,062 kg (50,843 lb) per ha, compared to the world average of 4,086 kg (9,008 lb) per ha."
+      ],
+      "bullets": [
+        "In China, the Taiqiu persimmon variety yields approximately 30 tonnes of fruit per hectare per year at full production.",
+        "In 1999, the first report of leaf blight on sweet persimmon tree by fungal pathogen Pestalotiopsis theae in Spain was documented."
+      ],
+      "topicLink": {
+        "siteName": "Plantipedia Grow",
+        "buttonLabel": "Full Cultivation & Care guide for Persimmon",
+        "url": "https://grow.plantipedia.org/species/persimmon",
+        "live": false,
+        "summary": "Detailed watering cadence, soil recipes, fertilizer schedules, pruning calendars, and propagation methods for Persimmon."
+      }
+    },
+    {
+      "id": "facts",
+      "heading": "Interesting facts",
+      "paragraphs": [],
+      "bullets": [
+        "The word persimmon is derived from putchamin, pasiminan, pechimin or pessamin, from Powhatan, an Algonquian language of the southern and eastern United States, meaning \"a dry fruit\".",
+        "Other sources have suggested that the word \"persimmon\" comes from a Persian word meaning date-plum.",
+        "It was first used in English in the early 17th century.",
+        "There are numerous cultivars of the persimmon.",
+        "Some varieties are edible in the crisp, firm state, but others have the best flavor when allowed to rest and soften slightly after harvest."
+      ]
+    }
+  ],
+  "relatedSlugs": [
+    "blackberry",
+    "cherimoya",
+    "dragon-fruit"
+  ]
+}

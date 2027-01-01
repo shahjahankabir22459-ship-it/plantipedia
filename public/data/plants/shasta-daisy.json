@@ -1,0 +1,96 @@
+{
+  "schemaVersion": "2.0",
+  "slug": "shasta-daisy",
+  "legacyId": 202,
+  "status": "published",
+  "inMyGarden": false,
+  "updatedAt": "2027-01-01",
+  "names": {
+    "common": "Shasta Daisy",
+    "scientific": "Leucanthemum × superbum",
+    "synonyms": [
+      "Shasta daisy"
+    ]
+  },
+  "classification": {
+    "Kingdom": "Plantae",
+    "Clade": "Eudicots",
+    "Order": "Asterales",
+    "Family": "Asteraceae",
+    "Genus": "Leucanthemum",
+    "Species": "Leucanthemum × superbum"
+  },
+  "category": "Flowering Plant",
+  "groups": [
+    "flowering-plants"
+  ],
+  "featured": false,
+  "summary": "Leucanthemum × superbum, the Shasta daisy, is a commonly grown flowering herbaceous perennial plant with the classic daisy appearance of white petals (ray florets) around a yellow disc, similar to the oxeye daisy Leucanthemum vulgare Lam, but larger.",
+  "theme": {
+    "accent": "#be123c",
+    "surface": "#fff1f3",
+    "ink": "#59081d"
+  },
+  "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Leucanthemum_x_superbum_%27Becky%27_in_NH.jpg/960px-Leucanthemum_x_superbum_%27Becky%27_in_NH.jpg",
+  "images": [
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Leucanthemum_%C3%97_superbum.001_-_Burela.jpg/960px-Leucanthemum_%C3%97_superbum.001_-_Burela.jpg",
+      "alt": "Shasta Daisy (Leucanthemum × superbum) — Leucanthemum × superbum.001 - Burela",
+      "caption": "Leucanthemum × superbum.001 - Burela"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Leucanthemum_x_superbum_leaf_epidermis_and_stomata_print_100x.jpg/960px-Leucanthemum_x_superbum_leaf_epidermis_and_stomata_print_100x.jpg",
+      "alt": "Shasta Daisy (Leucanthemum × superbum) — Leucanthemum x superbum leaf epidermis and stomata print 100x",
+      "caption": "Leucanthemum x superbum leaf epidermis and stomata print 100x"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Leucanthemum_x_superbum_Leaf_epidermis_print_and_stomata_400x.jpg/960px-Leucanthemum_x_superbum_Leaf_epidermis_print_and_stomata_400x.jpg",
+      "alt": "Shasta Daisy (Leucanthemum × superbum) — Leucanthemum x superbum Leaf epidermis print and stomata 400x",
+      "caption": "Leucanthemum x superbum Leaf epidermis print and stomata 400x"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Leucanthemum_x_superbum_Becky_8zz.jpg/960px-Leucanthemum_x_superbum_Becky_8zz.jpg",
+      "alt": "Shasta Daisy (Leucanthemum × superbum) — Leucanthemum x superbum Becky 8zz",
+      "caption": "Leucanthemum x superbum Becky 8zz"
+    }
+  ],
+  "quickFacts": {
+    "Family": "Asteraceae",
+    "Plant type": "Flowering perennial or annual herb",
+    "Genus": "Leucanthemum",
+    "Scientific name": "Leucanthemum × superbum",
+    "Known aliases": "Shasta daisy"
+  },
+  "sections": [
+    {
+      "id": "introduction",
+      "heading": "Introduction",
+      "paragraphs": [
+        "Leucanthemum × superbum, the Shasta daisy, is a commonly grown flowering herbaceous perennial plant with the classic daisy appearance of white petals (ray florets) around a yellow disc, similar to the oxeye daisy Leucanthemum vulgare Lam, but larger.",
+        "It originated as a hybrid produced in 1890 by the American horticulturist Luther Burbank from a number of daisies. First, he crossed Leucanthemum vulgare with Leucanthemum maximum; this double hybrid was itself crossed with Leucanthemum lacustre. The resulting Leucanthemum triple hybrid was crossed with Nipponanthemum nipponicum, creating an intergeneric cross of species from three continents. It was named after Mount Shasta, because its petals were the color of the snow. Some members of the genus are considered noxious weeds, but the Shasta daisy remains a favorite garden plant.",
+        "Many cultivars are suitable for cut flowers, such as 'Becky', 'Esther Read', 'Silberprinzesschen' (Silver Princess), 'Snow Lady', 'Tinkerbell', 'Wirral Pride', 'Wirral Supreme'. The cultivars 'T.E. Killin' and 'Wirral Supreme' have gained the Royal Horticultural Society's Award of Garden Merit."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "description",
+      "heading": "Botanical description",
+      "paragraphs": [
+        "It originated as a hybrid produced in 1890 by the American horticulturist Luther Burbank from a number of daisies. First, he crossed Leucanthemum vulgare with Leucanthemum maximum; this double hybrid was itself crossed with Leucanthemum lacustre. The resulting Leucanthemum triple hybrid was crossed with Nipponanthemum nipponicum, creating an intergeneric cross of species from three continents. It was named after Mount Shasta, because its petals were the color of the snow. Some members of the genus are considered noxious weeds, but the Shasta daisy remains a favorite garden plant."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "classification",
+      "heading": "Scientific classification",
+      "paragraphs": [
+        "Shasta Daisy (Leucanthemum × superbum) belongs to the family Asteraceae in the order Asterales. Its scientific classification is listed below."
+      ],
+      "bullets": []
+    }
+  ],
+  "relatedSlugs": [
+    "lily",
+    "plumbago"
+  ]
+}

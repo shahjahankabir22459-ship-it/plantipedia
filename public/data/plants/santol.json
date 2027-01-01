@@ -1,0 +1,142 @@
+{
+  "schemaVersion": "2.0",
+  "slug": "santol",
+  "legacyId": 274,
+  "status": "published",
+  "inMyGarden": false,
+  "updatedAt": "2027-01-01",
+  "names": {
+    "common": "Santol",
+    "scientific": "Sandoricum koetjape",
+    "synonyms": [
+      "cotton fruit",
+      "wild mangosteen"
+    ]
+  },
+  "classification": {
+    "Kingdom": "Plantae",
+    "Clade": "Eudicots",
+    "Order": "Sapindales",
+    "Family": "Meliaceae",
+    "Genus": "Sandoricum",
+    "Species": "Sandoricum koetjape"
+  },
+  "category": "Fruit Tree",
+  "groups": [
+    "fruit-plants",
+    "trees-palms"
+  ],
+  "featured": false,
+  "summary": "Sandoricum koetjape, the santol, sentul, setun or cotton fruit, is a tropical fruit native to maritime Southeast Asia.",
+  "theme": {
+    "accent": "#c26b0c",
+    "surface": "#fef5e8",
+    "ink": "#5c2f05"
+  },
+  "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/Gratorn_%E0%B8%81%E0%B8%A3%E0%B8%B0%E0%B8%97%E0%B9%89%E0%B8%AD%E0%B8%99_fruit%2C_Santol.jpg/960px-Gratorn_%E0%B8%81%E0%B8%A3%E0%B8%B0%E0%B8%97%E0%B9%89%E0%B8%AD%E0%B8%99_fruit%2C_Santol.jpg",
+  "images": [
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Sinigang_na_bangus_at_santol_%28sinigang_with_milkfish_and_santol%29.jpg/960px-Sinigang_na_bangus_at_santol_%28sinigang_with_milkfish_and_santol%29.jpg",
+      "alt": "Santol (Sandoricum koetjape) — Sinigang na bangus at santol (sinigang with milkfish and santol)",
+      "caption": "Sinigang na bangus at santol (sinigang with milkfish and santol)"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Giniling_na_santol.jpg/960px-Giniling_na_santol.jpg",
+      "alt": "Santol (Sandoricum koetjape) — Giniling na santol",
+      "caption": "Giniling na santol"
+    },
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/8/84/Mature_Santol_tree_in_the_Philippines_--_2.jpg",
+      "alt": "Santol (Sandoricum koetjape) — Mature Santol tree in the Philippines --",
+      "caption": "Mature Santol tree in the Philippines --"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Sandoricum_koetjape_Blanco1.127.png/960px-Sandoricum_koetjape_Blanco1.127.png",
+      "alt": "Santol (Sandoricum koetjape) — Sandoricum koetjape Blanco1.127",
+      "caption": "Sandoricum koetjape Blanco1.127"
+    }
+  ],
+  "quickFacts": {
+    "Family": "Meliaceae",
+    "Plant type": "Fruit-bearing tree",
+    "Native range": "Maritime Southeast Asia",
+    "Genus": "Sandoricum",
+    "Scientific name": "Sandoricum koetjape",
+    "Known aliases": "cotton fruit, wild mangosteen"
+  },
+  "sections": [
+    {
+      "id": "introduction",
+      "heading": "Introduction",
+      "paragraphs": [
+        "Sandoricum koetjape, the santol, sentul, setun or cotton fruit, is a tropical fruit native to maritime Southeast Asia."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "description",
+      "heading": "Botanical description",
+      "paragraphs": [
+        "There are two varieties of santol fruit, previously considered two different species, the yellow variety and the red. The difference is in the color that the older leaves turn before falling. The red appears to be more common and the reddish leaves mixed with the green ones add to the distinction and attractiveness of the tree. The fruits are often the size, shape and slightly fuzzy texture of peaches, with a reddish tinge. Both types have a skin that may be a thin peel to a thicker rind, according to the variety.",
+        "The fruit grows on a fast-growing tree that may reach 150 feet in height. It bears ribbed leaves and pink or yellow-green flowers about 1 centimeter long."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "classification",
+      "heading": "Scientific classification",
+      "paragraphs": [
+        "Santol (Sandoricum koetjape) belongs to the family Meliaceae in the order Sapindales. Its scientific classification is listed below.",
+        "The santol is native to Malesia and New Guinea. It has been introduced to Indochina, Sri Lanka, India, northern Australia, Mauritius, and Seychelles. It is commonly cultivated throughout these regions and the fruits are seasonally abundant in the local and international markets."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "uses",
+      "heading": "Uses and importance",
+      "paragraphs": [
+        "The ripe fruits are harvested by climbing the tree and plucking by hand, alternatively a long stick with a forked end may be used to twist the fruits off. The pulp is eaten raw and plain or with spices added. It is also cooked and candied or made into marmalade.",
+        "In Filipino cuisine, grated rind is cooked in coconut milk (with bits of pork and hot pepper) and served as sinantolan in Southern Luzon. The partly ripe sour fruits are also used as a souring agent in sour broth dishes like sinigang."
+      ],
+      "bullets": [
+        "In Thai cuisine this fruit is used to make som tam when still not fully ripe.",
+        "It is also one of the main ingredients in the santol and pork (แกงหมูกระท้อน) and santol and prawn Thai curries (แกงคั่วกระท้อนกุ้ง).",
+        "The wood of the tree is useful for construction, being plentiful and usually easy to work and polish.",
+        "The leaves and bark have been used medicinally as a poultice.",
+        "Several parts of the plant may have anti-inflammatory effects, and some chemical extracts from santol stems have shown anti-cancer properties in vitro."
+      ],
+      "topicLink": {
+        "siteName": "Herbal & Uses",
+        "buttonLabel": "Full Uses & Ethnobotany article on Santol",
+        "url": "https://uses.plantipedia.org/species/santol",
+        "live": false,
+        "summary": "Cultural history, horticultural roles, documented traditional uses, and practical safety guidance for Santol."
+      }
+    },
+    {
+      "id": "cultivation",
+      "heading": "Cultivation and care",
+      "paragraphs": [
+        "Sandoricum koetjape is a tree of humid tropical regions that grows from sea level to an elevation of 3,000 feet (910 m). It grows better in deep and organic grounds, and with rainfall distributed throughout the year, although it also tolerates long, dry periods.",
+        "The distance of planting from each other is 20 to 25 feet (6.1 to 7.6 m). It requires fertilization two times a year so it can grow better. Normally, seed trees produce fruit after 5 or 7 years of age, though some cultivars need only 3 or 4."
+      ],
+      "bullets": [
+        "The santol is a very productive tree.",
+        "A mature tree can produce between 18,000 and 24,000 fruits per year.",
+        "In Puerto Rico it produces in the months of August and September."
+      ],
+      "topicLink": {
+        "siteName": "Plantipedia Grow",
+        "buttonLabel": "Full Cultivation & Care guide for Santol",
+        "url": "https://grow.plantipedia.org/species/santol",
+        "live": false,
+        "summary": "Detailed watering cadence, soil recipes, fertilizer schedules, pruning calendars, and propagation methods for Santol."
+      }
+    }
+  ],
+  "relatedSlugs": [
+    "gooseberry",
+    "jackfruit",
+    "lime"
+  ]
+}

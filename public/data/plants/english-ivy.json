@@ -1,0 +1,170 @@
+{
+  "schemaVersion": "2.0",
+  "slug": "english-ivy",
+  "legacyId": 477,
+  "status": "published",
+  "inMyGarden": false,
+  "updatedAt": "2027-01-01",
+  "names": {
+    "common": "English Ivy",
+    "scientific": "Hedera helix",
+    "synonyms": [
+      "common ivy"
+    ]
+  },
+  "classification": {
+    "Kingdom": "Plantae",
+    "Clade": "Eudicots",
+    "Order": "Apiales",
+    "Family": "Araliaceae",
+    "Genus": "Hedera",
+    "Species": "Hedera helix"
+  },
+  "category": "Flowering Climber",
+  "groups": [
+    "indoor-climbers"
+  ],
+  "featured": false,
+  "summary": "Hedera helix, commonly known as common ivy or English ivy, is a species of flowering plant in the family Araliaceae. It is native to most of Europe and parts of western Asia.",
+  "theme": {
+    "accent": "#0f766e",
+    "surface": "#effaf8",
+    "ink": "#073c38"
+  },
+  "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Hedera_helix_Dover.jpg/960px-Hedera_helix_Dover.jpg",
+  "images": [
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Hedera_helix_MHNT.BOT.2021.17.9.jpg/960px-Hedera_helix_MHNT.BOT.2021.17.9.jpg",
+      "alt": "English Ivy (Hedera helix) — Hedera helix MHNT.BOT.2021.17.9",
+      "caption": "Hedera helix MHNT.BOT.2021.17.9"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Hedera_helix_clinging_on_Platanus_x_hispanica%2C_Agde%2C_H%C3%A9rault.jpg/960px-Hedera_helix_clinging_on_Platanus_x_hispanica%2C_Agde%2C_H%C3%A9rault.jpg",
+      "alt": "English Ivy (Hedera helix) — Hedera helix clinging on Platanus x hispanica, Agde, Hérault",
+      "caption": "Hedera helix clinging on Platanus x hispanica, Agde, Hérault"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Hedera_helix_in_Hennef_%28Sieg%29%2C_Germany.jpg/960px-Hedera_helix_in_Hennef_%28Sieg%29%2C_Germany.jpg",
+      "alt": "English Ivy (Hedera helix) — Hedera helix in Hennef (Sieg), Germany",
+      "caption": "Hedera helix in Hennef (Sieg), Germany"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Starr-071024-9905-Hedera_helix-variegated_leaves-Enchanting_Floral_Gardens_of_Kula-Maui_%2824895451805%29.jpg/960px-Starr-071024-9905-Hedera_helix-variegated_leaves-Enchanting_Floral_Gardens_of_Kula-Maui_%2824895451805%29.jpg",
+      "alt": "English Ivy (Hedera helix) — -Hedera helix-variegated leaves-Enchanting Floral Gardens of Kula-Maui",
+      "caption": "-Hedera helix-variegated leaves-Enchanting Floral Gardens of Kula-Maui"
+    }
+  ],
+  "quickFacts": {
+    "Family": "Araliaceae",
+    "Plant type": "Flowering climbing vine",
+    "Native range": "Most of Europe and parts of western Asia",
+    "Genus": "Hedera",
+    "Scientific name": "Hedera helix",
+    "Known aliases": "common ivy"
+  },
+  "sections": [
+    {
+      "id": "introduction",
+      "heading": "Introduction",
+      "paragraphs": [
+        "Hedera helix, commonly known as common ivy or English ivy, is a species of flowering plant in the family Araliaceae. It is native to most of Europe and parts of western Asia. It is a clinging evergreen vine that grows on tree trunks, walls, fences, waste spaces, and wild habitats. It is common as an ornamental plant, but escaped plants have become naturalised outside its native range. The species has considerable cultural significance and symbolism."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "description",
+      "heading": "Botanical description",
+      "paragraphs": [
+        "Hedera helix is an evergreen climbing plant, growing to 20–30 m (66–98 ft) high where suitable surfaces (trees, cliffs, walls) are available, and also growing as groundcover where no vertical surfaces occur. It climbs by means of aerial rootlets with matted pads which cling strongly to the substrate. The ability to climb on surfaces varies with the plant's variety and other factors: H. helix prefers non-reflective, darker and rough surfaces with near-neutral pH. It generally thrives in a wide range of soil pH with 6.5 being ideal, prefers moist, shady locations and avoids exposure to direct sunlight, the latter promoting drying out in winter.",
+        "The leaves are alternate, 50–100 mm (2–4 in) long, with a 15–20 mm (0.6–0.8 in) petiole; they are of two types, with palmately five-lobed juvenile leaves on creeping and climbing stems, and unlobed cordate adult leaves on fertile flowering stems exposed to full sun, usually high in the crowns of trees or the top of rock faces.",
+        "The flowers are produced from late summer until late autumn, individually small, in 3-to-5 cm-diameter (1.2-to-2.0 in) umbels, greenish-yellow, and very rich in nectar, an important late autumn food source for bees and other insects.",
+        "The fruit are purple-black to orange-yellow berries 6–8 mm (0.2–0.3 in) in diameter, ripening in late winter, and are an important food source for many birds. One to five seeds are in each berry, which are dispersed after being eaten by birds."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "classification",
+      "heading": "Scientific classification",
+      "paragraphs": [
+        "English Ivy (Hedera helix) belongs to the family Araliaceae in the order Apiales. Its scientific classification is listed below."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "habitat",
+      "heading": "Habitat and distribution",
+      "paragraphs": [
+        "The range of Hedera helix is from Ireland northeast to southern Scandinavia, south to Portugal, and east to Ukraine, Iran and northern Turkey. In Britain, it is very common and widespread, but absent from the Isle of Man and Channel Islands.",
+        "The northern and eastern limits are at about the −2 °C (28 °F) winter isotherm, while to the west and southwest, it is replaced by other species of ivy. Hedera helix itself is much more winter-hardy and survives temperatures of −23.3 °C (−9.9 °F) (USDA Zone 6a) and above.",
+        "Like other exotic species, H. helix has predominantly been spread by human action. H. helix is labeled as an invasive species in parts of the world."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Atlas",
+        "buttonLabel": "Full Habitat & Distribution guide for English Ivy",
+        "url": "https://atlas.plantipedia.org/species/english-ivy",
+        "live": false,
+        "summary": "Native range maps, climate suitability zones, soil ecology, and global distribution history for English Ivy."
+      }
+    },
+    {
+      "id": "uses",
+      "heading": "Uses and importance",
+      "paragraphs": [
+        "H. helix berries are somewhat poisonous to humans. The leaves can cause severe contact dermatitis in some people. People who have this allergy (strictly a type IV hypersensitivity) are also likely to react to carrots and other members of the Apiaceae family as they contain the same allergen, falcarinol.",
+        "Owing to the large number of saponins in the leaves and fruits of H. helix, it is mildly poisonous to animals like rabbits and can lead to anemia."
+      ],
+      "bullets": [
+        "Extracts from H. helix are used in some cough supressant preparations.",
+        "Extract of H. helix is effective in resisting fire blight.",
+        "It has been observed to significantly inhibit the fire blight pathogen Erwinia amylovora for up to 7 days, with efficacy similar to that achieved by applying acibenzolar-S-methyl.",
+        "When used as a building façade, ivy provides both insulation and weather protection.",
+        "Its roots dry the soil due to frequent need for water, inhibiting moisture on walls, but its robust self-climbing rootlets can be problematic if not managed correctly, causing damage to mortar and leaving permanent gaps on surfaces."
+      ],
+      "topicLink": {
+        "siteName": "Herbal & Uses",
+        "buttonLabel": "Full Uses & Ethnobotany article on English Ivy",
+        "url": "https://uses.plantipedia.org/species/english-ivy",
+        "live": false,
+        "summary": "Cultural history, horticultural roles, documented traditional uses, and practical safety guidance for English Ivy."
+      }
+    },
+    {
+      "id": "cultivation",
+      "heading": "Cultivation and care",
+      "paragraphs": [
+        "H. helix is widely cultivated as an ornamental plant. Within its native range, the species is greatly valued for attracting wildlife. The flowers are visited by over 70 species of nectar-feeding insects, and the berries eaten by at least 16 species of birds. The foliage provides dense evergreen shelter, and is also browsed by deer.",
+        "In Europe, it is frequently planted to cover walls and the Bavarian government recommends growing it on buildings for its ability to cool the interior in summer, while providing insulation in winter, as well as protecting the covered building from soil moisture, temperature fluctuations and direct exposure to heavy weather. Further uses include weed suppression in plantings, beautifying unsightly facades and providing additional green by growing on tree trunks."
+      ],
+      "bullets": [
+        "However, H. helix can be problematic.",
+        "It is a fast-growing, self-clinging climber that is capable of causing damage to brickwork, guttering, etc., and hiding potentially serious structural faults, as well as harbouring unwelcome pests.",
+        "Careful planning and placement are essential."
+      ],
+      "topicLink": {
+        "siteName": "Plantipedia Grow",
+        "buttonLabel": "Full Cultivation & Care guide for English Ivy",
+        "url": "https://grow.plantipedia.org/species/english-ivy",
+        "live": false,
+        "summary": "Detailed watering cadence, soil recipes, fertilizer schedules, pruning calendars, and propagation methods for English Ivy."
+      }
+    },
+    {
+      "id": "facts",
+      "heading": "Interesting facts",
+      "paragraphs": [],
+      "bullets": [
+        "The genus name Hedera is the Classical Latin word for 'ivy', which is cognate with Greek χανδάνω (khandánō) 'to get, grasp', both deriving ultimately from Proto-Indo-European *gʰed(h)- 'to seize, grasp, take'.",
+        "The specific epithet helix was borrowed into Latin from Ancient Greek ἕλιξ (helix), 'helix', 'spiral'..",
+        "The binomial in its entirety thus has the meaning \"the clinging plant that coils in spirals (helices)\".",
+        "Over 30 cultivars have been selected for leaf traits such as yellow, white, variegated (e.g. 'Glacier'), and deeply lobed (e.g. 'Sagittifolia'), and other traits like purple stems and slow, dwarfed growth.",
+        "The following 16 cultivars have gained the Royal Horticultural Society's Award of Garden Merit:"
+      ]
+    }
+  ],
+  "relatedSlugs": [
+    "heartleaf-philodendron",
+    "bird-nest-fern",
+    "satin-pothos"
+  ]
+}

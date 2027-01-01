@@ -1,0 +1,146 @@
+{
+  "schemaVersion": "2.0",
+  "slug": "rose-apple",
+  "legacyId": 272,
+  "status": "published",
+  "inMyGarden": false,
+  "updatedAt": "2027-01-01",
+  "names": {
+    "common": "Rose Apple",
+    "scientific": "Syzygium jambos",
+    "synonyms": [
+      "jamrul",
+      "Malabar plum"
+    ]
+  },
+  "classification": {
+    "Kingdom": "Plantae",
+    "Clade": "Eudicots",
+    "Order": "Myrtales",
+    "Family": "Myrtaceae",
+    "Genus": "Syzygium",
+    "Species": "Syzygium jambos"
+  },
+  "category": "Fruit Tree",
+  "groups": [
+    "fruit-plants",
+    "trees-palms"
+  ],
+  "featured": false,
+  "summary": "Syzygium jambos is a species of rose apple originating in Southeast Asia and occurring widely elsewhere, having been introduced as an ornamental and fruit tree.",
+  "theme": {
+    "accent": "#c26b0c",
+    "surface": "#fef5e8",
+    "ink": "#5c2f05"
+  },
+  "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Rose-apple_seeds.jpg/960px-Rose-apple_seeds.jpg",
+  "images": [
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Rose-apples%2C_ripe.jpg/960px-Rose-apples%2C_ripe.jpg",
+      "alt": "Rose Apple (Syzygium jambos) — Rose-apples, ripe",
+      "caption": "Rose-apples, ripe"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Syzygium_jambos_Foliage_and_fruit_IMG_4901.JPG/960px-Syzygium_jambos_Foliage_and_fruit_IMG_4901.JPG",
+      "alt": "Rose Apple (Syzygium jambos) — Syzygium jambos Foliage and fruit",
+      "caption": "Syzygium jambos Foliage and fruit"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/Syzygium_jambos_Fruit_and_seeds_IMG_4906.JPG/960px-Syzygium_jambos_Fruit_and_seeds_IMG_4906.JPG",
+      "alt": "Rose Apple (Syzygium jambos) — Syzygium jambos Fruit and seeds",
+      "caption": "Syzygium jambos Fruit and seeds"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Syzygium_jambos.JPG/960px-Syzygium_jambos.JPG",
+      "alt": "Rose Apple (Syzygium jambos) — Syzygium jambos",
+      "caption": "Syzygium jambos"
+    }
+  ],
+  "quickFacts": {
+    "Family": "Myrtaceae",
+    "Plant type": "Fruit-bearing tree",
+    "Native range": "Indochina (Cambodia, Laos",
+    "Genus": "Syzygium",
+    "Scientific name": "Syzygium jambos",
+    "Known aliases": "jamrul, Malabar plum"
+  },
+  "sections": [
+    {
+      "id": "introduction",
+      "heading": "Introduction",
+      "paragraphs": [
+        "Syzygium jambos is a species of rose apple originating in Southeast Asia and occurring widely elsewhere, having been introduced as an ornamental and fruit tree."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "description",
+      "heading": "Botanical description",
+      "paragraphs": [
+        "Syzygium jambos is a large evergreen shrub or small-to-medium-sized tree, typically 3 to 15 metres (10 to 49 feet) high, with a tendency to low branching. Its leaves and twigs are glabrous and the bark, though dark brown, is fairly smooth too, with little relief or texture. The leaves are lanceolate, 2 to 4 centimetres (3⁄4 to 1+5⁄8 inches) broad, 10 to 20 cm (4 to 8 in) long, pointed, base cuneate with hardly any petiole, lively red when growing, but dark, glossy green on attaining full size. The flowers are in small terminal clusters, white or greenish white, the long, numerous stamens giving them a diameter of 5–8 cm (2–3+1⁄4 in). In temperate regions the tree is summer-flowering.",
+        "The fruit is shaped like some kinds of guava; in fact, the fruit is so like the guava in appearance that people unfamiliar with it may mistake it for a guava on sight. However, the fragrance, flavour and texture are different, and instead of containing dozens of small, hard seeds set in a jelly-like tissue, as a guava does, the fruit of S. jambos usually contains one or two large, unarmoured seeds about 1 cm in diameter, lying loose in a slightly fluffy cavity when ripe. Shaking a fruit to feel whether the seeds rattle, gives some indication whether it is ripe. The skin is thin and waxy. The flowers are described by some as fragrant, though this appears to be a variable attribute."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "classification",
+      "heading": "Scientific classification",
+      "paragraphs": [
+        "Rose Apple (Syzygium jambos) belongs to the family Myrtaceae in the order Myrtales. Its scientific classification is listed below."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "habitat",
+      "heading": "Habitat and distribution",
+      "paragraphs": [
+        "Syzygium jambos is native to Indochina (Cambodia, Laos, Myanmar, Thailand, and Vietnam), western Malesia (Peninsular Malaysia, Borneo, Sumatra, and the Lesser Sunda Islands), and southern Yunnan in south-central China.",
+        "It has also been introduced widely on every continent except Antarctica, and it has become established and invasive in several regions. Concern has been expressed because of the threat to various ecosystems, including those on several Hawaiian islands, Réunion, Pitcairn, the Galápagos Islands, parts of Australia and the warmer regions of the Americas. However, in Hawaii, it has been almost wiped out by the introduced rust Puccinia psidii."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Atlas",
+        "buttonLabel": "Full Habitat & Distribution guide for Rose Apple",
+        "url": "https://atlas.plantipedia.org/species/rose-apple",
+        "live": false,
+        "summary": "Native range maps, climate suitability zones, soil ecology, and global distribution history for Rose Apple."
+      }
+    },
+    {
+      "id": "uses",
+      "heading": "Uses and importance",
+      "paragraphs": [
+        "Rich in vitamin C, the fruit can be eaten raw or cooked in various regional recipes. In South-East Asian countries, rose apple fruit is frequently served with spiced sugar.",
+        "The wood is dense and accordingly is used as a source of charcoal."
+      ],
+      "bullets": [
+        "The tree is variously rich in tannins that are of some antimicrobial interest.",
+        "Some parts of the tree are used in regional traditional medicine."
+      ],
+      "topicLink": {
+        "siteName": "Herbal & Uses",
+        "buttonLabel": "Full Uses & Ethnobotany article on Rose Apple",
+        "url": "https://uses.plantipedia.org/species/rose-apple",
+        "live": false,
+        "summary": "Cultural history, horticultural roles, documented traditional uses, and practical safety guidance for Rose Apple."
+      }
+    },
+    {
+      "id": "facts",
+      "heading": "Interesting facts",
+      "paragraphs": [],
+      "bullets": [
+        "The tree has variously been allocated to the genus Jambosa, Eugenia and Syzygium, where it now seems to have been permanently accepted.",
+        "There have been a few species ascribed to it, but currently several varieties with various fruit colours all are recognised as Syzygium jambos.",
+        "Syzygium jambos has several common names, reflecting the large number of regions in which it occurs as a garden or fruit tree or as an invader.",
+        "The names include ಪನ್ನೇರಳೆ, Guljamun, madhura nelli, Malabar Plum, Panineer Champakka, Mountain Apple (champoo), chom pu or chom-phu.",
+        "Terms like \"plum rose\", \"water apple\", \"pera de agua\", \"Cloud apple\", \"Wax apple\", \"Malay apple\", \"jambrosade\", \"PauTêe\"(Penang Hokkien spelled with Taiwanese Romanisation System), \"pomarrosa\", or the English equivalent, \"rose apple\"."
+      ]
+    }
+  ],
+  "relatedSlugs": [
+    "mango",
+    "peach",
+    "plum"
+  ]
+}

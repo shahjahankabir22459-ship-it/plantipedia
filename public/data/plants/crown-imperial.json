@@ -1,0 +1,130 @@
+{
+  "schemaVersion": "2.0",
+  "slug": "crown-imperial",
+  "legacyId": 144,
+  "status": "published",
+  "inMyGarden": false,
+  "updatedAt": "2027-01-01",
+  "names": {
+    "common": "Crown Imperial",
+    "scientific": "Fritillaria imperialis",
+    "synonyms": [
+      "kaiser crown"
+    ]
+  },
+  "classification": {
+    "Kingdom": "Plantae",
+    "Clade": "Monocots",
+    "Order": "Liliales",
+    "Family": "Liliaceae",
+    "Genus": "Fritillaria",
+    "Species": "Fritillaria imperialis"
+  },
+  "category": "Flowering Plant",
+  "groups": [
+    "flowering-plants"
+  ],
+  "featured": false,
+  "summary": "Fritillaria imperialis, the crown imperial, imperial fritillary or Kaiser's crown, is a species of flowering plant in the lily family Liliaceae, native to a wide stretch of Asia including Turkey, Iran (e.g. Kurdistan), Iraq, Afghanistan, Pakistan, Northern India, and the Himalayan foothills.",
+  "theme": {
+    "accent": "#be123c",
+    "surface": "#fff1f3",
+    "ink": "#59081d"
+  },
+  "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Crown_imperial_with_tulips_at_Keukenhof_Tulip_Garden.jpg/960px-Crown_imperial_with_tulips_at_Keukenhof_Tulip_Garden.jpg",
+  "images": [
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Fritillaria_Imperialis_Iran.jpg/960px-Fritillaria_Imperialis_Iran.jpg",
+      "alt": "Crown Imperial (Fritillaria imperialis) — Fritillaria Imperialis Iran",
+      "caption": "Fritillaria Imperialis Iran"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/Fritillaria_imperialis3.JPG/960px-Fritillaria_imperialis3.JPG",
+      "alt": "Crown Imperial (Fritillaria imperialis) — Fritillaria imperialis3",
+      "caption": "Fritillaria imperialis3"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/2008-04-23_Berlin_Schlosspark_Charlottenburg_Fritillaria_imperialis.jpg/960px-2008-04-23_Berlin_Schlosspark_Charlottenburg_Fritillaria_imperialis.jpg",
+      "alt": "Crown Imperial (Fritillaria imperialis) — Berlin Schlosspark Charlottenburg Fritillaria imperialis",
+      "caption": "Berlin Schlosspark Charlottenburg Fritillaria imperialis"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Corona_imperial_%28Fritillaria_imperialis%29%2C_Jard%C3%ADn_Bot%C3%A1nico%2C_M%C3%BAnich%2C_Alemania_2012-04-21%2C_DD_01.JPG/960px-Corona_imperial_%28Fritillaria_imperialis%29%2C_Jard%C3%ADn_Bot%C3%A1nico%2C_M%C3%BAnich%2C_Alemania_2012-04-21%2C_DD_01.JPG",
+      "alt": "Crown Imperial (Fritillaria imperialis) — Corona imperial (Fritillaria imperialis), Jardín Botánico, Múnich, Alemania…",
+      "caption": "Corona imperial (Fritillaria imperialis), Jardín Botánico, Múnich, Alemania…"
+    }
+  ],
+  "quickFacts": {
+    "Family": "Liliaceae",
+    "Plant type": "Flowering perennial or annual herb",
+    "Native range": "A wide stretch of Asia",
+    "Genus": "Fritillaria",
+    "Scientific name": "Fritillaria imperialis",
+    "Known aliases": "kaiser crown"
+  },
+  "sections": [
+    {
+      "id": "introduction",
+      "heading": "Introduction",
+      "paragraphs": [
+        "Fritillaria imperialis, the crown imperial, imperial fritillary or Kaiser's crown, is a species of flowering plant in the lily family Liliaceae, native to a wide stretch of Asia including Turkey, Iran (e.g. Kurdistan), Iraq, Afghanistan, Pakistan, Northern India, and the Himalayan foothills. It is also widely cultivated as an ornamental and reportedly naturalized in Austria, Sicily, and Washington State, US. The common names and the epithet \"imperialis\", literally \"of the emperor\", refer to the large circle of golden flowers, reminiscent of an emperor's crown."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "description",
+      "heading": "Botanical description",
+      "paragraphs": [
+        "Fritillaria imperialis grows to about 1 m (3 ft) in height, and bears lance-shaped, glossy leaves at intervals along the stem. It bears a prominent whorl of downward facing flowers at the top of the stem, topped by a 'crown' of small leaves, hence the name. While the wild form is usually orange-red, various colours are found in cultivation, ranging from nearly a true scarlet through oranges to yellow. The pendulous flowers make a bold statement in the late spring garden; in the northern hemisphere, flowering takes place in late spring, accompanied by a distinctly foxy odour that repels mice, moles and other small animals."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "classification",
+      "heading": "Scientific classification",
+      "paragraphs": [
+        "Crown Imperial (Fritillaria imperialis) belongs to the family Liliaceae in the order Liliales. Its scientific classification is listed below.",
+        "A few names have been coined for taxa once considered as belonging to Fritillaria imperialis but now regarded as distinct species:"
+      ],
+      "bullets": []
+    },
+    {
+      "id": "ecology",
+      "heading": "Ecology and reproduction",
+      "paragraphs": [
+        "F. imperialis is a bird-pollinated species, with adaptations for ornithophily by passerine birds. It is not known what species pollinate it in its native range. However, pollination has been observed in its introduced European range, including Eurasian blue tits, great tits, willow warblers, Eurasian blackcap, and garden warblers. This makes it a rare example of ornithophily at northern latitudes. On the other hand, some other bird species nectar rob instead of pollinating, and bumblebees are ineffective pollinators despite visiting the flowers for nectar."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Origins",
+        "buttonLabel": "Explore Evolution & Ecology of Crown Imperial",
+        "url": "https://shahjahankabir22459-ship-it.github.io/plantipedia-origin/",
+        "live": true,
+        "summary": "Pollination relationships, ecological niches, and the deep evolutionary story connecting Crown Imperial to early plant lineages."
+      }
+    },
+    {
+      "id": "cultivation",
+      "heading": "Cultivation and care",
+      "paragraphs": [
+        "The species and the yellow-flowered 'Maximea Lutea' have both gained the Royal Horticultural Society's Award of Garden Merit. Other cultivars in shades of red, yellow and orange, are available.",
+        "Like other members of the lily family, F. imperialis is susceptible to depredation by the scarlet lily beetle (Lilioceris lilii)."
+      ],
+      "bullets": [
+        "F. imperialis is easy to grow in well-drained soil in a sunny site.",
+        "The plant is drought tolerant, and bulbs should be planted in the early autumn.",
+        "Note that bulbs do not like to be out in the air for long."
+      ],
+      "topicLink": {
+        "siteName": "Plantipedia Grow",
+        "buttonLabel": "Full Cultivation & Care guide for Crown Imperial",
+        "url": "https://grow.plantipedia.org/species/crown-imperial",
+        "live": false,
+        "summary": "Detailed watering cadence, soil recipes, fertilizer schedules, pruning calendars, and propagation methods for Crown Imperial."
+      }
+    }
+  ],
+  "relatedSlugs": [
+    "peony"
+  ]
+}

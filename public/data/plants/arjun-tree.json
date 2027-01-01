@@ -1,0 +1,142 @@
+{
+  "schemaVersion": "2.0",
+  "slug": "arjun-tree",
+  "legacyId": 284,
+  "status": "published",
+  "inMyGarden": false,
+  "updatedAt": "2027-01-01",
+  "names": {
+    "common": "Arjun Tree",
+    "scientific": "Terminalia arjuna",
+    "synonyms": [
+      "arjuna"
+    ]
+  },
+  "classification": {
+    "Kingdom": "Plantae",
+    "Clade": "Eudicots",
+    "Order": "Myrtales",
+    "Family": "Combretaceae",
+    "Genus": "Terminalia",
+    "Species": "Terminalia arjuna"
+  },
+  "category": "Medicinal Tree",
+  "groups": [
+    "trees-palms",
+    "herbs-shrubs"
+  ],
+  "featured": false,
+  "summary": "Terminalia arjuna is a tree of the genus Terminalia. It is commonly known as arjuna or arjun tree in English.",
+  "theme": {
+    "accent": "#166534",
+    "surface": "#edf7f0",
+    "ink": "#0c3b1e"
+  },
+  "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Arjuna_fruits%28Dried%29.jpg/960px-Arjuna_fruits%28Dried%29.jpg",
+  "images": [
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Pollen_grains_of_Terminalia_arjuna.jpg/960px-Pollen_grains_of_Terminalia_arjuna.jpg",
+      "alt": "Arjun Tree (Terminalia arjuna) — Pollen grains of Terminalia arjuna",
+      "caption": "Pollen grains of Terminalia arjuna"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Terminalia_arjuna.jpg/960px-Terminalia_arjuna.jpg",
+      "alt": "Arjun Tree (Terminalia arjuna) — Terminalia arjuna",
+      "caption": "Terminalia arjuna"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Terminalia_arjuna_trunk_03_by_Line1.JPG/960px-Terminalia_arjuna_trunk_03_by_Line1.JPG",
+      "alt": "Arjun Tree (Terminalia arjuna) — Terminalia arjuna trunk 03 by Line1",
+      "caption": "Terminalia arjuna trunk 03 by Line1"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Inflorescence_of_Terminalia_arjuna.jpg/960px-Inflorescence_of_Terminalia_arjuna.jpg",
+      "alt": "Arjun Tree (Terminalia arjuna) — Inflorescence of Terminalia arjuna",
+      "caption": "Inflorescence of Terminalia arjuna"
+    }
+  ],
+  "quickFacts": {
+    "Family": "Combretaceae",
+    "Plant type": "Aromatic and medicinal tree",
+    "Genus": "Terminalia",
+    "Scientific name": "Terminalia arjuna",
+    "Known aliases": "arjuna"
+  },
+  "sections": [
+    {
+      "id": "introduction",
+      "heading": "Introduction",
+      "paragraphs": [
+        "Terminalia arjuna is a tree of the genus Terminalia. It is commonly known as arjuna or arjun tree in English. It is used as a traditional medicinal plant."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "description",
+      "heading": "Botanical description",
+      "paragraphs": [
+        "T. arjuna grows to about 20–25 metres tall; usually has a buttressed trunk, and forms a wide canopy at the crown, from which branches drop downwards. It has oblong, conical leaves which are green on the top and brown below; smooth, grey bark; it has pale yellow flowers which appear between March and June; its glabrous, 2.5 to 5 cm fibrous woody fruit, divided into five wings, appears between September and November.",
+        "The tree does not suffer from any major diseases or any deadly pest infestation, but it is susceptible to Phyllactinia terminale and rot due to polystictus affinis."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "classification",
+      "heading": "Scientific classification",
+      "paragraphs": [
+        "Arjun Tree (Terminalia arjuna) belongs to the family Combretaceae in the order Myrtales. Its scientific classification is listed below."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "habitat",
+      "heading": "Habitat and distribution",
+      "paragraphs": [
+        "The arjuna is seen across the Indian subcontinent, and usually found growing on river banks or near dry river beds in Uttar Pradesh, Bihar, Maharashtra, Madhya Pradesh, West Bengal, Odisha and south and central India, Karachi Pakistan along with Sri Lanka, Bangladesh, and Myanmar. It has also been planted in Malaysia, Indonesia and Kenya."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Atlas",
+        "buttonLabel": "Full Habitat & Distribution guide for Arjun Tree",
+        "url": "https://atlas.plantipedia.org/species/arjun-tree",
+        "live": false,
+        "summary": "Native range maps, climate suitability zones, soil ecology, and global distribution history for Arjun Tree."
+      }
+    },
+    {
+      "id": "ecology",
+      "heading": "Ecology and reproduction",
+      "paragraphs": [
+        "The arjuna is considered a keystone species in riparian forests of southern India, providing nesting habitat for species including Malabar giant squirrels and critically endangered white-rumped vultures. Dead trunks host termites, which in turn feed sloth bears."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Origins",
+        "buttonLabel": "Explore Evolution & Ecology of Arjun Tree",
+        "url": "https://shahjahankabir22459-ship-it.github.io/plantipedia-origin/",
+        "live": true,
+        "summary": "Pollination relationships, ecological niches, and the deep evolutionary story connecting Arjun Tree to early plant lineages."
+      }
+    },
+    {
+      "id": "uses",
+      "heading": "Uses and importance",
+      "paragraphs": [
+        "The arjuna is one of the species whose leaves are fed on by the Antheraea paphia moth which produces the tassar silk, a wild silk of commercial importance."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Herbal & Uses",
+        "buttonLabel": "Full Uses & Ethnobotany article on Arjun Tree",
+        "url": "https://uses.plantipedia.org/species/arjun-tree",
+        "live": false,
+        "summary": "Cultural history, horticultural roles, documented traditional uses, and practical safety guidance for Arjun Tree."
+      }
+    }
+  ],
+  "relatedSlugs": [
+    "baobab",
+    "boxwood",
+    "coconut"
+  ]
+}

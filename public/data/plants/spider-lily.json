@@ -1,0 +1,122 @@
+{
+  "schemaVersion": "2.0",
+  "slug": "spider-lily",
+  "legacyId": 204,
+  "status": "published",
+  "inMyGarden": false,
+  "updatedAt": "2027-01-01",
+  "names": {
+    "common": "Spider Lily",
+    "scientific": "Hymenocallis littoralis",
+    "synonyms": [
+      "beach spider lily"
+    ]
+  },
+  "classification": {
+    "Kingdom": "Plantae",
+    "Clade": "Monocots",
+    "Order": "Asparagales",
+    "Family": "Amaryllidaceae",
+    "Genus": "Hymenocallis",
+    "Species": "Hymenocallis littoralis"
+  },
+  "category": "Flowering Plant",
+  "groups": [
+    "flowering-plants"
+  ],
+  "featured": false,
+  "summary": "Hymenocallis littoralis, commonly known as the beach spider lily or lirio de playa, is a species of plant in the amaryllis family Amaryllidaceae. It is native to warmer coastal regions of Latin America and a widely cultivated and naturalized plant in many tropical countries.",
+  "theme": {
+    "accent": "#be123c",
+    "surface": "#fff1f3",
+    "ink": "#59081d"
+  },
+  "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Flowers_of_Hymenocallis_littoralis_%28beach_spider_lily%29_in_West_Bengal%2C_India.jpg/960px-Flowers_of_Hymenocallis_littoralis_%28beach_spider_lily%29_in_West_Bengal%2C_India.jpg",
+  "images": [
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Amaryllidaceae_Spider_Lily.jpg/960px-Amaryllidaceae_Spider_Lily.jpg",
+      "alt": "Spider Lily (Hymenocallis littoralis) — Amaryllidaceae Spider Lily",
+      "caption": "Amaryllidaceae Spider Lily"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Fraser_Island_wildflower.jpg/960px-Fraser_Island_wildflower.jpg",
+      "alt": "Spider Lily (Hymenocallis littoralis) — Fraser Island wildflower",
+      "caption": "Fraser Island wildflower"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Lycoris_radiata_Higanbana_in_a_woods.jpg/960px-Lycoris_radiata_Higanbana_in_a_woods.jpg",
+      "alt": "Spider Lily (Hymenocallis littoralis) — Lycoris radiata Higanbana in a woods",
+      "caption": "Lycoris radiata Higanbana in a woods"
+    }
+  ],
+  "quickFacts": {
+    "Family": "Amaryllidaceae",
+    "Plant type": "Flowering perennial or annual herb",
+    "Native range": "Belize, Brazil",
+    "Genus": "Hymenocallis",
+    "Scientific name": "Hymenocallis littoralis",
+    "Known aliases": "beach spider lily"
+  },
+  "sections": [
+    {
+      "id": "introduction",
+      "heading": "Introduction",
+      "paragraphs": [
+        "Hymenocallis littoralis, commonly known as the beach spider lily or lirio de playa, is a species of plant in the amaryllis family Amaryllidaceae. It is native to warmer coastal regions of Latin America and a widely cultivated and naturalized plant in many tropical countries."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "description",
+      "heading": "Botanical description",
+      "paragraphs": [
+        "Hymenocallis littoralis is a bulbous perennial herb. It ranges in height from 60–70 cm (24–28 in). The bulb is 7–10 cm (2.8–3.9 in) diameter. With age, the bulb develops a neck that reaches 4–5 cm (1.6–2.0 in) diameter. The flowers are large, white, vanilla scented, and sessile. The tepals are adnate (attached to) the staminal cup. Each flower tube is 14–17 cm (5.5–6.7 in) long or longer. Perhaps its most curious feature is that its seeds are succulent, being up to ninety percent water by weight."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "classification",
+      "heading": "Scientific classification",
+      "paragraphs": [
+        "Spider Lily (Hymenocallis littoralis) belongs to the family Amaryllidaceae in the order Asparagales. Its scientific classification is listed below."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "habitat",
+      "heading": "Habitat and distribution",
+      "paragraphs": [
+        "Hymenocallis littoralis is regarded as native to Belize, Brazil, Colombia, Costa Rica, Honduras, Mexico, Nicaragua, Panama, Peru and Venezuela. It is considered naturalized in Angola, the Bismarck Archipelago, Cameroon, Cape Verde, the Caroline Islands, the Central African Republic, the Chagos Archipelago, Ecuador, Equatorial Guinea, Fiji, French Guiana, The Gambia, the Gilbert Islands, Guinea, Guinea-Bissau, the Gulf of Guinea Islands, Hawaii, India, Java, the Line Islands, Marianas, Marquesas, the Marshall Islands, Mauritius, Nauru, Nigeria, Niue, Ogasawara-shoto, the Philippines, Samoa, the Seychelles, the Society Islands, Sri Lanka, Suriname, Tonga, Wake Island, Malaysia, Zaire and Zambia."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Atlas",
+        "buttonLabel": "Full Habitat & Distribution guide for Spider Lily",
+        "url": "https://atlas.plantipedia.org/species/spider-lily",
+        "live": false,
+        "summary": "Native range maps, climate suitability zones, soil ecology, and global distribution history for Spider Lily."
+      }
+    },
+    {
+      "id": "cultivation",
+      "heading": "Cultivation and care",
+      "paragraphs": [
+        "Hymenocallis littoralis is often grown as an ornamental. It requires sunlight to partial shade for proper growth and blooms from mid-summer to late autumn with white flowers. It may be grown aquatically.",
+        "Hymenocallis littoralis is included in the Tasmanian Fire Service's list of low flammability plants, indicating that it is suitable for growing within a building protection zone."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Grow",
+        "buttonLabel": "Full Cultivation & Care guide for Spider Lily",
+        "url": "https://grow.plantipedia.org/species/spider-lily",
+        "live": false,
+        "summary": "Detailed watering cadence, soil recipes, fertilizer schedules, pruning calendars, and propagation methods for Spider Lily."
+      }
+    }
+  ],
+  "relatedSlugs": [
+    "periwinkle",
+    "tuberose",
+    "bleeding-heart"
+  ]
+}

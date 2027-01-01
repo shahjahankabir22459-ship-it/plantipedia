@@ -1,0 +1,174 @@
+{
+  "schemaVersion": "2.0",
+  "slug": "yew",
+  "legacyId": 350,
+  "status": "published",
+  "inMyGarden": false,
+  "updatedAt": "2027-01-01",
+  "names": {
+    "common": "Yew",
+    "scientific": "Taxus baccata",
+    "synonyms": [
+      "English yew",
+      "European yew"
+    ]
+  },
+  "classification": {
+    "Kingdom": "Plantae",
+    "Clade": "Gymnosperms",
+    "Order": "Pinales",
+    "Family": "Taxaceae",
+    "Genus": "Taxus",
+    "Species": "Taxus baccata"
+  },
+  "category": "Tree",
+  "groups": [
+    "trees-palms"
+  ],
+  "featured": false,
+  "summary": "Taxus baccata is a species of coniferous tree in the family Taxaceae. It is the tree originally known as yew, though to distinguish it from related species it is sometimes called common yew, European yew, or, in North America, English yew.",
+  "theme": {
+    "accent": "#166534",
+    "surface": "#edf7f0",
+    "ink": "#0c3b1e"
+  },
+  "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Taxus_baccata_MHNT.jpg/960px-Taxus_baccata_MHNT.jpg",
+  "images": [
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Taxus_baccata_MHNT_coupe_%28cropped%29.jpg/960px-Taxus_baccata_MHNT_coupe_%28cropped%29.jpg",
+      "alt": "Yew (Taxus baccata) — Taxus baccata MHNT coupe (cropped)",
+      "caption": "Taxus baccata MHNT coupe (cropped)"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Taxus_baccata_MHNT_flowers_male.jpg/960px-Taxus_baccata_MHNT_flowers_male.jpg",
+      "alt": "Yew (Taxus baccata) — Taxus baccata MHNT flowers male",
+      "caption": "Taxus baccata MHNT flowers male"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Taxus_baccata_MHNT_seed.jpg/960px-Taxus_baccata_MHNT_seed.jpg",
+      "alt": "Yew (Taxus baccata) — Taxus baccata MHNT seed",
+      "caption": "Taxus baccata MHNT seed"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/Taxusvruchten.JPG/960px-Taxusvruchten.JPG",
+      "alt": "Yew (Taxus baccata) — Taxusvruchten",
+      "caption": "Taxusvruchten"
+    }
+  ],
+  "quickFacts": {
+    "Family": "Taxaceae",
+    "Plant type": "Woody tree",
+    "Native range": "All countries of Europe (except Iceland), the Caucasus",
+    "Genus": "Taxus",
+    "Scientific name": "Taxus baccata",
+    "Known aliases": "English yew, European yew"
+  },
+  "sections": [
+    {
+      "id": "introduction",
+      "heading": "Introduction",
+      "paragraphs": [
+        "Taxus baccata is a species of coniferous tree in the family Taxaceae. It is the tree originally known as yew, though to distinguish it from related species it is sometimes called common yew, European yew, or, in North America, English yew. It is a woodland tree in its native range, which spans much of Europe and parts of West Asia, the Caucasus and Northwest Africa. All parts of the plant except the fleshy aril are poisonous, with toxins that can be absorbed through inhalation, ingestion, and transpiration through the skin.",
+        "The wood has been prized for making longbows and for musical instruments such as lutes. Yews are often grown as ornamental trees, hedges or topiaries, including in churchyards, where they sometimes reach great age; many explanations have been given for this planting, especially that the yew is associated with death, immortality, and rebirth. Some place names derive from the Proto-Celtic *eburos, but scholars disagree as to whether this meant the yew tree."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "description",
+      "heading": "Botanical description",
+      "paragraphs": [
+        "Yews are small to medium-sized trees, growing up to 10–20 metres (35–65 ft) or exceptionally 28 m (92 ft) tall, with a trunk up to 2 m (6+1⁄2 ft) or exceptionally 4 m (13 ft) in diameter. The bark is thin, scaly reddish-brown, and comes off in small flakes aligned with the stem. The leaves are flat, dark green, 1–4 centimetres (1⁄2–1+1⁄2 in) long, 2–3 millimetres (1⁄16–1⁄8 in) broad, and arranged spirally on the stem, but with the leaf bases twisted to align the leaves in two flat rows on either side of the stem, except on erect leading shoots where the spiral arrangement is more obvious.",
+        "The seed cones are modified, each cone containing a single seed, which is 4–7 mm (3⁄16–1⁄4 in) long and almost surrounded by a fleshy scale which develops into a soft, bright red berry-like aril. The aril is 8–15 mm (5⁄16–9⁄16 in) long and wide and open at the end. The arils mature 6 to 9 months after pollination.",
+        "The aril is gelatinous and very sweet tasting. The male cones are globose, 3–6 mm (1⁄8–1⁄4 in) in diameter, and shed their pollen in early spring. Yews are mostly dioecious with male and female cones on separate trees, but occasional individuals can be variably monoecious, or change sex with time.",
+        "Wood from the yew is a closed-pore softwood, similar to cedar and pine. Easy to work, it is among the hardest of the softwoods, yet it possesses a remarkable elasticity, making it ideal for products that require springiness, such as bows. The wood is esteemed for cabinetry and tool handles. The hard, slow-growing wood also finds use in gates, furniture, parquet floors, and paneling. Its typical burls and contorted growth, with intricate multicolored patterns, make it attractive for carving and woodturning, but also make the wood unsuited for construction."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "classification",
+      "heading": "Scientific classification",
+      "paragraphs": [
+        "Yew (Taxus baccata) belongs to the family Taxaceae in the order Pinales. Its scientific classification is listed below.",
+        "The species Taxus baccata was first described in 1753 by Carl Linnaeus in his Species Plantarum. The name remains accepted, despite the many descriptions by later taxonomists, resulting in 108 synonyms. Linnaeus created the generic name Taxus, perhaps from the Greek toxon, a bow."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "habitat",
+      "heading": "Habitat and distribution",
+      "paragraphs": [
+        "The yew is native to all countries of Europe (except Iceland), the Caucasus, and beyond from Turkey eastwards to northern Iran. Its range extends south to Morocco and Algeria in North Africa, and parts of Southwest and South Asia. A few populations are present in the archipelagos of the Azores and Madeira. The limit of its northern Scandinavian distribution is its sensitivity to frost, with global warming predicted to allow its spread inland. It has been introduced elsewhere, including the United States.",
+        "The yew's richest central European populations are in Swiss yew-beech woodlands, on cool, steep marl slopes up to 1,400 metres (4,600 ft) in elevation in the Jura Mountains and Alpine foothills. In the UK it grows best on steep slopes of the chalk downs, forming extensive stands invading the grassland outside the beech woods. In more continental climates of Europe it fares better in mixed forests of both coniferous and mixed broadleaf-conifer composition. Under its evergreen shade, no other plants can grow.",
+        "The species prefers steep rocky calcareous slopes. It rarely develops beyond saplings on acid soil when under a forest canopy, but is tolerant of soil pH when planted by humans, such as their traditional placement in churchyards and cemeteries, where some of the largest and oldest trees in northwestern Europe are found. It grows well in well-drained soils, tolerating nearly any soil type, typically humus and base-rich soils, but also on rendzina and sand soils given adequate moisture. They can survive temporary flooding and moderate droughts. Roots can penetrate extremely compressed soils, such as on rocky terrain and vertical cliff faces.",
+        "The arils are eaten by birds, which disperse the hard seeds undamaged in their droppings. Although they contain toxins, the kernels are extracted and eaten by some birds, such as hawfinches, greenfinches, and great tits."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Atlas",
+        "buttonLabel": "Full Habitat & Distribution guide for Yew",
+        "url": "https://atlas.plantipedia.org/species/yew",
+        "live": false,
+        "summary": "Native range maps, climate suitability zones, soil ecology, and global distribution history for Yew."
+      }
+    },
+    {
+      "id": "uses",
+      "heading": "Uses and importance",
+      "paragraphs": [
+        "The entire plant is poisonous, with the exception of the aril (the red flesh of the \"berry\" covering the seed). Yews contain numerous toxic compounds, including alkaloids, ephedrine, nitriles, and essential oil. The most important toxins are taxine alkaloids; these are cardiotoxic compounds which act via calcium and sodium channel antagonism. If any leaves or seeds of the plant are ingested, urgent medical attention is recommended as well as observation for at least six hours after the point of ingestion.",
+        "Yew poisonings are relatively common in both domestic and wild animals which consume the plant accidentally, resulting in numerous livestock fatalities. Taxines are absorbed efficiently via the skin. Rabbits and deer have a level of immunity to the poisonous alkaloids."
+      ],
+      "bullets": [
+        "According to Ondřej Piskač, \"The lethal dose for an adult is reported to be 50 g of yew needles.",
+        "Patients who ingest a lethal dose frequently die due to cardiogenic shock, in spite of resuscitation efforts.\" There are currently no known antidotes for yew poisoning, but drugs such as atropine have been used to treat the symptoms.",
+        "Taxine remains in the plant all year, with maximal concentrations appearing during the winter.",
+        "Dried yew plant material retains its toxicity for several months, and even increases its toxicity as the water is removed.",
+        "Fallen leaves should therefore also be considered toxic."
+      ],
+      "topicLink": {
+        "siteName": "Herbal & Uses",
+        "buttonLabel": "Full Uses & Ethnobotany article on Yew",
+        "url": "https://uses.plantipedia.org/species/yew",
+        "live": false,
+        "summary": "Cultural history, horticultural roles, documented traditional uses, and practical safety guidance for Yew."
+      }
+    },
+    {
+      "id": "cultivation",
+      "heading": "Cultivation and care",
+      "paragraphs": [
+        "Yew is widely used in landscaping and ornamental horticulture. Due to its dense, dark green, mature foliage, and its tolerance of severe pruning, it is used especially for formal hedges and topiary. Its relatively slow growth rate means that in such situations it needs to be clipped only once per year (in late summer). It tolerates a wide range of soils and situations, including shallow chalk soils and shade. The species is tolerant of urban pollution, cold, and heat, though soil compaction can harm it. It is slow-growing, taking about 20 years to grow 4.5 metres (15 ft) tall, and vertical growth effectively stops after 100 years.",
+        "In Europe, the species grows naturally north to Molde in southern Norway, but is used in gardens further north. It is popular as a bonsai in many parts of Europe."
+      ],
+      "bullets": [
+        "Well over 200 yew cultivars have been named.",
+        "The most popular of these are the Irish yew (T. baccata var 'Fastigiata'), selected from two trees found growing in Ireland, and the several cultivars with yellow leaves, collectively known as \"golden yew\".",
+        "The following cultivars have gained the Royal Horticultural Society's Award of Garden Merit:"
+      ],
+      "topicLink": {
+        "siteName": "Plantipedia Grow",
+        "buttonLabel": "Full Cultivation & Care guide for Yew",
+        "url": "https://grow.plantipedia.org/species/yew",
+        "live": false,
+        "summary": "Detailed watering cadence, soil recipes, fertilizer schedules, pruning calendars, and propagation methods for Yew."
+      }
+    },
+    {
+      "id": "facts",
+      "heading": "Interesting facts",
+      "paragraphs": [],
+      "bullets": [
+        "Words thought to mean 'yew tree' appear in some place names.",
+        "Ydre in the South Swedish highlands means \"place of yews\".",
+        "Proto-Celtic *eburos is the source of several placenames, but its association with the yew is disputed.",
+        "If correct, it led to multiple forms: Old Irish ibar; Irish iobhar, iubhar, and iúr (as in Terenure (Irish: Tír an Iúir, meaning 'land of the yew tree')), as well as Scottish Gaelic iubhar.",
+        "Thus, Newry, Northern Ireland is an anglicization of An Iúraigh, an oblique form of An Iúrach, which could mean \"the grove of yew trees\"."
+      ]
+    }
+  ],
+  "relatedSlugs": [
+    "camphor-tree",
+    "cypress",
+    "eucalyptus"
+  ]
+}

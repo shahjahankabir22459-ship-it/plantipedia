@@ -1,0 +1,130 @@
+{
+  "schemaVersion": "2.0",
+  "slug": "chinese-money-plant",
+  "legacyId": 470,
+  "status": "published",
+  "inMyGarden": false,
+  "updatedAt": "2027-01-01",
+  "names": {
+    "common": "Chinese Money Plant",
+    "scientific": "Pilea peperomioides",
+    "synonyms": [
+      "UFO plant",
+      "pancake plant"
+    ]
+  },
+  "classification": {
+    "Kingdom": "Plantae",
+    "Clade": "Eudicots",
+    "Order": "Rosales",
+    "Family": "Urticaceae",
+    "Genus": "Pilea",
+    "Species": "Pilea peperomioides"
+  },
+  "category": "Indoor Plant",
+  "groups": [
+    "indoor-climbers"
+  ],
+  "featured": false,
+  "summary": "Pilea peperomioides, the Chinese money plant, UFO plant, pancake plant, lefse plant or missionary plant, is a species of flowering plant in the nettle family Urticaceae, native to Yunnan and Sichuan provinces in southern China.",
+  "theme": {
+    "accent": "#0f766e",
+    "surface": "#effaf8",
+    "ink": "#073c38"
+  },
+  "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Pilea_peperomia_and_pups.jpg/960px-Pilea_peperomia_and_pups.jpg",
+  "images": [
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Pilea_peperomioides_Chinese_money_plant.jpg/960px-Pilea_peperomioides_Chinese_money_plant.jpg",
+      "alt": "Chinese Money Plant (Pilea peperomioides) — Pilea peperomioides Chinese money plant",
+      "caption": "Pilea peperomioides Chinese money plant"
+    }
+  ],
+  "quickFacts": {
+    "Family": "Urticaceae",
+    "Plant type": "Ornamental foliage plant",
+    "Native range": "Yunnan and Sichuan provinces in southern China",
+    "Genus": "Pilea",
+    "Scientific name": "Pilea peperomioides",
+    "Known aliases": "UFO plant, pancake plant"
+  },
+  "sections": [
+    {
+      "id": "introduction",
+      "heading": "Introduction",
+      "paragraphs": [
+        "Pilea peperomioides, the Chinese money plant, UFO plant, pancake plant, lefse plant or missionary plant, is a species of flowering plant in the nettle family Urticaceae, native to Yunnan and Sichuan provinces in southern China."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "description",
+      "heading": "Botanical description",
+      "paragraphs": [
+        "Pilea peperomioides is an erect, evergreen perennial plant, with shiny, dark green, circular leaves up to 10 cm (4 in) in diameter on long petioles. The leaves are described as peltate—circular, with the petiole attached near the centre. The plant is completely hairless. It grows to around 30 cm (12 in) tall and wide in the wild. Indoors, it has the potential to grow larger. The stem is greenish to dark brown, usually unbranched and upright, and lignified at the base when mature. In poor growing conditions, it loses its leaves in the lower part of the stem and assumes a distinctive habit. The flowers are inconspicuous. The species is monoecious. Male flowers are more common, and female flowers may not be produced.",
+        "The plant has a superficial resemblance to some species of Peperomia (hence the specific epithet peperomioides), also popular as cultivated plants but in a different family, the Piperaceae. It is also sometimes confused with other peltate-leaved plants such as Nasturtium, Umbilicus and Hydrocotyle."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "classification",
+      "heading": "Scientific classification",
+      "paragraphs": [
+        "Chinese Money Plant (Pilea peperomioides) belongs to the family Urticaceae in the order Rosales. Its scientific classification is listed below."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "habitat",
+      "heading": "Habitat and distribution",
+      "paragraphs": [
+        "This species occurs only in China: in the southwest of Sichuan province and the west of Yunnan province. It grows on shady, damp rocks in forests at altitudes from 1,500 to 3,000 m (4,900 to 9,800 ft). It is endangered in its native habitat. However, it is kept in China and worldwide as an ornamental plant."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Atlas",
+        "buttonLabel": "Full Habitat & Distribution guide for Chinese Money Plant",
+        "url": "https://atlas.plantipedia.org/species/chinese-money-plant",
+        "live": false,
+        "summary": "Native range maps, climate suitability zones, soil ecology, and global distribution history for Chinese Money Plant."
+      }
+    },
+    {
+      "id": "cultivation",
+      "heading": "Cultivation and care",
+      "paragraphs": [
+        "In temperate regions, P. peperomioides is treated as a houseplant, with cultivation recommended at a minimum temperature anywhere from 13 °C (55 °F) to 5 °C (41 °F). However, in its native range, the plant tolerates periods near or below freezing. Thus the plant could be kept in unheated indoor areas or even outdoors in temperate climates; the foliage may be killed back by frost, but regrows in spring. Wessel Marais, the Kew Gardens botanist who determined the identity of the plant in the 1980s, later grew the plant outdoors in Cazillac, France.",
+        "P. peperomioides is propagated from plantlets that sprout on the trunk of the parent plant (these are called offshoots) or from underground shoots (called rhizomes). These offshoots are often passed on as a lucky plant (\"lucky thaler\") or friendship plant. Since constant temperatures and high humidity have a positive effect on plant growth, this plant species is suitable for planting terrariums."
+      ],
+      "bullets": [
+        "Although the plant is endangered in its native habitat, it is among the most popular houseplants today.",
+        "It is in high demand because it is slim, easy to grow, and tolerates dry environments.",
+        "The plant is readily available in retail greenhouses, which in turn are supplied by industrial-scale farming enterprises.",
+        "This species has gained the Royal Horticultural Society's Award of Garden Merit.",
+        "There are three different cultivars which have appeared in the last few years 'Sugar', 'White Splash' and 'Mojito'."
+      ],
+      "topicLink": {
+        "siteName": "Plantipedia Grow",
+        "buttonLabel": "Full Cultivation & Care guide for Chinese Money Plant",
+        "url": "https://grow.plantipedia.org/species/chinese-money-plant",
+        "live": false,
+        "summary": "Detailed watering cadence, soil recipes, fertilizer schedules, pruning calendars, and propagation methods for Chinese Money Plant."
+      }
+    },
+    {
+      "id": "facts",
+      "heading": "Interesting facts",
+      "paragraphs": [],
+      "bullets": [
+        "The Scottish botanist George Forrest was the first westerner to collect Pilea peperomioides, in 1906 and again in 1910, in the Cang Mountain range in Yunnan Province.",
+        "In 1945, the species was found by Norwegian missionary Agnar Espegren in Yunnan Province when he was fleeing from Hunan Province.",
+        "He took cuttings of P. peperomioides back to Norway, by way of India in 1946, and from there it was spread throughout Scandinavia.",
+        "Pilea peperomioides is an example of a plant that has been spread amongst amateur gardeners via cuttings, without being well known to western botanists until the late 20th century.",
+        "This led to the plant earning the nickname of \"friendship plant\", or \"pass-along plant\"."
+      ]
+    }
+  ],
+  "relatedSlugs": [
+    "string-of-turtles"
+  ]
+}

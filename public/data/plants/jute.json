@@ -1,0 +1,147 @@
+{
+  "schemaVersion": "2.0",
+  "slug": "jute",
+  "legacyId": 397,
+  "status": "published",
+  "inMyGarden": false,
+  "updatedAt": "2027-01-01",
+  "names": {
+    "common": "Jute",
+    "scientific": "Corchorus capsularis",
+    "synonyms": [
+      "white jute",
+      "paat"
+    ]
+  },
+  "classification": {
+    "Kingdom": "Plantae",
+    "Clade": "Eudicots",
+    "Order": "Malvales",
+    "Family": "Malvaceae",
+    "Genus": "Corchorus",
+    "Species": "Corchorus capsularis"
+  },
+  "category": "Grass",
+  "groups": [
+    "herbs-shrubs"
+  ],
+  "featured": false,
+  "summary": "Jute ( JOOT) is a long, rough, shiny bast fibre that can be spun into coarse, strong threads. It is produced from flowering plants in the genus Corchorus, of the mallow family Malvaceae.",
+  "theme": {
+    "accent": "#15803d",
+    "surface": "#eef9f1",
+    "ink": "#0b3d1e"
+  },
+  "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Corchorus_capsularis_-_Jardim_Bot%C3%A2nico_de_S%C3%A3o_Paulo_-_IMG_0245.jpg/960px-Corchorus_capsularis_-_Jardim_Bot%C3%A2nico_de_S%C3%A3o_Paulo_-_IMG_0245.jpg",
+  "images": [
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Jute_-_Kolkata_2003-10-31_00538.JPG/960px-Jute_-_Kolkata_2003-10-31_00538.JPG",
+      "alt": "Jute (Corchorus capsularis) — Jute - Kolkata 2003-10-31 00538",
+      "caption": "Jute - Kolkata 2003-10-31 00538"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Jute_Field_Bangladesh_%287749587518%29.jpg/960px-Jute_Field_Bangladesh_%287749587518%29.jpg",
+      "alt": "Jute (Corchorus capsularis) — Jute Field Bangladesh",
+      "caption": "Jute Field Bangladesh"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Jute_Rope_%28%E0%AE%9A%E0%AE%A3%E0%AE%B2%E0%AF%8D_%E0%AE%95%E0%AE%AF%E0%AE%BF%E0%AE%B1%E0%AF%81%29.jpg/960px-Jute_Rope_%28%E0%AE%9A%E0%AE%A3%E0%AE%B2%E0%AF%8D_%E0%AE%95%E0%AE%AF%E0%AE%BF%E0%AE%B1%E0%AF%81%29.jpg",
+      "alt": "Jute (Corchorus capsularis) — Jute Rope (சணல் கயிறு)",
+      "caption": "Jute Rope (சணல் கயிறு)"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Jute_fibre_extraction.jpg/960px-Jute_fibre_extraction.jpg",
+      "alt": "Jute (Corchorus capsularis) — Jute fibre extraction",
+      "caption": "Jute fibre extraction"
+    }
+  ],
+  "quickFacts": {
+    "Family": "Malvaceae",
+    "Plant type": "Grass (Poaceae or fibre crop)",
+    "Genus": "Corchorus",
+    "Scientific name": "Corchorus capsularis",
+    "Known aliases": "white jute, paat"
+  },
+  "sections": [
+    {
+      "id": "introduction",
+      "heading": "Introduction",
+      "paragraphs": [
+        "Jute ( JOOT) is a long, rough, shiny bast fibre that can be spun into coarse, strong threads. It is produced from flowering plants in the genus Corchorus, of the mallow family Malvaceae. The primary source of the fiber is Corchorus olitorius, but such fiber is considered inferior to that derived from Corchorus capsularis.",
+        "Jute fibers, composed primarily of cellulose and lignin, are collected from bast (the phloem of the plant, sometimes called the \"skin\"). The industrial term for jute fiber is raw jute. The fibers are off-white to brown and range from 1–4 meters (3.3–13.1 ft) long. In Bangladesh, jute is called the \"golden fiber\" for its color and monetary value.",
+        "The bulk of the jute trade is centered in South Asia, with India and Bangladesh as the primary producers. The majority of jute is used for durable and sustainable packaging, such as burlap sacks. Its production and usage declined as disposable plastic packaging became common, but this trend has begun to reverse as merchants and even nations phase out or ban single-use plastics."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "description",
+      "heading": "Botanical description",
+      "paragraphs": [
+        "Jute fibers, composed primarily of cellulose and lignin, are collected from bast (the phloem of the plant, sometimes called the \"skin\"). The industrial term for jute fiber is raw jute. The fibers are off-white to brown and range from 1–4 meters (3.3–13.1 ft) long. In Bangladesh, jute is called the \"golden fiber\" for its color and monetary value."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "classification",
+      "heading": "Scientific classification",
+      "paragraphs": [
+        "Jute (Corchorus capsularis) belongs to the family Malvaceae in the order Malvales. Its scientific classification is listed below."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "uses",
+      "heading": "Uses and importance",
+      "paragraphs": [
+        "The jute fiber comes from the stem and ribbon (outer skin) of the jute plant. The fibers are first extracted by retting, a process in which jute stems are bundled together and immersed in slow running water. There are two types of retting: stem and ribbon. After the retting process, stripping begins. In the stripping process, workers scrape off non-fibrous matter, then dig in and grab the fibers from within the jute stem.",
+        "Jute is a rain-fed crop with little need for fertilizer or pesticides, in contrast to cotton's heavy requirements. Production in India is concentrated mostly in West Bengal. India is the world's largest producer of jute, but imported approximately 162,000 tonnes of raw fiber and 175,000 tonnes of jute products in 2011. India, Pakistan, and China import significant quantities of jute fiber and products from Bangladesh, as do the United Kingdom, Japan, United States, France, Spain, Ivory Coast, Germany and Brazil. Jute and jute products formerly held the top position among Bangladesh's most exported goods, although now they stand second after ready-made apparel."
+      ],
+      "bullets": [
+        "Jutes are relatively cheap and versatile fiber and have a wide variety of uses in cordage and cloth.",
+        "It is commonly used to make burlap sacks.",
+        "The jute plant also has some culinary uses, which are generally focused on the leaves.",
+        "Due to its durability and biodegradability, jute matting is used as a temporary solution to prevent flood erosion.",
+        "Researchers have also investigated the possibility of using jute and glucose to build aeroplane panels."
+      ],
+      "topicLink": {
+        "siteName": "Herbal & Uses",
+        "buttonLabel": "Full Uses & Ethnobotany article on Jute",
+        "url": "https://uses.plantipedia.org/species/jute",
+        "live": false,
+        "summary": "Cultural history, horticultural roles, documented traditional uses, and practical safety guidance for Jute."
+      }
+    },
+    {
+      "id": "cultivation",
+      "heading": "Cultivation and care",
+      "paragraphs": [
+        "The jute plant needs plain alluvial soil and standing water. During the monsoon season, the monsoon climate offers a warm and wet environment which is suitable for growing jute. Temperatures from 20 to 40 °C (68 to 104 °F) and relative humidity of 70%–80% are favorable for successful cultivation. Jute requires 5–8 cm (2.0–3.1 in) of rainfall weekly, and more during the sowing time. Soft water is necessary for jute production."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Grow",
+        "buttonLabel": "Full Cultivation & Care guide for Jute",
+        "url": "https://grow.plantipedia.org/species/jute",
+        "live": false,
+        "summary": "Detailed watering cadence, soil recipes, fertilizer schedules, pruning calendars, and propagation methods for Jute."
+      }
+    },
+    {
+      "id": "facts",
+      "heading": "Interesting facts",
+      "paragraphs": [],
+      "bullets": [
+        "Jute has been used for making textiles in the Indus valley civilization since the 3rd millennium BC.",
+        "For centuries, jute has been a part of the culture of Bangladesh and some parts of West Bengal and Assam.",
+        "The British started trading in jute during the seventeenth century.",
+        "During the reign of the British Empire, jute was also used in the military.",
+        "British jute barons grew rich by processing jute and selling manufactured products made from it."
+      ]
+    }
+  ],
+  "relatedSlugs": [
+    "dill",
+    "gotu-kola",
+    "indigo"
+  ]
+}

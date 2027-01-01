@@ -1,0 +1,118 @@
+{
+  "schemaVersion": "2.0",
+  "slug": "zebra-plant",
+  "legacyId": 500,
+  "status": "published",
+  "inMyGarden": false,
+  "updatedAt": "2027-01-01",
+  "names": {
+    "common": "Zebra Plant",
+    "scientific": "Aphelandra squarrosa",
+    "synonyms": [
+      "saffron spike"
+    ]
+  },
+  "classification": {
+    "Kingdom": "Plantae",
+    "Clade": "Eudicots",
+    "Order": "Lamiales",
+    "Family": "Acanthaceae",
+    "Genus": "Aphelandra",
+    "Species": "Aphelandra squarrosa"
+  },
+  "category": "Indoor Plant",
+  "groups": [
+    "indoor-climbers",
+    "flowering-plants"
+  ],
+  "featured": false,
+  "summary": "Aphelandra squarrosa (commonly but ambiguously called \"zebra plant\") is a plant species in the family Acanthaceae, which is native to Atlantic Forest vegetation of Brazil. This plant is often used as a house plant.",
+  "theme": {
+    "accent": "#0f766e",
+    "surface": "#effaf8",
+    "ink": "#073c38"
+  },
+  "heroImage": "https://upload.wikimedia.org/wikipedia/commons/d/d6/Aphelandra_squarrosa.jpg",
+  "images": [
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/AphelandraSquarrosaWPC_edit.jpg/960px-AphelandraSquarrosaWPC_edit.jpg",
+      "alt": "Zebra Plant (Aphelandra squarrosa) — Aphelandra Squarrosa WPC edit",
+      "caption": "Aphelandra Squarrosa WPC edit"
+    },
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/7/73/Odontonema_flwrs.jpg",
+      "alt": "Zebra Plant (Aphelandra squarrosa) — Odontonema flwrs",
+      "caption": "Odontonema flwrs"
+    }
+  ],
+  "quickFacts": {
+    "Family": "Acanthaceae",
+    "Plant type": "Ornamental foliage plant",
+    "Native range": "Atlantic Forest vegetation of Brazil",
+    "Genus": "Aphelandra",
+    "Scientific name": "Aphelandra squarrosa",
+    "Known aliases": "saffron spike"
+  },
+  "sections": [
+    {
+      "id": "introduction",
+      "heading": "Introduction",
+      "paragraphs": [
+        "Aphelandra squarrosa (commonly but ambiguously called \"zebra plant\") is a plant species in the family Acanthaceae, which is native to Atlantic Forest vegetation of Brazil. This plant is often used as a house plant. This plant is cited in Flora Brasiliensis by Carl Friedrich Philipp von Martius."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "description",
+      "heading": "Botanical description",
+      "paragraphs": [
+        "The plant naturally blooms in the fall. Its yellow bracts often persist for several weeks even though the actual flowers only last a few days. For reblooming, the plant should be exposed to bright light for at least three months. Light intensity, rather than day length, is the main trigger for flowering. After flowering, the plant should be allowed to rest in a cooler room for about two months before moving it back to a bright location in late spring."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "classification",
+      "heading": "Scientific classification",
+      "paragraphs": [
+        "Zebra Plant (Aphelandra squarrosa) belongs to the family Acanthaceae in the order Lamiales. Its scientific classification is listed below."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "cultivation",
+      "heading": "Cultivation and care",
+      "paragraphs": [
+        "This plant flourishes in abundant, but not direct, light. It does not bloom often, but it can be encouraged to bloom by prolonged daily exposure to light. It is also very sensitive to moisture content; too much or too little water will cause the lower leaves to brown and fall off. It likes to be kept moist, but not wet. On average, it needs frequent, small amounts of water, as opposed to an occasional, thorough watering. The zebra plant can grow slowly, it grows 2 feet (60 cm) over a few years.",
+        "The plant flourishes when the temperature is in the range of 18–21 °C (64–70 °F); and will suffer if the temperature drops below 15 °C (59 °F) for prolonged periods. The plant may be weak after flowering and may need a little more care."
+      ],
+      "bullets": [
+        "Potting soil enriched with peat moss or African violet mix is recommended.",
+        "Fertilizer should be applied every two weeks from spring through fall and every six weeks in winter.",
+        "Repotting is usually done annually in the spring to refresh the soil, keeping the plant slightly rootbound.",
+        "Propagation is typically achieved through stem tip cuttings taken in spring.",
+        "Use of rooting hormone can improve success rates."
+      ],
+      "topicLink": {
+        "siteName": "Plantipedia Grow",
+        "buttonLabel": "Full Cultivation & Care guide for Zebra Plant",
+        "url": "https://grow.plantipedia.org/species/zebra-plant",
+        "live": false,
+        "summary": "Detailed watering cadence, soil recipes, fertilizer schedules, pruning calendars, and propagation methods for Zebra Plant."
+      }
+    },
+    {
+      "id": "facts",
+      "heading": "Interesting facts",
+      "paragraphs": [],
+      "bullets": [
+        "The most widely grown cultivar is ‘Dania’, known for its deep green leaves with prominent white veins.",
+        "Another popular selection is ‘Red Apollo’, which features red-tinged stems and leaf undersides with a reddish blush, giving the plant a more dramatic appearance."
+      ]
+    }
+  ],
+  "relatedSlugs": [
+    "kentia-palm",
+    "cast-iron-plant",
+    "spider-plant"
+  ]
+}

@@ -1,0 +1,117 @@
+{
+  "schemaVersion": "2.0",
+  "slug": "forget-me-not",
+  "legacyId": 153,
+  "status": "published",
+  "inMyGarden": false,
+  "updatedAt": "2027-01-01",
+  "names": {
+    "common": "Forget-Me-Not",
+    "scientific": "Myosotis sylvatica",
+    "synonyms": [
+      "wood forget-me-not"
+    ]
+  },
+  "classification": {
+    "Kingdom": "Plantae",
+    "Clade": "Eudicots",
+    "Order": "Boraginales",
+    "Family": "Boraginaceae",
+    "Genus": "Myosotis",
+    "Species": "Myosotis sylvatica"
+  },
+  "category": "Flowering Plant",
+  "groups": [
+    "flowering-plants"
+  ],
+  "featured": false,
+  "summary": "Myosotis sylvatica, the wood forget-me-not or woodland forget-me-not, is a species of flowering plant in the family Boraginaceae, native to Europe. This spring-flowering plant and its cultivars, typically with blue flowers, are the familiar forget-me-nots of gardens.",
+  "theme": {
+    "accent": "#be123c",
+    "surface": "#fff1f3",
+    "ink": "#59081d"
+  },
+  "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Myosotis_sylvatica_03.jpg/960px-Myosotis_sylvatica_03.jpg",
+  "images": [
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Myosotis_sylvatica_3.jpg/960px-Myosotis_sylvatica_3.jpg",
+      "alt": "Forget-Me-Not (Myosotis sylvatica) — Myosotis sylvatica",
+      "caption": "Myosotis sylvatica"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Myosotis_sylvatica_Calyx.jpg/960px-Myosotis_sylvatica_Calyx.jpg",
+      "alt": "Forget-Me-Not (Myosotis sylvatica) — Myosotis sylvatica Calyx",
+      "caption": "Myosotis sylvatica Calyx"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Myosotis_sylvatica_Calyx_on_stem.JPG/960px-Myosotis_sylvatica_Calyx_on_stem.JPG",
+      "alt": "Forget-Me-Not (Myosotis sylvatica) — Myosotis sylvatica Calyx on stem",
+      "caption": "Myosotis sylvatica Calyx on stem"
+    },
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/f/fb/Myosotis_sylvatica_Calyx_with_mature_fruit.jpg",
+      "alt": "Forget-Me-Not (Myosotis sylvatica) — Myosotis sylvatica Calyx with mature fruit",
+      "caption": "Myosotis sylvatica Calyx with mature fruit"
+    }
+  ],
+  "quickFacts": {
+    "Family": "Boraginaceae",
+    "Plant type": "Flowering perennial or annual herb",
+    "Native range": "Europe",
+    "Genus": "Myosotis",
+    "Scientific name": "Myosotis sylvatica",
+    "Known aliases": "wood forget-me-not"
+  },
+  "sections": [
+    {
+      "id": "introduction",
+      "heading": "Introduction",
+      "paragraphs": [
+        "Myosotis sylvatica, the wood forget-me-not or woodland forget-me-not, is a species of flowering plant in the family Boraginaceae, native to Europe. This spring-flowering plant and its cultivars, typically with blue flowers, are the familiar forget-me-nots of gardens."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "description",
+      "heading": "Botanical description",
+      "paragraphs": [
+        "It is a short-lived herbaceous perennial plant, growing to 12–30 cm (5–12 in) tall by 15 cm (6 in) wide, with hairy leaves and a profusion of flowers with petals longer than their tube, pink in bud then opening disc-shaped, intensely sky-blue with yellow centres in spring.",
+        "Stace (2011) describes this plant as having the following characteristics:",
+        "Upright, to 50 cm; softly hairy, with hairs at more-or-less right-angles to the main stem.",
+        "Flowers sky-blue, to 6–10 mm across, flat in profile; sepal tube with hooked hairs; April–July."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "classification",
+      "heading": "Scientific classification",
+      "paragraphs": [
+        "Forget-Me-Not (Myosotis sylvatica) belongs to the family Boraginaceae in the order Boraginales. Its scientific classification is listed below."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "cultivation",
+      "heading": "Cultivation and care",
+      "paragraphs": [
+        "Widely cultivated throughout the temperate world, it is particularly associated with spring bedding schemes involving other spring-flowering subjects, notably daffodils, tulips, wallflowers, and primulas. Typically seeds are sown one year to flower the next. Though short-lived, plants readily self-seed in favourable situations. Plants maintain leaf growth throughout winter.",
+        "M. sylvatica is also a parent of numerous cultivars in shades of pink, blue and white. The cultivars 'Bluesylva' and the compact 'Blue Ball' have gained the Royal Horticultural Society's Award of Garden Merit."
+      ],
+      "bullets": [
+        "'Blue Basket', a taller variety with deeper blue flowers",
+        "'Pompadour', compact, ball-shaped with large rose-pink flowers",
+        "'Ultramarine', dwarf with very deep blue flowers"
+      ],
+      "topicLink": {
+        "siteName": "Plantipedia Grow",
+        "buttonLabel": "Full Cultivation & Care guide for Forget-Me-Not",
+        "url": "https://grow.plantipedia.org/species/forget-me-not",
+        "live": false,
+        "summary": "Detailed watering cadence, soil recipes, fertilizer schedules, pruning calendars, and propagation methods for Forget-Me-Not."
+      }
+    }
+  ],
+  "relatedSlugs": [
+    "lily-of-the-valley"
+  ]
+}

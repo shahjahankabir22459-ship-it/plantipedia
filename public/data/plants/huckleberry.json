@@ -1,0 +1,144 @@
+{
+  "schemaVersion": "2.0",
+  "slug": "huckleberry",
+  "legacyId": 245,
+  "status": "published",
+  "inMyGarden": false,
+  "updatedAt": "2027-01-01",
+  "names": {
+    "common": "Huckleberry",
+    "scientific": "Vaccinium membranaceum",
+    "synonyms": [
+      "black huckleberry"
+    ]
+  },
+  "classification": {
+    "Kingdom": "Plantae",
+    "Clade": "Eudicots",
+    "Order": "Ericales",
+    "Family": "Ericaceae",
+    "Genus": "Vaccinium",
+    "Species": "Vaccinium membranaceum"
+  },
+  "category": "Fruit Shrub",
+  "groups": [
+    "fruit-plants",
+    "herbs-shrubs"
+  ],
+  "featured": false,
+  "summary": "Huckleberry is a name used in North America for several plants in the family Ericaceae, in two closely related genera: Vaccinium and Gaylussacia.",
+  "theme": {
+    "accent": "#c26b0c",
+    "surface": "#fef5e8",
+    "ink": "#5c2f05"
+  },
+  "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Mountain_Huckleberry_%2814891540149%29.jpg/960px-Mountain_Huckleberry_%2814891540149%29.jpg",
+  "images": [
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/Huckleberry_1.jpg/960px-Huckleberry_1.jpg",
+      "alt": "Huckleberry (Vaccinium membranaceum) — Huckleberry",
+      "caption": "Huckleberry"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Huckleberry_%28PSF%29.png/960px-Huckleberry_%28PSF%29.png",
+      "alt": "Huckleberry (Vaccinium membranaceum) — Huckleberry (PSF)",
+      "caption": "Huckleberry (PSF)"
+    },
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/7/76/Vaccinium_membranaceum_Huckleberry_Flowers.jpg",
+      "alt": "Huckleberry (Vaccinium membranaceum) — Vaccinium membranaceum Huckleberry Flowers",
+      "caption": "Vaccinium membranaceum Huckleberry Flowers"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Vaccinium_membranaceum_Fruit.jpg/960px-Vaccinium_membranaceum_Fruit.jpg",
+      "alt": "Huckleberry (Vaccinium membranaceum) — Vaccinium membranaceum Fruit",
+      "caption": "Vaccinium membranaceum Fruit"
+    }
+  ],
+  "quickFacts": {
+    "Family": "Ericaceae",
+    "Plant type": "Fruit-bearing shrub",
+    "Genus": "Vaccinium",
+    "Scientific name": "Vaccinium membranaceum",
+    "Known aliases": "black huckleberry"
+  },
+  "sections": [
+    {
+      "id": "introduction",
+      "heading": "Introduction",
+      "paragraphs": [
+        "Huckleberry is a name used in North America for several plants in the family Ericaceae, in two closely related genera: Vaccinium and Gaylussacia."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "description",
+      "heading": "Botanical description",
+      "paragraphs": [
+        "The plant has shallow, radiating roots topped by a bush growing from an underground stem. The berries are small and round, 5–10 millimetres (1⁄4–3⁄8 inch) in diameter, and look like large dark lowbush blueberries."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "classification",
+      "heading": "Scientific classification",
+      "paragraphs": [
+        "Huckleberry (Vaccinium membranaceum) belongs to the family Ericaceae in the order Ericales. Its scientific classification is listed below.",
+        "The name huckleberry is a North American variation of the English dialectal name variously called 'hurtleberry' or 'whortleberry' for the bilberry. In North America, the name was applied to numerous plant species, all bearing small berries with colors that may be red, blue, or black. It is the common name for various Gaylussacia species, and some Vaccinium species, such as Vaccinium parvifolium, the red huckleberry, and is also applied to other Vaccinium species that may also be called blueberries depending upon local custom, as in New England and parts of Appalachia."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "habitat",
+      "heading": "Habitat and distribution",
+      "paragraphs": [
+        "Huckleberry in the east is native to Eastern Canada and the Great Lakes region, the Midwestern and Northeastern United States, and the Appalachian Mountains, the Ohio/Mississippi/Tennessee Valley, and Southeastern United States.",
+        "Huckleberry grows wild in northwestern United States and western Canada on subalpine slopes, forests, bogs, and lake basins."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Atlas",
+        "buttonLabel": "Full Habitat & Distribution guide for Huckleberry",
+        "url": "https://atlas.plantipedia.org/species/huckleberry",
+        "live": false,
+        "summary": "Native range maps, climate suitability zones, soil ecology, and global distribution history for Huckleberry."
+      }
+    },
+    {
+      "id": "uses",
+      "heading": "Uses and importance",
+      "paragraphs": [
+        "Two huckleberry species, V. membranaceum and V. ovatum, were studied for phytochemical content, showing that V. ovatum had greater total polyphenol and anthocyanin content than did V. membranaceum. Each species contained 15 anthocyanins (galactoside, glucoside, and arabinoside of delphinidin, cyanidin, petunidin, peonidin, and malvidin), but in different proportions.",
+        "Huckleberries were traditionally collected by Native American and First Nations people along the Pacific coast, interior British Columbia, Idaho, and Montana for use as food or traditional medicine. In taste, they may be tart or sweet. The fruit is versatile in foods or beverages, including jam, pudding, candy, pie, ice cream, muffins, pancakes, salad dressings, juice, tea, soup, and syrup."
+      ],
+      "bullets": [
+        "Attempts to cultivate certain species of huckleberry plants from seeds have failed, with plants devoid of fruits.",
+        "This may be due to the inability of the plants to fully root and replicate the native soil chemistry of wild plants."
+      ],
+      "topicLink": {
+        "siteName": "Herbal & Uses",
+        "buttonLabel": "Full Uses & Ethnobotany article on Huckleberry",
+        "url": "https://uses.plantipedia.org/species/huckleberry",
+        "live": false,
+        "summary": "Cultural history, horticultural roles, documented traditional uses, and practical safety guidance for Huckleberry."
+      }
+    },
+    {
+      "id": "facts",
+      "heading": "Interesting facts",
+      "paragraphs": [],
+      "bullets": [
+        "Huckleberries hold a place in archaic American English slang.",
+        "The phrase, \"I'm your huckleberry\", is a way of expressing either affection or that one is just the right person for a given role.",
+        "Regarding the latter, an 1872 newspaper editorial claimed \"the slang slingers will pilfer our 'unabridged Webster' away from us, word by word, phrase by phrase, until we have nothing left'.",
+        "Instead of assuring a friend that he may depend upon us in such words as, \"We will gladly render you any assistance in our power,\" we find it handy to exclaim \"I'm your huckleberry.\"",
+        "The range of slang meanings of huckleberry in the 19th century was broad, also referring to significant or nice persons."
+      ]
+    }
+  ],
+  "relatedSlugs": [
+    "strawberry",
+    "elderberry",
+    "persimmon"
+  ]
+}

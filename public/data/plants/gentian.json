@@ -1,0 +1,160 @@
+{
+  "schemaVersion": "2.0",
+  "slug": "gentian",
+  "legacyId": 158,
+  "status": "published",
+  "inMyGarden": false,
+  "updatedAt": "2027-01-01",
+  "names": {
+    "common": "Gentian",
+    "scientific": "Gentiana acaulis",
+    "synonyms": [
+      "trumpet gentian",
+      "stemless gentian"
+    ]
+  },
+  "classification": {
+    "Kingdom": "Plantae",
+    "Clade": "Eudicots",
+    "Order": "Gentianales",
+    "Family": "Gentianaceae",
+    "Genus": "Gentiana",
+    "Species": "Gentiana acaulis"
+  },
+  "category": "Flowering Plant",
+  "groups": [
+    "flowering-plants"
+  ],
+  "featured": false,
+  "summary": "Gentiana is a genus of flowering plants belonging to the gentian family (Gentianaceae), the tribe Gentianeae, and the monophyletic subtribe Gentianinae. With over 300 species, it is considered a large genus.",
+  "theme": {
+    "accent": "#be123c",
+    "surface": "#fff1f3",
+    "ink": "#59081d"
+  },
+  "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Gentiana_acaulis_%2834797333066%29.jpg/960px-Gentiana_acaulis_%2834797333066%29.jpg",
+  "images": [
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Gentiana_acaulis_%28stemless_gentian%29.jpg/960px-Gentiana_acaulis_%28stemless_gentian%29.jpg",
+      "alt": "Gentian (Gentiana acaulis) — Gentiana acaulis (stemless gentian)",
+      "caption": "Gentiana acaulis (stemless gentian)"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Gentiana_acaulis_Goryczka_2016-05-02_03.jpg/960px-Gentiana_acaulis_Goryczka_2016-05-02_03.jpg",
+      "alt": "Gentian (Gentiana acaulis) — Gentiana acaulis Goryczka 2016-05-02",
+      "caption": "Gentiana acaulis Goryczka 2016-05-02"
+    },
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/9/95/Gentiana_frigida-flowers.jpg",
+      "alt": "Gentian (Gentiana acaulis) — Gentiana frigida-flowers",
+      "caption": "Gentiana frigida-flowers"
+    },
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/0/0c/Gentiana_paradoxa_%281%29.jpg",
+      "alt": "Gentian (Gentiana acaulis) — Gentiana paradoxa",
+      "caption": "Gentiana paradoxa"
+    }
+  ],
+  "quickFacts": {
+    "Family": "Gentianaceae",
+    "Plant type": "Flowering perennial or annual herb",
+    "Genus": "Gentiana",
+    "Scientific name": "Gentiana acaulis",
+    "Known aliases": "trumpet gentian, stemless gentian"
+  },
+  "sections": [
+    {
+      "id": "introduction",
+      "heading": "Introduction",
+      "paragraphs": [
+        "Gentiana is a genus of flowering plants belonging to the gentian family (Gentianaceae), the tribe Gentianeae, and the monophyletic subtribe Gentianinae. With over 300 species, it is considered a large genus. Gentians are notable for their mostly large trumpet-shaped flowers, which are often of an intense blue hue, though some are also bright yellow. The type species of the genus is Gentiana lutea.",
+        "The genus name is a tribute to Gentius, an Illyrian king who may have discovered tonic properties in gentians."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "description",
+      "heading": "Botanical description",
+      "paragraphs": [
+        "The genus name is a tribute to Gentius, an Illyrian king who may have discovered tonic properties in gentians."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "classification",
+      "heading": "Scientific classification",
+      "paragraphs": [
+        "Gentian (Gentiana acaulis) belongs to the family Gentianaceae in the order Gentianales. Its scientific classification is listed below."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "habitat",
+      "heading": "Habitat and distribution",
+      "paragraphs": [
+        "Gentian is a cosmopolitan genus, occurring in alpine habitats in temperate regions of Asia, Europe and the Americas. Some species also occur in northwestern Africa, eastern Australia, and New Zealand. They are annual, biennial, and perennial plants. Some are evergreen, others are not.",
+        "Many gentians are difficult to grow outside their wild habitat, but several species are available in cultivation. Gentians are fully hardy and can grow in full sun or partial shade. They grow in well-drained, neutral-to-acid soils rich in humus. They are popular in rock gardens."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Atlas",
+        "buttonLabel": "Full Habitat & Distribution guide for Gentian",
+        "url": "https://atlas.plantipedia.org/species/gentian",
+        "live": false,
+        "summary": "Native range maps, climate suitability zones, soil ecology, and global distribution history for Gentian."
+      }
+    },
+    {
+      "id": "uses",
+      "heading": "Uses and importance",
+      "paragraphs": [
+        "Gentian is used in the manufacture of distilled beverages such as apéritifs, liqueurs, and tonics. Gentiana lutea is used to produce Gentian liqueur in the Alps and in the Auvergne.",
+        "Gentian root is a common beverage flavouring for bitters, and is used in the soft drink Moxie. The French apéritif Suze is made with gentian. Americano apéritifs contain gentian root for bitter flavoring. It is an ingredient in the Italian liqueur Aperol. It is also used as the main flavor in the German after-dinner digestif called Underberg, and the main ingredient in Angostura bitters and Peychaud's Bitters."
+      ],
+      "bullets": [
+        "The principal bitter component of gentian root is gentiopicrin (also called gentiopicroside), a glycoside.",
+        "A 2007 paper by a Japanese group identified 23 compounds in fresh gentian root.",
+        "Gentiopicrin was absent from the fresh root, so it possibly developed during drying and storage of the root.",
+        "Gentian has had limited use in perfumery, most notably as a glycerine soap (Crabtree & Evelyn) and a perfume (Corday's Possession, 1937).",
+        "The young plant and old leaves of at least one species, Gentiana scabra, are edible when cooked and have historically been used as a famine food when other food sources were scarce."
+      ],
+      "topicLink": {
+        "siteName": "Herbal & Uses",
+        "buttonLabel": "Full Uses & Ethnobotany article on Gentian",
+        "url": "https://uses.plantipedia.org/species/gentian",
+        "live": false,
+        "summary": "Cultural history, horticultural roles, documented traditional uses, and practical safety guidance for Gentian."
+      }
+    },
+    {
+      "id": "cultivation",
+      "heading": "Cultivation and care",
+      "paragraphs": [
+        "Several gentian species may be found in cultivation, and are valued for the unusual intensity of their blue flowers. They have a reputation for being difficult to grow. All require similar conditions – moist, rich, free-draining soil with an acid to neutral pH. They include:",
+        "In addition, the following cultivars, of mixed or uncertain parentage, have gained the Royal Horticultural Society's Award of Garden Merit:"
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Grow",
+        "buttonLabel": "Full Cultivation & Care guide for Gentian",
+        "url": "https://grow.plantipedia.org/species/gentian",
+        "live": false,
+        "summary": "Detailed watering cadence, soil recipes, fertilizer schedules, pruning calendars, and propagation methods for Gentian."
+      }
+    },
+    {
+      "id": "facts",
+      "heading": "Interesting facts",
+      "paragraphs": [],
+      "bullets": [
+        "The gentian flower was used as the emblem of the Minamoto clan, one of the four great clans that dominated Japanese politics during the Heian period and went on to establish the first Shogunate in the aftermath of the Genpei War.",
+        "It is the official flower (called Enzian) of the German-speaking community of Belgium."
+      ]
+    }
+  ],
+  "relatedSlugs": [
+    "snowdrop",
+    "sweet-william",
+    "tulip"
+  ]
+}

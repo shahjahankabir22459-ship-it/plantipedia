@@ -1,0 +1,165 @@
+{
+  "schemaVersion": "2.0",
+  "slug": "artichoke",
+  "legacyId": 355,
+  "status": "published",
+  "inMyGarden": false,
+  "updatedAt": "2027-01-01",
+  "names": {
+    "common": "Artichoke",
+    "scientific": "Cynara cardunculus",
+    "synonyms": [
+      "globe artichoke"
+    ]
+  },
+  "classification": {
+    "Kingdom": "Plantae",
+    "Clade": "Eudicots",
+    "Order": "Asterales",
+    "Family": "Asteraceae",
+    "Genus": "Cynara",
+    "Species": "Cynara cardunculus"
+  },
+  "category": "Vegetable Plant",
+  "groups": [
+    "herbs-shrubs"
+  ],
+  "featured": false,
+  "summary": "The artichoke (Cynara cardunculus var. scolymus) is a variety of a species of thistle cultivated as food.",
+  "theme": {
+    "accent": "#15803d",
+    "surface": "#eef9f1",
+    "ink": "#0b3d1e"
+  },
+  "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Cardoon_%28Cynara_cardunculus%29_Zaghouan.jpg/960px-Cardoon_%28Cynara_cardunculus%29_Zaghouan.jpg",
+  "images": [
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Cardoon_Bud_--_Cynara_cardunculus.jpg/960px-Cardoon_Bud_--_Cynara_cardunculus.jpg",
+      "alt": "Artichoke (Cynara cardunculus) — Cardoon Bud -- Cynara cardunculus",
+      "caption": "Cardoon Bud -- Cynara cardunculus"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Ch%C3%A2teau_d%27Hutaud_-_Cynara_cardunculus_-_Gaillac.jpg/960px-Ch%C3%A2teau_d%27Hutaud_-_Cynara_cardunculus_-_Gaillac.jpg",
+      "alt": "Artichoke (Cynara cardunculus) — Château d'Hutaud - Cynara cardunculus - Gaillac",
+      "caption": "Château d'Hutaud - Cynara cardunculus - Gaillac"
+    },
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/f/fc/Cynara_cardunculus0.jpg",
+      "alt": "Artichoke (Cynara cardunculus) — Cynara cardunculus0",
+      "caption": "Cynara cardunculus0"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Cynara_cardunculus2.JPG/960px-Cynara_cardunculus2.JPG",
+      "alt": "Artichoke (Cynara cardunculus) — Cynara cardunculus2",
+      "caption": "Cynara cardunculus2"
+    }
+  ],
+  "quickFacts": {
+    "Family": "Asteraceae",
+    "Plant type": "Cultivated vegetable plant",
+    "Native range": "Mediterranean region",
+    "Genus": "Cynara",
+    "Scientific name": "Cynara cardunculus",
+    "Known aliases": "globe artichoke"
+  },
+  "sections": [
+    {
+      "id": "introduction",
+      "heading": "Introduction",
+      "paragraphs": [
+        "The artichoke (Cynara cardunculus var. scolymus) is a variety of a species of thistle cultivated as food.",
+        "The edible portion of the plant consists of the flower buds before the flowers come into bloom. The budding artichoke flower-head is a cluster of many budding small flowers (an inflorescence), together with many bracts, on an edible base. Once the buds bloom, the structure changes to a coarse, barely edible form. Another variety of the same species is the cardoon, a perennial plant native to the Mediterranean region. Both wild forms and cultivated varieties (cultivars) exist."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "description",
+      "heading": "Botanical description",
+      "paragraphs": [
+        "This vegetable grows to 1.4–2 m (4 ft 7 in – 6 ft 6+1⁄2 in) tall, with arching, deeply lobed, silvery, glaucous-green leaves 50–83 cm (19+1⁄2–32+1⁄2 in) long. The flowers develop in a large head from an edible bud about 8–15 cm (3–6 in) diameter with numerous triangular scales; the individual florets are purple. The edible portions of the buds consist primarily of the fleshy lower portions of the involucral bracts and the base, known as the heart; the mass of immature florets in the center of the bud is called the choke or beard (which is inedible in older, larger flowers), and the bottom of the heart from which all leaves and choke have been removed."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "classification",
+      "heading": "Scientific classification",
+      "paragraphs": [
+        "Artichoke (Cynara cardunculus) belongs to the family Asteraceae in the order Asterales. Its scientific classification is listed below."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "ecology",
+      "heading": "Ecology and reproduction",
+      "paragraphs": [
+        "Artichokes are affected by fungal pathogens including Verticillium dahliae and Rhizoctonia solani.",
+        "Soil solarization has been successful in other crop-fungus pathosystems and is evaluated for suppression of V. dahliae and R. solani by Guerrero et al. 2019."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Origins",
+        "buttonLabel": "Explore Evolution & Ecology of Artichoke",
+        "url": "https://shahjahankabir22459-ship-it.github.io/plantipedia-origin/",
+        "live": true,
+        "summary": "Pollination relationships, ecological niches, and the deep evolutionary story connecting Artichoke to early plant lineages."
+      }
+    },
+    {
+      "id": "uses",
+      "heading": "Uses and importance",
+      "paragraphs": [
+        "In 2024, world production of artichokes was 1.7 million tonnes, led by Egypt with 601,272 tonnes and Italy with 373,960 tonnes.",
+        "Cooked unsalted artichoke is 82% water, 12% carbohydrates, 3% protein, and 3% fat (table). In a 100-gram reference serving, cooked artichoke supplies 310 kilojoules (74 kilocalories) of food energy, is a rich source (20% or more of the Daily Value, DV) of folate, and is a moderate source (10–19% DV) of vitamin K, copper, and magnesium (10–14% DV) (table), manganese (18%), among others. Nutritional details also include many phytochemicals."
+      ],
+      "bullets": [
+        "Large globe artichokes are frequently prepared by removing all but 5–10 mm (3⁄16–3⁄8 in) or so of the stem.",
+        "To remove thorns, which may interfere with eating, around a quarter of each scale may be cut off.",
+        "To cook, the artichoke is simmered for 15 to 30 minutes, or steamed for 30–40 minutes (less for small ones).",
+        "A cooked, unseasoned artichoke has a delicate flavor.",
+        "Salt may be added to the water if boiling artichokes."
+      ],
+      "topicLink": {
+        "siteName": "Herbal & Uses",
+        "buttonLabel": "Full Uses & Ethnobotany article on Artichoke",
+        "url": "https://uses.plantipedia.org/species/artichoke",
+        "live": false,
+        "summary": "Cultural history, horticultural roles, documented traditional uses, and practical safety guidance for Artichoke."
+      }
+    },
+    {
+      "id": "cultivation",
+      "heading": "Cultivation and care",
+      "paragraphs": [
+        "Artichokes may be produced from seeds or from vegetative means such as division, root cuttings, or micropropagation. Although technically perennials that normally produce the edible flower only during the second and subsequent years, certain varieties of artichokes may be grown from seed as annuals, producing a limited harvest at the end of the first growing season, even in regions where the plants are not normally winter-hardy. This means home gardeners in northern regions can attempt to produce a crop without the need to overwinter plants with special treatment or protection. The seed cultivar 'Imperial Star' has been bred to produce in the first year without such measures.",
+        "Commercial culture is limited to warm areas of the mainland of the United States in USDA hardiness zone 7 and above. It requires good soil, regular watering and feeding, and frost protection in winter. Rooted suckers may be planted each year, so mature specimens may be disposed of after a few years, as each individual plant lives only a few years. The peak season for artichoke harvesting is the spring, but they can continue to be harvested throughout the summer, with another peak period in mid-autumn. When harvested, they are cut from the plant so as to leave an inch or two of stem (that also is edible and resembles the bottom)."
+      ],
+      "bullets": [
+        "Apart from culinary applications, the globe artichoke is used as a landscape plant for its bright floral display, sometimes grown in herbaceous borders for its bold foliage and large, purple flower heads."
+      ],
+      "topicLink": {
+        "siteName": "Plantipedia Grow",
+        "buttonLabel": "Full Cultivation & Care guide for Artichoke",
+        "url": "https://grow.plantipedia.org/species/artichoke",
+        "live": false,
+        "summary": "Detailed watering cadence, soil recipes, fertilizer schedules, pruning calendars, and propagation methods for Artichoke."
+      }
+    },
+    {
+      "id": "facts",
+      "heading": "Interesting facts",
+      "paragraphs": [],
+      "bullets": [
+        "The English word artichoke was borrowed in the sixteenth century from the northern Italian word articiocco (the standard modern Italian being carciofo).",
+        "The Italian term was itself borrowed either from Spanish alcarchofa (today usually alcachofa) or directly from the source of the Spanish word—medieval Andalusi Arabic الخرشوفة (al-kharshūfa, including the Arabic definite article al).",
+        "The Arabic form kharshūfa is still used in Maghrebi Arabic today, while other variants in Arabic include kharshafa, and Modern Standard Arabic khurshūfa.",
+        "These Arabic forms derive from classical Arabic حرشفة (harshafa) singular word of the plural حراشف (ḥarashef) meaning \"scale\".",
+        "Despite being borrowed from Arabic, European terms for the artichoke have in turn influenced Arabic in their own right."
+      ]
+    }
+  ],
+  "relatedSlugs": [
+    "parsley",
+    "rosemary",
+    "sweet-potato"
+  ]
+}

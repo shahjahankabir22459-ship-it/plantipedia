@@ -1,0 +1,134 @@
+{
+  "schemaVersion": "2.0",
+  "slug": "clove",
+  "legacyId": 377,
+  "status": "published",
+  "inMyGarden": false,
+  "updatedAt": "2027-01-01",
+  "names": {
+    "common": "Clove",
+    "scientific": "Syzygium aromaticum",
+    "synonyms": [
+      "lobongo",
+      "clove tree"
+    ]
+  },
+  "classification": {
+    "Kingdom": "Plantae",
+    "Clade": "Eudicots",
+    "Order": "Myrtales",
+    "Family": "Myrtaceae",
+    "Genus": "Syzygium",
+    "Species": "Syzygium aromaticum"
+  },
+  "category": "Medicinal Tree",
+  "groups": [
+    "herbs-shrubs",
+    "trees-palms"
+  ],
+  "featured": false,
+  "summary": "Cloves are the aromatic flower buds of a tree in the family Myrtaceae, Syzygium aromaticum. They are native to the Maluku Islands, or Moluccas, in Indonesia, and are commonly used as a spice, flavoring, or fragrance in consumer products such as toothpaste, soaps and cosmetics.",
+  "theme": {
+    "accent": "#15803d",
+    "surface": "#eef9f1",
+    "ink": "#0b3d1e"
+  },
+  "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Clove_close_up.jpg/960px-Clove_close_up.jpg",
+  "images": [
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/4/4b/ClovesDried.jpg",
+      "alt": "Clove (Syzygium aromaticum) — Cloves Dried",
+      "caption": "Cloves Dried"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/The_flowers_of_clove_tree_in_Pemba_island.JPG/960px-The_flowers_of_clove_tree_in_Pemba_island.JPG",
+      "alt": "Clove (Syzygium aromaticum) — The flowers of clove tree in Pemba island",
+      "caption": "The flowers of clove tree in Pemba island"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Drying_cengkih.jpg/960px-Drying_cengkih.jpg",
+      "alt": "Clove (Syzygium aromaticum) — Drying cengkih",
+      "caption": "Drying cengkih"
+    },
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/3/3f/Orange_pomander.jpg",
+      "alt": "Clove (Syzygium aromaticum) — Orange pomander",
+      "caption": "Orange pomander"
+    }
+  ],
+  "quickFacts": {
+    "Family": "Myrtaceae",
+    "Plant type": "Aromatic and medicinal tree",
+    "Native range": "Maluku Islands, or Moluccas",
+    "Genus": "Syzygium",
+    "Scientific name": "Syzygium aromaticum",
+    "Known aliases": "lobongo, clove tree"
+  },
+  "sections": [
+    {
+      "id": "introduction",
+      "heading": "Introduction",
+      "paragraphs": [
+        "Cloves are the aromatic flower buds of a tree in the family Myrtaceae, Syzygium aromaticum. They are native to the Maluku Islands, or Moluccas, in Indonesia, and are commonly used as a spice, flavoring, or fragrance in consumer products such as toothpaste, soaps and cosmetics. According to Tropical Fruit Trees, \"The unopened flower buds are harvested and dried to produce the spice.\" Freshly harvested cloves are available throughout the year owing to different harvest seasons across various countries."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "description",
+      "heading": "Botanical description",
+      "paragraphs": [
+        "The clove tree is an evergreen that grows up to 8–12 metres (26–39 ft) tall, with large leaves and crimson flowers grouped in terminal clusters. The flower buds initially have a pale hue, gradually turn green, then transition to a bright red when ready for harvest. Cloves are harvested at 1.5–2 centimetres (5⁄8–3⁄4 in) long, and consist of a long calyx that terminates in four spreading sepals, and four unopened petals that form a small central ball.",
+        "Clove stalks are slender stems of the inflorescence axis that show opposite decussate branching. Externally, they are brownish, rough, and irregularly wrinkled longitudinally with short fracture and dry, woody texture. Mother cloves (anthophylli) are the ripe fruits of cloves that are ovoid, brown berries, unilocular and one-seeded.",
+        "Blown cloves are expanded flowers from which both corollae and stamens have been detached. Exhausted cloves, also known as used cloves, have most or all the oil removed by distillation."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "classification",
+      "heading": "Scientific classification",
+      "paragraphs": [
+        "Clove (Syzygium aromaticum) belongs to the family Myrtaceae in the order Myrtales. Its scientific classification is listed below."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "uses",
+      "heading": "Uses and importance",
+      "paragraphs": [
+        "Cloves are used in the cuisine of Asian, African, Mediterranean, and the Near and Middle East countries, lending flavor to meats (such as baked ham), curries, and marinades, as well as fruit (such as apples, pears, and rhubarb). Cloves may be used to give aromatic and flavor qualities to hot beverages, often combined with other ingredients such as lemon and sugar. They are a common element in spice blends (as part of the Malay rempah empat beradik –\"four sibling spices\"– besides cinnamon, cardamom and star anise for example), including pumpkin pie spice and speculaas spices.",
+        "In Mexican cuisine, cloves are best known as clavos de olor, and often accompany cumin and cinnamon. They are also used in Peruvian cuisine, in a wide variety of dishes such as carapulcra and arroz con leche."
+      ],
+      "bullets": [
+        "A major component of clove's taste is imparted by the chemical eugenol, and the quantity of the spice required is typically small.",
+        "It pairs well with cinnamon, allspice, vanilla, red wine, basil, onion, citrus peel, star anise, and peppercorns.",
+        "It is often added to betel quids to enhance aroma while chewing.",
+        "The spice is used in a type of cigarette called kretek in Indonesia.",
+        "Clove cigarettes were smoked throughout Europe, Asia, and the United States."
+      ],
+      "topicLink": {
+        "siteName": "Herbal & Uses",
+        "buttonLabel": "Full Uses & Ethnobotany article on Clove",
+        "url": "https://uses.plantipedia.org/species/clove",
+        "live": false,
+        "summary": "Cultural history, horticultural roles, documented traditional uses, and practical safety guidance for Clove."
+      }
+    },
+    {
+      "id": "facts",
+      "heading": "Interesting facts",
+      "paragraphs": [],
+      "bullets": [
+        "The word clove, first used in English in the 15th century, derives via Middle English clow of gilofer, Anglo-French clowes de gilofre and Old French clou de girofle, from the Latin word clavus \"nail\".",
+        "The related English word gillyflower, originally meaning \"clove\", derives via said Old French girofle and Latin caryophyllon, from the Greek karyophyllon \"clove\", literally \"nut leaf\".",
+        "Until the colonial era, cloves only grew in the Maluku Islands (also known as the Moluccas and historically called the Spice Islands), including Bacan, Makian, Moti, Ternate, and Tidore.",
+        "Cloves were first traded by the Austronesian peoples in the Austronesian maritime trade network (which began around 1500 BC, later becoming the Maritime Silk Road and part of the Spice Trade).",
+        "The first notable example of modern clove farming developed on the east coast of Madagascar, and is cultivated in three separate ways, a monoculture, agricultural parklands, and agroforestry systems."
+      ]
+    }
+  ],
+  "relatedSlugs": [
+    "parsley",
+    "rosemary",
+    "sweet-potato"
+  ]
+}

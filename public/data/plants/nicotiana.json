@@ -1,0 +1,134 @@
+{
+  "schemaVersion": "2.0",
+  "slug": "nicotiana",
+  "legacyId": 189,
+  "status": "published",
+  "inMyGarden": false,
+  "updatedAt": "2027-01-01",
+  "names": {
+    "common": "Nicotiana",
+    "scientific": "Nicotiana alata",
+    "synonyms": [
+      "jasmine tobacco",
+      "flowering tobacco"
+    ]
+  },
+  "classification": {
+    "Kingdom": "Plantae",
+    "Clade": "Eudicots",
+    "Order": "Solanales",
+    "Family": "Solanaceae",
+    "Genus": "Nicotiana",
+    "Species": "Nicotiana alata"
+  },
+  "category": "Flowering Plant",
+  "groups": [
+    "flowering-plants"
+  ],
+  "featured": false,
+  "summary": "Nicotiana is a genus of herbaceous plants and shrubs in the family Solanaceae that is indigenous to the Americas, Australia, Southwestern Africa and the South Pacific. Various Nicotiana species, commonly referred to as tobacco plants, are cultivated by humans.",
+  "theme": {
+    "accent": "#be123c",
+    "surface": "#fff1f3",
+    "ink": "#59081d"
+  },
+  "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Nicotiana_alata.jpg/960px-Nicotiana_alata.jpg",
+  "images": [
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Nicotiana_langsdorfii_20070810-1226-74.jpg/960px-Nicotiana_langsdorfii_20070810-1226-74.jpg",
+      "alt": "Nicotiana (Nicotiana alata) — Nicotiana langsdorfii-1226-74",
+      "caption": "Nicotiana langsdorfii-1226-74"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Nicotiana_obtusifolia_flower.jpg/960px-Nicotiana_obtusifolia_flower.jpg",
+      "alt": "Nicotiana (Nicotiana alata) — Nicotiana obtusifolia flower",
+      "caption": "Nicotiana obtusifolia flower"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Nicotiana_alata1By_Carl_E_Lewis.jpg/960px-Nicotiana_alata1By_Carl_E_Lewis.jpg",
+      "alt": "Nicotiana (Nicotiana alata) — Nicotiana alata1By Carl E Lewis",
+      "caption": "Nicotiana alata1By Carl E Lewis"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Nicotiana_sylvestris_Prague_2013_3.jpg/960px-Nicotiana_sylvestris_Prague_2013_3.jpg",
+      "alt": "Nicotiana (Nicotiana alata) — Nicotiana sylvestris Prague 2013",
+      "caption": "Nicotiana sylvestris Prague 2013"
+    }
+  ],
+  "quickFacts": {
+    "Family": "Solanaceae",
+    "Plant type": "Flowering perennial or annual herb",
+    "Native range": "Americas",
+    "Genus": "Nicotiana",
+    "Scientific name": "Nicotiana alata",
+    "Known aliases": "jasmine tobacco, flowering tobacco"
+  },
+  "sections": [
+    {
+      "id": "introduction",
+      "heading": "Introduction",
+      "paragraphs": [
+        "Nicotiana is a genus of herbaceous plants and shrubs in the family Solanaceae that is indigenous to the Americas, Australia, Southwestern Africa and the South Pacific. Various Nicotiana species, commonly referred to as tobacco plants, are cultivated by humans.",
+        "N. tabacum is grown worldwide for the cultivation of tobacco leaves that are used for manufacturing and producing tobacco products, including cigars, cigarillos, cigarettes, chewing tobacco, dipping tobacco, snuff, snus, etc."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "description",
+      "heading": "Botanical description",
+      "paragraphs": [
+        "N. tabacum is grown worldwide for the cultivation of tobacco leaves that are used for manufacturing and producing tobacco products, including cigars, cigarillos, cigarettes, chewing tobacco, dipping tobacco, snuff, snus, etc."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "classification",
+      "heading": "Scientific classification",
+      "paragraphs": [
+        "Nicotiana (Nicotiana alata) belongs to the family Solanaceae in the order Solanales. Its scientific classification is listed below."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "ecology",
+      "heading": "Ecology and reproduction",
+      "paragraphs": [
+        "Despite containing enough nicotine and/or other compounds such as germacrene and anabasine and other pyridine alkaloids (varying between species) to deter most herbivores, a number of such animals have evolved the ability to feed on Nicotiana species without being harmed.",
+        "Some species (e.g. tree tobacco (N. glauca)) have become established as invasive species in some places.",
+        "In the 19th century, young tobacco plantings came under increasing attack from flea beetles (particularly the potato flea beetle (Epitrix cucumeris) and/or Epitrix pubescens), causing the destruction of half the United States tobacco crop in 1876. In the years afterward, many experiments were attempted and discussed to control the potato flea beetle. By 1880, it was discovered that covering young plants with a frame covered with thin fabric (instead of with branches, as had previously been used for frost control) would effectively protect the plants from the beetle. This practice spread until it became ubiquitous in the 1890s."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Origins",
+        "buttonLabel": "Explore Evolution & Ecology of Nicotiana",
+        "url": "https://shahjahankabir22459-ship-it.github.io/plantipedia-origin/",
+        "live": true,
+        "summary": "Pollination relationships, ecological niches, and the deep evolutionary story connecting Nicotiana to early plant lineages."
+      }
+    },
+    {
+      "id": "cultivation",
+      "heading": "Cultivation and care",
+      "paragraphs": [
+        "Several species of Nicotiana, such as N. sylvestris, N. alata 'Lime Green' and N. langsdorffii are grown as ornamental plants, often under the name of flowering tobacco. They are popular vespertines (evening bloomers); their sweet-smelling flowers opening in the evening to be visited by hawkmoths and other pollinators. In temperate climates, they behave as annuals (hardiness 9a–11).",
+        "The hybrid cultivar 'Lime Green' has gained the Royal Horticultural Society's Award of Garden Merit."
+      ],
+      "bullets": [
+        "Garden varieties are derived from N. alata (e.g., the 'Niki' and 'Saratoga' series) and more recently from Nicotiana × sanderae (e.g., the 'Perfume' and 'Domino' series).",
+        "The tobacco budworm (Chloridea virescens) has proved to be a massive \"pest\" of many species in the genus, and has resisted many attempts at management."
+      ],
+      "topicLink": {
+        "siteName": "Plantipedia Grow",
+        "buttonLabel": "Full Cultivation & Care guide for Nicotiana",
+        "url": "https://grow.plantipedia.org/species/nicotiana",
+        "live": false,
+        "summary": "Detailed watering cadence, soil recipes, fertilizer schedules, pruning calendars, and propagation methods for Nicotiana."
+      }
+    }
+  ],
+  "relatedSlugs": [
+    "bougainvillea",
+    "camellia",
+    "chinese-lantern"
+  ]
+}

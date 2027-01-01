@@ -1,0 +1,139 @@
+{
+  "schemaVersion": "2.0",
+  "slug": "okra",
+  "legacyId": 407,
+  "status": "published",
+  "inMyGarden": false,
+  "updatedAt": "2027-01-01",
+  "names": {
+    "common": "Okra",
+    "scientific": "Abelmoschus esculentus",
+    "synonyms": [
+      "dherosh",
+      "lady finger",
+      "bhindi"
+    ]
+  },
+  "classification": {
+    "Kingdom": "Plantae",
+    "Clade": "Eudicots",
+    "Order": "Malvales",
+    "Family": "Malvaceae",
+    "Genus": "Abelmoschus",
+    "Species": "Abelmoschus esculentus"
+  },
+  "category": "Vegetable Plant",
+  "groups": [
+    "herbs-shrubs"
+  ],
+  "featured": false,
+  "summary": "Okra (US:, UK: ), Abelmoschus esculentus, known in some English-speaking countries as lady's fingers, is a flowering plant in the mallow family native to Northern and Eastern Sudan where it was likely domesticated and cultivated around 5000 BCE From Arabia, the plant spread around the shores of the Mediterranean Sea and eastward.",
+  "theme": {
+    "accent": "#15803d",
+    "surface": "#eef9f1",
+    "ink": "#0b3d1e"
+  },
+  "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Hong_Kong_Okra_Aug_25_2012.JPG/960px-Hong_Kong_Okra_Aug_25_2012.JPG",
+  "images": [
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Oklahoma-grown_okra.jpg/960px-Oklahoma-grown_okra.jpg",
+      "alt": "Okra (Abelmoschus esculentus) — Oklahoma-grown okra",
+      "caption": "Oklahoma-grown okra"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Okra%28Abelmoschus_esculentus%29.JPG/960px-Okra%28Abelmoschus_esculentus%29.JPG",
+      "alt": "Okra (Abelmoschus esculentus) — Okra(Abelmoschus esculentus)",
+      "caption": "Okra(Abelmoschus esculentus)"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Giant_okra.jpg/960px-Giant_okra.jpg",
+      "alt": "Okra (Abelmoschus esculentus) — Giant okra",
+      "caption": "Giant okra"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Okra_seedling%2C_hydroponic%2C_7days.JPG/960px-Okra_seedling%2C_hydroponic%2C_7days.JPG",
+      "alt": "Okra (Abelmoschus esculentus) — Okra seedling, hydroponic, 7days",
+      "caption": "Okra seedling, hydroponic, 7days"
+    }
+  ],
+  "quickFacts": {
+    "Family": "Malvaceae",
+    "Plant type": "Cultivated vegetable plant",
+    "Native range": "Northern and Eastern Sudan",
+    "Genus": "Abelmoschus",
+    "Scientific name": "Abelmoschus esculentus",
+    "Known aliases": "dherosh, lady finger, bhindi"
+  },
+  "sections": [
+    {
+      "id": "introduction",
+      "heading": "Introduction",
+      "paragraphs": [
+        "Okra (US:, UK: ), Abelmoschus esculentus, known in some English-speaking countries as lady's fingers, is a flowering plant in the mallow family native to Northern and Eastern Sudan where it was likely domesticated and cultivated around 5000 BCE From Arabia, the plant spread around the shores of the Mediterranean Sea and eastward. In tropical, subtropical, and warm temperate regions around the world, okra is used in the cuisines of many countries for its edible green (red in some cultivars) seed pods."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "description",
+      "heading": "Botanical description",
+      "paragraphs": [
+        "Abelmoschus esculentus is a perennial, often cultivated as an annual in temperate climates, often growing to around 2 metres (6 ft 7 in) tall. As a member of the Malvaceae, it is related to such species as cotton, cocoa, and hibiscus. The leaves are 10–20 centimetres (4–8 in) long and broad, palmately lobed with 5–7 lobes. The flowers are 4–8 cm (1+5⁄8–3+1⁄8 in) in diameter, with five white to yellow petals, often with a red or purple spot at the base. The pollen grains are spherical and approximately 188 microns in diameter. The fruit is a capsule up to 18 cm (7 in) long with pentagonal cross-section, containing numerous seeds.",
+        "Young okra leaves may be cooked similarly to the greens of beets or dandelions, or used in salads. Okra seeds may be roasted and ground to form a caffeine-free substitute for coffee. When importation of coffee was disrupted by the American Civil War in 1861, the Austin State Gazette said, \"An acre of okra will produce seed enough to furnish a plantation with coffee in every way equal to that imported from Rio.\"",
+        "Greenish-yellow edible okra oil is pressed from okra seeds; it has a pleasant taste and odor, and is high in unsaturated fats such as oleic acid and linoleic acid. The oil content of some varieties of the seed is about 40%. At 794 kilograms per hectare (708 lb/acre), the yield was exceeded only by that of sunflower oil in one trial."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "classification",
+      "heading": "Scientific classification",
+      "paragraphs": [
+        "Okra (Abelmoschus esculentus) belongs to the family Malvaceae in the order Malvales. Its scientific classification is listed below.",
+        "Abelmoschus esculentus was first described as Hibiscus esculentus by the Swedish botanist Carl Linnaeus in 1753. Linnaeus based his diagnosis on a specimen collected in India. The German botanist Conrad Moench placed the species in genus Abelmoschus in 1794."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "uses",
+      "heading": "Uses and importance",
+      "paragraphs": [
+        "In 2023, world production of okra was 11.5 million tonnes, led by India with 62% of the total, and Nigeria and Mali as secondary producers. In the U.S. much of the supply is grown in Florida, especially around Dade in southern Florida. Okra is grown throughout the state to some degree, so okra is available ten months of the year. Yields range from less than 18,000 pounds per acre (20,000 kg/ha) to over 30,000 pounds per acre (34,000 kg/ha). Wholesale prices can go as high as $18/bushel which is $0.60 per pound ($1.3/kg). The Regional IPM Centers provide integrated pest management plans for use in the state.",
+        "Okra is one of three thickeners that may be used in gumbo soup from Louisiana. Fried okra is a dish from the Cuisine of the Southern United States. In Cuba and Puerto Rico, the vegetable is referred to as quimbombó, and is used in dishes such as quimbombó guisado (stewed okra), a dish similar to gumbo. It is also used in traditional dishes in the Dominican Republic, where it is called molondrón. In Brazil, it is an important component of several regional dishes, such as caruru, made with shrimp, in the Northeastern region, and frango com quiabo (chicken with okra) and carne refogada com quiabo (stewed meat with okra) in Minas Gerais. Okra is also sometimes used as an ingredient in Japanese cuisine."
+      ],
+      "bullets": [
+        "In South Asia, the pods are used in many spicy vegetable preparations as well as cooked with beef, mutton, lamb and chicken.",
+        "In Greek cuisine, okra is cooked in tomato sauce with potatoes, often accompanying chicken or lamb.",
+        "Raw okra is 90% water, 7% carbohydrates, 2% protein, and has negligible fat (table).",
+        "In a reference amount of 100 g (3.5 oz), raw okra supplies 33 calories, and is a rich source (20% or more of the Daily Value, DV) of vitamin C and vitamin K (table).",
+        "It has moderate content (10–19% DV) of thiamine, folate, magnesium, and potassium (table)."
+      ],
+      "topicLink": {
+        "siteName": "Herbal & Uses",
+        "buttonLabel": "Full Uses & Ethnobotany article on Okra",
+        "url": "https://uses.plantipedia.org/species/okra",
+        "live": false,
+        "summary": "Cultural history, horticultural roles, documented traditional uses, and practical safety guidance for Okra."
+      }
+    },
+    {
+      "id": "cultivation",
+      "heading": "Cultivation and care",
+      "paragraphs": [
+        "Abelmoschus esculentus is cultivated throughout the tropical and warm temperate regions of the world for its fibrous fruits or pods containing round, white seeds. It is among the most heat- and drought-tolerant vegetable species in the world and will tolerate soils with heavy clay and intermittent moisture, but frost can damage the pods. In cultivation, the seeds are soaked overnight prior to planting to a depth of 1–2 cm (3⁄8–13⁄16 in). It prefers a soil temperature of at least 20 °C (68 °F) for germination, which occurs between six days (soaked seeds) and three weeks. As a tropical plant, it also requires a lot of sunlight, and it should also be cultivated in soil that has a pH between 5.8 and 7, ideally on the acidic side.",
+        "The most common disease afflicting the okra plant is verticillium wilt, often causing a yellowing and wilting of the leaves. Other diseases include powdery mildew in dry tropical regions, leaf spots, yellow mosaic and root-knot nematodes. Resistance to yellow mosaic virus in A. esculentus was transferred through a cross with Abelmoschus manihot and resulted in a new variety called Parbhani kranti."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Grow",
+        "buttonLabel": "Full Cultivation & Care guide for Okra",
+        "url": "https://grow.plantipedia.org/species/okra",
+        "live": false,
+        "summary": "Detailed watering cadence, soil recipes, fertilizer schedules, pruning calendars, and propagation methods for Okra."
+      }
+    }
+  ],
+  "relatedSlugs": [
+    "angelica",
+    "basil",
+    "brahmi"
+  ]
+}

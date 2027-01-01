@@ -1,0 +1,152 @@
+{
+  "schemaVersion": "2.0",
+  "slug": "jacaranda",
+  "legacyId": 172,
+  "status": "published",
+  "inMyGarden": false,
+  "updatedAt": "2027-01-01",
+  "names": {
+    "common": "Jacaranda",
+    "scientific": "Jacaranda mimosifolia",
+    "synonyms": [
+      "blue jacaranda",
+      "fern tree"
+    ]
+  },
+  "classification": {
+    "Kingdom": "Plantae",
+    "Clade": "Eudicots",
+    "Order": "Lamiales",
+    "Family": "Bignoniaceae",
+    "Genus": "Jacaranda",
+    "Species": "Jacaranda mimosifolia"
+  },
+  "category": "Flowering Tree",
+  "groups": [
+    "flowering-plants",
+    "trees-palms"
+  ],
+  "featured": false,
+  "summary": "Jacaranda mimosifolia is a sub-tropical tree native to south-central South America that has been widely planted elsewhere because of its attractive and long-lasting violet-colored flowers. It is also known as the jacaranda, blue jacaranda, Nupur or black poui.",
+  "theme": {
+    "accent": "#be123c",
+    "surface": "#fff1f3",
+    "ink": "#59081d"
+  },
+  "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Early_jacaranda_sprout_with_second_round_of_leaf_growth_%28cropped%29.jpg/960px-Early_jacaranda_sprout_with_second_round_of_leaf_growth_%28cropped%29.jpg",
+  "images": [
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Jacaranda1212.jpg/960px-Jacaranda1212.jpg",
+      "alt": "Jacaranda (Jacaranda mimosifolia) — Jacaranda1212",
+      "caption": "Jacaranda1212"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Jacaranda_Seed_Pod.jpg/960px-Jacaranda_Seed_Pod.jpg",
+      "alt": "Jacaranda (Jacaranda mimosifolia) — Jacaranda Seed Pod",
+      "caption": "Jacaranda Seed Pod"
+    },
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/1/1a/Jacaranda_bhutan.jpg",
+      "alt": "Jacaranda (Jacaranda mimosifolia) — Jacaranda bhutan",
+      "caption": "Jacaranda bhutan"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Jacaranda_mimosifolia_fruits_%28opened_and_closed%29_3.jpeg/960px-Jacaranda_mimosifolia_fruits_%28opened_and_closed%29_3.jpeg",
+      "alt": "Jacaranda (Jacaranda mimosifolia) — Jacaranda mimosifolia fruits (opened and closed)",
+      "caption": "Jacaranda mimosifolia fruits (opened and closed)"
+    }
+  ],
+  "quickFacts": {
+    "Family": "Bignoniaceae",
+    "Plant type": "Flowering tree",
+    "Native range": "Southern Brazil, Uruguay",
+    "Genus": "Jacaranda",
+    "Scientific name": "Jacaranda mimosifolia",
+    "Known aliases": "blue jacaranda, fern tree"
+  },
+  "sections": [
+    {
+      "id": "introduction",
+      "heading": "Introduction",
+      "paragraphs": [
+        "Jacaranda mimosifolia is a sub-tropical tree native to south-central South America that has been widely planted elsewhere because of its attractive and long-lasting violet-colored flowers. It is also known as the jacaranda, blue jacaranda, Nupur or black poui. Older sources call it J. acutifolia, but modern authorities usually classify it as J. mimosifolia. In scientific usage, the name \"jacaranda\" refers to the genus Jacaranda, which has many other members, but in horticultural and everyday usage, it nearly always means the blue jacaranda.",
+        "In its native range in the wild, J. mimosifolia is listed as Vulnerable by the IUCN."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "description",
+      "heading": "Botanical description",
+      "paragraphs": [
+        "The tree grows to a height of up to 20 m (66 ft). Its bark is thin, grey-brown and smooth, when the tree is young but eventually becoming finely scaly. The twigs are slender and slightly zigzag; they are a light reddish-brown, the flowers are up to 5 cm (2 in) long, and are grouped in 30 cm (12 in) panicles. They appear in spring and early summer, and last for up to two months, they are followed by woody seed pods, about 5 cm (2 in) in diameter, which contain numerous flat, winged seeds. The blue jacaranda is cultivated for the sake of its large compound leaves, even in areas where it rarely blooms.",
+        "The unusually shaped, tough pods, which are 5 to 8 cm (2 to 3 in) across, are often gathered, cleaned, and used to decorate Christmas trees and dried arrangements.",
+        "The wood is pale grey to whitish, straight-grained, relatively soft, and knot-free. It dries without difficulty and is often used in its green or wet state for turnery and bowl carving."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "classification",
+      "heading": "Scientific classification",
+      "paragraphs": [
+        "Jacaranda (Jacaranda mimosifolia) belongs to the family Bignoniaceae in the order Lamiales. Its scientific classification is listed below.",
+        "The taxonomic status of the blue jacaranda is unsettled. ITIS regards the older name, J. acutifolia, as a synonym for J. mimosifolia. However, some modern taxonomists maintain the distinction between these two species, regarding them as geographically distinct: J. acutifolia is endemic to Peru, while J. mimosifolia is native to Bolivia and Argentina. If this distinction is made, cultivated forms should be treated as J. mimosifolia, since they are believed to derive from Argentine stock. Other synonyms for the blue jacaranda are J. chelonia and J. ovalifolia. The blue jacaranda belongs to the section Monolobos of the genus Jacaranda."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "habitat",
+      "heading": "Habitat and distribution",
+      "paragraphs": [
+        "Jacaranda mimosifolia is native to southern Brazil, Uruguay, Paraguay, northern Argentina (Salta, Jujuy, Catamarca, and Misiones provinces), and southern Bolivia. It is found in the Dry Chaco and flooded savannas, and in the Southern Andean Yungas of the eastern Andean piedmont and inter-Andean valleys, up to 2600 meters elevation. In its native range, the tree is threatened by uncontrolled logging and clearing of land for agriculture, and is assessed as Vulnerable in the IUCN Red List.",
+        "The jacaranda is regarded as an invasive species in parts of South Africa, Namibia, and Queensland, Australia, where it can out-compete native species."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Atlas",
+        "buttonLabel": "Full Habitat & Distribution guide for Jacaranda",
+        "url": "https://atlas.plantipedia.org/species/jacaranda",
+        "live": false,
+        "summary": "Native range maps, climate suitability zones, soil ecology, and global distribution history for Jacaranda."
+      }
+    },
+    {
+      "id": "cultivation",
+      "heading": "Cultivation and care",
+      "paragraphs": [
+        "Jacaranda trees were introduced to South Africa by Baron von Ludwig during the start of the botanical garden in Cape Town around 1829. Pretoria, the administrative capital of South Africa, is popularly known as Jacaranda City because of the large number of trees; It is estimated that Pretoria and surroundings are home to more than 65,000 of them. Jacaranda trees turn the city blue and purple when they flower in spring. The jacaranda trees, far from their native South Central South America (southern Brazil, Paraguay, northern Argentina, and southern Bolivia), bloom every October. Water scarcity has South Africa trying to eradicate foreign species of plants and trees, including the jacaranda.",
+        "The first jacaranda bloomed in Sydney, Australia, in about 1850. An 1865 report mentioned that Sydneysiders were visiting the Botanic Garden to see the tree's \"luxuriant blossom\". This tree was over 175 years old as of 2023, and protected by ropes to prevent it from falling apart. In the early 20th Century, Margaret Fell, wife of John Fell, was significant in boosting the popularity of jacarandas. Many of the trees in the avenue of jacarandas, at Grafton, were grown from seed of the trees that she grew in the garden of the Fells' home, 'Rostrevor', at Northwood."
+      ],
+      "bullets": [
+        "Jacarandas were first introduced to Brisbane in 1864, and there are guided tours of the best locations to view the flowers.",
+        "The city of Grafton on the north coast of New South Wales has a jacaranda festival each year in late October and early November.",
+        "In the United States, the jacaranda is grown extensively in California, the Southwest, southeast Texas and Florida.",
+        "Jacaranda can be found throughout most of Southern California, where they were imported by the horticulturalist Kate Sessions.",
+        "Sessions is credited with importing and popularizing the jacaranda in San Diego."
+      ],
+      "topicLink": {
+        "siteName": "Plantipedia Grow",
+        "buttonLabel": "Full Cultivation & Care guide for Jacaranda",
+        "url": "https://grow.plantipedia.org/species/jacaranda",
+        "live": false,
+        "summary": "Detailed watering cadence, soil recipes, fertilizer schedules, pruning calendars, and propagation methods for Jacaranda."
+      }
+    },
+    {
+      "id": "facts",
+      "heading": "Interesting facts",
+      "paragraphs": [],
+      "bullets": [
+        "The blue jacaranda has been cultivated in almost every part of the world where there is no risk of frost; established trees, however, tolerate brief spells of temperatures down to around −7 °C (19 °F).",
+        "Even when young trees are damaged by a hard frost and suffer dieback, they will often rebound from the roots and grow in a shrub-like, multi-stemmed form.",
+        "However, flowering and growth will be stunted if the jacaranda is grown directly on the California coast, where a lack of heat combined with cool ocean winds, discourages flowering.",
+        "This plant has won the Royal Horticultural Society's Award of Garden Merit.",
+        "Jacaranda FM, a South African radio station in Midrand, is named after the Jacaranda tree."
+      ]
+    }
+  ],
+  "relatedSlugs": [
+    "tuberose",
+    "yarrow",
+    "alstroemeria"
+  ]
+}

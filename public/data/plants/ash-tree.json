@@ -1,0 +1,165 @@
+{
+  "schemaVersion": "2.0",
+  "slug": "ash-tree",
+  "legacyId": 285,
+  "status": "published",
+  "inMyGarden": false,
+  "updatedAt": "2027-01-01",
+  "names": {
+    "common": "Ash Tree",
+    "scientific": "Fraxinus excelsior",
+    "synonyms": [
+      "European ash",
+      "common ash"
+    ]
+  },
+  "classification": {
+    "Kingdom": "Plantae",
+    "Clade": "Eudicots",
+    "Order": "Lamiales",
+    "Family": "Oleaceae",
+    "Genus": "Fraxinus",
+    "Species": "Fraxinus excelsior"
+  },
+  "category": "Tree",
+  "groups": [
+    "trees-palms"
+  ],
+  "featured": false,
+  "summary": "Fraxinus excelsior, known as the ash, or European ash or common ash to distinguish it from other types of ash, is a flowering plant species in the olive family Oleaceae.",
+  "theme": {
+    "accent": "#166534",
+    "surface": "#edf7f0",
+    "ink": "#0c3b1e"
+  },
+  "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Ash_%28Fraxinus_excelsior%29_Wales_160730_%28Tony_Holkham%29.jpg/960px-Ash_%28Fraxinus_excelsior%29_Wales_160730_%28Tony_Holkham%29.jpg",
+  "images": [
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Ash_%28Fraxinus_excelsior%29_Wales_190310_%28Tony_Holkham%29.jpg/960px-Ash_%28Fraxinus_excelsior%29_Wales_190310_%28Tony_Holkham%29.jpg",
+      "alt": "Ash Tree (Fraxinus excelsior) — Ash (Fraxinus excelsior) Wales 190310 (Tony Holkham)",
+      "caption": "Ash (Fraxinus excelsior) Wales 190310 (Tony Holkham)"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Fraxinus_excelsior%2801%29.jpg/960px-Fraxinus_excelsior%2801%29.jpg",
+      "alt": "Ash Tree (Fraxinus excelsior) — Fraxinus excelsior",
+      "caption": "Fraxinus excelsior"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Fraxinus_excelsior.jpg/960px-Fraxinus_excelsior.jpg",
+      "alt": "Ash Tree (Fraxinus excelsior) — Fraxinus excelsior",
+      "caption": "Fraxinus excelsior"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Fraxinus_excelsior_-_Ardenne_1b.JPG/960px-Fraxinus_excelsior_-_Ardenne_1b.JPG",
+      "alt": "Ash Tree (Fraxinus excelsior) — Fraxinus excelsior - Ardenne 1b",
+      "caption": "Fraxinus excelsior - Ardenne 1b"
+    }
+  ],
+  "quickFacts": {
+    "Family": "Oleaceae",
+    "Plant type": "Woody tree",
+    "Genus": "Fraxinus",
+    "Scientific name": "Fraxinus excelsior",
+    "Known aliases": "European ash, common ash"
+  },
+  "sections": [
+    {
+      "id": "introduction",
+      "heading": "Introduction",
+      "paragraphs": [
+        "Fraxinus excelsior, known as the ash, or European ash or common ash to distinguish it from other types of ash, is a flowering plant species in the olive family Oleaceae. It is native throughout mainland Europe east to the Caucasus and Alborz mountains, and west to Great Britain and Ireland, the latter determining its western boundary. The northernmost location is in the Trondheimsfjord region of Norway. The species is widely cultivated and reportedly naturalised in New Zealand and in scattered locales in the United States and Canada. The wood has many uses as it is flexible, workable, strong and lightweight."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "description",
+      "heading": "Botanical description",
+      "paragraphs": [
+        "It is a large deciduous tree growing to 12–18 m (39–59 ft) (exceptionally to 43 m or 141 ft) tall with a trunk up to 2 m (6.6 ft) (exceptionally to 3.5 m or 11 ft) diameter, with a tall, narrow crown. The bark is smooth and pale grey on young trees, becoming thick and vertically fissured on old trees. The shoots are stout, greenish-grey, with jet-black buds (which distinguish it from most other ash species, which have grey or brown buds). The leaves are opposite, 20–35 cm (7.9–13.8 in) long, pinnately compound, with 7–13 leaflets with coarsely serrated margins, elliptic to narrowly elliptic, 3–12 cm (1.2–4.7 in) long and 0.8–3 cm (0.31–1.18 in) broad and sessile on the leaf rachis. There are no stipules.",
+        "European ash rarely exceeds 250 years of age. However, there are numerous specimens estimated between 200 and 250 years old and there are a few over 250. The largest is in Clapton Court, England, and is 9 m (29.5 ft) in girth. There are several examples over 4.5 metres (14.8 ft) in Derbyshire alone.",
+        "The genome of Fraxinus excelsior has been sequenced using the self-pollinated offspring of a tree from Worcestershire, held by the Earth Trust."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "classification",
+      "heading": "Scientific classification",
+      "paragraphs": [
+        "Ash Tree (Fraxinus excelsior) belongs to the family Oleaceae in the order Lamiales. Its scientific classification is listed below."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "habitat",
+      "heading": "Habitat and distribution",
+      "paragraphs": [
+        "Fraxinus excelsior is native to Europe from northern Spain to Russia, and from southern Fennoscandia to northern Greece. It is also considered native in southwestern Asia from northern Turkey east to the Caucasus and Alborz mountains. The northernmost naturally occurring location is in the Trondheimsfjord region of Norway, though they are planted further north. The species is widely cultivated and reportedly naturalized in New Zealand and in scattered locales in the United States and Canada including Nova Scotia, New Brunswick, Quebec, Massachusetts, Connecticut, New York, New Jersey, Maryland, Ontario, Ohio, Kentucky and British Columbia.",
+        "It is native throughout Britain and Ireland, particularly on limestone, as in northern Scotland, where the most northerly native ashwood in Britain occurs on limestone at Rassal Ashwood. It is widely planted elsewhere."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Atlas",
+        "buttonLabel": "Full Habitat & Distribution guide for Ash Tree",
+        "url": "https://atlas.plantipedia.org/species/ash-tree",
+        "live": false,
+        "summary": "Native range maps, climate suitability zones, soil ecology, and global distribution history for Ash Tree."
+      }
+    },
+    {
+      "id": "ecology",
+      "heading": "Ecology and reproduction",
+      "paragraphs": [
+        "Ash occurs on a wide range of soil types, but is particularly associated with basic soils on calcareous substrates. The most northerly ashwood in Britain is on limestone at Rassal, Wester Ross, latitude 57.4278 N. Ash prefers moister soil types and is commonly limited by temperature and so not found at the higher colder altitudes in much of Europe, though in Iran, it may reach 2000 m asl. As a young seedling, it is shade tolerant, but older trees are light-demanding. It is an early-succession species and may well outcompete beech and oak, which are later-succession species.",
+        "F. excelsior mycorrhizae are of the internal arbuscular mycorrhizal type, in which the fungus grows within the tissues of the root and forms branched, tree-like structures within the cells of the root cortex. Unlike other Fraxinus species, F. excelsior does not form ectomycorrhizae.",
+        "The Biological Records Centre of the UK records 111 species of insects and mites using ash as a food plant, of which 29 are specific to ash. A further six are specific to ash and its Oleaceae relative wild privet (Ligustrum vulgare). A number of Lepidoptera species use the species as a food source. One example of an ash-specific feeding moth is the centre-barred sallow (Atethmia centrago). The larvae burrow into the buds when newly hatched and later feed on the flowers and leaves."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Origins",
+        "buttonLabel": "Explore Evolution & Ecology of Ash Tree",
+        "url": "https://shahjahankabir22459-ship-it.github.io/plantipedia-origin/",
+        "live": true,
+        "summary": "Pollination relationships, ecological niches, and the deep evolutionary story connecting Ash Tree to early plant lineages."
+      }
+    },
+    {
+      "id": "uses",
+      "heading": "Uses and importance",
+      "paragraphs": [
+        "The resilience and rapid growth made it an important resource for smallholders and farmers. It was probably the most versatile wood in the countryside with wide-ranging uses. Until World War II, the trees were often coppiced on a 10-year cycle to provide a sustainable source of timber for fuel and poles for building and woodworking. The colour of the wood ranges from creamy white to light brown, and the heart wood may be a darker olive-brown. Ash timber is hard, tough and very hard-wearing, with a coarse, open grain and a density of 710 kg/m3.",
+        "Ash was extensively used in the construction of early aircraft, and is, or has been used in the construction of some motor vehicles such as Morgan and Morris Traveller."
+      ],
+      "bullets": [
+        "Ash was commonly used green for making chair frames which would be seated with another timber or with woven rush (e.g. those made by Philip Clissett, see also The English Regional Chair).",
+        "The parts were turned on a pole lathe or shaped with a drawknife.",
+        "The practice essentially died out in the early 20th century, but has seen a revival in recent years.",
+        "Ash is an important constituent of wood pasture, a European management system in which open woodland provided shelter and forage for grazing animals.",
+        "Ash was coppiced and pollarded, often in hedgerows, and evidence in the form of some huge boles with multiple trunks emerging at head height can still be seen in parts of Britain."
+      ],
+      "topicLink": {
+        "siteName": "Herbal & Uses",
+        "buttonLabel": "Full Uses & Ethnobotany article on Ash Tree",
+        "url": "https://uses.plantipedia.org/species/ash-tree",
+        "live": false,
+        "summary": "Cultural history, horticultural roles, documented traditional uses, and practical safety guidance for Ash Tree."
+      }
+    },
+    {
+      "id": "facts",
+      "heading": "Interesting facts",
+      "paragraphs": [],
+      "bullets": [
+        "In the 13th-century Edda and other writing relating to Norse mythology, the vast ash tree Yggdrasil (\"the steed (gallows) of Odin\"), watered by three magical springs, serves as axis mundi, sustaining the nine worlds of the cosmos in its roots and branches.",
+        "On the Isle of Bute in Scotland, lovers reportedly used to eat leaves of an ash tree known as the \"Dreamin' Tree\" that grew near the church of St Blane, and the pleasant dreams they then experienced revealed their actual spouses and intended fates.",
+        "Fraxinus excelsior 'Aurea', the traditional, slow-growing golden ash ─ not to be confused with 'Jaspidea'",
+        "Fraxinus excelsior 'Aurea Pendula' (weeping golden ash)",
+        "Fraxinus excelsior 'Diversifolia' (one-leaved ash)"
+      ]
+    }
+  ],
+  "relatedSlugs": [
+    "giant-sequoia",
+    "indian-gooseberry",
+    "liquidambar"
+  ]
+}

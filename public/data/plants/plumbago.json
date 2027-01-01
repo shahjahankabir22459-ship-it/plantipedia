@@ -1,0 +1,163 @@
+{
+  "schemaVersion": "2.0",
+  "slug": "plumbago",
+  "legacyId": 194,
+  "status": "published",
+  "inMyGarden": false,
+  "updatedAt": "2027-01-01",
+  "names": {
+    "common": "Plumbago",
+    "scientific": "Plumbago auriculata",
+    "synonyms": [
+      "blue plumbago",
+      "Cape leadwort"
+    ]
+  },
+  "classification": {
+    "Kingdom": "Plantae",
+    "Clade": "Eudicots",
+    "Order": "Caryophyllales",
+    "Family": "Plumbaginaceae",
+    "Genus": "Plumbago",
+    "Species": "Plumbago auriculata"
+  },
+  "category": "Flowering Shrub",
+  "groups": [
+    "flowering-plants",
+    "herbs-shrubs"
+  ],
+  "featured": false,
+  "summary": "Plumbago auriculata, the Cape leadwort, blue plumbago or Cape plumbago, is a species of flowering plant in the family Plumbaginaceae, native to South Africa and Mozambique.",
+  "theme": {
+    "accent": "#be123c",
+    "surface": "#fff1f3",
+    "ink": "#59081d"
+  },
+  "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Catalonia_PlumbagoAuriculata.JPG/960px-Catalonia_PlumbagoAuriculata.JPG",
+  "images": [
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Flowers_of_plumbago_auriculata_and_lagerstroemia_indica_in_Kitano-cho%2C_Kobe.jpg/960px-Flowers_of_plumbago_auriculata_and_lagerstroemia_indica_in_Kitano-cho%2C_Kobe.jpg",
+      "alt": "Plumbago (Plumbago auriculata) — Flowers of plumbago auriculata and lagerstroemia indica in Kitano-cho, Kobe",
+      "caption": "Flowers of plumbago auriculata and lagerstroemia indica in Kitano-cho, Kobe"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Plumbago_auriculata%2C_Zhuhai%2C_Guangdong.jpg/960px-Plumbago_auriculata%2C_Zhuhai%2C_Guangdong.jpg",
+      "alt": "Plumbago (Plumbago auriculata) — Plumbago auriculata, Zhuhai, Guangdong",
+      "caption": "Plumbago auriculata, Zhuhai, Guangdong"
+    },
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/e/e9/Plumbago_auriculata_%28Blue-flowered_Plumbago%29_in_Hyderabad_W_IMG_8894.jpg",
+      "alt": "Plumbago (Plumbago auriculata) — Plumbago auriculata (Blue-flowered Plumbago) in Hyderabad W",
+      "caption": "Plumbago auriculata (Blue-flowered Plumbago) in Hyderabad W"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Plumbago_auriculata_2718.jpg/960px-Plumbago_auriculata_2718.jpg",
+      "alt": "Plumbago (Plumbago auriculata) — Plumbago auriculata 2718",
+      "caption": "Plumbago auriculata 2718"
+    }
+  ],
+  "quickFacts": {
+    "Family": "Plumbaginaceae",
+    "Plant type": "Flowering shrub",
+    "Native range": "South Africa, it extends from the Southern Cape region",
+    "Genus": "Plumbago",
+    "Scientific name": "Plumbago auriculata",
+    "Known aliases": "blue plumbago, Cape leadwort"
+  },
+  "sections": [
+    {
+      "id": "introduction",
+      "heading": "Introduction",
+      "paragraphs": [
+        "Plumbago auriculata, the Cape leadwort, blue plumbago or Cape plumbago, is a species of flowering plant in the family Plumbaginaceae, native to South Africa and Mozambique.",
+        "The specific epithet auriculata means \"with ears\", referring to the shape of the leaves., leaf venation - reticulate."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "description",
+      "heading": "Botanical description",
+      "paragraphs": [
+        "Plumbago auriculata is an evergreen shrub, often grown as a climber, ascending rapidly to 6 m (20 ft) tall by 3 m (10 ft) wide in nature, though much smaller when cultivated as a houseplant. The leaves are a glossy green and grow to 5 cm (2 in) long. The stems are long, thin, and climbing. The leaves alternate and are 2–5 cm."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "classification",
+      "heading": "Scientific classification",
+      "paragraphs": [
+        "Plumbago (Plumbago auriculata) belongs to the family Plumbaginaceae in the order Caryophyllales. Its scientific classification is listed below."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "habitat",
+      "heading": "Habitat and distribution",
+      "paragraphs": [
+        "Native to South Africa, it extends from the Southern Cape region to Eastern Cape and KwaZulu-Natal. It can also be found in Gauteng and the adjoining areas of Free State and the North West Province. There is also an isolated occurrence in Mpumalanga. Typically the species grows in bushes or thickets. As an ornamental plant, it is widespread today in the tropics and subtropics (including the Mediterranean region)."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Atlas",
+        "buttonLabel": "Full Habitat & Distribution guide for Plumbago",
+        "url": "https://atlas.plantipedia.org/species/plumbago",
+        "live": false,
+        "summary": "Native range maps, climate suitability zones, soil ecology, and global distribution history for Plumbago."
+      }
+    },
+    {
+      "id": "ecology",
+      "heading": "Ecology and reproduction",
+      "paragraphs": [
+        "It is visited by various butterflies. Their leaves serve as food for the caterpillar of the hummingbird hawk-moth. Conversely, the sticky sepals sometimes catch animals up to the size of a housefly. It is believed that the Plumbago species living today are very similar to the first ancestors of Drosera and other carnivorous plants."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Origins",
+        "buttonLabel": "Explore Evolution & Ecology of Plumbago",
+        "url": "https://shahjahankabir22459-ship-it.github.io/plantipedia-origin/",
+        "live": true,
+        "summary": "Pollination relationships, ecological niches, and the deep evolutionary story connecting Plumbago to early plant lineages."
+      }
+    },
+    {
+      "id": "uses",
+      "heading": "Uses and importance",
+      "paragraphs": [
+        "Many secondary metabolites have been discovered and isolated from Plumbago auriculata such as plumbagin and palmitic acids."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Herbal & Uses",
+        "buttonLabel": "Full Uses & Ethnobotany article on Plumbago",
+        "url": "https://uses.plantipedia.org/species/plumbago",
+        "live": false,
+        "summary": "Cultural history, horticultural roles, documented traditional uses, and practical safety guidance for Plumbago."
+      }
+    },
+    {
+      "id": "cultivation",
+      "heading": "Cultivation and care",
+      "paragraphs": [
+        "In temperate regions, it may be grown outside in frost free areas, otherwise under glass. It grows best in full sun to part shade.",
+        "The species and the white-flowered form P. auriculata f. alba have both gained the Royal Horticultural Society's Award of Garden Merit."
+      ],
+      "bullets": [
+        "Plumbago auriculata can be propagated sexually by seeds and asexually by cutting in summer.",
+        "It needs well-aerated soil and light and prefers acidic soil."
+      ],
+      "topicLink": {
+        "siteName": "Plantipedia Grow",
+        "buttonLabel": "Full Cultivation & Care guide for Plumbago",
+        "url": "https://grow.plantipedia.org/species/plumbago",
+        "live": false,
+        "summary": "Detailed watering cadence, soil recipes, fertilizer schedules, pruning calendars, and propagation methods for Plumbago."
+      }
+    }
+  ],
+  "relatedSlugs": [
+    "iris",
+    "larkspur",
+    "lupin"
+  ]
+}

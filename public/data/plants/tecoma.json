@@ -1,0 +1,150 @@
+{
+  "schemaVersion": "2.0",
+  "slug": "tecoma",
+  "legacyId": 210,
+  "status": "published",
+  "inMyGarden": false,
+  "updatedAt": "2027-01-01",
+  "names": {
+    "common": "Tecoma",
+    "scientific": "Tecoma stans",
+    "synonyms": [
+      "yellow bells",
+      "yellow elder"
+    ]
+  },
+  "classification": {
+    "Kingdom": "Plantae",
+    "Clade": "Eudicots",
+    "Order": "Lamiales",
+    "Family": "Bignoniaceae",
+    "Genus": "Tecoma",
+    "Species": "Tecoma stans"
+  },
+  "category": "Flowering Shrub",
+  "groups": [
+    "flowering-plants",
+    "trees-palms"
+  ],
+  "featured": false,
+  "summary": "Tecoma stans is a species of flowering perennial shrub in the trumpet vine family, Bignoniaceae, that is native to the Americas. Common names include yellow trumpetbush, yellow bells, yellow elder, ginger Thomas.",
+  "theme": {
+    "accent": "#be123c",
+    "surface": "#fff1f3",
+    "ink": "#59081d"
+  },
+  "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/%28Tecoma_stans%29_yellow_bell_flowers_at_Tenneti_Park_02.JPG/960px-%28Tecoma_stans%29_yellow_bell_flowers_at_Tenneti_Park_02.JPG",
+  "images": [
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Tecoma_Stans_%28Yellow_Elder%29_%2828609690300%29.jpg/960px-Tecoma_Stans_%28Yellow_Elder%29_%2828609690300%29.jpg",
+      "alt": "Tecoma (Tecoma stans) — Tecoma Stans (Yellow Elder)",
+      "caption": "Tecoma Stans (Yellow Elder)"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Tecoma_Stans_%28Yellow_Elder%29_%2828894234765%29.jpg/960px-Tecoma_Stans_%28Yellow_Elder%29_%2828894234765%29.jpg",
+      "alt": "Tecoma (Tecoma stans) — Tecoma Stans (Yellow Elder)",
+      "caption": "Tecoma Stans (Yellow Elder)"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Tecoma_stans_22zz.jpg/960px-Tecoma_stans_22zz.jpg",
+      "alt": "Tecoma (Tecoma stans) — Tecoma stans 22zz",
+      "caption": "Tecoma stans 22zz"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/Tecoma_stans_angustata_habit_and_habitat.jpg/960px-Tecoma_stans_angustata_habit_and_habitat.jpg",
+      "alt": "Tecoma (Tecoma stans) — Tecoma stans angustata habit and habitat",
+      "caption": "Tecoma stans angustata habit and habitat"
+    }
+  ],
+  "quickFacts": {
+    "Family": "Bignoniaceae",
+    "Plant type": "Flowering shrub",
+    "Native range": "Americas",
+    "Genus": "Tecoma",
+    "Scientific name": "Tecoma stans",
+    "Known aliases": "yellow bells, yellow elder"
+  },
+  "sections": [
+    {
+      "id": "introduction",
+      "heading": "Introduction",
+      "paragraphs": [
+        "Tecoma stans is a species of flowering perennial shrub in the trumpet vine family, Bignoniaceae, that is native to the Americas. Common names include yellow trumpetbush, yellow bells, yellow elder, ginger Thomas. Tecoma stans is the official flower of the United States Virgin Islands and the floral emblem of The Bahamas."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "description",
+      "heading": "Botanical description",
+      "paragraphs": [
+        "Tecoma stans is a semi-evergreen shrub or small tree, growing up to 10 m (30 ft) tall. It features opposite odd-pinnate green leaves, with 3 to 13 serrate, 8- to 10-cm-long leaflets. The leaflets, glabrous on both sides, have a lanceolate blade 2–10 cm long and 1–4 cm wide, with a long acuminate apex and a wedge-shaped base.",
+        "The large, showy, golden yellow, trumpet-shaped flowers are in clusters at the ends of branches. The corolla of the flower is bell- to funnel-shaped, five-lobed (weakly two-lipped), often reddish-veined in the throat and is 3.5 to 8.5 cm long. Flowering takes place from spring to fall, but more profusely from spring to summer.",
+        "The fruits, narrow capsules, arise from two carpels and are up to 25 cm long. A fruit contains many yellow seeds with membranopus wings; when the fruit opens upon ripening, these seed are spread by the wind (anemochory). The flowers attract bees, butterflies, and hummingbirds. Apart from sexually by seed, Tecoma stans can also be reproduced asexually by stem cuttings."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "classification",
+      "heading": "Scientific classification",
+      "paragraphs": [
+        "Tecoma (Tecoma stans) belongs to the family Bignoniaceae in the order Lamiales. Its scientific classification is listed below."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "habitat",
+      "heading": "Habitat and distribution",
+      "paragraphs": [
+        "Tecoma stans is native to the Americas. It extends from the southern United States through Mexico, Central America, and the Antilles to northern Venezuela, and through the Andes mountain range to northern Argentina. It was introduced in southern Africa, India, and Hawaii. It is evergreen in moist and warmer regions, but is deciduous in more temperate regions that have a pronounced dry season.",
+        "Yellow trumpetbush is a ruderal species, readily colonizing disturbed, rocky, sandy, and cleared land and occasionally becoming an invasive weed. It thrives in a wide variety of ecosystems, from high altitude temperate forests and tropical deciduous and evergreen forests, to xerophilous scrub and the intertropical littoral. It quickly colonizes disturbed, rocky, sandy, and cleared fields. The species prefers dry and sunny regions of the coast.",
+        "Tecoma stans has invasive potential and occasionally becomes a weed. The species is considered invasive in Africa (especially South Africa), South America, Asia, Australia and the Pacific Islands. It now presents a significant danger for biodiversity. It competes with local species and can form thick, almost monospecific thickets. Seedlings establish speedily with a prominent tap root. The tree can replant from cut roots, thereby causing rapid re-infestation unless the remaining roots are burnt off."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Atlas",
+        "buttonLabel": "Full Habitat & Distribution guide for Tecoma",
+        "url": "https://atlas.plantipedia.org/species/tecoma",
+        "live": false,
+        "summary": "Native range maps, climate suitability zones, soil ecology, and global distribution history for Tecoma."
+      }
+    },
+    {
+      "id": "uses",
+      "heading": "Uses and importance",
+      "paragraphs": [
+        "The wood of Tecoma stans is used in rustic architecture like bahareque, for the construction of furniture and canoes, or as firewood or charcoal. It is a medicinal plant used against diabetes and against diseases of the digestive system, among other uses. The plant is desirable fodder when it grows in fields grazed by livestock.",
+        "It is a very potent anti-venom against cobra venom, used by Pakistani old medicine. It is proved to be better than antiserum, the paste of this plant's leaves are applied topically on the cobra bite. Its bio-chemicals bind with the cobra venom enzymes thus effectively inhibiting the venom."
+      ],
+      "bullets": [
+        "Tecoma stans is unique in that although it is nontoxic itself, the honey from its flowers is poisonous nonetheless."
+      ],
+      "topicLink": {
+        "siteName": "Herbal & Uses",
+        "buttonLabel": "Full Uses & Ethnobotany article on Tecoma",
+        "url": "https://uses.plantipedia.org/species/tecoma",
+        "live": false,
+        "summary": "Cultural history, horticultural roles, documented traditional uses, and practical safety guidance for Tecoma."
+      }
+    },
+    {
+      "id": "cultivation",
+      "heading": "Cultivation and care",
+      "paragraphs": [
+        "Tecoma stans is drought-tolerant and grows well in warm climates. It is cultivated as an ornamental. They are grown in many parts of the world for their beautiful flowering, to adorn streets and gardens. It can be easily propagated by stem cuttings. Native to the southwestern United States and adjacent Mexico, Tecoma stans var. angustata is shorter and more tolerant of drought and cold than many of the tropical varieties commonly sold in nurseries."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Grow",
+        "buttonLabel": "Full Cultivation & Care guide for Tecoma",
+        "url": "https://grow.plantipedia.org/species/tecoma",
+        "live": false,
+        "summary": "Detailed watering cadence, soil recipes, fertilizer schedules, pruning calendars, and propagation methods for Tecoma."
+      }
+    }
+  ],
+  "relatedSlugs": [
+    "jacaranda",
+    "lily-of-the-valley",
+    "magnolia"
+  ]
+}

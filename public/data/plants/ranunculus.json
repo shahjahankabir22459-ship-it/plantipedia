@@ -1,0 +1,158 @@
+{
+  "schemaVersion": "2.0",
+  "slug": "ranunculus",
+  "legacyId": 198,
+  "status": "published",
+  "inMyGarden": false,
+  "updatedAt": "2027-01-01",
+  "names": {
+    "common": "Ranunculus",
+    "scientific": "Ranunculus asiaticus",
+    "synonyms": [
+      "Persian buttercup"
+    ]
+  },
+  "classification": {
+    "Kingdom": "Plantae",
+    "Clade": "Eudicots",
+    "Order": "Ranunculales",
+    "Family": "Ranunculaceae",
+    "Genus": "Ranunculus",
+    "Species": "Ranunculus asiaticus"
+  },
+  "category": "Flowering Plant",
+  "groups": [
+    "flowering-plants"
+  ],
+  "featured": false,
+  "summary": "Ranunculus is a large genus of about 1750 species of flowering plants in the family Ranunculaceae. Members of the genus are known as buttercups, spearworts and water crowfoots.",
+  "theme": {
+    "accent": "#be123c",
+    "surface": "#fff1f3",
+    "ink": "#59081d"
+  },
+  "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Ranunculus_arvensis_3_RF.jpg/960px-Ranunculus_arvensis_3_RF.jpg",
+  "images": [
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Ranunculus_macro.jpg/960px-Ranunculus_macro.jpg",
+      "alt": "Ranunculus (Ranunculus asiaticus) — Ranunculus macro",
+      "caption": "Ranunculus macro"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/Ranunculus_achenes.jpg/960px-Ranunculus_achenes.jpg",
+      "alt": "Ranunculus (Ranunculus asiaticus) — Ranunculus achenes",
+      "caption": "Ranunculus achenes"
+    },
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/d/d9/Ranunculus_eschscholtzii.jpg",
+      "alt": "Ranunculus (Ranunculus asiaticus) — Ranunculus eschscholtzii",
+      "caption": "Ranunculus eschscholtzii"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Ranunculus_glaberrimus_1763f.JPG/960px-Ranunculus_glaberrimus_1763f.JPG",
+      "alt": "Ranunculus (Ranunculus asiaticus) — Ranunculus glaberrimus 1763f",
+      "caption": "Ranunculus glaberrimus 1763f"
+    }
+  ],
+  "quickFacts": {
+    "Family": "Ranunculaceae",
+    "Plant type": "Flowering perennial or annual herb",
+    "Native range": "Northern Eurasia during the late Eocene or Oligocene and rapidly",
+    "Genus": "Ranunculus",
+    "Scientific name": "Ranunculus asiaticus",
+    "Known aliases": "Persian buttercup"
+  },
+  "sections": [
+    {
+      "id": "introduction",
+      "heading": "Introduction",
+      "paragraphs": [
+        "Ranunculus is a large genus of about 1750 species of flowering plants in the family Ranunculaceae. Members of the genus are known as buttercups, spearworts and water crowfoots.",
+        "The genus is distributed worldwide, primarily in temperate and montane regions. The familiar and widespread buttercup of gardens throughout Northern Europe (and introduced elsewhere) is the creeping buttercup Ranunculus repens, which has extremely tough and tenacious roots. Two other species are also widespread, the bulbous buttercup Ranunculus bulbosus and the much taller meadow buttercup Ranunculus acris. In ornamental gardens, all three are often regarded as weeds.",
+        "Buttercups usually flower in the spring, but flowers may be found throughout the summer, especially where the plants are growing as opportunistic colonizers, as in the case of garden weeds."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "description",
+      "heading": "Botanical description",
+      "paragraphs": [
+        "The hermaphrodite flowers are single or in a cyme, have usually five (but occasionally as few as three or as many as seven) sepals and usually, five yellow, greenish or white petals that are sometimes flushed with red, purple or pink (but the petals may be absent or have a different, sometimes much higher number).",
+        "At the base of each petal is usually one nectary gland that is naked or may be covered by a scale. Anthers may be few, but often many are arranged in a spiral, are yellow or sometimes white, and with yellow pollen. The sometimes few but mostly many green or yellow carpels are not fused and are also arranged in a spiral, mostly on a globe or dome-shaped receptacle.",
+        "The fruits (in this case called achenes) may be smooth or hairy, winged, nobby or have hooked spines."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "classification",
+      "heading": "Scientific classification",
+      "paragraphs": [
+        "Ranunculus (Ranunculus asiaticus) belongs to the family Ranunculaceae in the order Ranunculales. Its scientific classification is listed below."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "habitat",
+      "heading": "Habitat and distribution",
+      "paragraphs": [
+        "Buttercups are found in both hemispheres on all continents aside from Antarctica, and are primarily found in temperate or montane habitats. They likely originated in northern Eurasia during the late Eocene or Oligocene and rapidly radiated up to the present, dispersing worldwide. Fossil evidence suggests that despite no longer occurring there, they inhabited Antarctica up to the mid-late Pliocene, even while glaciations were rapidly altering the landscape."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Atlas",
+        "buttonLabel": "Full Habitat & Distribution guide for Ranunculus",
+        "url": "https://atlas.plantipedia.org/species/ranunculus",
+        "live": false,
+        "summary": "Native range maps, climate suitability zones, soil ecology, and global distribution history for Ranunculus."
+      }
+    },
+    {
+      "id": "uses",
+      "heading": "Uses and importance",
+      "paragraphs": [
+        "All Ranunculus (buttercup) species are poisonous when eaten fresh, but their acrid taste and the blistering of the mouth caused by their poison means they are usually left uneaten. Poisoning in livestock can occur where buttercups are abundant in overgrazed fields where little other edible plant growth is left, and the animals eat them out of desperation. Symptoms of poisoning include bloody diarrhea, excessive salivation, colic, and severe blistering of the mouth, mucous membranes and gastrointestinal tract. When Ranunculus plants are handled, naturally occurring ranunculin is broken down to form protoanemonin, which is known to cause contact dermatitis in humans and care should therefore be exercised in extensive handling of the plants."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Herbal & Uses",
+        "buttonLabel": "Full Uses & Ethnobotany article on Ranunculus",
+        "url": "https://uses.plantipedia.org/species/ranunculus",
+        "live": false,
+        "summary": "Cultural history, horticultural roles, documented traditional uses, and practical safety guidance for Ranunculus."
+      }
+    },
+    {
+      "id": "cultivation",
+      "heading": "Cultivation and care",
+      "paragraphs": [
+        "Buttercups are mostly perennial, but occasionally annual or biennial, herbaceous, aquatic or terrestrial plants, often with leaves in a rosette at the base of the stem. In many perennial species runners are sent out that will develop new plants with roots and rosettes at the distanced nodes.",
+        "The leaves lack stipules, have petioles, are palmately veined, entire, more or less deeply incised, or compound, and leaflets or leaf segments may be very fine and linear in aquatic species."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Grow",
+        "buttonLabel": "Full Cultivation & Care guide for Ranunculus",
+        "url": "https://grow.plantipedia.org/species/ranunculus",
+        "live": false,
+        "summary": "Detailed watering cadence, soil recipes, fertilizer schedules, pruning calendars, and propagation methods for Ranunculus."
+      }
+    },
+    {
+      "id": "facts",
+      "heading": "Interesting facts",
+      "paragraphs": [],
+      "bullets": [
+        "Ranunculus gailensis and Ranunculus tanaiticus seed fossils have been described from the Pliocene Borsoni Formation in the Rhön Mountains, central Germany.",
+        "Achenes labelled Ranunculus cf. tachiroei is known from the Pliocene of the Hengduan Mountains of China.",
+        "Indeterminate achenes have been found from Neogene strata from the Meyer Desert Formation biota in the Transantarctic Mountains, which appear to have inhabited a periglacial environment.",
+        "The oldest potential fossil is from the Late Eocene (initially identified as Miocene) Florissant Formation of Colorado, identified by Theodore Dru Alison Cockerell in 1922.",
+        "The genus name Ranunculus is Late Latin for \"little frog\", the diminutive of rana."
+      ]
+    }
+  ],
+  "relatedSlugs": [
+    "campion",
+    "chrysanthemum",
+    "cosmos"
+  ]
+}

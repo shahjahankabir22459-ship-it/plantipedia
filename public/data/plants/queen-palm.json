@@ -1,0 +1,157 @@
+{
+  "schemaVersion": "2.0",
+  "slug": "queen-palm",
+  "legacyId": 338,
+  "status": "published",
+  "inMyGarden": false,
+  "updatedAt": "2027-01-01",
+  "names": {
+    "common": "Queen Palm",
+    "scientific": "Syagrus romanzoffiana",
+    "synonyms": [
+      "cocos palm"
+    ]
+  },
+  "classification": {
+    "Kingdom": "Plantae",
+    "Clade": "Monocots",
+    "Order": "Arecales",
+    "Family": "Arecaceae",
+    "Genus": "Syagrus",
+    "Species": "Syagrus romanzoffiana"
+  },
+  "category": "Palm",
+  "groups": [
+    "trees-palms"
+  ],
+  "featured": false,
+  "summary": "Syagrus romanzoffiana, the queen palm, cocos palm or Jerivá, is a palm native to South America, introduced throughout the world as a popular ornamental garden tree.",
+  "theme": {
+    "accent": "#166534",
+    "surface": "#edf7f0",
+    "ink": "#0c3b1e"
+  },
+  "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Brotogeris_chiriri_Syagrus_romanzoffiana_Ceret_S%C3%A3o_Paulo.jpg/960px-Brotogeris_chiriri_Syagrus_romanzoffiana_Ceret_S%C3%A3o_Paulo.jpg",
+  "images": [
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Syagrus_romanzoffiana_Fruit.jpg/960px-Syagrus_romanzoffiana_Fruit.jpg",
+      "alt": "Queen Palm (Syagrus romanzoffiana) — Syagrus romanzoffiana Fruit",
+      "caption": "Syagrus romanzoffiana Fruit"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Syagrus_romanzoffiana_Treinta_y_Tres%2C_Quebrada_de_los_Cuervos%2C_Bosque_de_Quebrada_7.jpg/960px-Syagrus_romanzoffiana_Treinta_y_Tres%2C_Quebrada_de_los_Cuervos%2C_Bosque_de_Quebrada_7.jpg",
+      "alt": "Queen Palm (Syagrus romanzoffiana) — Syagrus romanzoffiana Treinta y Tres, Quebrada de los Cuervos, Bosque de Qu…",
+      "caption": "Syagrus romanzoffiana Treinta y Tres, Quebrada de los Cuervos, Bosque de Qu…"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Syagrus_romanzoffiana_in_Park_Ceret_S%C3%A3o_Paulo_003.jpg/960px-Syagrus_romanzoffiana_in_Park_Ceret_S%C3%A3o_Paulo_003.jpg",
+      "alt": "Queen Palm (Syagrus romanzoffiana) — Syagrus romanzoffiana in Park Ceret São Paulo 003",
+      "caption": "Syagrus romanzoffiana in Park Ceret São Paulo 003"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Syagrusrommanzoffiana.JPG/960px-Syagrusrommanzoffiana.JPG",
+      "alt": "Queen Palm (Syagrus romanzoffiana) — Syagrusrommanzoffiana",
+      "caption": "Syagrusrommanzoffiana"
+    }
+  ],
+  "quickFacts": {
+    "Family": "Arecaceae",
+    "Plant type": "Palm tree",
+    "Native range": "Bolivia",
+    "Genus": "Syagrus",
+    "Scientific name": "Syagrus romanzoffiana",
+    "Known aliases": "cocos palm"
+  },
+  "sections": [
+    {
+      "id": "introduction",
+      "heading": "Introduction",
+      "paragraphs": [
+        "Syagrus romanzoffiana, the queen palm, cocos palm or Jerivá, is a palm native to South America, introduced throughout the world as a popular ornamental garden tree. S. romanzoffiana is a medium-sized palm, quickly reaching maturity at a height of up to 15 m (49 ft) tall, with pinnate leaves having as many as 494 pinnae (leaflets), although more typically around 300, each pinna being around 50 centimetres (18 in) in length and 3–5 centimetres (1–2 in) in width."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "classification",
+      "heading": "Scientific classification",
+      "paragraphs": [
+        "Queen Palm (Syagrus romanzoffiana) belongs to the family Arecaceae in the order Arecales. Its scientific classification is listed below.",
+        "This palm was first scientifically described and validly published as Cocos romanzoffiana in 1822 in Paris in a folio of illustrations made by the artist Louis Choris, with a description by the French-German poet and botanist Adelbert von Chamisso. Both men had participated in the first Russian scientific expedition around the world under command of Otto von Kotzebue, and funded by Nikolay Rumyantsev, during which they collected this plant in the hinterland of Santa Catarina, Brazil in late 1815."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "habitat",
+      "heading": "Habitat and distribution",
+      "paragraphs": [
+        "It occurs from eastern and central Paraguay and northern Argentina north to eastern and southern Brazil and northern Uruguay. It is also native to Bolivia. It is quite common in its native range.",
+        "In Brazil it occurs in the states of Bahia, Distrito Federal, Goiás, Mato Grosso do Sul, Espírito Santo, Minas Gerais, Rio de Janeiro, São Paulo, Paraná, Rio Grande do Sul and Santa Catarina. In Argentina it occurs in the provinces of Buenos Aires, Chaco, Corrientes, Entre Ríos, Formosa, Mendoza, Misiones (El Dorado, Guaraní, Iguazú), Santa Fe, San Juan and San Luis. In Uruguay it occurs in the departments of Maldonado, Montevideo, Rivera, Rocha, Salto, Tacuarembó and Treinta y Tres. In Paraguay it occurs in the departments of Alto Paraná, Amambay, Caaguazú, Canindeyú, Central, Concepción, Cordillera, Guairá, Ñeembucú, Paraguarí and San Pedro.",
+        "The queen palm is reportedly naturalized to some extent in Florida, Queensland, Australia, Honduras, and the island of Mauritius.",
+        "On Mauritius seedlings have been recorded from gardens in the now highly residential area 'Montagne Ory' near the village of Moka from 1981–1984 to at least 1999."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Atlas",
+        "buttonLabel": "Full Habitat & Distribution guide for Queen Palm",
+        "url": "https://atlas.plantipedia.org/species/queen-palm",
+        "live": false,
+        "summary": "Native range maps, climate suitability zones, soil ecology, and global distribution history for Queen Palm."
+      }
+    },
+    {
+      "id": "ecology",
+      "heading": "Ecology and reproduction",
+      "paragraphs": [
+        "Birds are recorded to eat the fruit pulp from fallen fruit include the rufous-bellied thrush (Turdus rufiventris), the bananaquit (Coereba flaveola), violaceous euphonia (Euphonia violacea), Brazilian tanager (Ramphocelus bresilius) and tropical parula (Parula pitiayumi). Azure jays (Cyanocorax caeruleus) feed on the fruit pulp both picked directly from the infructescence as well as from fallen fruit lying on the ground, usually swallowing the fruits whole or transporting them away from the tree.",
+        "The squirrel Guerlinguetus brasiliensis ssp. ingrami is an important seed predator of this palm where the ranges of the two species overlap; breaking the nut open with its teeth at one of the three pores in the top of the nutshell. It preferentially targets bug-infested nuts. A long term study into feeding behaviour of this squirrel in a secondary Araucaria forest found that although in certain seasons other plants were consumed in larger quantities, the palm nuts were eaten in large quantities throughout the entire year and were thus the most important food item.",
+        "Other important seed predators are seed-boring weevils and palm bruchid beetles of the genus Pachymerus. Grubs of P. bactris, P. cardo and P. nucleorum have all been found within the seed of this species (among many other species of related South American palms). The large, colourful weevil Revena rubiginosa appears to be the main seed predator in numerous areas. It is thought to probably be a specialist seed predator of this palm. It infests the developing seeds before the fruits are ripe, while they are still attached to the infructescence, the grubs exiting the seed to pupate underground around the palm when the fruit fall."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Origins",
+        "buttonLabel": "Explore Evolution & Ecology of Queen Palm",
+        "url": "https://shahjahankabir22459-ship-it.github.io/plantipedia-origin/",
+        "live": true,
+        "summary": "Pollination relationships, ecological niches, and the deep evolutionary story connecting Queen Palm to early plant lineages."
+      }
+    },
+    {
+      "id": "uses",
+      "heading": "Uses and importance",
+      "paragraphs": [
+        "The queen palm is planted in many tropical and subtropical areas. It is popular as an ornamental tree and much used in urban landscaping. It is hardy, to -5 °C (zone 9a), but the dead fronds must be pruned to keep the tree visually pleasing. In some areas the fallen fruit are known for attracting unwelcome insects.",
+        "The palm is often cut down in Brazil to use the leaves and inflorescences to provide animal (cattle) fodder, especially in times of drought. The leaves are similarly used in Argentina. Its fruits are edible and sometimes eaten; consisting of a hard nut surrounded with a thin layer of fibrous flesh that is orange and sticky when ripe. The flavour is sweet and could be described as a mixture of plum and banana."
+      ],
+      "bullets": [
+        "According to Blombery & Rodd people eat the unexpanded leaves of apical buds in some regions.",
+        "Fallen fruits are fed to pigs, and palm trunks are often used in construction, frequently hollowed out to make water pipes or aqueducts for irrigation.",
+        "In 1920s Argentina, it was cultivated as a crop.",
+        "The young buds are consumed as vegetables, pickled or preserved in oil.",
+        "The trunk of the palm provides sago."
+      ],
+      "topicLink": {
+        "siteName": "Herbal & Uses",
+        "buttonLabel": "Full Uses & Ethnobotany article on Queen Palm",
+        "url": "https://uses.plantipedia.org/species/queen-palm",
+        "live": false,
+        "summary": "Cultural history, horticultural roles, documented traditional uses, and practical safety guidance for Queen Palm."
+      }
+    },
+    {
+      "id": "facts",
+      "heading": "Interesting facts",
+      "paragraphs": [],
+      "bullets": [
+        "Named after Nikolay Rumyantsev (1754–1826), who was Russia's Foreign Minister and Imperial Chancellor and notable patron of the Russian voyages of exploration.",
+        "He sponsored the first Russian circumnavigation of the globe.",
+        "It was previously scientifically known as Cocos plumosa, a name under which it became popular in the horticultural trade in the early 20th century.",
+        "In some areas of the world the plant is still popularly known as the cocos palm."
+      ]
+    }
+  ],
+  "relatedSlugs": [
+    "blue-spruce",
+    "cinnamon-tree",
+    "dragon-tree"
+  ]
+}

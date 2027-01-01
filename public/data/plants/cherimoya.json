@@ -1,0 +1,192 @@
+{
+  "schemaVersion": "2.0",
+  "slug": "cherimoya",
+  "legacyId": 232,
+  "status": "published",
+  "inMyGarden": false,
+  "updatedAt": "2027-01-01",
+  "names": {
+    "common": "Cherimoya",
+    "scientific": "Annona cherimola",
+    "synonyms": [
+      "custard apple",
+      "chirimoya"
+    ]
+  },
+  "classification": {
+    "Kingdom": "Plantae",
+    "Clade": "Eudicots",
+    "Order": "Magnoliales",
+    "Family": "Annonaceae",
+    "Genus": "Annona",
+    "Species": "Annona cherimola"
+  },
+  "category": "Fruit Tree",
+  "groups": [
+    "fruit-plants",
+    "trees-palms"
+  ],
+  "featured": false,
+  "summary": "The cherimoya (Annona cherimola) is a species of fruit-bearing plant in the genus Annona, within the family Annonaceae, which also includes the closely related sweetsop and soursop.",
+  "theme": {
+    "accent": "#c26b0c",
+    "surface": "#fef5e8",
+    "ink": "#5c2f05"
+  },
+  "heroImage": "https://upload.wikimedia.org/wikipedia/commons/3/3d/Annona_cherimola_fruit%2C_Pedra_Bela%2C_Brazil.jpg",
+  "images": [
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Annona_cherimola_seeds_-_%282%29.jpg/960px-Annona_cherimola_seeds_-_%282%29.jpg",
+      "alt": "Cherimoya (Annona cherimola) — Annona cherimola seeds -",
+      "caption": "Annona cherimola seeds -"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Cherimoya_cut_hg.jpg/960px-Cherimoya_cut_hg.jpg",
+      "alt": "Cherimoya (Annona cherimola) — Cherimoya cut hg",
+      "caption": "Cherimoya cut hg"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Cherimoya_fruit_hg.jpg/960px-Cherimoya_fruit_hg.jpg",
+      "alt": "Cherimoya (Annona cherimola) — Cherimoya fruit hg",
+      "caption": "Cherimoya fruit hg"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Cherimoya_plantage_hg.jpg/960px-Cherimoya_plantage_hg.jpg",
+      "alt": "Cherimoya (Annona cherimola) — Cherimoya plantage hg",
+      "caption": "Cherimoya plantage hg"
+    }
+  ],
+  "quickFacts": {
+    "Family": "Annonaceae",
+    "Plant type": "Fruit-bearing tree",
+    "Native range": "Andes of Ecuador and Peru, genetic research places its origin in Ho",
+    "Genus": "Annona",
+    "Scientific name": "Annona cherimola",
+    "Known aliases": "custard apple, chirimoya"
+  },
+  "sections": [
+    {
+      "id": "introduction",
+      "heading": "Introduction",
+      "paragraphs": [
+        "The cherimoya (Annona cherimola) is a species of fruit-bearing plant in the genus Annona, within the family Annonaceae, which also includes the closely related sweetsop and soursop.",
+        "Native to mountainous regions of Honduras and Guatemala, the plant has a long history of cultivation in the Andes and Central America, and is now grown in tropical and subtropical regions around the world. The edible fruit is generally well regarded."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "description",
+      "heading": "Botanical description",
+      "paragraphs": [
+        "Annona cherimola is a fairly dense, fast-growing, woody, briefly deciduous but mostly evergreen, low-branched, spreading tree or shrub. It is 5 to 9 metres (16 to 30 feet) tall.",
+        "Mature branches are sappy and woody. Young branches and twigs have a matting of short, fine, rust-colored hairs. The leathery leaves are 5–25 centimetres (2–10 in) long 3–10 cm (1+1⁄4–4 in) wide, and mostly elliptic, pointed at the ends and rounded near the leaf stalk. When young, they are covered with soft, fine, tangled, rust-colored hairs. When mature, the leaves bear hairs only along the veins on the undersurface. The tops are hairless and a dull medium green with paler veins, the backs are velvety, dull grey-green with raised pale green veins. New leaves are whitish below.",
+        "The leaves are single and alternate, dark green, and slightly hairy on the top surface. They attach to branches with stout 6–10 millimetres (1⁄4–3⁄8 inch) long and densely hairy leaf stalks.",
+        "Cherimoya trees bear very pale green, fleshy flowers. They are 3 cm (1+1⁄4 in) long with a very strong, fruity odor. Each flower has three outer, greenish, fleshy, oblong, downy petals and three smaller, pinkish inner petals with yellow or brown, finely matted hairs outside, whitish with purple spots and many stamens on the inside. Flowers appear on the branches opposite to the leaves, solitary or in pairs or groups of three, on flower stalks that are covered densely with fine rust-colored hairs, 8–12 mm (3⁄8–1⁄2 in) long. The buds are 15–18 mm (5⁄8–3⁄4 in) long and 5–8 mm (1⁄4–3⁄8 in) wide at the base. The pollen is shed as permanent tetrads."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "classification",
+      "heading": "Scientific classification",
+      "paragraphs": [
+        "Cherimoya (Annona cherimola) belongs to the family Annonaceae in the order Magnoliales. Its scientific classification is listed below."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "habitat",
+      "heading": "Habitat and distribution",
+      "paragraphs": [
+        "Widely cultivated nowadays across tropical and subtropical regions of the world, A. cherimola originated in upland regions of the Americas. Once believed to be native to the Andes of Ecuador and Peru, genetic research places its origin in Honduras and Guatemala. Here, the genetic diversity was found to be the greatest. From its mesoamerican homeland humans brought the plant to South America about 4,000 years ago. Beginning in the 18th century, the cherimoya was distributed across the globe by Europeans.",
+        "In the tropics the cherimoya grows at altitudes of 700 to 2,400 m (2,300 to 7,900 ft), requiring warm-temperate conditions throughout the year, only tolerating occasional light frosts. In Guatemala the tree thrives at elevations of 1,200 to 1,800 m (3,900 to 5,900 ft) with 1,300 mm (51 in) of rainfall with a pronounced dry season.",
+        "The evaluation of 20 locations in Loja Province, Ecuador, indicated certain growing preferences of wild cherimoya, including altitude between 1,500 and 2,000 m (4,900 and 6,600 ft), optimum annual temperature range between 18 and 20 °C (64 and 68 °F), annual precipitation between 800 and 1,000 mm (31 and 39 in), and soils with high sand content and slightly acidic properties with pH between 5.0 and 6.5."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Atlas",
+        "buttonLabel": "Full Habitat & Distribution guide for Cherimoya",
+        "url": "https://atlas.plantipedia.org/species/cherimoya",
+        "live": false,
+        "summary": "Native range maps, climate suitability zones, soil ecology, and global distribution history for Cherimoya."
+      }
+    },
+    {
+      "id": "ecology",
+      "heading": "Ecology and reproduction",
+      "paragraphs": [
+        "The flowers of A. cherimola are hermaphroditic and have a mechanism to avoid self-pollination. The short-lived flowers open as female, then progress to a later, male stage in a matter of hours. This requires a type of pollinator that not only collects the pollen from flowers in the male stage but also deposits it in flowers during the female stage. Because cherimoya's genus, Annona, includes subtropical species greatly valued for human food and ecosystem services, its pollinators have been well studied. A 2017 publication points to small nitidulid sap beetles as the key pollinators:",
+        "Beetles arrived at the flowers with their bodies covered in pollen and these pollen grains were transferred to the stigmata while foraging on nutritious tissues at the base of the petals. With dehiscence of the stamens and retention within the floral chamber, the bodies of the floral visitors were again covered with pollen which they carried to newly opened flowers, thus promoting the cycle of pollination.",
+        "Because the beetle pollinators are not strong fliers, their entire lifecycle must be facilitated onsite in both orchard and forest restoration settings. The flower itself offers the ideal copulation chamber after beetles enter during the female (earliest) stage. At the inner base of the petals are nutritious tissues called \"power bodies\" on which the beetles feed until the male stage peaks. Exiting the flower at that time, pollen attaches to the bodies of the beetles, which they carry to yet another flower in its female stage. There, another round of feeding and possible copulation ensues."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Origins",
+        "buttonLabel": "Explore Evolution & Ecology of Cherimoya",
+        "url": "https://shahjahankabir22459-ship-it.github.io/plantipedia-origin/",
+        "live": true,
+        "summary": "Pollination relationships, ecological niches, and the deep evolutionary story connecting Cherimoya to early plant lineages."
+      }
+    },
+    {
+      "id": "uses",
+      "heading": "Uses and importance",
+      "paragraphs": [
+        "Raw cherimoya fruit is 79% water, 18% carbohydrate, 2% protein, and 1% fat. In a 100 g (3.5 oz) reference amount providing 75 calories, cherimoya is a moderate source (10–15% of the Daily Value) of vitamin C, vitamin B6, riboflavin, and potassium, with no other micronutrients in significant content.",
+        "The pineapple, the mangosteen, and the cherimoya are considered the finest fruits in the world, and I have tasted them in those localities where they are supposed to attain their highest perfection – the pineapple in Guayaquil, the mangosteen in the Indian Archipelago, and the cherimoya on the slopes of the Andes, and if I were asked which would be the best fruit, I would choose without hesitation, cherimoya. Its taste, indeed, surpasses that of every other fruit, and Haenke was quite right when he called it the masterpiece of Nature."
+      ],
+      "bullets": [
+        "The fruits require storage at 50 °F (10 °C) to inhibit softening and maintain edibility.",
+        "Different varieties have different flavors, textures, and shapes.",
+        "The flavor of the flesh ranges from mellow sweet to tangy or acidic sweet, with variable suggestions of pineapple, banana, pear, papaya, strawberry or other berry, and apple, depending on the variety.",
+        "When ripe, the skin is green and gives slightly to pressure.",
+        "Some characterize the fruit flavor as a blend of banana, pineapple, papaya, peach, and strawberry."
+      ],
+      "topicLink": {
+        "siteName": "Herbal & Uses",
+        "buttonLabel": "Full Uses & Ethnobotany article on Cherimoya",
+        "url": "https://uses.plantipedia.org/species/cherimoya",
+        "live": false,
+        "summary": "Cultural history, horticultural roles, documented traditional uses, and practical safety guidance for Cherimoya."
+      }
+    },
+    {
+      "id": "cultivation",
+      "heading": "Cultivation and care",
+      "paragraphs": [
+        "The plant has a long history of cultivation in the Andes and Central America. Today it is grown in tropical and subtropical regions throughout the world, including Central America, northern South America, southern California, South Asia, Australia, the Mediterranean region, and North Africa.",
+        "In Chile, it has traditionally been cultivated in the valleys and oases of the north, as far south as the valley of Aconcagua."
+      ],
+      "bullets": [
+        "It is cultivated throughout the Americas, including Hawaii since 1790 and California, where it was introduced in 1871.",
+        "In Western horticulture, growers are often advised to grow cherimoya in full sun, while the plant has been considered shade-tolerant in Japan.",
+        "In 2001, a study conducted by Kyoto University showed that shading of 50–70% sunlight was adequate to obtain an optimal light environment.",
+        "Large fruits which are uniformly green, without cracks or mostly browned skin, are best.",
+        "The optimum temperature for storage is 8–12 °C (46–54 °F), depending on cultivar, ripeness stage, and duration, with an optimum relative humidity of 90–95%."
+      ],
+      "topicLink": {
+        "siteName": "Plantipedia Grow",
+        "buttonLabel": "Full Cultivation & Care guide for Cherimoya",
+        "url": "https://grow.plantipedia.org/species/cherimoya",
+        "live": false,
+        "summary": "Detailed watering cadence, soil recipes, fertilizer schedules, pruning calendars, and propagation methods for Cherimoya."
+      }
+    },
+    {
+      "id": "facts",
+      "heading": "Interesting facts",
+      "paragraphs": [],
+      "bullets": [
+        "The name is derived from the Quechua word chirimuya, which means \"cold seeds\".",
+        "The plant grows at high altitudes, where the weather is colder, and the seeds will germinate at higher altitudes.",
+        "In Bolivia, Chile, Colombia, Ecuador, Peru, and Venezuela, the fruit is commonly known as chirimoya (spelled according to the rules of the Spanish language).",
+        "It is also called the custard apple due to the creamy texture of the fruit's flesh.",
+        "The cherimoya of the Granada-Málaga tropical coast in Spain is a fruit of the cultivar 'Fino de Jete' with the EU's protected designation of origin appellation."
+      ]
+    }
+  ],
+  "relatedSlugs": [
+    "redcurrant",
+    "surinam-cherry",
+    "almond"
+  ]
+}

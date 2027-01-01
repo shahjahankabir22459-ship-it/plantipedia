@@ -1,0 +1,187 @@
+{
+  "schemaVersion": "2.0",
+  "slug": "holly",
+  "legacyId": 318,
+  "status": "published",
+  "inMyGarden": false,
+  "updatedAt": "2027-01-01",
+  "names": {
+    "common": "Holly",
+    "scientific": "Ilex aquifolium",
+    "synonyms": [
+      "English holly",
+      "European holly"
+    ]
+  },
+  "classification": {
+    "Kingdom": "Plantae",
+    "Clade": "Eudicots",
+    "Order": "Aquifoliales",
+    "Family": "Aquifoliaceae",
+    "Genus": "Ilex",
+    "Species": "Ilex aquifolium"
+  },
+  "category": "Tree",
+  "groups": [
+    "trees-palms"
+  ],
+  "featured": false,
+  "summary": "Ilex aquifolium, the holly, common holly, English holly, European holly, or occasionally Christmas holly, is a species of flowering plant in the family Aquifoliaceae, native to western and southern Europe, northwest Africa, and southwest Asia.",
+  "theme": {
+    "accent": "#166534",
+    "surface": "#edf7f0",
+    "ink": "#0c3b1e"
+  },
+  "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/2014-08-29_13_46_38_Variegated_English_Holly_at_the_Pinelands_Preservation_Alliance_headquarters_in_Southampton_Township%2C_New_Jersey.JPG/960px-2014-08-29_13_46_38_Variegated_English_Holly_at_the_Pinelands_Preservation_Alliance_headquarters_in_Southampton_Township%2C_New_Jersey.JPG",
+  "images": [
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/c/ce/Hollyflowers.jpg",
+      "alt": "Holly (Ilex aquifolium) — Hollyflowers",
+      "caption": "Hollyflowers"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/Ilex-aquifolium_%28Europaeische_Stechpalme-1%29.jpg/960px-Ilex-aquifolium_%28Europaeische_Stechpalme-1%29.jpg",
+      "alt": "Holly (Ilex aquifolium) — Ilex-aquifolium (Europaeische Stechpalme-1)",
+      "caption": "Ilex-aquifolium (Europaeische Stechpalme-1)"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Ilex_aquifolium_berries_rime.jpg/960px-Ilex_aquifolium_berries_rime.jpg",
+      "alt": "Holly (Ilex aquifolium) — Ilex aquifolium berries rime",
+      "caption": "Ilex aquifolium berries rime"
+    },
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/d/d6/Holly_Christmas_card_from_NLI.jpg",
+      "alt": "Holly (Ilex aquifolium) — Holly Christmas card from NLI",
+      "caption": "Holly Christmas card from NLI"
+    }
+  ],
+  "quickFacts": {
+    "Family": "Aquifoliaceae",
+    "Plant type": "Woody tree",
+    "Native range": "Much of the western half of Europe",
+    "Genus": "Ilex",
+    "Scientific name": "Ilex aquifolium",
+    "Known aliases": "English holly, European holly"
+  },
+  "sections": [
+    {
+      "id": "introduction",
+      "heading": "Introduction",
+      "paragraphs": [
+        "Ilex aquifolium, the holly, common holly, English holly, European holly, or occasionally Christmas holly, is a species of flowering plant in the family Aquifoliaceae, native to western and southern Europe, northwest Africa, and southwest Asia. It is regarded as the type species of the genus Ilex, which by association is also called holly. It is an evergreen tree or shrub found, for example, in shady areas of forests of oak and in beech hedges. In the British Isles it is one of very few native hardwood evergreen trees. It has a great capacity to adapt to different conditions and is a pioneer species that repopulates the margins of forests or clearcuts.",
+        "European holly can exceed 15 m in height, but is often found at much smaller heights, typically 2–3 m (6.6–9.8 ft) tall and broad, with a straight trunk and pyramidal crown, branching from the base. It grows slowly and does not usually fully mature due to cutting or fire. It is estimated to live as long as 300 years.",
+        "European holly is the species of holly long associated with Christmas, and previously the Roman festival of Saturnalia. Its glossy green prickly leaves and bright red berries (produced only by the female plant) are represented in wreaths, garlands and cards wherever Christmas is celebrated. It is a subject of music and folklore, especially in the British tradition. It is also a popular ornamental shrub or hedge, with numerous cultivars in a range of colours."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "description",
+      "heading": "Botanical description",
+      "paragraphs": [
+        "In exceptional cases European holly can grow to 24 m (79 ft) in height, but more typically is 3 to 15 m (10 to 49 ft) tall and often only grows into a shrub rather than reaching tree stature. It has a woody stem as wide as 40–80 cm (16–31 in), rarely 100 cm (39 in) or more, in diameter. The bark is smooth and silver-grey, but with age will develop small fissures. The root system is a fibrous mat near the surface with only a few roots that descend to greater depths. In dense stands the roots will spread only about as wide as the branches.",
+        "The leaves are 5–12 cm long and can be as narrow as one-third the overall length; they are evergreen, and though they can last for as much as eight years less than five is more typical. In the upper canopy of trees exposed to full sun leaves fall after just one or two years. Most leaves are shed during middle of winter, though some fall during all seasons of the year, with the oldest leaves falling first unless disturbed by drought. They are dark and shining green on the upper surface and lighter on the underside, their shape is ovate to oblong-elliptic, broader at the base and rounded like the outline of an egg to somewhat rectangular with curving sides.",
+        "The flowers are white, sometimes touched with red, and have four parts such as petal lobes, though rarely they can have five. Holly is usually dioecious, meaning that flowers that produce fruit and flowers that produce pollen are on separate trees. When under 1.5 m (5 ft) hollies rarely produce flowers or fruit and when taller than 3 m (10 ft) most will flower. Though spring is the standard time for flowering, individual trees have been known to bloom in winter as late as January.",
+        "The fruit only appears on female plants, which require male plants nearby to fertilise them. The fruit is a drupe (stone fruit), about 6–10 mm in diameter, a bright red or bright yellow, which matures around October or November; at this time they are very bitter due to the ilicin content and so are rarely eaten until late winter after frost has made them softer and more palatable. They are eaten by rodents, birds and larger herbivores. Each fruit contains 3 to 4 seeds which typically germinate in the second or third spring."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "classification",
+      "heading": "Scientific classification",
+      "paragraphs": [
+        "Holly (Ilex aquifolium) belongs to the family Aquifoliaceae in the order Aquifoliales. Its scientific classification is listed below.",
+        "Ilex aquifolium was given its scientific name in 1753 by Linnaeus. He placed it in the genus Ilex which is classified in the family Aquifoliaceae. It is also designated as the type for the genus, the species that defines its genus."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "habitat",
+      "heading": "Habitat and distribution",
+      "paragraphs": [
+        "Holly is native to much of the western half of Europe as well as northwestern Africa. Its native status in central and Eastern Europe is disputed. According to Plants of the World Online (POWO) it is not native or reproducing in Poland or Hungary, but is native to Bulgaria and Romania. According to the International Union for Conservation of Nature (IUCN) its status in Romania is uncertain and it is introduced and naturalized to some extant in Hungary, though they agree that it is not found in Poland or eastward in northern Europe. In response to climate change the species is shifting northwards in Norway and towards to the northeast in Denmark and Germany.",
+        "In Asia its status is disputed with POWO listing it as an introduced species in Turkey and Syria while the IUCN lists it as native and also native to Iran and Lebanon. Holly grows from sea level to elevations as high as 600 m (2,000 ft).",
+        "Holly is a common species in its range and widespread. Because of this it is a species of least-concern according to the IUCN, however there is a decline in mature individuals and its population is severely fragmented. Though, local populations may face threats. In the country of Sweden only one wild tree remains.",
+        "It mainly grows in the understory or at the edges of deciduous forests in oceanic or Mediterranean climates, though in Mediterranean climate areas it only grows at higher elevations in shade and it can be the dominant species in cooler northern woodlands. In the north of its range, holly is associated with oak forests dominated by European oak, durmast oak, and downy oak."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Atlas",
+        "buttonLabel": "Full Habitat & Distribution guide for Holly",
+        "url": "https://atlas.plantipedia.org/species/holly",
+        "live": false,
+        "summary": "Native range maps, climate suitability zones, soil ecology, and global distribution history for Holly."
+      }
+    },
+    {
+      "id": "ecology",
+      "heading": "Ecology and reproduction",
+      "paragraphs": [
+        "Holly is a rugged pioneer species that prefers relatively moist areas, and tolerates frost as well as summer drought. With its spiny leaves it can form a dense thicket that defends other woody species from herbivores aiding the regeneration of forests. The plant is common in the garrigue and maquis and is also found in deciduous forest and oak forest.",
+        "Pure stands of hollies can grow into a labyrinth of vaults in which thrushes and deer take refuge, while smaller birds are protected among their spiny leaves. After the first frost of the season, holly fruits become soft and fall to the ground serving as important food in its native regions for winter birds at a time of scarce resources.",
+        "The flowers are attractive as nectar sources for insects such as bees, wasps, flies, and small butterflies. The commonly-encountered pale patches on leaves are due to the leaf-mine insect Phytomyza ilicis."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Origins",
+        "buttonLabel": "Explore Evolution & Ecology of Holly",
+        "url": "https://shahjahankabir22459-ship-it.github.io/plantipedia-origin/",
+        "live": true,
+        "summary": "Pollination relationships, ecological niches, and the deep evolutionary story connecting Holly to early plant lineages."
+      }
+    },
+    {
+      "id": "uses",
+      "heading": "Uses and importance",
+      "paragraphs": [
+        "Holly berries contain alkaloids, theobromine, saponins, caffeic acid, and a yellow pigment, ilixanthin. The berries are generally regarded as toxic to humans.",
+        "As early as the 1200s and into the first part of the 1700s Ilex aquifolium was cultivated for use as winter fodder for many domestic animals. Sheep were most frequently fed holly, but horses and cattle were also given it and branches were cut down for red deer. This practice is best documented in southern areas of the Pennines near Sheffield, but might have been more widespread in Britain and there are a few instances of it recorded in northwest France. The smooth leaves were specifically selected to be cut in at least some instances. Though the practice is much rarer, branches are still cut for sheep or cattle in Dumfries, Derbyshire, Cumbria, and in the New Forest. It was also practiced in Ireland until the middle of the twentieth century."
+      ],
+      "bullets": [
+        "The wood of the holly is hard and white with a slight grey or green tinge and without a noticeable heartwood.",
+        "It is fine-grained and quite heavy.",
+        "It is difficult to dry and is often cut into small pieces avoid problems with it warping.",
+        "It is used for wood inlay, small fancy carving, or small turned pieces.",
+        "It is easily stained black and is occasionally substituted for ebony."
+      ],
+      "topicLink": {
+        "siteName": "Herbal & Uses",
+        "buttonLabel": "Full Uses & Ethnobotany article on Holly",
+        "url": "https://uses.plantipedia.org/species/holly",
+        "live": false,
+        "summary": "Cultural history, horticultural roles, documented traditional uses, and practical safety guidance for Holly."
+      }
+    },
+    {
+      "id": "cultivation",
+      "heading": "Cultivation and care",
+      "paragraphs": [
+        "Ilex aquifolium is widely grown in parks and gardens in temperate regions. Hollies are often used for hedges; the spiny leaves make them difficult to penetrate, and they take well to pruning and shaping. Holly can grow in a wide variety of difficult soils including clay, acidic, and nutrient poor soils, but is intollerant of poor drainage. In wet conditions it is likely to have problems such as root rot, canker, or leaf blight."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Grow",
+        "buttonLabel": "Full Cultivation & Care guide for Holly",
+        "url": "https://grow.plantipedia.org/species/holly",
+        "live": false,
+        "summary": "Detailed watering cadence, soil recipes, fertilizer schedules, pruning calendars, and propagation methods for Holly."
+      }
+    },
+    {
+      "id": "facts",
+      "heading": "Interesting facts",
+      "paragraphs": [],
+      "bullets": [
+        "The name holly can be used to mean any species in the genus Ilex, but originally referred to Ilex aquifolium and continues to be used to mean this species particularly in addition to names such as European holly.",
+        "Holly is a shortened form of the Old English holegn or holen.",
+        "In Scotland holly is still sometimes called by the older names hollin or hollen.",
+        "The Middle English usage of hollin also became a name for a grove of holly trees, especially one that was regularly cut for to feed domestic animals and it is part of some place names in England.",
+        "It is also known by the common names common holly and English holly."
+      ]
+    }
+  ],
+  "relatedSlugs": [
+    "liquidambar",
+    "oak",
+    "rain-tree"
+  ]
+}

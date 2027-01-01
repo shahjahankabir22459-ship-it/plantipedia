@@ -1,0 +1,175 @@
+{
+  "schemaVersion": "2.0",
+  "slug": "almond",
+  "legacyId": 219,
+  "status": "published",
+  "inMyGarden": false,
+  "updatedAt": "2027-01-01",
+  "names": {
+    "common": "Almond",
+    "scientific": "Prunus dulcis",
+    "synonyms": [
+      "sweet almond",
+      "badam"
+    ]
+  },
+  "classification": {
+    "Kingdom": "Plantae",
+    "Clade": "Eudicots",
+    "Order": "Rosales",
+    "Family": "Rosaceae",
+    "Genus": "Prunus",
+    "Species": "Prunus dulcis"
+  },
+  "category": "Fruit Tree",
+  "groups": [
+    "fruit-plants",
+    "trees-palms"
+  ],
+  "featured": false,
+  "summary": "The almond (Prunus amygdalus, syn. Prunus dulcis (Mill.) D.A.Webb, nom. illeg. non Prunus dulcis Rouchy) is a species of tree from the genus Prunus.",
+  "theme": {
+    "accent": "#c26b0c",
+    "surface": "#fef5e8",
+    "ink": "#5c2f05"
+  },
+  "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/AlmondShakerbeforeafter.jpg/960px-AlmondShakerbeforeafter.jpg",
+  "images": [
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Almond_shell.jpg/960px-Almond_shell.jpg",
+      "alt": "Almond (Prunus dulcis) — Almond shell",
+      "caption": "Almond shell"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Almond_tree_in_blossom_%28Israel%29.jpg/960px-Almond_tree_in_blossom_%28Israel%29.jpg",
+      "alt": "Almond (Prunus dulcis) — Almond tree in blossom (Israel)",
+      "caption": "Almond tree in blossom (Israel)"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Almond_with_two_kernels.jpg/960px-Almond_with_two_kernels.jpg",
+      "alt": "Almond (Prunus dulcis) — Almond with two kernels",
+      "caption": "Almond with two kernels"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Almonds_-_in_shell%2C_shell_cracked_open%2C_shelled%2C_blanched.jpg/960px-Almonds_-_in_shell%2C_shell_cracked_open%2C_shelled%2C_blanched.jpg",
+      "alt": "Almond (Prunus dulcis) — Almonds - in shell, shell cracked open, shelled, blanched",
+      "caption": "Almonds - in shell, shell cracked open, shelled, blanched"
+    }
+  ],
+  "quickFacts": {
+    "Family": "Rosaceae",
+    "Plant type": "Fruit-bearing tree",
+    "Genus": "Prunus",
+    "Scientific name": "Prunus dulcis",
+    "Known aliases": "sweet almond, badam"
+  },
+  "sections": [
+    {
+      "id": "introduction",
+      "heading": "Introduction",
+      "paragraphs": [
+        "The almond (Prunus amygdalus, syn. Prunus dulcis (Mill.) D.A.Webb, nom. illeg. non Prunus dulcis Rouchy) is a species of tree from the genus Prunus. Along with the peach, it is classified in the subgenus Amygdalus, distinguished from the other subgenera by corrugations on the woody shell (endocarp) surrounding the seed.",
+        "The fruit of the almond is a drupe, consisting of an outer hull and a hard shell with the seed, which is not a true nut. Shelling almonds refers to removing the shell to reveal the seed. Almonds are sold shelled or unshelled. Blanched almonds are unshelled almonds that have been treated with hot water to soften the outer skin, which is then removed to reveal the white embryo. Once almonds are cleaned and processed, they can be stored for around a year if kept refrigerated; at higher temperatures they will become rancid more quickly. Almonds are used in many cuisines, often featuring prominently in desserts, such as marzipan.",
+        "The almond tree prospers in a moderate Mediterranean climate. It is rarely found wild in its original setting. Almonds were one of the earliest domesticated fruit trees, due to the ability to produce quality offspring entirely from seed, without using suckers and cuttings. Evidence of domesticated almonds in the Early Bronze Age has been found in the archeological sites of the Middle East, and subsequently across the Mediterranean region and similar arid climates with cool winters."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "description",
+      "heading": "Botanical description",
+      "paragraphs": [
+        "The almond is a deciduous tree growing to 3–4.5 metres (10–15 feet) in height, with a trunk of up to 30 centimetres (12 inches) in diameter. The young twigs are green at first, becoming purplish where exposed to sunlight, then grey in their second year. The leaves are 8–13 cm (3–5 in) long, with a serrated margin and a 2.5 cm (1 in) petiole.",
+        "The fragrant flowers are white to pale pink, 3–5 cm (1–2 in) diameter with five petals, produced singly or in pairs and appearing before the leaves in early spring. Almond trees thrive in Mediterranean climates with warm, dry summers and mild, wet winters. The optimal temperature for their growth is between 15 and 30 °C (59 and 86 °F) and the tree buds have a chilling requirement of 200 to 700 hours below 7.2 °C (45.0 °F) to break dormancy.",
+        "Almonds begin bearing an economic crop in the third year after planting. Trees reach full bearing five to six years after planting. The fruit matures in the autumn, 7–8 months after flowering.",
+        "The almond fruit is 3.5–6 cm (1+3⁄8–2+3⁄8 in) long. It is not a nut but a drupe. The outer covering, consisting of an outer exocarp, or skin, and mesocarp, or flesh, fleshy in other members of Prunus such as the plum and cherry, is instead a thick, leathery, grey-green coat (with a downy exterior), called the hull. Inside the hull is a woody endocarp which forms a reticulated, hard shell (like the outside of a peach pit) called the pyrena. Inside the shell is the edible seed, commonly called a nut."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "classification",
+      "heading": "Scientific classification",
+      "paragraphs": [
+        "Almond (Prunus dulcis) belongs to the family Rosaceae in the order Rosales. Its scientific classification is listed below.",
+        "The precise origin of the almond is controversial due to estimates for its emergence across wide geographic regions. Sources indicate that its origins were in an area stretching across Central Asia, Iran, Turkmenistan, Tajikistan, Kurdistan, Afghanistan, and Iraq, or in an eastern Asian subregion between Mongolia and Uzbekistan. In other assessments, both botanical and archaeological evidence indicates that almonds originated and were first cultivated in West Asia, particularly in countries of the Levant. Most recent sources specified Iran and Anatolia (present day Turkey) as origin locations of the almond, with Iran as the main origin centre."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "ecology",
+      "heading": "Ecology and reproduction",
+      "paragraphs": [
+        "The most widely planted varieties of almond are self-incompatible; hence these trees require pollen from a tree with different genetic characters to produce seeds. Almond orchards therefore must grow mixtures of almond varieties. In addition, the pollen is transferred from flower to flower by insects; therefore commercial growers must ensure there are enough insects to perform this task. The large scale of almond production in the U.S. creates a significant problem of providing enough pollinating insects. Additional pollinating insects are therefore brought to the trees.",
+        "Much of the supply of bees is managed by pollination brokers, who contract with migratory beekeepers from at least 49 states for the event. This business was heavily affected by colony collapse disorder at the turn of the 21st century, causing a nationwide shortage of honey bees and increasing the price of insect pollination. To partially protect almond growers from these costs, researchers at the Agricultural Research Service, part of the United States Department of Agriculture (USDA), developed self-pollinating almond trees that combine this character with quality characters such as a flavour and yield."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Origins",
+        "buttonLabel": "Explore Evolution & Ecology of Almond",
+        "url": "https://shahjahankabir22459-ship-it.github.io/plantipedia-origin/",
+        "live": true,
+        "summary": "Pollination relationships, ecological niches, and the deep evolutionary story connecting Almond to early plant lineages."
+      }
+    },
+    {
+      "id": "uses",
+      "heading": "Uses and importance",
+      "paragraphs": [
+        "In 2024, world production of almonds was 3.9 million tonnes, led by the United States with 51% of the total, followed by Australia and Spain as secondary producers (table).",
+        "Bitter almonds contain some 40 times the trace levels of cyanide found in sweet almonds. Extract of bitter almond was once used medicinally, but even in small doses, its effects are severe or lethal, especially in children; the cyanide must be removed before consumption. The acute oral lethal dose of cyanide for adult humans is reported to be 0.5–3.5 mg/kg (0.2–1.6 mg/lb) of body weight (approximately 50 bitter almonds for the average adult), so that for children consuming 5–10 bitter almonds may be fatal. Symptoms of eating such almonds include vertigo and other typical cyanide poisoning effects."
+      ],
+      "bullets": [
+        "Almonds may cause allergy or intolerance.",
+        "Cross-reactivity is common with peach allergens (lipid transfer proteins) and tree nut allergens.",
+        "Symptoms range from local signs and symptoms (e.g., oral allergy syndrome, contact urticaria) to systemic signs and symptoms including anaphylaxis (e.g., urticaria, angioedema, gastrointestinal and respiratory symptoms).",
+        "Almonds are susceptible to aflatoxin-producing moulds.",
+        "Aflatoxins are potent carcinogenic chemicals produced by moulds such as Aspergillus flavus and Aspergillus parasiticus."
+      ],
+      "topicLink": {
+        "siteName": "Herbal & Uses",
+        "buttonLabel": "Full Uses & Ethnobotany article on Almond",
+        "url": "https://uses.plantipedia.org/species/almond",
+        "live": false,
+        "summary": "Cultural history, horticultural roles, documented traditional uses, and practical safety guidance for Almond."
+      }
+    },
+    {
+      "id": "cultivation",
+      "heading": "Cultivation and care",
+      "paragraphs": [
+        "Almonds were one of the earliest domesticated fruit trees owing to their ability to be grown from seed, allowing their cultivation to have perhaps predated the advent of grafting.",
+        "Domesticated almonds appear in the Early Bronze Age (3000–2000 BCE), such as the archaeological sites of Numeira (Jordan), or possibly earlier. They were found in Tutankhamun's tomb in Egypt (c. 1325 BCE), probably imported from the Levant."
+      ],
+      "bullets": [
+        "Ibn al-'Awwam's 12th-century Book on Agriculture includes an article on almond tree cultivation in Spain.",
+        "Of the European countries that the Royal Botanic Garden Edinburgh reported as cultivating almonds, Germany is the northernmost, though the domesticated form can be found as far north as Iceland.",
+        "Almond trees can be attacked by an array of damaging microbes, fungal pathogens, plant viruses, and bacteria.",
+        "Pavement ants (Tetramorium caespitum), southern fire ants (Solenopsis xyloni), and thief ants (Solenopsis molesta) are seed predators.",
+        "Bryobia rubrioculus mites are most known for their damage to this crop."
+      ],
+      "topicLink": {
+        "siteName": "Plantipedia Grow",
+        "buttonLabel": "Full Cultivation & Care guide for Almond",
+        "url": "https://grow.plantipedia.org/species/almond",
+        "live": false,
+        "summary": "Detailed watering cadence, soil recipes, fertilizer schedules, pruning calendars, and propagation methods for Almond."
+      }
+    },
+    {
+      "id": "facts",
+      "heading": "Interesting facts",
+      "paragraphs": [],
+      "bullets": [
+        "The almond was named Amygdalus communis by Carl Linnaeus in his Species plantarum in 1753.",
+        "For the name 'Amygdalus' he referred to Gaspard Bauhin's Pinax (1623).",
+        "In 1801 the species was for the first time placed in the genus Prunus by August Batsch.",
+        "In that genus, the name Prunus communis was no longer available because in 1778 William Hudson had already assigned it to a taxon in which he included the plum (Prunus domestica).",
+        "Batsch thereupon named the species Prunus amygdalus, where 'amygdalus' is the old generic name and should therefore be treated as a noun in apposition."
+      ]
+    }
+  ],
+  "relatedSlugs": [
+    "olive",
+    "pineapple",
+    "quince"
+  ]
+}

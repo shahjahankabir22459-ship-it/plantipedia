@@ -1,0 +1,181 @@
+{
+  "schemaVersion": "2.0",
+  "slug": "clover",
+  "legacyId": 138,
+  "status": "published",
+  "inMyGarden": false,
+  "updatedAt": "2027-01-01",
+  "names": {
+    "common": "Clover",
+    "scientific": "Trifolium pratense",
+    "synonyms": [
+      "red clover",
+      "purple clover"
+    ]
+  },
+  "classification": {
+    "Kingdom": "Plantae",
+    "Clade": "Eudicots",
+    "Order": "Fabales",
+    "Family": "Fabaceae",
+    "Genus": "Trifolium",
+    "Species": "Trifolium pratense"
+  },
+  "category": "Flowering Plant",
+  "groups": [
+    "flowering-plants",
+    "herbs-shrubs"
+  ],
+  "featured": false,
+  "summary": "Clovers, also called trefoils, are plants of the genus Trifolium (from Latin tres 'three' and folium 'leaf'). They are herbaceous plants growing up to 30 cm (12 in) tall.",
+  "theme": {
+    "accent": "#be123c",
+    "surface": "#fff1f3",
+    "ink": "#59081d"
+  },
+  "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Bombus_schrencki_-_Trifolium_pratense_-_Keila.jpg/960px-Bombus_schrencki_-_Trifolium_pratense_-_Keila.jpg",
+  "images": [
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Trifolium_pratense_-_Keila.jpg/960px-Trifolium_pratense_-_Keila.jpg",
+      "alt": "Clover (Trifolium pratense) — Trifolium pratense - Keila",
+      "caption": "Trifolium pratense - Keila"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Trifolium_pratense_04.JPG/960px-Trifolium_pratense_04.JPG",
+      "alt": "Clover (Trifolium pratense) — Trifolium pratense",
+      "caption": "Trifolium pratense"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/4-leaf_clover.JPG/960px-4-leaf_clover.JPG",
+      "alt": "Clover (Trifolium pratense) — 4-leaf clover",
+      "caption": "4-leaf clover"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Clovers_%26_Zrebar.jpg/960px-Clovers_%26_Zrebar.jpg",
+      "alt": "Clover (Trifolium pratense) — Clovers & Zrebar",
+      "caption": "Clovers & Zrebar"
+    }
+  ],
+  "quickFacts": {
+    "Family": "Fabaceae",
+    "Plant type": "Flowering perennial or annual herb",
+    "Native range": "Europe",
+    "Genus": "Trifolium",
+    "Scientific name": "Trifolium pratense",
+    "Known aliases": "red clover, purple clover"
+  },
+  "sections": [
+    {
+      "id": "introduction",
+      "heading": "Introduction",
+      "paragraphs": [
+        "Clovers, also called trefoils, are plants of the genus Trifolium (from Latin tres 'three' and folium 'leaf'). They are herbaceous plants growing up to 30 cm (12 in) tall. The leaves are usually trifoliate and the small flowers are reddish to white or yellow. Related genera with similar common names include Melilotus (sweet clover) and Medicago (burclover).",
+        "The genus consists of about 300 species in the legume family, Fabaceae. Originating in Europe, the genus has a cosmopolitan distribution. A number of wild and domestic animals consume the plants. Clovers have been cultivated by humans for over 1,000 years, valued for their nitrogen fixation, which fertilizes the soil and bolsters the productivity of rotated crops.",
+        "Some forms of the plant are culturally significant, including the shamrock, used to represent Ireland, and the four-leaf clover, associated with good luck. Specimens with other numbers of leaflets have been found, the record high of 63 being recorded in 2023."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "description",
+      "heading": "Botanical description",
+      "paragraphs": [
+        "They are small annual, biennial, or short-lived perennial herbaceous plants, typically growing up to 30 cm (12 in) tall. The leaves are trifoliate, but seldomly have more or less than three leaflets, being more rare the higher or lower the number. The stipules are adnate to the leaf-stalk. Small red, purple, white, or yellow flowers appear in heads or dense spikes. The small, few-seeded pods are enclosed in the calyx.",
+        "Other closely related genera often called clovers include Melilotus (sweet clover) and Medicago (burclover), including the species alfalfa and Calvary clover."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "classification",
+      "heading": "Scientific classification",
+      "paragraphs": [
+        "Clover (Trifolium pratense) belongs to the family Fabaceae in the order Fabales. Its scientific classification is listed below.",
+        "The first extensive classification of Trifolium had been done by Michael Zohary and David Heller, and it was subsequently released in 1984. They divided the genus into eight sections: Lotoidea, Paramesus, Mistyllus, Vesicamridula, Chronosemium, Trifolium, Trichoecephalum, and Involucrarium, with Lotoidea placed most basally. Within this classification system, Trifolium repens falls within section Lotoidea, the largest and least heterogeneous section. Lotoidea contains species from America, Africa, and Eurasia, considered a clade because of their inflorescence shape, floral structure, and legume that protrudes from the calyx. However, these traits are not unique to the section, and are shared with many other species in other sections."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "habitat",
+      "heading": "Habitat and distribution",
+      "paragraphs": [
+        "Originating in Europe, the genus has a cosmopolitan distribution with the highest diversity in the temperate Northern Hemisphere, but many species also occur in South America and Africa, including at high altitudes on mountains in the tropics."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Atlas",
+        "buttonLabel": "Full Habitat & Distribution guide for Clover",
+        "url": "https://atlas.plantipedia.org/species/clover",
+        "live": false,
+        "summary": "Native range maps, climate suitability zones, soil ecology, and global distribution history for Clover."
+      }
+    },
+    {
+      "id": "ecology",
+      "heading": "Ecology and reproduction",
+      "paragraphs": [
+        "Bears, game animals, ruminants and birds forage for and eat clover."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Origins",
+        "buttonLabel": "Explore Evolution & Ecology of Clover",
+        "url": "https://shahjahankabir22459-ship-it.github.io/plantipedia-origin/",
+        "live": true,
+        "summary": "Pollination relationships, ecological niches, and the deep evolutionary story connecting Clover to early plant lineages."
+      }
+    },
+    {
+      "id": "uses",
+      "heading": "Uses and importance",
+      "paragraphs": [
+        "It is edible by humans,. The plant is a traditional Native American food, which is eaten both raw and after drying and smoking the roots. The seeds from the blossoms are used to make bread. It is also possible to make tea from the blossoms."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Herbal & Uses",
+        "buttonLabel": "Full Uses & Ethnobotany article on Clover",
+        "url": "https://uses.plantipedia.org/species/clover",
+        "live": false,
+        "summary": "Cultural history, horticultural roles, documented traditional uses, and practical safety guidance for Clover."
+      }
+    },
+    {
+      "id": "cultivation",
+      "heading": "Cultivation and care",
+      "paragraphs": [
+        "Clover was first domesticated in Spain in around the year 1000 CE. During European urbanization, crop rotations involving clover became essential for replacing the fixed nitrogen exported to cities as food. Increased soil nitrogen levels from the spreading use of clover were one of the main reasons why European agricultural production in 1880 was about 275% of the production in 1750. Fields of clover, used as forage and newly-invented silage, became an important part of the rural landscape; adding clover made livestock feed more nutritious. Honey production also rose drastically, and clover remained the main nectar source for bees until the mid-20th century.",
+        "Imports of guano and the development of the Haber-Bosch process in the 20th century substantially displaced clover as a crop, with negative effects on pollinators, but in the 1990s and 2010s, the cost of industrially-fixed nitrogen rose substantially, approximately doubling, and reviving interest in forage mixes that include clover. As the fixation process is energy-intensive, prices are closely tied to energy prices. The 21st century has also seen interest in clover as a countermeasure to fight the global pollinator decline."
+      ],
+      "bullets": [
+        "Several species of clover are extensively cultivated as fodder plants.",
+        "The most widely cultivated clovers are Trifolium repens (white clover) and Trifolium pratense (red clover).",
+        "In many areas, particularly on acidic soil, clover is short-lived because of a combination of insect pests, diseases and nutrient balance; this is known as \"clover sickness\".",
+        "When crop rotations are managed so that clover does not recur at intervals shorter than eight years, it grows with much of its pristine vigor.",
+        "Clovers are most efficiently pollinated by bumblebees, which have declined as a result of agricultural intensification."
+      ],
+      "topicLink": {
+        "siteName": "Plantipedia Grow",
+        "buttonLabel": "Full Cultivation & Care guide for Clover",
+        "url": "https://grow.plantipedia.org/species/clover",
+        "live": false,
+        "summary": "Detailed watering cadence, soil recipes, fertilizer schedules, pruning calendars, and propagation methods for Clover."
+      }
+    },
+    {
+      "id": "facts",
+      "heading": "Interesting facts",
+      "paragraphs": [],
+      "bullets": [
+        "Shamrock, the traditional Irish symbol, which was coined by Saint Patrick for the Holy Trinity, is commonly associated with clover, although alternatively sometimes with the various species within the genus Oxalis, which are also trifoliate.",
+        "Clovers occasionally have four leaflets, instead of the usual three.",
+        "These four-leaf clovers, like other rarities, are considered lucky.",
+        "Clovers can also have five, six, or more leaflets, but these are rarer still.",
+        "The clover's outer leaf structure varies in physical orientation."
+      ]
+    }
+  ],
+  "relatedSlugs": [
+    "sweet-william",
+    "tulip",
+    "yellow-iris"
+  ]
+}

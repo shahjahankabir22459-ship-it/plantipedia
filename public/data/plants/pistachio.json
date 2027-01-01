@@ -1,0 +1,167 @@
+{
+  "schemaVersion": "2.0",
+  "slug": "pistachio",
+  "legacyId": 263,
+  "status": "published",
+  "inMyGarden": false,
+  "updatedAt": "2027-01-01",
+  "names": {
+    "common": "Pistachio",
+    "scientific": "Pistacia vera",
+    "synonyms": [
+      "pista"
+    ]
+  },
+  "classification": {
+    "Kingdom": "Plantae",
+    "Clade": "Eudicots",
+    "Order": "Sapindales",
+    "Family": "Anacardiaceae",
+    "Genus": "Pistacia",
+    "Species": "Pistacia vera"
+  },
+  "category": "Fruit Tree",
+  "groups": [
+    "fruit-plants",
+    "trees-palms"
+  ],
+  "featured": false,
+  "summary": "The pistachio (, UK also; Pistacia vera) is a small to medium-sized tree of the cashew family. The tree produces seeds that are widely consumed as food.",
+  "theme": {
+    "accent": "#c26b0c",
+    "surface": "#fef5e8",
+    "ink": "#5c2f05"
+  },
+  "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/860631-Pistachio-IMG_6862-2.jpg/960px-860631-Pistachio-IMG_6862-2.jpg",
+  "images": [
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Dormant_Pistachios_in_California.jpg/960px-Dormant_Pistachios_in_California.jpg",
+      "alt": "Pistachio (Pistacia vera) — Dormant Pistachios in California",
+      "caption": "Dormant Pistachios in California"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/Pistachio_vera.jpg/960px-Pistachio_vera.jpg",
+      "alt": "Pistachio (Pistacia vera) — Pistachio vera",
+      "caption": "Pistachio vera"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Dubai-Schokolade-Riegel-Angeschnitten.jpg/960px-Dubai-Schokolade-Riegel-Angeschnitten.jpg",
+      "alt": "Pistachio (Pistacia vera) — Dubai-Schokolade-Riegel-Angeschnitten",
+      "caption": "Dubai-Schokolade-Riegel-Angeschnitten"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Feuilles_de_pistachier.jpg/960px-Feuilles_de_pistachier.jpg",
+      "alt": "Pistachio (Pistacia vera) — Feuilles de pistachier",
+      "caption": "Feuilles de pistachier"
+    }
+  ],
+  "quickFacts": {
+    "Family": "Anacardiaceae",
+    "Plant type": "Fruit-bearing tree",
+    "Genus": "Pistacia",
+    "Scientific name": "Pistacia vera",
+    "Known aliases": "pista"
+  },
+  "sections": [
+    {
+      "id": "introduction",
+      "heading": "Introduction",
+      "paragraphs": [
+        "The pistachio (, UK also; Pistacia vera) is a small to medium-sized tree of the cashew family. The tree produces seeds that are widely consumed as food. Pistachios can be used as an ingredient in desserts, chocolate, candy, ice cream, and as a paste or butter. As a tree nut, pistachios are considered a priority allergen that may induce allergic reactions in susceptible people.",
+        "In 2024 the world production of pistachios was 1.4 million tonnes, with the United States, Iran, and Turkey combined accounting for 87% of the total."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "description",
+      "heading": "Botanical description",
+      "paragraphs": [
+        "The tree grows up to 10 metres (33 feet) tall. It has deciduous, pinnate leaves 10–20 centimetres (4–8 inches) long. The plants are dioecious, with separate male and female trees. The flowers are apetalous and unisexual and borne in panicles.",
+        "The fruit is a drupe, containing an elongated seed, which is the edible portion. The seed, commonly thought of as a nut, is a culinary nut, not a botanical nut. The fruit has a hard, cream-colored exterior shell. The seed has a mauve-colored skin and light green flesh, with a distinctive flavor. When the fruit ripens, the shell changes from green to an autumnal yellow/red and abruptly splits partly open. This is known as dehiscence and happens with an audible pop. Humans selected the trait of splitting open. Commercial cultivars vary in how consistently they split open.",
+        "Each mature pistachio tree averages around 50 kilograms (110 pounds) of seeds, or around 50,000 seeds, every two years."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "classification",
+      "heading": "Scientific classification",
+      "paragraphs": [
+        "Pistachio (Pistacia vera) belongs to the family Anacardiaceae in the order Sapindales. Its scientific classification is listed below."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "habitat",
+      "heading": "Habitat and distribution",
+      "paragraphs": [
+        "Pistachio is a desert plant and is highly tolerant of saline soil. It has been reported to grow well when irrigated with water having 3,000–4,000 ppm of soluble salts. Pistachio trees are fairly hardy in the right conditions and can survive temperatures ranging between −10 °C (14 °F) in winter and 48 °C (118 °F) in summer. They need a sunny position and well-drained soil. Pistachio trees do poorly in high humidity conditions and are susceptible to root rot in winter if they get too much water and the soil is not sufficiently free-draining. Long, hot summers are required for proper ripening of the fruit."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Atlas",
+        "buttonLabel": "Full Habitat & Distribution guide for Pistachio",
+        "url": "https://atlas.plantipedia.org/species/pistachio",
+        "live": false,
+        "summary": "Native range maps, climate suitability zones, soil ecology, and global distribution history for Pistachio."
+      }
+    },
+    {
+      "id": "uses",
+      "heading": "Uses and importance",
+      "paragraphs": [
+        "In 2024, world production of pistachios (in shells) was 1.4 million tonnes (3.1 billion pounds), with the United States, Turkey, and Iran together accounting for 87% of the total (table).",
+        "In 2023, the state of California produced 99% of the pistachios grown in the United States, with more than 428,000 acres (173,000 ha) devoted to the crop in 2022."
+      ],
+      "bullets": [
+        "As with other tree seeds, aflatoxin is found in poorly harvested or processed pistachios.",
+        "Aflatoxins are potent carcinogens produced by molds such as Aspergillus flavus and A. parasiticus.",
+        "The mold contamination may occur from soil or poor storage and be spread by pests.",
+        "High levels of mold growth typically appear as gray to black filament-like growth.",
+        "Eating mold-infected and aflatoxin-contaminated pistachios is unsafe."
+      ],
+      "topicLink": {
+        "siteName": "Herbal & Uses",
+        "buttonLabel": "Full Uses & Ethnobotany article on Pistachio",
+        "url": "https://uses.plantipedia.org/species/pistachio",
+        "live": false,
+        "summary": "Cultural history, horticultural roles, documented traditional uses, and practical safety guidance for Pistachio."
+      }
+    },
+    {
+      "id": "cultivation",
+      "heading": "Cultivation and care",
+      "paragraphs": [
+        "The pistachio tree may live up to 300 years. The trees are usually planted in orchards, and take around 7 to 10 years to reach significant production. Production is alternate-bearing (biennial-bearing), meaning the harvest is heavier in alternate years. Peak production is reached around 20 years. Trees are usually pruned to size to make the harvest easier. One male tree produces enough pollen for 8 to 12 drupe-bearing females. In the United States and Greece, the fruit is often harvested with equipment to shake the drupes off the tree. After hulling and drying, pistachios are sorted according to open-mouth and closed-mouth shells, then roasted or processed by special machines to produce pistachio kernels.",
+        "Pistachio trees are vulnerable to numerous diseases and infestation by insects such as Leptoglossus clypealis in North America. Among these is infection by the fungus Botryosphaeria, which causes panicle and shoot blight (symptoms include death of the flowers and young shoots), and can damage entire pistachio orchards. In 2004, the rapidly growing pistachio industry in California was threatened by panicle and shoot blight first discovered in 1984. In 2011, anthracnose fungus caused a sudden 50% loss in the Australian pistachio harvest. Several years of severe drought in Iran around 2008 to 2015 caused significant declines in production. In 2026, environmental change is causing empty pistachio crops in California."
+      ],
+      "bullets": [
+        "In a typical California orchard of 1 acre (0.40 ha), pistachios require over 1,000,000 US gal (3,800,000 L) of water per year, an amount adding stress to the state's water problem.",
+        "Nearly all California pistachios grow in state regions classified as having extremely high water stress."
+      ],
+      "topicLink": {
+        "siteName": "Plantipedia Grow",
+        "buttonLabel": "Full Cultivation & Care guide for Pistachio",
+        "url": "https://grow.plantipedia.org/species/pistachio",
+        "live": false,
+        "summary": "Detailed watering cadence, soil recipes, fertilizer schedules, pruning calendars, and propagation methods for Pistachio."
+      }
+    },
+    {
+      "id": "facts",
+      "heading": "Interesting facts",
+      "paragraphs": [],
+      "bullets": [
+        "Pistachio is from late Middle English pistace, from Old French, superseded in the 16th century by forms from Italian pistacchio, via Latin from Greek πιστάκιον pistákion, ultimately deriving from Middle Persian pistakē, meaning \"pestle\" (cf. pesto).",
+        "The pistachio tree is native to Iran and Central Asia.",
+        "Archaeological evidence shows that pistachio seeds were a common food as early as 6750 BCE.",
+        "The earliest archeological evidence of pistachio production goes back to the Bronze Age Central Asia and comes from Djarkutan, modern Uzbekistan.",
+        "The Hanging Gardens of Babylon were said to have contained pistachio trees during the reign of King Marduk-apla-iddina II about 700 BCE."
+      ]
+    }
+  ],
+  "relatedSlugs": [
+    "walnut",
+    "apricot",
+    "blackcurrant"
+  ]
+}

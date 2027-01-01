@@ -1,0 +1,161 @@
+{
+  "schemaVersion": "2.0",
+  "slug": "crape-myrtle",
+  "legacyId": 142,
+  "status": "published",
+  "inMyGarden": false,
+  "updatedAt": "2027-01-01",
+  "names": {
+    "common": "Crape Myrtle",
+    "scientific": "Lagerstroemia indica",
+    "synonyms": [
+      "crepe myrtle",
+      "lilac of the South"
+    ]
+  },
+  "classification": {
+    "Kingdom": "Plantae",
+    "Clade": "Eudicots",
+    "Order": "Myrtales",
+    "Family": "Lythraceae",
+    "Genus": "Lagerstroemia",
+    "Species": "Lagerstroemia indica"
+  },
+  "category": "Flowering Tree",
+  "groups": [
+    "flowering-plants",
+    "trees-palms"
+  ],
+  "featured": false,
+  "summary": "Lagerstroemia, commonly known as crape myrtle (also commonly spelled crepe myrtle, crape-myrtle, or crapemyrtle), is a genus of deciduous and evergreen trees and shrubs native to the Indian subcontinent, southeast Asia, northern Australia, and other parts of Oceania, cultivated in warmer climates around the world.",
+  "theme": {
+    "accent": "#be123c",
+    "surface": "#fff1f3",
+    "ink": "#59081d"
+  },
+  "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/2015-11-08_09_37_47_Crape_Myrtle_foliage_during_autumn_along_Old_Ox_Road_%28Virginia_Secondary_State_Route_606%29_in_Sterling%2C_Virginia.jpg/960px-2015-11-08_09_37_47_Crape_Myrtle_foliage_during_autumn_along_Old_Ox_Road_%28Virginia_Secondary_State_Route_606%29_in_Sterling%2C_Virginia.jpg",
+  "images": [
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/CrapeMyrtleFall.jpg/960px-CrapeMyrtleFall.jpg",
+      "alt": "Crape Myrtle (Lagerstroemia indica) — Crape Myrtle Fall",
+      "caption": "Crape Myrtle Fall"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/CrapeMyrtleSummer.jpg/960px-CrapeMyrtleSummer.jpg",
+      "alt": "Crape Myrtle (Lagerstroemia indica) — Crape Myrtle Summer",
+      "caption": "Crape Myrtle Summer"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Lagerstroemia_indica_4.jpg/960px-Lagerstroemia_indica_4.jpg",
+      "alt": "Crape Myrtle (Lagerstroemia indica) — Lagerstroemia indica",
+      "caption": "Lagerstroemia indica"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Lagerstroemia_indica_MHNT.BOT.2025.29.3.jpg/960px-Lagerstroemia_indica_MHNT.BOT.2025.29.3.jpg",
+      "alt": "Crape Myrtle (Lagerstroemia indica) — Lagerstroemia indica MHNT.BOT.2025.29.3",
+      "caption": "Lagerstroemia indica MHNT.BOT.2025.29.3"
+    }
+  ],
+  "quickFacts": {
+    "Family": "Lythraceae",
+    "Plant type": "Flowering tree",
+    "Native range": "Indian subcontinent, southeast Asia",
+    "Genus": "Lagerstroemia",
+    "Scientific name": "Lagerstroemia indica",
+    "Known aliases": "crepe myrtle, lilac of the South"
+  },
+  "sections": [
+    {
+      "id": "introduction",
+      "heading": "Introduction",
+      "paragraphs": [
+        "Lagerstroemia, commonly known as crape myrtle (also commonly spelled crepe myrtle, crape-myrtle, or crapemyrtle), is a genus of deciduous and evergreen trees and shrubs native to the Indian subcontinent, southeast Asia, northern Australia, and other parts of Oceania, cultivated in warmer climates around the world. It is a member of the family Lythraceae, which is also known as the loosestrife family. These flowering trees are often planted both privately and commercially as ornamentals."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "description",
+      "heading": "Botanical description",
+      "paragraphs": [
+        "Crape myrtles are chiefly known for their colorful and long-lasting flowers, which occur in summer. Most species of Lagerstroemia have sinewy, fluted stems and branches with a mottled appearance that arises from having bark that sheds throughout the year. Its leaves come in pairs, one located directly across from the other on the stem, each leaf consisting of a single smooth-edged blade, varying in size from 5–20 cm (2–8 in). While all species are woody in nature, they can range in height from over 30 m (100 ft) to under 30 cm (1 ft); most, however, are small to medium, multiple-trunked trees and shrubs. The leaves of temperate species provide autumn color.",
+        "Flowers are produced in summer and autumn in panicles of crinkled flowers. This crinkled appearance of its flowers is the source of its name: a \"crape\" being a historically common mourning bonnet with a distinctively crisp and crimped appearance. Colors vary from deep purple to red to white, with almost every shade in between. Although no blue-flowered varieties exist, the flowers trend toward the blue end of the spectrum with no orange or yellow except in stamens and pistils. The fruit is a capsule, green and succulent at first, then ripening to dark brown or black dryness. It splits along six or seven lines, producing teeth much like those of the calyx, and releases numerous, small, winged seeds."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "classification",
+      "heading": "Scientific classification",
+      "paragraphs": [
+        "Crape Myrtle (Lagerstroemia indica) belongs to the family Lythraceae in the order Myrtales. Its scientific classification is listed below."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "ecology",
+      "heading": "Ecology and reproduction",
+      "paragraphs": [
+        "Lagerstroemia species are used as food plants by the larvae of some Lepidoptera (moth and butterfly) species, including Endoclita malabaricus.",
+        "The leaves of L. parviflora are fed on by the Antheraea paphia moth, which produces the tussar silk, a form of wild silk of commercial importance in India.",
+        "Crape myrtles are susceptible to several pests and diseases, most notably, fungus-caused powdery mildew, and more recently, bark scale, caused by aphids leaving a black dark fungal infection in their wake."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Origins",
+        "buttonLabel": "Explore Evolution & Ecology of Crape Myrtle",
+        "url": "https://shahjahankabir22459-ship-it.github.io/plantipedia-origin/",
+        "live": true,
+        "summary": "Pollination relationships, ecological niches, and the deep evolutionary story connecting Crape Myrtle to early plant lineages."
+      }
+    },
+    {
+      "id": "uses",
+      "heading": "Uses and importance",
+      "paragraphs": [
+        "In their respective climates, both subtropical and tropical species are common in domestic and commercial landscapes. The timber of some species has been used to manufacture bridges, furniture, and railway sleepers, but in Vietnam's Cát Tiên National Park, the dominant stands of Lagerstroemia calyculata in secondary forest are thought to have survived (after episodes of logging) due to the low quality of wood."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Herbal & Uses",
+        "buttonLabel": "Full Uses & Ethnobotany article on Crape Myrtle",
+        "url": "https://uses.plantipedia.org/species/crape-myrtle",
+        "live": false,
+        "summary": "Cultural history, horticultural roles, documented traditional uses, and practical safety guidance for Crape Myrtle."
+      }
+    },
+    {
+      "id": "cultivation",
+      "heading": "Cultivation and care",
+      "paragraphs": [
+        "Certain species of crape myrtle are used in landscaping and gardening as screens, lawn specimens, shrub borders, and container plants. Since crape myrtles are found in many places, opinions differ as to how to cultivate them in landscaping. Crape myrtles are best cultivated in warmer southern climates, U.S. zones 7–9, and prefer full sun. They occur in a variety of flowering colors and size.",
+        "Crape myrtles might have been considered messy in the past, but their seedpods cannot stain concrete, so are best planted near swimming pools, decks, and sidewalks."
+      ],
+      "bullets": [
+        "The common crape myrtle (L. indica) from China and Korea was introduced c. 1790 to Charleston, South Carolina, in the United States, by French botanist André Michaux.",
+        "In the wild, the species is most often found as a multiple-stemmed, large shrub, but 200 years of cultivation have resulted in a huge number of cultivars of widely varying characteristics.",
+        "While not as widely known, the Japanese crape myrtle, L. fauriei, from central and southern Japan, is becoming increasingly important, both as a landscaping plant and as a parent in complex hybrids with L. indica.",
+        "This species is distinctly tree-like, with colorful, deciduous bark and dark green leaves, which are more resistant to fungal diseases than are those of its more popular relative.",
+        "The Japanese name for this tree is saru suberi (猿滑、百日紅; literally \"monkey slip\", latter spelling ateji), which refers to the smooth, slippery bark."
+      ],
+      "topicLink": {
+        "siteName": "Plantipedia Grow",
+        "buttonLabel": "Full Cultivation & Care guide for Crape Myrtle",
+        "url": "https://grow.plantipedia.org/species/crape-myrtle",
+        "live": false,
+        "summary": "Detailed watering cadence, soil recipes, fertilizer schedules, pruning calendars, and propagation methods for Crape Myrtle."
+      }
+    },
+    {
+      "id": "facts",
+      "heading": "Interesting facts",
+      "paragraphs": [],
+      "bullets": [
+        "The genus Lagerstroemia was first described by Carl Linnaeus.",
+        "It is named after Swedish merchant Magnus von Lagerström, a director of the Swedish East India Company, who supplied Linnaeus with plants he collected."
+      ]
+    }
+  ],
+  "relatedSlugs": [
+    "nasturtium",
+    "snapdragon"
+  ]
+}

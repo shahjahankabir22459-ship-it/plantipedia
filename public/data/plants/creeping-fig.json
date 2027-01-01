@@ -1,0 +1,138 @@
+{
+  "schemaVersion": "2.0",
+  "slug": "creeping-fig",
+  "legacyId": 472,
+  "status": "published",
+  "inMyGarden": false,
+  "updatedAt": "2027-01-01",
+  "names": {
+    "common": "Creeping Fig",
+    "scientific": "Ficus pumila",
+    "synonyms": [
+      "climbing fig"
+    ]
+  },
+  "classification": {
+    "Kingdom": "Plantae",
+    "Clade": "Eudicots",
+    "Order": "Rosales",
+    "Family": "Moraceae",
+    "Genus": "Ficus",
+    "Species": "Ficus pumila"
+  },
+  "category": "Flowering Climber",
+  "groups": [
+    "indoor-climbers"
+  ],
+  "featured": false,
+  "summary": "Ficus pumila, commonly known as the creeping fig or climbing fig, is a species of flowering plant in the mulberry family, native to East Asia (southern China, southern Japan,southern Korea, Vietnam) and naturalised in parts of the southeastern and south-central United States.",
+  "theme": {
+    "accent": "#0f766e",
+    "surface": "#effaf8",
+    "ink": "#073c38"
+  },
+  "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Feuilles_de_Ficus_pumila.jpg/960px-Feuilles_de_Ficus_pumila.jpg",
+  "images": [
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Ficus_pumila%2C_lenteloof%2C_b%2C_Pretoria.jpg/960px-Ficus_pumila%2C_lenteloof%2C_b%2C_Pretoria.jpg",
+      "alt": "Creeping Fig (Ficus pumila) — Ficus pumila, lenteloof, b, Pretoria",
+      "caption": "Ficus pumila, lenteloof, b, Pretoria"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Ficus_pumila.jpg/960px-Ficus_pumila.jpg",
+      "alt": "Creeping Fig (Ficus pumila) — Ficus pumila",
+      "caption": "Ficus pumila"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/Ficus_pumila_%28Leafs%29.jpg/960px-Ficus_pumila_%28Leafs%29.jpg",
+      "alt": "Creeping Fig (Ficus pumila) — Ficus pumila (Leafs)",
+      "caption": "Ficus pumila (Leafs)"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Ficus_pumila_variegata_0zz.jpg/960px-Ficus_pumila_variegata_0zz.jpg",
+      "alt": "Creeping Fig (Ficus pumila) — Ficus pumila variegata 0zz",
+      "caption": "Ficus pumila variegata 0zz"
+    }
+  ],
+  "quickFacts": {
+    "Family": "Moraceae",
+    "Plant type": "Flowering climbing vine",
+    "Native range": "East Asia (southern China, southern Japan",
+    "Genus": "Ficus",
+    "Scientific name": "Ficus pumila",
+    "Known aliases": "climbing fig"
+  },
+  "sections": [
+    {
+      "id": "introduction",
+      "heading": "Introduction",
+      "paragraphs": [
+        "Ficus pumila, commonly known as the creeping fig or climbing fig, is a species of flowering plant in the mulberry family, native to East Asia (southern China, southern Japan,southern Korea, Vietnam) and naturalised in parts of the southeastern and south-central United States. It is also found in cultivation as a houseplant. The Latin specific epithet pumila means \"dwarf\", and refers to the very small leaves of the plant."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "description",
+      "heading": "Botanical description",
+      "paragraphs": [
+        "Ficus pumila is a woody evergreen liana, growing to 2.5–12 m (8–39 ft) tall. The juvenile foliage is much smaller and thinner than mature leaves produced as the plant ages. The leaves are oval, cordate, asymmetrical, with opposite veins. It is creeping or can behave like a liana and also climb trees, rocks, etc. up to 4 m in height or more. The aerial roots secrete a translucent latex that hardens on drying, allowing the stems to adhere to their support.",
+        "It is pollinated by the fig wasp Wiebesia pumilae (syn. Blastophaga pumilae), and is fed upon by larvae of the butterfly Marpesia petreus."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "classification",
+      "heading": "Scientific classification",
+      "paragraphs": [
+        "Creeping Fig (Ficus pumila) belongs to the family Moraceae in the order Rosales. Its scientific classification is listed below."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "uses",
+      "heading": "Uses and importance",
+      "paragraphs": [
+        "Like other plant species in the family Moraceae, contact with the milky sap of Ficus pumila can cause phytophotodermatitis, a potentially serious skin inflammation. Although the plant is not poisonous per se, F. pumila is listed in the FDA Database of Poisonous Plants."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Herbal & Uses",
+        "buttonLabel": "Full Uses & Ethnobotany article on Creeping Fig",
+        "url": "https://uses.plantipedia.org/species/creeping-fig",
+        "live": false,
+        "summary": "Cultural history, horticultural roles, documented traditional uses, and practical safety guidance for Creeping Fig."
+      }
+    },
+    {
+      "id": "cultivation",
+      "heading": "Cultivation and care",
+      "paragraphs": [
+        "As the common name, \"creeping fig\" indicates, the plant has a creeping/vining habit and is often used in gardens and landscapes where it covers the ground and climbs up trees and walls. It is hardy down to 1 °C (34 °F) and does not tolerate frost. Therefore, in temperate regions it is often seen as a houseplant. It is fast-growing and requires little in the way of care. It can be invasive when environmental conditions are favorable. Its secondary roots or tendrils can cause structural damage to certain buildings with fragile mortar or structures made of fragile materials.",
+        "It has gained the Royal Horticultural Society's Award of Garden Merit."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Grow",
+        "buttonLabel": "Full Cultivation & Care guide for Creeping Fig",
+        "url": "https://grow.plantipedia.org/species/creeping-fig",
+        "live": false,
+        "summary": "Detailed watering cadence, soil recipes, fertilizer schedules, pruning calendars, and propagation methods for Creeping Fig."
+      }
+    },
+    {
+      "id": "facts",
+      "heading": "Interesting facts",
+      "paragraphs": [],
+      "bullets": [
+        "Ficus pumila var. awkeotsang — awkeotsang creeping fig",
+        "Ficus pumila var. quercifolia — oak leaf creeping fig",
+        "Ficus pumila 'Curly' — curly creeping fig; crinkled leaf form",
+        "Ficus pumila 'Variegata' and Ficus pumila 'Snowflake' — variegated creeping fig; variegated foliage",
+        "Ficus pumila 'Minima' – features smaller, heart-shaped leaves"
+      ]
+    }
+  ],
+  "relatedSlugs": [
+    "english-ivy"
+  ]
+}

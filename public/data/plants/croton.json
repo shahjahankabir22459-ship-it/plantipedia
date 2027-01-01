@@ -1,0 +1,153 @@
+{
+  "schemaVersion": "2.0",
+  "slug": "croton",
+  "legacyId": 473,
+  "status": "published",
+  "inMyGarden": false,
+  "updatedAt": "2027-01-01",
+  "names": {
+    "common": "Croton",
+    "scientific": "Codiaeum variegatum",
+    "synonyms": [
+      "garden croton",
+      "patabahar"
+    ]
+  },
+  "classification": {
+    "Kingdom": "Plantae",
+    "Clade": "Eudicots",
+    "Order": "Malpighiales",
+    "Family": "Euphorbiaceae",
+    "Genus": "Codiaeum",
+    "Species": "Codiaeum variegatum"
+  },
+  "category": "Indoor Plant",
+  "groups": [
+    "indoor-climbers",
+    "herbs-shrubs"
+  ],
+  "featured": false,
+  "summary": "Codiaeum variegatum, commonly known as croton or variegated croton amongst many other names, is a species of plant in the Euphorbiaceae family.",
+  "theme": {
+    "accent": "#0f766e",
+    "surface": "#effaf8",
+    "ink": "#073c38"
+  },
+  "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Codiaeum-variegatum-SF24357-03.jpg/960px-Codiaeum-variegatum-SF24357-03.jpg",
+  "images": [
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Codiaeum_variegatum.jpg/960px-Codiaeum_variegatum.jpg",
+      "alt": "Croton (Codiaeum variegatum) — Codiaeum variegatum",
+      "caption": "Codiaeum variegatum"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Codiaeum_variegatum_-_female_flowers_-_Kroton_002.jpg/960px-Codiaeum_variegatum_-_female_flowers_-_Kroton_002.jpg",
+      "alt": "Croton (Codiaeum variegatum) — Codiaeum variegatum - female flowers - Kroton 002",
+      "caption": "Codiaeum variegatum - female flowers - Kroton 002"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Codiaeum_variegatum_in_Miyako-jima%2C_Okinawa_Prefecture_DSC_7928.jpg/960px-Codiaeum_variegatum_in_Miyako-jima%2C_Okinawa_Prefecture_DSC_7928.jpg",
+      "alt": "Croton (Codiaeum variegatum) — Codiaeum variegatum in Miyako-jima, Okinawa Prefecture",
+      "caption": "Codiaeum variegatum in Miyako-jima, Okinawa Prefecture"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Codiaeum_variegatum_in_Miyako-jima%2C_Okinawa_Prefecture_IMG_4556.jpg/960px-Codiaeum_variegatum_in_Miyako-jima%2C_Okinawa_Prefecture_IMG_4556.jpg",
+      "alt": "Croton (Codiaeum variegatum) — Codiaeum variegatum in Miyako-jima, Okinawa Prefecture",
+      "caption": "Codiaeum variegatum in Miyako-jima, Okinawa Prefecture"
+    }
+  ],
+  "quickFacts": {
+    "Family": "Euphorbiaceae",
+    "Plant type": "Ornamental foliage plant",
+    "Genus": "Codiaeum",
+    "Scientific name": "Codiaeum variegatum",
+    "Known aliases": "garden croton, patabahar"
+  },
+  "sections": [
+    {
+      "id": "introduction",
+      "heading": "Introduction",
+      "paragraphs": [
+        "Codiaeum variegatum, commonly known as croton or variegated croton amongst many other names, is a species of plant in the Euphorbiaceae family. Initially described by Carl Linnaeus in 1753, its native range is from Java east to Fiji, and from the Philippines south to Queensland, Australia. It is widely cultivated and has been introduced to many other countries."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "description",
+      "heading": "Botanical description",
+      "paragraphs": [
+        "Codiaeum variegatum is an evergreen and monoecious tropical shrub growing to 3 m (9.8 ft) tall, with thick, somewhat \"leathery\" and shiny, alternately arranged leaves. The foliage may measure from 5.0–30 cm (2.0–11.8 in) long by 0.5–8.0 cm (0.20–3.15 in) broad. The shape of mature leaves may appear diamond- or teardrop-shaped, even violin-like or ruler-lanceolate, lanceolate, oblong, elliptical, ovate-inverted, ovate-spatulate. The species is known for its vivid coloration (especially in higher sunlight), displaying almost \"tie-dye\"-like patterns of green, yellow, and purple, in varying hues and intensity, depending on variety."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "classification",
+      "heading": "Scientific classification",
+      "paragraphs": [
+        "Croton (Codiaeum variegatum) belongs to the family Euphorbiaceae in the order Malpighiales. Its scientific classification is listed below.",
+        "This plant was first described in 1753 as Croton variegatus by Carl Linnaeus, and the currently accepted name, Codiaeum variegatum, was published by French botanist Adrien-Henri de Jussieu in 1824. Because this is a highly variable species, it has been described numerous times since Linnaeus' original publication, with various authors giving it various names. As of October 2025, Plants of the World Online accepts two varieties, namely C. v. var. cavernicola, native to Borneo, and C. v. var. variegata, of which there are 250 synonyms. In addition to that, more than 300 cultivars have been developed by growers around the world."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "habitat",
+      "heading": "Habitat and distribution",
+      "paragraphs": [
+        "The natural range of the variegated croton is Malesia (Borneo, Java, the Lesser Sunda Islands, Maluku, the Philippines, Sulawesi), Papuasia (Bismarck Archipelago, New Guinea, the Solomon Islands), Queensland, and the Pacific islands of Fiji, the Santa Cruz Islands and Vanuatu. It is now found much further afield due to it being widely cultivated."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Atlas",
+        "buttonLabel": "Full Habitat & Distribution guide for Croton",
+        "url": "https://atlas.plantipedia.org/species/croton",
+        "live": false,
+        "summary": "Native range maps, climate suitability zones, soil ecology, and global distribution history for Croton."
+      }
+    },
+    {
+      "id": "uses",
+      "heading": "Uses and importance",
+      "paragraphs": [
+        "As with the majority of the spurges, when broken or cut, every part of C. variegatum will \"bleed\" and drip a milky, caustic sap, eventually drying into a latex-like consistency. Care must be taken to avoid touching this latex, such as only handling the plant while wearing sufficiently protective gloves, as well as eye goggles or sunglasses. Generally, small, inadvertent drops of the sap on one's hands or skin will cause no ill effect in the majority of the population, provided it is promptly washed off using soapy, warm water—this may even be followed with the use of a hand sanitizer or even a mildly diluted isopropyl alcohol."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Herbal & Uses",
+        "buttonLabel": "Full Uses & Ethnobotany article on Croton",
+        "url": "https://uses.plantipedia.org/species/croton",
+        "live": false,
+        "summary": "Cultural history, horticultural roles, documented traditional uses, and practical safety guidance for Croton."
+      }
+    },
+    {
+      "id": "cultivation",
+      "heading": "Cultivation and care",
+      "paragraphs": [
+        "In tropical climates, crotons make attractive hedges and potted patio specimens, valued for their striking foliage. They only survive outdoors where temperatures do not normally drop below 10 to 13 °C (50 to 55 °F) in winter; colder temperatures can cause leaf loss. In colder climates, the plants are grown in greenhouses or as house plants. The cultivated garden crotons are usually smaller than the wild plant, rarely over 1.8 m (5.9 ft) tall, and occur in a wide diversity of leaf shapes and colours. They are sometimes grouped under the name Codiaeum variegatum var. pictum (Lodd.) Müll. Arg., though this is not botanically distinct from the species and usually treated as a synonym of it."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Grow",
+        "buttonLabel": "Full Cultivation & Care guide for Croton",
+        "url": "https://grow.plantipedia.org/species/croton",
+        "live": false,
+        "summary": "Detailed watering cadence, soil recipes, fertilizer schedules, pruning calendars, and propagation methods for Croton."
+      }
+    },
+    {
+      "id": "facts",
+      "heading": "Interesting facts",
+      "paragraphs": [],
+      "bullets": [
+        "The several hundred cultivars are selected and bred for their foliage.",
+        "Depending on the cultivar, the leaves may be ovate to linear, entire to deeply lobed or crinkled, and variegated with green, white, purple, orange, yellow, red, or pink.",
+        "The colour patterns may follow the veins or the margins, or be in blotches on the leaf."
+      ]
+    }
+  ],
+  "relatedSlugs": [
+    "chinese-evergreen",
+    "english-ivy",
+    "maidenhair-fern"
+  ]
+}

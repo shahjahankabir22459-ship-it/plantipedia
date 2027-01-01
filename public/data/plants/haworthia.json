@@ -1,0 +1,151 @@
+{
+  "schemaVersion": "2.0",
+  "slug": "haworthia",
+  "legacyId": 446,
+  "status": "published",
+  "inMyGarden": false,
+  "updatedAt": "2027-01-01",
+  "names": {
+    "common": "Haworthia",
+    "scientific": "Haworthiopsis attenuata",
+    "synonyms": [
+      "zebra plant",
+      "zebra haworthia"
+    ]
+  },
+  "classification": {
+    "Kingdom": "Plantae",
+    "Clade": "Monocots",
+    "Order": "Asparagales",
+    "Family": "Asphodelaceae",
+    "Genus": "Haworthiopsis",
+    "Species": "Haworthiopsis attenuata"
+  },
+  "category": "Succulent Plant",
+  "groups": [
+    "succulents-cacti",
+    "indoor-climbers"
+  ],
+  "featured": false,
+  "summary": "Haworthia is a large genus of small succulent plants endemic to Southern Africa",
+  "theme": {
+    "accent": "#b45309",
+    "surface": "#fdf4eb",
+    "ink": "#572804"
+  },
+  "heroImage": "https://upload.wikimedia.org/wikipedia/commons/d/d9/Haworthia_glabrata_%28attenuata_glabrata%29.jpg",
+  "images": [
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/1_Haworthia_cooperi_-_Kirstenbosch.jpg/960px-1_Haworthia_cooperi_-_Kirstenbosch.jpg",
+      "alt": "Haworthia (Haworthiopsis attenuata) — 1 Haworthia cooperi - Kirstenbosch",
+      "caption": "1 Haworthia cooperi - Kirstenbosch"
+    },
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/6/6a/1_Haworthia_mucronata_var_mucronata_-_MBB_barrydale.jpg",
+      "alt": "Haworthia (Haworthiopsis attenuata) — 1 Haworthia mucronata var mucronata - MBB barrydale",
+      "caption": "1 Haworthia mucronata var mucronata - MBB barrydale"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/1_Haworthia_pygmaea_in_cultivation_a.jpg/960px-1_Haworthia_pygmaea_in_cultivation_a.jpg",
+      "alt": "Haworthia (Haworthiopsis attenuata) — 1 Haworthia pygmaea in cultivation a",
+      "caption": "1 Haworthia pygmaea in cultivation a"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/1_Haworthia_turgida_var_turgida_-_Kirstenbosch.jpg/960px-1_Haworthia_turgida_var_turgida_-_Kirstenbosch.jpg",
+      "alt": "Haworthia (Haworthiopsis attenuata) — 1 Haworthia turgida var turgida - Kirstenbosch",
+      "caption": "1 Haworthia turgida var turgida - Kirstenbosch"
+    }
+  ],
+  "quickFacts": {
+    "Family": "Asphodelaceae",
+    "Plant type": "Succulent plant",
+    "Native range": "South Africa",
+    "Genus": "Haworthiopsis",
+    "Scientific name": "Haworthiopsis attenuata",
+    "Known aliases": "zebra plant, zebra haworthia"
+  },
+  "sections": [
+    {
+      "id": "introduction",
+      "heading": "Introduction",
+      "paragraphs": [
+        "Haworthia is a large genus of small succulent plants endemic to Southern Africa",
+        "(Mozambique, Namibia, Lesotho, Eswatini and South Africa).",
+        "Like aloes and gasteria they are members of the subfamily Asphodeloideae and they generally resemble miniature aloes, except in their flowers, which are distinctive in appearance. They are popular garden and container plants."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "description",
+      "heading": "Botanical description",
+      "paragraphs": [
+        "Haworthias are small succulent plants, forming rosettes of leaves from 3 cm (1.2 in) to exceptionally 30 cm (12 in) in diameter, depending on the species. These rosettes are usually stemless but in some species stems reach up to 50 cm (20 in).",
+        "The inflorescences of some species may exceed 40 cm (16 in) in height.",
+        "The plants can grow solitary or can be clump-forming. Many species have firm, tough, fleshy leaves, usually dark green in colour, whereas others are softer and contain leaf windows with translucent panels through which sunlight can reach internal photosynthetic tissues. Their flowers are small, and generally white. Though they are very similar between species, flowers from the species in section Hexangulares generally have green striations and those from other species often have brown lines in the flowers. However, their leaves show wide variations even within one species.",
+        "Additionally, when the plants are stressed (e.g. deprived of water), their colours can change to reds and purples. Depriving them of nitrogen generally results in paler leaves."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "classification",
+      "heading": "Scientific classification",
+      "paragraphs": [
+        "Haworthia (Haworthiopsis attenuata) belongs to the family Asphodelaceae in the order Asparagales. Its scientific classification is listed below."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "habitat",
+      "heading": "Habitat and distribution",
+      "paragraphs": [
+        "Most species are endemic to South Africa, with the greatest species diversity occurring in the south-western Cape. Some species do however extend into neighbouring territories, in Eswatini (formerly Swaziland), southern Namibia and southern Mozambique (Maputaland)."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Atlas",
+        "buttonLabel": "Full Habitat & Distribution guide for Haworthia",
+        "url": "https://atlas.plantipedia.org/species/haworthia",
+        "live": false,
+        "summary": "Native range maps, climate suitability zones, soil ecology, and global distribution history for Haworthia."
+      }
+    },
+    {
+      "id": "cultivation",
+      "heading": "Cultivation and care",
+      "paragraphs": [
+        "There is widespread special collector interest, and some species such as Haworthia cymbiformis are fairly common house and garden plants.",
+        "Almost all Haworthia species are naturally adapted for semi-shade conditions (in habitat they tend to grow under bushes or rock overhangs) and they are therefore healthiest in shade or semi-shade. However, some species like Haworthia pumila and Haworthia truncata can be adapted to tolerate full-sun."
+      ],
+      "bullets": [
+        "All Haworthia species favour extremely well-drained soil (in habitat they tend to grow in poor sands, in rocky areas).",
+        "Watering depends on the species (winter or summer rainfall) but most of the common species are tolerant of a variety of watering routines.",
+        "Over-watering can cause the roots to rot.",
+        "Rarer species may have more specific requirements.",
+        "All haworthias are sensitive to frost, and they are rated as winter hardy to USDA zone 10."
+      ],
+      "topicLink": {
+        "siteName": "Plantipedia Grow",
+        "buttonLabel": "Full Cultivation & Care guide for Haworthia",
+        "url": "https://grow.plantipedia.org/species/haworthia",
+        "live": false,
+        "summary": "Detailed watering cadence, soil recipes, fertilizer schedules, pruning calendars, and propagation methods for Haworthia."
+      }
+    },
+    {
+      "id": "facts",
+      "heading": "Interesting facts",
+      "paragraphs": [],
+      "bullets": [
+        "Haworthia is a genus within the family Asphodelaceae, subfamily Asphodeloideae.",
+        "The genus is named after the botanist Adrian Hardy Haworth.",
+        "B. Bayer recognised approximately 60 species in a review of the genus in 2012, whereas other taxonomists are less conservative.",
+        "Related genera are Aloe, Gasteria and Astroloba and intergeneric hybrids are known."
+      ]
+    }
+  ],
+  "relatedSlugs": [
+    "burro-tail",
+    "ghost-plant",
+    "panda-plant"
+  ]
+}

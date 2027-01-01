@@ -1,0 +1,143 @@
+{
+  "schemaVersion": "2.0",
+  "slug": "allspice",
+  "legacyId": 352,
+  "status": "published",
+  "inMyGarden": false,
+  "updatedAt": "2027-01-01",
+  "names": {
+    "common": "Allspice",
+    "scientific": "Pimenta dioica",
+    "synonyms": [
+      "Jamaica pepper",
+      "pimento"
+    ]
+  },
+  "classification": {
+    "Kingdom": "Plantae",
+    "Clade": "Eudicots",
+    "Order": "Myrtales",
+    "Family": "Myrtaceae",
+    "Genus": "Pimenta",
+    "Species": "Pimenta dioica"
+  },
+  "category": "Medicinal Tree",
+  "groups": [
+    "herbs-shrubs",
+    "trees-palms"
+  ],
+  "featured": false,
+  "summary": "Allspice, also known as Jamaica pepper, myrtle pepper, pimenta, or pimento, is the dried unripe berry of Pimenta dioica, a midcanopy tree native to the Greater Antilles, southern Mexico (in Nahuatl: xocoxochitl), and Central America, now cultivated in many warm parts of the world.",
+  "theme": {
+    "accent": "#15803d",
+    "surface": "#eef9f1",
+    "ink": "#0b3d1e"
+  },
+  "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/AllspiceBowl.JPG/960px-AllspiceBowl.JPG",
+  "images": [
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Pimenta_dioica_%28Allspice%29_Trees.jpg/960px-Pimenta_dioica_%28Allspice%29_Trees.jpg",
+      "alt": "Allspice (Pimenta dioica) — Pimenta dioica (Allspice) Trees",
+      "caption": "Pimenta dioica (Allspice) Trees"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Piment_Flower.jpg/960px-Piment_Flower.jpg",
+      "alt": "Allspice (Pimenta dioica) — Piment Flower",
+      "caption": "Piment Flower"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Pimenta_dioica_dsc07807.jpg/960px-Pimenta_dioica_dsc07807.jpg",
+      "alt": "Allspice (Pimenta dioica) — Pimenta dioica",
+      "caption": "Pimenta dioica"
+    },
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/8/8b/Pimenta_dioica_%28Allspice%29_W_IMG_2431.jpg",
+      "alt": "Allspice (Pimenta dioica) — Pimenta dioica (Allspice) W",
+      "caption": "Pimenta dioica (Allspice) W"
+    }
+  ],
+  "quickFacts": {
+    "Family": "Myrtaceae",
+    "Plant type": "Aromatic and medicinal tree",
+    "Native range": "Greater Antilles, southern Mexico (in Nahuatl: xocoxochitl",
+    "Genus": "Pimenta",
+    "Scientific name": "Pimenta dioica",
+    "Known aliases": "Jamaica pepper, pimento"
+  },
+  "sections": [
+    {
+      "id": "introduction",
+      "heading": "Introduction",
+      "paragraphs": [
+        "Allspice, also known as Jamaica pepper, myrtle pepper, pimenta, or pimento, is the dried unripe berry of Pimenta dioica, a midcanopy tree native to the Greater Antilles, southern Mexico (in Nahuatl: xocoxochitl), and Central America, now cultivated in many warm parts of the world.",
+        "The name allspice was coined as early as 1621 by the English, who valued it as a spice that combined the flavours of cinnamon, nutmeg, and clove. Contrary to common misconception, it is not a mixture of spices. In West Indian, Middle Eastern, and Northern European cuisines the spice is frequently used as part of savory dishes, such as the jerk spice mix from Jamaica, while in North American cooking it’s often a part of desserts, such as pumpkin pie spice.",
+        "Several unrelated fragrant shrubs are called \"Carolina allspice\" (Calycanthus floridus), \"Japanese allspice\" (Chimonanthus praecox), or \"wild allspice\" (Lindera benzoin)."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "description",
+      "heading": "Botanical description",
+      "paragraphs": [
+        "The name allspice was coined as early as 1621 by the English, who valued it as a spice that combined the flavours of cinnamon, nutmeg, and clove. Contrary to common misconception, it is not a mixture of spices. In West Indian, Middle Eastern, and Northern European cuisines the spice is frequently used as part of savory dishes, such as the jerk spice mix from Jamaica, while in North American cooking it’s often a part of desserts, such as pumpkin pie spice."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "classification",
+      "heading": "Scientific classification",
+      "paragraphs": [
+        "Allspice (Pimenta dioica) belongs to the family Myrtaceae in the order Myrtales. Its scientific classification is listed below."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "uses",
+      "heading": "Uses and importance",
+      "paragraphs": [
+        "Allspice is the dried fruit of the Pimenta dioica plant. The fruits are picked when green and unripe, and are traditionally dried in the sun. When dry, they are brown and resemble large, smooth peppercorns. Fresh leaves are similar in texture to bay leaves and similarly used in cooking. Leaves and wood are often used for smoking meats where allspice is a local crop.",
+        "Care must be taken during drying to ensure that the volatile oils in the fruit, such as eugenol, remain in the end products rather than being driven out by the drying process."
+      ],
+      "bullets": [
+        "Allspice is one of the most important ingredients of West Indian cuisine, including Jamaican cuisine.",
+        "Under the name pimento, it is used in Jamaican jerk seasoning, and traditionally its wood was used to smoke jerk in Jamaica.",
+        "In parts of the West Indies, an allspice liqueur is produced under the name \"pimento dram\".",
+        "In Mexican cuisine, it is used in many dishes, where it is known as pimienta gorda.",
+        "Allspice is also indispensable in Middle Eastern cuisine, particularly in the Levant, where it is used to flavour a variety of stews and meat dishes, as well as tomato sauce."
+      ],
+      "topicLink": {
+        "siteName": "Herbal & Uses",
+        "buttonLabel": "Full Uses & Ethnobotany article on Allspice",
+        "url": "https://uses.plantipedia.org/species/allspice",
+        "live": false,
+        "summary": "Cultural history, horticultural roles, documented traditional uses, and practical safety guidance for Allspice."
+      }
+    },
+    {
+      "id": "cultivation",
+      "heading": "Cultivation and care",
+      "paragraphs": [
+        "The allspice tree, classified as an evergreen shrub, can reach 10–18 m (33–59 ft) in height. Allspice can be a small, scrubby tree, quite similar to the bay laurel in size and form. It can also be a tall canopy tree, sometimes grown to provide shade for coffee trees planted underneath it. It can be grown outdoors in the tropics and subtropics with normal garden soil and watering. Smaller plants can be killed by frost; larger plants are more tolerant. It adapts well to container culture and can be kept as a houseplant or in a greenhouse.",
+        "Pimenta grows in Tonga and in Hawaii, where it has become naturalized on Kauaʻi and Maui. Jamaica remains the leading source of the plant, although some is grown by other countries in the same region."
+      ],
+      "bullets": [
+        "Allspice was found only on the island of Jamaica, where birds readily spread the seeds.",
+        "To protect the pimenta trade, Jamaican growers guarded against export of the plant.",
+        "Many attempts at growing the pimenta from seeds were reported, but all failed.",
+        "Eventually, passage through the avian digestive tract, whether due to the acidity or the elevated temperature, was found to be essential for germinating the seeds, and successful germination elsewhere was enabled."
+      ],
+      "topicLink": {
+        "siteName": "Plantipedia Grow",
+        "buttonLabel": "Full Cultivation & Care guide for Allspice",
+        "url": "https://grow.plantipedia.org/species/allspice",
+        "live": false,
+        "summary": "Detailed watering cadence, soil recipes, fertilizer schedules, pruning calendars, and propagation methods for Allspice."
+      }
+    }
+  ],
+  "relatedSlugs": [
+    "eggplant",
+    "green-tea",
+    "jute"
+  ]
+}

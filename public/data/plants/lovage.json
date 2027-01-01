@@ -1,0 +1,135 @@
+{
+  "schemaVersion": "2.0",
+  "slug": "lovage",
+  "legacyId": 402,
+  "status": "published",
+  "inMyGarden": false,
+  "updatedAt": "2027-01-01",
+  "names": {
+    "common": "Lovage",
+    "scientific": "Levisticum officinale",
+    "synonyms": [
+      "garden lovage"
+    ]
+  },
+  "classification": {
+    "Kingdom": "Plantae",
+    "Clade": "Eudicots",
+    "Order": "Apiales",
+    "Family": "Apiaceae",
+    "Genus": "Levisticum",
+    "Species": "Levisticum officinale"
+  },
+  "category": "Herb",
+  "groups": [
+    "herbs-shrubs"
+  ],
+  "featured": false,
+  "summary": "Lovage ( LUV-ij; Levisticum officinale) is a perennial plant, the sole species in the genus Levisticum in the family Apiaceae, subfamily Apioideae. It is native to Afghanistan and Iran.",
+  "theme": {
+    "accent": "#15803d",
+    "surface": "#eef9f1",
+    "ink": "#0b3d1e"
+  },
+  "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Levisticum_officinale_002.jpg/960px-Levisticum_officinale_002.jpg",
+  "images": [
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Liebst%C3%B6ckel.JPG/960px-Liebst%C3%B6ckel.JPG",
+      "alt": "Lovage (Levisticum officinale) — Liebstöckel",
+      "caption": "Liebstöckel"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/Unser_Liebst%C3%B6ckel.jpg/960px-Unser_Liebst%C3%B6ckel.jpg",
+      "alt": "Lovage (Levisticum officinale) — Unser Liebstöckel",
+      "caption": "Unser Liebstöckel"
+    }
+  ],
+  "quickFacts": {
+    "Family": "Apiaceae",
+    "Plant type": "Herbaceous plant",
+    "Native range": "Afghanistan and Iran, but has been introduced to most of Europ",
+    "Genus": "Levisticum",
+    "Scientific name": "Levisticum officinale",
+    "Known aliases": "garden lovage"
+  },
+  "sections": [
+    {
+      "id": "introduction",
+      "heading": "Introduction",
+      "paragraphs": [
+        "Lovage ( LUV-ij; Levisticum officinale) is a perennial plant, the sole species in the genus Levisticum in the family Apiaceae, subfamily Apioideae. It is native to Afghanistan and Iran.",
+        "It has been long cultivated in Europe and the leaves are used as a herb, the roots as a vegetable, and the seeds as a spice, especially in southern European cuisine. Its flavour and smell are reminiscent both of celery and parsley, only more intense and spicier than either. The seeds can be used in the same way as fennel seeds."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "description",
+      "heading": "Botanical description",
+      "paragraphs": [
+        "Lovage is an erect, herbaceous, perennial plant growing to 2.5 metres (8 ft) tall, with a basal rosette of leaves and leaved stems. The stems and leaves are shiny glabrous green to yellow-green and smell somewhat similar to celery when crushed. The leaflets have a few large triangular to rhomboidal teeth. The larger basal leaves are up to 70 centimetres (28 in) long and trifoliate, while the stem leaves are smaller and less divided, with few leaflets.",
+        "Produced in umbels at the top of the stems, the flowers are yellow to greenish-yellow, 2–3 mm (1⁄16–1⁄8 in) diameter, produced in globose umbels up to 10–15 cm (4–6 in) diameter; flowering is in late spring. The fruit is a dry two-parted schizocarp 4–7 mm (3⁄16–1⁄4 in) long, maturing in autumn."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "classification",
+      "heading": "Scientific classification",
+      "paragraphs": [
+        "Lovage (Levisticum officinale) belongs to the family Apiaceae in the order Apiales. Its scientific classification is listed below.",
+        "Carl Linnaeus used the basionym Ligusticum levisticum in Species Plantarum to refer to lovage. Levisticum officinale was later described by Wilhelm Daniel Joseph Koch and published in 1824."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "habitat",
+      "heading": "Habitat and distribution",
+      "paragraphs": [
+        "Levisticum officinale is native to Afghanistan and Iran, but has been introduced to most of Europe, parts of Southeast Asia, and the Americas."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Atlas",
+        "buttonLabel": "Full Habitat & Distribution guide for Lovage",
+        "url": "https://atlas.plantipedia.org/species/lovage",
+        "live": false,
+        "summary": "Native range maps, climate suitability zones, soil ecology, and global distribution history for Lovage."
+      }
+    },
+    {
+      "id": "uses",
+      "heading": "Uses and importance",
+      "paragraphs": [
+        "The leaves can be used in salads, or to make soup or season broths, and the roots can be eaten as a vegetable or grated for use in salads. Its flavour and smell are reminiscent both of celery and parsley, only more intense and spicy than either. The seeds can be used as a spice in the same way as fennel seeds.",
+        "The plant has long been cultivated in Europe, the leaves being used as a herb, the roots as a vegetable, and the seeds as a spice, especially in southern Europe."
+      ],
+      "bullets": [
+        "In the Netherlands, lovage leaves are traditionally cooked with white asparagus and salt and served with boiled eggs.",
+        "In Ukraine, lovage (in Ukrainian: любисток, romanized: liubystok) is considered an aphrodisiac.",
+        "Traditionally, an infusion prepared from lovage leaves has been used by women for rinsing their hair, in order to attract men with the pleasant spicy smell of the plant.",
+        "Nowadays, hair conditioners can be bought which contain lovage extract to strengthen the hair.",
+        "Lovage leaves and roots are also used in salads and as a spice in Ukraine."
+      ],
+      "topicLink": {
+        "siteName": "Herbal & Uses",
+        "buttonLabel": "Full Uses & Ethnobotany article on Lovage",
+        "url": "https://uses.plantipedia.org/species/lovage",
+        "live": false,
+        "summary": "Cultural history, horticultural roles, documented traditional uses, and practical safety guidance for Lovage."
+      }
+    },
+    {
+      "id": "facts",
+      "heading": "Interesting facts",
+      "paragraphs": [],
+      "bullets": [
+        "In modern botanical usage, both Latin forms are now used for different (but closely related) genera, with Levisticum for (culinary) lovage, and Ligusticum for Scots lovage, a similar species from northern Europe, and for related species.",
+        "A recommendation to cultivate lovage on the agricultural properties of Charlemagne appears in chapter 70 of Capitulare de villis, a text written around 800 AD about the maintenance of royal estates."
+      ]
+    }
+  ],
+  "relatedSlugs": [
+    "dill",
+    "gotu-kola",
+    "indigo"
+  ]
+}

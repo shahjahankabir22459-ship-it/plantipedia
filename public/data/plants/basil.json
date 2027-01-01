@@ -1,0 +1,169 @@
+{
+  "schemaVersion": "2.0",
+  "slug": "basil",
+  "legacyId": 359,
+  "status": "published",
+  "inMyGarden": false,
+  "updatedAt": "2027-01-01",
+  "names": {
+    "common": "Basil",
+    "scientific": "Ocimum basilicum",
+    "synonyms": [
+      "sweet basil",
+      "babui tulsi"
+    ]
+  },
+  "classification": {
+    "Kingdom": "Plantae",
+    "Clade": "Eudicots",
+    "Order": "Lamiales",
+    "Family": "Lamiaceae",
+    "Genus": "Ocimum",
+    "Species": "Ocimum basilicum"
+  },
+  "category": "Herb",
+  "groups": [
+    "herbs-shrubs"
+  ],
+  "featured": false,
+  "summary": "Basil (Ocimum basilicum), also called great basil, is a culinary herb of the family Lamiaceae (mints). It is a tender plant and is used in cuisines worldwide.",
+  "theme": {
+    "accent": "#15803d",
+    "surface": "#eef9f1",
+    "ink": "#0b3d1e"
+  },
+  "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Basilic-spice.jpg/960px-Basilic-spice.jpg",
+  "images": [
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Ocimum_basilicum_8zz.jpg/960px-Ocimum_basilicum_8zz.jpg",
+      "alt": "Basil (Ocimum basilicum) — Ocimum basilicum 8zz",
+      "caption": "Ocimum basilicum 8zz"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Ocimum_basilicum_desiccated_5145~2016_01_03.JPG/960px-Ocimum_basilicum_desiccated_5145~2016_01_03.JPG",
+      "alt": "Basil (Ocimum basilicum) — Ocimum basilicum desiccated 5145~2016 01",
+      "caption": "Ocimum basilicum desiccated 5145~2016 01"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/The_Flowers_of_Italian_Basil.jpg/960px-The_Flowers_of_Italian_Basil.jpg",
+      "alt": "Basil (Ocimum basilicum) — The Flowers of Italian Basil",
+      "caption": "The Flowers of Italian Basil"
+    },
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/7/76/WHH_Isabella_Pot_of_Basil_DelArt.jpg",
+      "alt": "Basil (Ocimum basilicum) — WHH Isabella Pot of Basil Del Art",
+      "caption": "WHH Isabella Pot of Basil Del Art"
+    }
+  ],
+  "quickFacts": {
+    "Family": "Lamiaceae",
+    "Plant type": "Herbaceous plant",
+    "Native range": "India and other tropical and subtropical regions stretching acros",
+    "Genus": "Ocimum",
+    "Scientific name": "Ocimum basilicum",
+    "Known aliases": "sweet basil, babui tulsi"
+  },
+  "sections": [
+    {
+      "id": "introduction",
+      "heading": "Introduction",
+      "paragraphs": [
+        "Basil (Ocimum basilicum), also called great basil, is a culinary herb of the family Lamiaceae (mints). It is a tender plant and is used in cuisines worldwide. In Western cuisine, the generic term \"basil\" refers to the variety also known as Genovese basil or sweet basil. Basil is native to tropical and subtropical Asia and Australasia from India and Sri Lanka east to southeastern China, Taiwan, and south through Southeast Asia, the Philippines, New Guinea, to northern Australia. In temperate climates basil is treated as an annual plant, but it can be grown as a short-lived perennial or biennial in warmer horticultural zones with tropical or Mediterranean climates.",
+        "There are many cultivars of basil including sweet basil, Thai basil (O. basilicum 'Thyrsiflora'), and Mrs. Burns' Lemon (O. basilicum 'Citriodorum'). Ocimum basilicum can cross-pollinate with other species in the genus Ocimum, producing hybrids such as lemon basil (O. × africanum) and African blue basil (O. × kilimandscharicum)."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "description",
+      "heading": "Botanical description",
+      "paragraphs": [
+        "Basil is an annual, or sometimes perennial, herb. Depending on the variety, plants can reach heights of between 30 and 150 centimetres (1 and 5 feet). Basil leaves are glossy and ovate, with smooth or slightly toothed edges that typically cup slightly; the leaves are arranged in opposite pairs along the square stems. The leaves are usually green, but can be purple in some cultivars such as 'Purple Ruffles'. Its flowers are small and white, and grow from a central inflorescence, or spike, that emerges from the central stem atop the plant.",
+        "Once a stem produces flowers, foliage production stops on that stem, the stem becomes woody, and essential oil production declines. To prevent this, a basil-grower may pinch off any flower stems before they are fully mature. Because only the blooming stem is so affected, some stems can be pinched for leaf production, while others are left to bloom for decoration or seeds. Picking the leaves off the plant helps promote growth, largely because the plant responds by converting pairs of leaflets next to the topmost leaves into new stems.",
+        "Once the plant is allowed to flower, it may produce seed pods containing small black seeds, which can be saved and planted the following year. If allowed to go to seed, a basil plant will grow back the next year.",
+        "The optimal germination temperature for basil seeds ranges between 34.5–39.0°C, while the minimum germination temperature lies between 9.8–13.2°C. No significant variation in optimal germination temperature has been observed among different basil cultivars. Prior to sowing, basil (Ocimum basilicum) seeds can be hydroprimed by soaking in water for 12 hours, which effectively enhances germination rates and seedling vigour."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "classification",
+      "heading": "Scientific classification",
+      "paragraphs": [
+        "Basil (Ocimum basilicum) belongs to the family Lamiaceae in the order Lamiales. Its scientific classification is listed below.",
+        "Two botanical varieties are accepted by the Plants of the World Online database:"
+      ],
+      "bullets": []
+    },
+    {
+      "id": "habitat",
+      "heading": "Habitat and distribution",
+      "paragraphs": [
+        "Basil is native to India and other tropical and subtropical regions stretching across Southeast Asia to northern Australia, but has now become globalised due to human cultivation."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Atlas",
+        "buttonLabel": "Full Habitat & Distribution guide for Basil",
+        "url": "https://atlas.plantipedia.org/species/basil",
+        "live": false,
+        "summary": "Native range maps, climate suitability zones, soil ecology, and global distribution history for Basil."
+      }
+    },
+    {
+      "id": "uses",
+      "heading": "Uses and importance",
+      "paragraphs": [
+        "The various basils have such distinct scents because the volatile aromatic compounds vary with cultivars. The essential oil from European basil contains high concentrations of linalool and methyl chavicol (estragole), in a ratio of about 3:1. Other constituents include: 1,8-cineole, eugenol, and myrcene, among others. The clove scent of sweet basil is derived from eugenol. The aroma profile of basil includes 1,8-cineole and methyl eugenol. In this species eugenol is synthesised from coniferyl acetate and NADPH.",
+        "Basil is most commonly used fresh in recipes. In general, it is added last, as cooking quickly destroys the flavour. The fresh herb can be kept for a short time in plastic bags in the refrigerator, or for a longer period in the freezer, after being blanched quickly in boiling water. It has a flavour resembling that of liquorice."
+      ],
+      "bullets": [
+        "Basil is used in folk medicine practices, such as those of Ayurveda or traditional Chinese medicine."
+      ],
+      "topicLink": {
+        "siteName": "Herbal & Uses",
+        "buttonLabel": "Full Uses & Ethnobotany article on Basil",
+        "url": "https://uses.plantipedia.org/species/basil",
+        "live": false,
+        "summary": "Cultural history, horticultural roles, documented traditional uses, and practical safety guidance for Basil."
+      }
+    },
+    {
+      "id": "cultivation",
+      "heading": "Cultivation and care",
+      "paragraphs": [
+        "Basil is sensitive to cold, with best growth in hot, dry conditions. Basil prefers high light conditions and grows best under full sun conditions. Increasing light intensity, particularly the photosynthetic photon flux density, can significantly enhance the plant's fresh weight, dry matter content, and height.",
+        "However, due to its common use, basil is cultivated in many countries around the world. Production areas include countries in the Mediterranean area, those in the temperate zone, and others in subtropical climates."
+      ],
+      "bullets": [
+        "Additionally, it may be sown in soil once chance of frost is past.",
+        "It fares best in well-drained soil with direct exposure to the sun.",
+        "Although basil grows best outdoors, it can be grown indoors in a pot and, like most herbs, will do best on a sun-facing windowsill, kept away from cold drafts.",
+        "A greenhouse or row cover is ideal if available.",
+        "It can, however, even be grown in a basement under fluorescent lights."
+      ],
+      "topicLink": {
+        "siteName": "Plantipedia Grow",
+        "buttonLabel": "Full Cultivation & Care guide for Basil",
+        "url": "https://grow.plantipedia.org/species/basil",
+        "live": false,
+        "summary": "Detailed watering cadence, soil recipes, fertilizer schedules, pruning calendars, and propagation methods for Basil."
+      }
+    },
+    {
+      "id": "facts",
+      "heading": "Interesting facts",
+      "paragraphs": [],
+      "bullets": [
+        "Most basils are cultivars of sweet basil.",
+        "Most basil varieties have green leaves, but a few are purple, such as, 'Purple Delight'.",
+        "Anise basil, Licorice basil, or Persian basil (O. basilicum 'Liquorice')",
+        "Dark opal basil (Ocimum basilicum 'Dark Opal')",
+        "Genovese basil or Sweet Basil (Ocimum basilicum)"
+      ]
+    }
+  ],
+  "relatedSlugs": [
+    "rosemary",
+    "sweet-potato",
+    "vetiver"
+  ]
+}

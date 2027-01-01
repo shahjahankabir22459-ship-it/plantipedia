@@ -1,0 +1,160 @@
+{
+  "schemaVersion": "2.0",
+  "slug": "boxwood",
+  "legacyId": 296,
+  "status": "published",
+  "inMyGarden": false,
+  "updatedAt": "2027-01-01",
+  "names": {
+    "common": "Boxwood",
+    "scientific": "Buxus sempervirens",
+    "synonyms": [
+      "common box",
+      "European box"
+    ]
+  },
+  "classification": {
+    "Kingdom": "Plantae",
+    "Clade": "Eudicots",
+    "Order": "Buxales",
+    "Family": "Buxaceae",
+    "Genus": "Buxus",
+    "Species": "Buxus sempervirens"
+  },
+  "category": "Tree",
+  "groups": [
+    "trees-palms",
+    "herbs-shrubs"
+  ],
+  "featured": false,
+  "summary": "Buxus sempervirens, the common box, European box, or boxwood, is a species of flowering plant in the genus Buxus, native to western and southern Europe, northwest Africa, and southwest Asia, from southern England south to northern Morocco, and east through the northern Mediterranean region to Turkey.",
+  "theme": {
+    "accent": "#166534",
+    "surface": "#edf7f0",
+    "ink": "#0c3b1e"
+  },
+  "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/Boxwood_Buxus_sempervirens_var._arborescens_Bark_2597px.jpg/960px-Boxwood_Buxus_sempervirens_var._arborescens_Bark_2597px.jpg",
+  "images": [
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/a/a0/Buxus_sempervirens0.jpg",
+      "alt": "Boxwood (Buxus sempervirens) — Buxus sempervirens0",
+      "caption": "Buxus sempervirens0"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Boxwood_Buxus_sempervirens_var._arborescens_Bark_Closeup_1825px.jpg/960px-Boxwood_Buxus_sempervirens_var._arborescens_Bark_Closeup_1825px.jpg",
+      "alt": "Boxwood (Buxus sempervirens) — Boxwood Buxus sempervirens var. arborescens Bark Closeup 1825px",
+      "caption": "Boxwood Buxus sempervirens var. arborescens Bark Closeup 1825px"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Buxus-microphylla-sinica.JPG/960px-Buxus-microphylla-sinica.JPG",
+      "alt": "Boxwood (Buxus sempervirens) — Buxus-microphylla-sinica",
+      "caption": "Buxus-microphylla-sinica"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Buxus_henryi.jpg/960px-Buxus_henryi.jpg",
+      "alt": "Boxwood (Buxus sempervirens) — Buxus henryi",
+      "caption": "Buxus henryi"
+    }
+  ],
+  "quickFacts": {
+    "Family": "Buxaceae",
+    "Plant type": "Woody tree",
+    "Native range": "Western and southern Europe, northwest Africa",
+    "Genus": "Buxus",
+    "Scientific name": "Buxus sempervirens",
+    "Known aliases": "common box, European box"
+  },
+  "sections": [
+    {
+      "id": "introduction",
+      "heading": "Introduction",
+      "paragraphs": [
+        "Buxus sempervirens, the common box, European box, or boxwood, is a species of flowering plant in the genus Buxus, native to western and southern Europe, northwest Africa, and southwest Asia, from southern England south to northern Morocco, and east through the northern Mediterranean region to Turkey. Buxus colchica of western Caucasus and B. hyrcana of northern Iran and eastern Caucasus are commonly treated as synonyms of B. sempervirens."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "description",
+      "heading": "Botanical description",
+      "paragraphs": [
+        "Buxus sempervirens is an evergreen shrub or small tree growing 1 to 9 m (3 to 30 ft) tall, with a trunk up to 20 centimetres (8 in) in diameter (exceptionally to 10 m tall and 45 cm diameter). Arranged in opposite pairs along the stems, the leaves are green to yellow-green, oval, 1.5–3 cm long, and 0.5–1.3 cm broad. The monoecious flowers are inconspicuous but highly scented, greenish-yellow, with no petals, and are insect pollinated; the fruit is a three-lobed capsule containing three to six seeds.",
+        "Slow growth of box renders the wood (\"boxwood\") very hard (possibly the hardest in Europe along with Cornus mas) and heavy, and free of grain produced by growth rings, making it ideal for cabinet-making, the crafting of flutes and oboes, engraving, marquetry, woodturning, tool handles, mallet heads and as a substitute for ivory; the wood is yellow in color. \"Digging sticks\" fashioned by Neanderthals more than 170,000 years ago in Italy were made from boxwood. The British wood-engraver Thomas Bewick pioneered the use of boxwood blocks for wood-engraving.",
+        "In Old English, a box was originally a receptacle made of boxwood."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "classification",
+      "heading": "Scientific classification",
+      "paragraphs": [
+        "Boxwood (Buxus sempervirens) belongs to the family Buxaceae in the order Buxales. Its scientific classification is listed below."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "habitat",
+      "heading": "Habitat and distribution",
+      "paragraphs": [
+        "The species typically grows on soils derived from chalk, limestone, usually as an understorey in forests of larger trees, most commonly associated with European beech (Fagus sylvatica) forests, but also sometimes in open dry montane scrub, particularly in the Mediterranean region. Box Hill, Surrey is named after its notable box population, which comprises the largest area of native box woodland in England.",
+        "The species is locally naturalised in parts of North America."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Atlas",
+        "buttonLabel": "Full Habitat & Distribution guide for Boxwood",
+        "url": "https://atlas.plantipedia.org/species/boxwood",
+        "live": false,
+        "summary": "Native range maps, climate suitability zones, soil ecology, and global distribution history for Boxwood."
+      }
+    },
+    {
+      "id": "uses",
+      "heading": "Uses and importance",
+      "paragraphs": [
+        "The boxwood is identified with the Hebrew word תְאַשּׁוּר tə’aššûr oft-mentioned in the Book of Isaiah. Catholic households in climates where palms are scarce or nonexistent often use boxwood twigs instead to adorn their crosses on Palm Sunday.",
+        "The leaves were formerly used in place of quinine, and as a fever reducer."
+      ],
+      "bullets": [
+        "Buxus sempervirens is a medicinal plant used to treat many diseases.",
+        "It contains steroidal alkaloids such as cyclobuxine.",
+        "B. sempervirens was not known for its medical use until the beginning of the 1600s.",
+        "After this it was found that the leaves (containing alkaloids, oils and tannin), the bark (containing chlorophyll, wax, resin, lignin and minerals) and the oil from the wood had a medical effect.",
+        "It then was used to treat gout, urinary tract infections, intestinal worms, chronic skin problems, syphilis, hemorrhoids, epilepsy, headache and piles, but also had the reputation of curing leprosy, rheumatism, HIV, fever and malaria."
+      ],
+      "topicLink": {
+        "siteName": "Herbal & Uses",
+        "buttonLabel": "Full Uses & Ethnobotany article on Boxwood",
+        "url": "https://uses.plantipedia.org/species/boxwood",
+        "live": false,
+        "summary": "Cultural history, horticultural roles, documented traditional uses, and practical safety guidance for Boxwood."
+      }
+    },
+    {
+      "id": "cultivation",
+      "heading": "Cultivation and care",
+      "paragraphs": [
+        "In Britain, four Roman burials featured coffins containing sprays of the evergreen box, a practice unattested elsewhere in Europe. Box leaves have also been found from several towns, villas and farmsteads in Roman Britain, indicating ornamental planting.",
+        "Box remains a very popular ornamental plant in gardens, being particularly valued for topiary and hedges because of its small leaves, evergreen nature, tolerance of close shearing, and scented foliage. The scent is not to everyone's liking: the herbalist John Gerard found it \"evil and lothsome\" and Daniel Defoe recounts that at Hampton Court Palace Queen Anne had the box hedging removed because she found its odour offensive."
+      ],
+      "bullets": [
+        "In the American South, it has sometimes been called \"rich man's hedge\", and was often used to anchor the landscape plantings on either side of the front door of a house.",
+        "The scent, most pungent on warm summer days, is not found disagreeable by all, despite its having been likened to cat urine.",
+        "Several cultivars have been selected, including 'Argenteo-variegata' and 'Marginata' with variegated foliage; such \"gilded box\" received a first notice in John Parkinson's Paradisi in Sole Paradisus Terrestris (1629).",
+        "'Vardar Valley', a slow-growing particularly hardy semi-dwarf cultivar, was selected in 1935 by the American botanist Edward Anderson in the upper Vardar valley and sent to the Arnold Arboretum for evaluation.",
+        "The following varieties and cultivars have gained the Royal Horticultural Society's Award of Garden Merit:-"
+      ],
+      "topicLink": {
+        "siteName": "Plantipedia Grow",
+        "buttonLabel": "Full Cultivation & Care guide for Boxwood",
+        "url": "https://grow.plantipedia.org/species/boxwood",
+        "live": false,
+        "summary": "Detailed watering cadence, soil recipes, fertilizer schedules, pruning calendars, and propagation methods for Boxwood."
+      }
+    }
+  ],
+  "relatedSlugs": [
+    "birch",
+    "cedar-of-lebanon",
+    "deodar-cedar"
+  ]
+}

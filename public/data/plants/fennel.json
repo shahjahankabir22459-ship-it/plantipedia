@@ -1,0 +1,153 @@
+{
+  "schemaVersion": "2.0",
+  "slug": "fennel",
+  "legacyId": 385,
+  "status": "published",
+  "inMyGarden": false,
+  "updatedAt": "2027-01-01",
+  "names": {
+    "common": "Fennel",
+    "scientific": "Foeniculum vulgare",
+    "synonyms": [
+      "mouri",
+      "sweet fennel"
+    ]
+  },
+  "classification": {
+    "Kingdom": "Plantae",
+    "Clade": "Eudicots",
+    "Order": "Apiales",
+    "Family": "Apiaceae",
+    "Genus": "Foeniculum",
+    "Species": "Foeniculum vulgare"
+  },
+  "category": "Herb",
+  "groups": [
+    "herbs-shrubs"
+  ],
+  "featured": false,
+  "summary": "Fennel (Foeniculum vulgare) is a flowering plant species in the carrot family. It is a hardy, perennial herb with yellow flowers and feathery leaves.",
+  "theme": {
+    "accent": "#15803d",
+    "surface": "#eef9f1",
+    "ink": "#0b3d1e"
+  },
+  "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Fennel_flower_heads.jpg/960px-Fennel_flower_heads.jpg",
+  "images": [
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Fennel_pie_at_Huatian_Eryouju%2C_Maliandao_%2820220214134542%29.jpg/960px-Fennel_pie_at_Huatian_Eryouju%2C_Maliandao_%2820220214134542%29.jpg",
+      "alt": "Fennel (Foeniculum vulgare) — Fennel pie at Huatian Eryouju, Maliandao",
+      "caption": "Fennel pie at Huatian Eryouju, Maliandao"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Fennel_seed.jpg/960px-Fennel_seed.jpg",
+      "alt": "Fennel (Foeniculum vulgare) — Fennel seed",
+      "caption": "Fennel seed"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Fennel_seeds_and_rock_sugar%2C_Indian_aftermint.jpg/960px-Fennel_seeds_and_rock_sugar%2C_Indian_aftermint.jpg",
+      "alt": "Fennel (Foeniculum vulgare) — Fennel seeds and rock sugar, Indian aftermint",
+      "caption": "Fennel seeds and rock sugar, Indian aftermint"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Foeniculum_vulgare_-_Flickr_-_Kevin_Thiele.jpg/960px-Foeniculum_vulgare_-_Flickr_-_Kevin_Thiele.jpg",
+      "alt": "Fennel (Foeniculum vulgare) — Foeniculum vulgare - Flickr - Kevin Thiele",
+      "caption": "Foeniculum vulgare - Flickr - Kevin Thiele"
+    }
+  ],
+  "quickFacts": {
+    "Family": "Apiaceae",
+    "Plant type": "Herbaceous plant",
+    "Native range": "Shores of the Mediterranean but has become widely natura",
+    "Genus": "Foeniculum",
+    "Scientific name": "Foeniculum vulgare",
+    "Known aliases": "mouri, sweet fennel"
+  },
+  "sections": [
+    {
+      "id": "introduction",
+      "heading": "Introduction",
+      "paragraphs": [
+        "Fennel (Foeniculum vulgare) is a flowering plant species in the carrot family. It is a hardy, perennial herb with yellow flowers and feathery leaves. It is indigenous to the shores of the Mediterranean but has become widely naturalized in many parts of the world, especially on dry soils near the sea coast and on riverbanks.",
+        "It is a highly flavorful herb used in cooking and, along with the similar-tasting anise, is one of the primary ingredients of absinthe. Florence fennel or finocchio is a selection with a swollen, bulb-like stem base (sometimes called bulb fennel) that is used as a vegetable."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "description",
+      "heading": "Botanical description",
+      "paragraphs": [
+        "Foeniculum vulgare is a perennial herb. The stem is hollow, erect, and glaucous green, and it can grow up to 2.1 meters (7 feet) tall. The leaves grow up to 40 centimeters (16 inches) long; they are finely dissected, with the ultimate segments filiform (threadlike), about 0.5 millimeters (1⁄64 in) wide. Its leaves are similar to those of dill, but thinner.",
+        "The flowers are produced in terminal compound umbels 5–17.5 cm (2–7 in) wide, each umbel section having 20–50 tiny yellow flowers on short pedicels. The fruit is a dry schizocarp from 4–10 mm (3⁄16–3⁄8 in) long, half as wide or less, and grooved."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "classification",
+      "heading": "Scientific classification",
+      "paragraphs": [
+        "Fennel (Foeniculum vulgare) belongs to the family Apiaceae in the order Apiales. Its scientific classification is listed below."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "uses",
+      "heading": "Uses and importance",
+      "paragraphs": [
+        "The aromatic character of fennel fruits derives from volatile oils imparting mixed aromas, including trans-anethole and estragole (resembling licorice), fenchone (mint and camphor), limonene, 1-octen-3-ol (mushroom). Other phytochemicals found in fennel fruits include polyphenols, such as rosmarinic acid and luteolin, among others in minor content.",
+        "As grouped by the United Nations Food and Agriculture Organization, production data for fennel are combined with similar spices – anise, star anise, and coriander. In 2014, India produced 60% of the world output of fennel, with China and Bulgaria as leading secondary producers."
+      ],
+      "bullets": [
+        "A raw fennel bulb is 90% water, 1% protein, 7% carbohydrates, and contains negligible fat.",
+        "Dried fennel seeds are typically used as a spice in minute quantities.",
+        "Fennel seeds are 52% carbohydrates (including 40% dietary fiber), 15% fat, 16% protein, and 9% water.",
+        "The bulb, foliage, and fruits of the fennel plant are used in many of the culinary traditions of the world.",
+        "The small flowers of wild fennel (known as fennel \"pollen\") are the most potent form of fennel, but also the most expensive."
+      ],
+      "topicLink": {
+        "siteName": "Herbal & Uses",
+        "buttonLabel": "Full Uses & Ethnobotany article on Fennel",
+        "url": "https://uses.plantipedia.org/species/fennel",
+        "live": false,
+        "summary": "Cultural history, horticultural roles, documented traditional uses, and practical safety guidance for Fennel."
+      }
+    },
+    {
+      "id": "cultivation",
+      "heading": "Cultivation and care",
+      "paragraphs": [
+        "Fennel is widely cultivated, both in its native range and elsewhere, for its edible, strongly flavored leaves and fruits. Its aniseed or licorice flavor comes from anethole, an aromatic compound also found in anise and star anise, and its taste and aroma are similar to theirs, though usually not as strong.",
+        "Florence fennel (Foeniculum vulgare Azoricum Group; syn. F. vulgare var. azoricum) is a cultivar group with inflated leaf bases which form a bulb-like structure. It is of cultivated origin, and has a mild anise-like flavor but is sweeter and more aromatic. Florence fennel plants are smaller than the wild type. Several cultivars of Florence fennel are also known by several other names, notably the Italian name finocchio. In North American supermarkets, it is often mislabeled as \"anise.\""
+      ],
+      "bullets": [
+        "Foeniculum vulgare 'Purpureum' or 'Nigra', \"bronze-leaved\" fennel, is widely available as a decorative garden plant.",
+        "Fennel has become naturalized along roadsides, in pastures, and in other open sites in many regions, including northern Europe, the United States, southern Canada, and much of Asia and Australia.",
+        "It appears to do this by outcompeting native species for light, nutrients, and water and perhaps by exuding allelopathic substances that inhibit the growth of other plants."
+      ],
+      "topicLink": {
+        "siteName": "Plantipedia Grow",
+        "buttonLabel": "Full Cultivation & Care guide for Fennel",
+        "url": "https://grow.plantipedia.org/species/fennel",
+        "live": false,
+        "summary": "Detailed watering cadence, soil recipes, fertilizer schedules, pruning calendars, and propagation methods for Fennel."
+      }
+    },
+    {
+      "id": "facts",
+      "heading": "Interesting facts",
+      "paragraphs": [],
+      "bullets": [
+        "Fennel came into Old English from Old French fenoil which in turn came from Latin faeniculum, a diminutive of faenum, meaning \"hay\".",
+        "The Greek name for fennel is marathon or marathos, and the place of the famous battle of Marathon literally means a plain with fennel.",
+        "The word is first attested in Mycenaean Linear B form as ma-ra-tu-wo.",
+        "In Hesiod's Theogony, Prometheus steals the ember of fire from Mount Olympus in a hollow fennel stalk.",
+        "As Old English finule, fennel is one of the nine plants invoked in the pagan Anglo-Saxon Nine Herbs Charm, recorded in the 10th century."
+      ]
+    }
+  ],
+  "relatedSlugs": [
+    "bitter-gourd",
+    "carrot",
+    "clove"
+  ]
+}

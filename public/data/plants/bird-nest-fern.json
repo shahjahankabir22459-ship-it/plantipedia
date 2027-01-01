@@ -1,0 +1,128 @@
+{
+  "schemaVersion": "2.0",
+  "slug": "bird-nest-fern",
+  "legacyId": 464,
+  "status": "published",
+  "inMyGarden": false,
+  "updatedAt": "2027-01-01",
+  "names": {
+    "common": "Bird Nest Fern",
+    "scientific": "Asplenium nidus",
+    "synonyms": [
+      "crow nest fern"
+    ]
+  },
+  "classification": {
+    "Kingdom": "Plantae",
+    "Clade": "Ferns (Monilophytes)",
+    "Order": "Polypodiales",
+    "Family": "Aspleniaceae",
+    "Genus": "Asplenium",
+    "Species": "Asplenium nidus"
+  },
+  "category": "Indoor Plant",
+  "groups": [
+    "indoor-climbers"
+  ],
+  "featured": false,
+  "summary": "Asplenium nidus is an epiphytic species of fern in the family Aspleniaceae, native to tropical southeastern Asia, eastern Australia, Hawaii (ʻēkaha in Hawaiian), Polynesia, Christmas Island, India, and eastern Africa.",
+  "theme": {
+    "accent": "#0f766e",
+    "surface": "#effaf8",
+    "ink": "#073c38"
+  },
+  "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Asplenium_nidus_%28Bukidnon%2C_Philippines%29_02.jpg/960px-Asplenium_nidus_%28Bukidnon%2C_Philippines%29_02.jpg",
+  "images": [
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Asplenium_nidus_seedling.jpg/960px-Asplenium_nidus_seedling.jpg",
+      "alt": "Bird Nest Fern (Asplenium nidus) — Asplenium nidus seedling",
+      "caption": "Asplenium nidus seedling"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Asplenium_nidus_Malaysia.jpg/960px-Asplenium_nidus_Malaysia.jpg",
+      "alt": "Bird Nest Fern (Asplenium nidus) — Asplenium nidus Malaysia",
+      "caption": "Asplenium nidus Malaysia"
+    },
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/f/f4/Birds_nest_ferns_in_tropical_montane_forest_on_Mt_Manucoco%2C_Atauro%2C_30_Dec_2003.jpg",
+      "alt": "Bird Nest Fern (Asplenium nidus) — Birds nest ferns in tropical montane forest on Mt Manucoco, Atauro, 30 Dec…",
+      "caption": "Birds nest ferns in tropical montane forest on Mt Manucoco, Atauro, 30 Dec…"
+    }
+  ],
+  "quickFacts": {
+    "Family": "Aspleniaceae",
+    "Plant type": "Ornamental foliage plant",
+    "Native range": "East tropical Africa (in Tanzania, inclusive of the Zanzibar Archipelago)",
+    "Genus": "Asplenium",
+    "Scientific name": "Asplenium nidus",
+    "Known aliases": "crow nest fern"
+  },
+  "sections": [
+    {
+      "id": "introduction",
+      "heading": "Introduction",
+      "paragraphs": [
+        "Asplenium nidus is an epiphytic species of fern in the family Aspleniaceae, native to tropical southeastern Asia, eastern Australia, Hawaii (ʻēkaha in Hawaiian), Polynesia, Christmas Island, India, and eastern Africa. It is known by the common names bird's-nest fern (a name shared by some other aspleniums) or simply nest fern."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "description",
+      "heading": "Botanical description",
+      "paragraphs": [
+        "Asplenium nidus forms large simple fronds visually similar to banana leaves, with the fronds growing to 50–150 centimetres (20–59 in) long and 10–20 centimetres (3.9–7.9 in) broad, with occasional individuals up to 200 cm (79 in) long by up to 60 cm (24 in) wide. They are light green, often crinkled, with a black midrib, and exhibit circinate vernation. Spores develop in sori on the underside of the fronds. These sori form long rows extending out from the midrib on the back of the outer part of the lamina (frond). The fronds roll back as they brown and create a massive leaf nest in the branches and trunks of trees. Some plants in the Philippines have fronds up to 135 cm (53 in) long while only 3.7 cm (1.5 in) wide."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "classification",
+      "heading": "Scientific classification",
+      "paragraphs": [
+        "Bird Nest Fern (Asplenium nidus) belongs to the family Aspleniaceae in the order Polypodiales. Its scientific classification is listed below.",
+        "Linnaeus was the first to describe bird's-nest fern with the binomial Asplenium nidus in his Species Plantarum of 1753."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "habitat",
+      "heading": "Habitat and distribution",
+      "paragraphs": [
+        "Asplenium nidus is native to east tropical Africa (in Tanzania, inclusive of the Zanzibar Archipelago); temperate and tropical Asia (in Indonesia; East Timor; the island of Kyushu, and the Ryukyu Islands of Japan; Malaysia; the Philippines; Taiwan; and Thailand); and in northern Australia, Queensland and the Pacific Islands.",
+        "Asplenium nidus can survive either as an epiphyte or terrestrial plant, but typically grows on organic matter. This fern often lives in palm trees, where it collects water and humus in its leaf-rosette. It thrives in warm, humid areas in partial to full shade. It dislikes direct sunlight and likes to be in full shade on a south facing garden wall when in the southern hemisphere and the north facing in the northern hemisphere."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Atlas",
+        "buttonLabel": "Full Habitat & Distribution guide for Bird Nest Fern",
+        "url": "https://atlas.plantipedia.org/species/bird-nest-fern",
+        "live": false,
+        "summary": "Native range maps, climate suitability zones, soil ecology, and global distribution history for Bird Nest Fern."
+      }
+    },
+    {
+      "id": "uses",
+      "heading": "Uses and importance",
+      "paragraphs": [
+        "With a minimum temperature of 10 °C (50 °F), Asplenium nidus is widely cultivated in temperate regions as a houseplant. However, many plants sold as A. nidus are actually the related Asplenium australasicum. Asplenium nidus has gained the Royal Horticultural Society's Award of Garden Merit.",
+        "Asplenium nidus has been used locally in folk medicine for asthma, sores, weakness, and halitosis."
+      ],
+      "bullets": [
+        "The sprouts of A. nidus are eaten in Taiwan, known as 山蘇, pronounced shansu.",
+        "(山 meaning \"mountain\", as in mountain vegetables).",
+        "They may be stir-fried or boiled and are a traditional aboriginal vegetable, now popular enough to appear even on the menus of chain restaurants.",
+        "The young fronds are eaten in the Polynesian islands, known as Luku in Niue, Laukatafa in Tuvalu and Laumea in Tokelau where it is often cooked together and eaten with coconut cream.",
+        "The large fronds are also used in the wrapping and cooking of food."
+      ],
+      "topicLink": {
+        "siteName": "Herbal & Uses",
+        "buttonLabel": "Full Uses & Ethnobotany article on Bird Nest Fern",
+        "url": "https://uses.plantipedia.org/species/bird-nest-fern",
+        "live": false,
+        "summary": "Cultural history, horticultural roles, documented traditional uses, and practical safety guidance for Bird Nest Fern."
+      }
+    }
+  ],
+  "relatedSlugs": [
+    "money-plant"
+  ]
+}

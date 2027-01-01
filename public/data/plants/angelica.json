@@ -1,0 +1,112 @@
+{
+  "schemaVersion": "2.0",
+  "slug": "angelica",
+  "legacyId": 353,
+  "status": "published",
+  "inMyGarden": false,
+  "updatedAt": "2027-01-01",
+  "names": {
+    "common": "Angelica",
+    "scientific": "Angelica archangelica",
+    "synonyms": [
+      "garden angelica",
+      "wild celery"
+    ]
+  },
+  "classification": {
+    "Kingdom": "Plantae",
+    "Clade": "Eudicots",
+    "Order": "Apiales",
+    "Family": "Apiaceae",
+    "Genus": "Angelica",
+    "Species": "Angelica archangelica"
+  },
+  "category": "Medicinal Herb",
+  "groups": [
+    "herbs-shrubs"
+  ],
+  "featured": false,
+  "summary": "Angelica archangelica, commonly known as angelica, garden angelica, wild celery, and Norwegian angelica, is a biennial plant from the family Apiaceae, a subspecies of which is cultivated for its sweetly scented edible stems and roots.",
+  "theme": {
+    "accent": "#15803d",
+    "surface": "#eef9f1",
+    "ink": "#0b3d1e"
+  },
+  "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Angelica%2C_Bologna_2.jpg/960px-Angelica%2C_Bologna_2.jpg",
+  "images": [
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Angelica_atropurpurea_Purple-stemmed_Angelica.jpg/960px-Angelica_atropurpurea_Purple-stemmed_Angelica.jpg",
+      "alt": "Angelica (Angelica archangelica) — Angelica atropurpurea Purple-stemmed Angelica",
+      "caption": "Angelica atropurpurea Purple-stemmed Angelica"
+    },
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/8/8e/Gewone_engwortel_R0012880_Plant.JPG",
+      "alt": "Angelica (Angelica archangelica) — Gewone engwortel R0012880 Plant",
+      "caption": "Gewone engwortel R0012880 Plant"
+    }
+  ],
+  "quickFacts": {
+    "Family": "Apiaceae",
+    "Plant type": "Medicinal herb",
+    "Genus": "Angelica",
+    "Scientific name": "Angelica archangelica",
+    "Known aliases": "garden angelica, wild celery"
+  },
+  "sections": [
+    {
+      "id": "introduction",
+      "heading": "Introduction",
+      "paragraphs": [
+        "Angelica archangelica, commonly known as angelica, garden angelica, wild celery, and Norwegian angelica, is a biennial plant from the family Apiaceae, a subspecies of which is cultivated for its sweetly scented edible stems and roots. Like several other species in Apiaceae, its appearance is similar to several poisonous species (Conium, Heracleum, and others), and should not be consumed unless it has been identified with absolute certainty. Synonyms include Archangelica officinalis Hoffm. and Angelica officinalis Moench."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "description",
+      "heading": "Botanical description",
+      "paragraphs": [
+        "During its first year, it grows only leaves, but during its second year, its fluted stem can reach a height of 2.5 meters (just over 8 feet), and the root is used in flavoring preparations. Its leaves consist of numerous small leaflets divided into three principal groups, each of which is again subdivided into three lesser groups. The edges of the leaflets are finely toothed or serrated. The flowers, which blossom in July, are small and numerous, yellowish or greenish, are grouped into large, globular umbels that bear pale yellow, oblong fruits. Angelica grows only in damp soil, preferably near rivers or deposits of water.",
+        "Angelica archangelica grows wild in Russia, Finland, Sweden, Norway, Denmark, Greenland, the Faroe Islands, and Iceland, mostly in the northern parts of the countries. It is cultivated in France, mainly in the Marais Poitevin, a marsh region close to Niort in the department Deux-Sèvres. Commercially available angelica is often sourced from Hungary, Romania, Bulgaria, Germany and Poland."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "classification",
+      "heading": "Scientific classification",
+      "paragraphs": [
+        "Angelica (Angelica archangelica) belongs to the family Apiaceae in the order Apiales. Its scientific classification is listed below."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "uses",
+      "heading": "Uses and importance",
+      "paragraphs": [
+        "From the 10th century on, angelica was cultivated as a vegetable and medicinal plant, and became popular in Scandinavia in the 12th century and is used especially in Sámi culture. It was once used as an herb in Sámi cooking, and known as kvanne.",
+        "It is used to flavor liqueurs or aquavits, (e.g., Chartreuse, Bénédictine, Vermouth, and Dubonnet), omelettes and trout, and as jam. The long bright-green stems are also candied and used as food decoration. Angelica is unique among the Umbelliferae for its pervading aromatic odor, a pleasant perfume entirely different from fennel, parsley, anise, caraway, or chervil. It has been compared to musk and to juniper. Angelica archangelica roots are among the most common botanicals used in gin distillation, often used in concert with juniper berries and coriander as a chief aromatic characteristic for gin."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Herbal & Uses",
+        "buttonLabel": "Full Uses & Ethnobotany article on Angelica",
+        "url": "https://uses.plantipedia.org/species/angelica",
+        "live": false,
+        "summary": "Cultural history, horticultural roles, documented traditional uses, and practical safety guidance for Angelica."
+      }
+    },
+    {
+      "id": "facts",
+      "heading": "Interesting facts",
+      "paragraphs": [],
+      "bullets": [
+        "Angelica is the Latin feminine name implying \"angel-like\" from the mid-16th century, probably named for the plant due to its scent.",
+        "Archangelica derives from \"an angel of the highest order,\" an Old French term in the late (12th century), or from the Greek word \"arkhangelos\" (\"chief angel\")."
+      ]
+    }
+  ],
+  "relatedSlugs": [
+    "curry-leaf",
+    "garlic",
+    "hops"
+  ]
+}

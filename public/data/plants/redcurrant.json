@@ -1,0 +1,146 @@
+{
+  "schemaVersion": "2.0",
+  "slug": "redcurrant",
+  "legacyId": 271,
+  "status": "published",
+  "inMyGarden": false,
+  "updatedAt": "2027-01-01",
+  "names": {
+    "common": "Redcurrant",
+    "scientific": "Ribes rubrum",
+    "synonyms": [
+      "red currant"
+    ]
+  },
+  "classification": {
+    "Kingdom": "Plantae",
+    "Clade": "Eudicots",
+    "Order": "Saxifragales",
+    "Family": "Grossulariaceae",
+    "Genus": "Ribes",
+    "Species": "Ribes rubrum"
+  },
+  "category": "Fruit Shrub",
+  "groups": [
+    "fruit-plants",
+    "herbs-shrubs"
+  ],
+  "featured": false,
+  "summary": "The redcurrant or red currant (Ribes rubrum) is a member of the genus Ribes in the family Grossulariaceae. It is native to western Europe.",
+  "theme": {
+    "accent": "#c26b0c",
+    "surface": "#fef5e8",
+    "ink": "#5c2f05"
+  },
+  "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Redcurrant_%28Ribes_rubrum%29_fruits.jpg/960px-Redcurrant_%28Ribes_rubrum%29_fruits.jpg",
+  "images": [
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Ribes_rubrum2005-07-17.JPG/960px-Ribes_rubrum2005-07-17.JPG",
+      "alt": "Redcurrant (Ribes rubrum) — Ribes rubrum2005-07-17",
+      "caption": "Ribes rubrum2005-07-17"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Ribes_rubrum_1.jpg/960px-Ribes_rubrum_1.jpg",
+      "alt": "Redcurrant (Ribes rubrum) — Ribes rubrum",
+      "caption": "Ribes rubrum"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Ribes_rubrum_HC1.JPG/960px-Ribes_rubrum_HC1.JPG",
+      "alt": "Redcurrant (Ribes rubrum) — Ribes rubrum HC1",
+      "caption": "Ribes rubrum HC1"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/Ribes_rubrum_131613263.jpg/960px-Ribes_rubrum_131613263.jpg",
+      "alt": "Redcurrant (Ribes rubrum) — Ribes rubrum 131613263",
+      "caption": "Ribes rubrum 131613263"
+    }
+  ],
+  "quickFacts": {
+    "Family": "Grossulariaceae",
+    "Plant type": "Fruit-bearing shrub",
+    "Native range": "Western Europe",
+    "Genus": "Ribes",
+    "Scientific name": "Ribes rubrum",
+    "Known aliases": "red currant"
+  },
+  "sections": [
+    {
+      "id": "introduction",
+      "heading": "Introduction",
+      "paragraphs": [
+        "The redcurrant or red currant (Ribes rubrum) is a member of the genus Ribes in the family Grossulariaceae. It is native to western Europe. The species is widely cultivated and has escaped into the wild in many regions."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "description",
+      "heading": "Botanical description",
+      "paragraphs": [
+        "The redcurrant or red currant (Ribes rubrum) is a member of the genus Ribes in the family Grossulariaceae. The species is native to western Europe. Ribes rubrum is a deciduous shrub normally growing to 1–1.5 metres (3+1⁄2–5 feet) tall, occasionally 2 m (7 ft), with five-lobed leaves arranged spirally on the stems. The flowers are inconspicuous yellow-green, in pendulous 4–8-centimetre (1+1⁄2–3+1⁄4-inch) racemes, maturing into bright red translucent edible berries about 8–12 millimetres (3⁄8–1⁄2 in) diameter; the wild plant has 3–10 berries on each raceme. The plant is self-pollinating but produces more fruit when pollinated by another plant of a different variety."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "classification",
+      "heading": "Scientific classification",
+      "paragraphs": [
+        "Redcurrant (Ribes rubrum) belongs to the family Grossulariaceae in the order Saxifragales. Its scientific classification is listed below."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "uses",
+      "heading": "Uses and importance",
+      "paragraphs": [
+        "Redcurrant fruits are known for their tart flavor, a characteristic provided by a relatively high content of organic acids and mixed polyphenols. As many as 65 different phenolic compounds may contribute to the astringent properties of redcurrants, with these contents increasing during the last month of ripening. Twenty-five individual polyphenols and other nitrogen-containing phytochemicals in redcurrant juice have been isolated specifically with the astringent flavor profile sensed in the human tongue.",
+        "Redcurrants, white currants and pinkcurrants are cultivated for their fruit. Raw red or white currants are 84% water, 14% carbohydrates, 1% protein, and contain negligible fat (table). In a reference amount of 100 grams (3+1⁄2 ounces), redcurrants supply 234 kilojoules (56 kilocalories) of food energy, and are a rich source of vitamin C (46% of the Daily Value, DV), with no other micronutrients in significant content (less than 10% DV, table)."
+      ],
+      "bullets": [
+        "Compared to the blackcurrant, a mature redcurrant is more tart, and about as sweet.",
+        "The white-fruited variant of redcurrant, often referred to as white currant, has the same tart flavour but is more sweet.",
+        "Although frequently cultivated for jams and cooked preparations, much like the white currant, it is often served raw or as a simple accompaniment in salads, garnishes or drinks when in season.",
+        "In the United Kingdom redcurrant jelly is a condiment often served with lamb, game meat including venison, turkey and goose in a festive or Sunday roast.",
+        "It is essentially a jam and is made in the same way, by adding the redcurrants to sugar, boiling and straining."
+      ],
+      "topicLink": {
+        "siteName": "Herbal & Uses",
+        "buttonLabel": "Full Uses & Ethnobotany article on Redcurrant",
+        "url": "https://uses.plantipedia.org/species/redcurrant",
+        "live": false,
+        "summary": "Cultural history, horticultural roles, documented traditional uses, and practical safety guidance for Redcurrant."
+      }
+    },
+    {
+      "id": "cultivation",
+      "heading": "Cultivation and care",
+      "paragraphs": [
+        "Currant bushes prefer a level of sunlight ranging from partial to full and can grow in most types of soil. They are relatively low-maintenance plants and can also be used as ornamentation."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Grow",
+        "buttonLabel": "Full Cultivation & Care guide for Redcurrant",
+        "url": "https://grow.plantipedia.org/species/redcurrant",
+        "live": false,
+        "summary": "Detailed watering cadence, soil recipes, fertilizer schedules, pruning calendars, and propagation methods for Redcurrant."
+      }
+    },
+    {
+      "id": "facts",
+      "heading": "Interesting facts",
+      "paragraphs": [],
+      "bullets": [
+        "Although R. rubrum is native to Europe, large-berried cultivars of the redcurrant were first produced in Belgium and northern France in the 17th century.",
+        "In modern times numerous cultivars have been selected; some of these have escaped from gardens and can be found in the wild across Europe and extending into Asia.",
+        "The white currant is a cultivar of R. rubrum.",
+        "Although it is a sweeter and less-pigmented variant of the redcurrant, not a separate botanical species, it is sometimes marketed with names such as R. sativum or R. silvestre or sold as a different fruit.",
+        "Many redcurrant and whitecurrant cultivars are available for domestic cultivation from specialist growers."
+      ]
+    }
+  ],
+  "relatedSlugs": [
+    "apricot",
+    "blackcurrant",
+    "cherry"
+  ]
+}

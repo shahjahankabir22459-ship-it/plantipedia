@@ -1,0 +1,158 @@
+{
+  "schemaVersion": "2.0",
+  "slug": "hyacinth",
+  "legacyId": 170,
+  "status": "published",
+  "inMyGarden": false,
+  "updatedAt": "2027-01-01",
+  "names": {
+    "common": "Hyacinth",
+    "scientific": "Hyacinthus orientalis",
+    "synonyms": [
+      "common hyacinth",
+      "garden hyacinth"
+    ]
+  },
+  "classification": {
+    "Kingdom": "Plantae",
+    "Clade": "Monocots",
+    "Order": "Asparagales",
+    "Family": "Asparagaceae",
+    "Genus": "Hyacinthus",
+    "Species": "Hyacinthus orientalis"
+  },
+  "category": "Flowering Plant",
+  "groups": [
+    "flowering-plants"
+  ],
+  "featured": false,
+  "summary": "Hyacinthus is a genus of bulbous herbs and spring-blooming perennials. They are fragrant flowering plants in the family Asparagaceae, subfamily Scilloideae and are commonly called hyacinths.",
+  "theme": {
+    "accent": "#be123c",
+    "surface": "#fff1f3",
+    "ink": "#59081d"
+  },
+  "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Hyacinths_-_floriade_canberra.jpg/960px-Hyacinths_-_floriade_canberra.jpg",
+  "images": [
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/Hyacinthus_transcaspicus_GotBot_2015.JPG/960px-Hyacinthus_transcaspicus_GotBot_2015.JPG",
+      "alt": "Hyacinth (Hyacinthus orientalis) — Hyacinthus transcaspicus Got Bot 2015",
+      "caption": "Hyacinthus transcaspicus Got Bot 2015"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/P1130470_Hyacinthus_orientalis_Common_hyacinth_%28Hyacinthaceae%29.JPG/960px-P1130470_Hyacinthus_orientalis_Common_hyacinth_%28Hyacinthaceae%29.JPG",
+      "alt": "Hyacinth (Hyacinthus orientalis) — P1130470 Hyacinthus orientalis Common hyacinth (Hyacinthaceae)",
+      "caption": "P1130470 Hyacinthus orientalis Common hyacinth (Hyacinthaceae)"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/White_and_purple_hyacinths.JPG/960px-White_and_purple_hyacinths.JPG",
+      "alt": "Hyacinth (Hyacinthus orientalis) — White and purple hyacinths",
+      "caption": "White and purple hyacinths"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Hyacint_-_%28Hyacinthus_orientalis%29_-_2025.jpg/960px-Hyacint_-_%28Hyacinthus_orientalis%29_-_2025.jpg",
+      "alt": "Hyacinth (Hyacinthus orientalis) — Hyacint - (Hyacinthus orientalis) - 2025",
+      "caption": "Hyacint - (Hyacinthus orientalis) - 2025"
+    }
+  ],
+  "quickFacts": {
+    "Family": "Asparagaceae",
+    "Plant type": "Flowering perennial or annual herb",
+    "Native range": "Eastern Mediterranean from southern Turkey to the Southern Le",
+    "Genus": "Hyacinthus",
+    "Scientific name": "Hyacinthus orientalis",
+    "Known aliases": "common hyacinth, garden hyacinth"
+  },
+  "sections": [
+    {
+      "id": "introduction",
+      "heading": "Introduction",
+      "paragraphs": [
+        "Hyacinthus is a genus of bulbous herbs and spring-blooming perennials. They are fragrant flowering plants in the family Asparagaceae, subfamily Scilloideae and are commonly called hyacinths. The genus is native predominantly to the Eastern Mediterranean region from the south of Turkey to the Palestine region, although naturalized more widely.",
+        "The name comes from Greek mythology: Hyacinth was killed by Zephyrus, the god of the west wind, jealous of his love for Apollo. He then transformed the drops of Hyacinth's blood into flowers.",
+        "Several species of Brodiaea, Scilla, and other plants that have flower clusters borne along the stalk that were formerly classified in the Liliaceae family also have common names with the word \"hyacinth\" in them. Hyacinths should also not be confused with the genus Muscari, which are commonly known as grape hyacinths."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "description",
+      "heading": "Botanical description",
+      "paragraphs": [
+        "Hyacinthus grows from bulbs, each producing around 4-6 narrow untoothed leaves and 1-3 spikes or racemes of flowers. In wild species, the flowers are widely spaced, with as few as 2 per raceme in H. litwinovii and typically 6-8 in H. orientalis which grows to a height of 15–20 cm (6–8 in). Cultivars of H. orientalis have much denser flower spikes and are generally more robust."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "classification",
+      "heading": "Scientific classification",
+      "paragraphs": [
+        "Hyacinth (Hyacinthus orientalis) belongs to the family Asparagaceae in the order Asparagales. Its scientific classification is listed below.",
+        "The genus name Hyacinthus was attributed to Joseph Pitton de Tournefort when used by Carl Linnaeus in 1753. It is derived from a Greek name used for a plant by Homer, ὑάκινθος (hyákinthos), the flowers supposedly having grown up from the blood of a youth of this name killed by the god Zephyr out of jealousy. The original wild plant known as hyakinthos to Homer has been identified with Scilla bifolia, among other possibilities. Linnaeus defined the genus Hyacinthus widely to include species now placed in other genera of the subfamily Scilloideae, such as Muscari (e.g. his Hyacinthus botryoides) and Hyacinthoides (e.g. his Hyacinthus non-scriptus)."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "habitat",
+      "heading": "Habitat and distribution",
+      "paragraphs": [
+        "The genus Hyacinthus is considered native to the eastern Mediterranean from southern Turkey to the Southern Levant such as Israel, Lebanon and Syria, and on through Iraq and Iran to Turkmenistan. It is widely naturalized elsewhere, including Europe (Bulgaria, Cyprus, France, Greece, Italy, the Netherlands, Sardinia, Sicily and former Yugoslavia), North America (California, Pennsylvania, Texas), central Mexico, the Caribbean (Cuba, Haiti) and Korea."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Atlas",
+        "buttonLabel": "Full Habitat & Distribution guide for Hyacinth",
+        "url": "https://atlas.plantipedia.org/species/hyacinth",
+        "live": false,
+        "summary": "Native range maps, climate suitability zones, soil ecology, and global distribution history for Hyacinth."
+      }
+    },
+    {
+      "id": "uses",
+      "heading": "Uses and importance",
+      "paragraphs": [
+        "The inedible bulbs contain oxalic acid and may cause mild skin irritation. Protective gloves are recommended when handling.",
+        "Some members of the plant subfamily Scilloideae are commonly called hyacinths but are not members of the genus Hyacinthus and are edible; one example is the tassel hyacinth, which forms part of the cuisine of some Mediterranean countries."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Herbal & Uses",
+        "buttonLabel": "Full Uses & Ethnobotany article on Hyacinth",
+        "url": "https://uses.plantipedia.org/species/hyacinth",
+        "live": false,
+        "summary": "Cultural history, horticultural roles, documented traditional uses, and practical safety guidance for Hyacinth."
+      }
+    },
+    {
+      "id": "cultivation",
+      "heading": "Cultivation and care",
+      "paragraphs": [
+        "The Dutch, or common hyacinth, of house and garden culture (H. orientalis, native to Southwest Asia) was so popular in the 18th century that over 2,000 cultivars were grown in the Netherlands, its chief commercial producer. This hyacinth has a single dense spike of fragrant flowers in shades of red, blue, white, orange, pink, violet or yellow. A form of the common hyacinth is the less hardy and smaller blue- or white-petalled Roman hyacinth. Hyacinthus orientalis grows best in moderately fertile, well-drained soil. It tolerates partial shade, although flowering is generally better in full sun."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Grow",
+        "buttonLabel": "Full Cultivation & Care guide for Hyacinth",
+        "url": "https://grow.plantipedia.org/species/hyacinth",
+        "live": false,
+        "summary": "Detailed watering cadence, soil recipes, fertilizer schedules, pruning calendars, and propagation methods for Hyacinth."
+      }
+    },
+    {
+      "id": "facts",
+      "heading": "Interesting facts",
+      "paragraphs": [],
+      "bullets": [
+        "Hyacinths are often associated with spring and rebirth.",
+        "The hyacinth flower is used in the Haft-Seen table setting for the Persian New Year celebration, Nowruz, held at the spring equinox.",
+        "The Persian word for hyacinth is سنبل (sonbol), meaning 'cluster'.",
+        "The name ὑάκινθος (hyakinthos) was used in Ancient Greece for at least two distinct plants, which have variously been identified as Scilla bifolia or Orchis quadripunctata and Consolida ajacis (larkspur).",
+        "Plants known by this name were sacred to Aphrodite."
+      ]
+    }
+  ],
+  "relatedSlugs": [
+    "star-of-bethlehem",
+    "tecoma",
+    "wallflower"
+  ]
+}

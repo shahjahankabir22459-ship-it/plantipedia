@@ -1,0 +1,165 @@
+{
+  "schemaVersion": "2.0",
+  "slug": "evening-primrose",
+  "legacyId": 150,
+  "status": "published",
+  "inMyGarden": false,
+  "updatedAt": "2027-01-01",
+  "names": {
+    "common": "Evening Primrose",
+    "scientific": "Oenothera biennis",
+    "synonyms": [
+      "common evening-primrose"
+    ]
+  },
+  "classification": {
+    "Kingdom": "Plantae",
+    "Clade": "Eudicots",
+    "Order": "Myrtales",
+    "Family": "Onagraceae",
+    "Genus": "Oenothera",
+    "Species": "Oenothera biennis"
+  },
+  "category": "Flowering Plant",
+  "groups": [
+    "flowering-plants"
+  ],
+  "featured": false,
+  "summary": "Oenothera is a genus of about 160 species of herbaceous flowering plants native to the Americas. The genus includes the plants known as common evening primrose, narrow-leaved sundrops and white gaura.",
+  "theme": {
+    "accent": "#be123c",
+    "surface": "#fff1f3",
+    "ink": "#59081d"
+  },
+  "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Animal_insect_Lepidoptera_Schinia_florida_primose_moth_Oenothera_38_L_Plymouth_MA_USA_D_240724.jpg/960px-Animal_insect_Lepidoptera_Schinia_florida_primose_moth_Oenothera_38_L_Plymouth_MA_USA_D_240724.jpg",
+  "images": [
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Oenothera_biennis%2C_Vic-la-Gardiole_01.jpg/960px-Oenothera_biennis%2C_Vic-la-Gardiole_01.jpg",
+      "alt": "Evening Primrose (Oenothera biennis) — Oenothera biennis, Vic-la-Gardiole",
+      "caption": "Oenothera biennis, Vic-la-Gardiole"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Oenothera_biennis_-_Nachtkerze_mit_Samenst%C3%A4nden_und_Bl%C3%BCten.jpg/960px-Oenothera_biennis_-_Nachtkerze_mit_Samenst%C3%A4nden_und_Bl%C3%BCten.jpg",
+      "alt": "Evening Primrose (Oenothera biennis) — Oenothera biennis - Nachtkerze mit Samenständen und Blüten",
+      "caption": "Oenothera biennis - Nachtkerze mit Samenständen und Blüten"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Oenothera_biennis_ENBLA02.jpeg/960px-Oenothera_biennis_ENBLA02.jpeg",
+      "alt": "Evening Primrose (Oenothera biennis) — Oenothera biennis ENBLA02",
+      "caption": "Oenothera biennis ENBLA02"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Oenothera_biennis_Rosette.JPG/960px-Oenothera_biennis_Rosette.JPG",
+      "alt": "Evening Primrose (Oenothera biennis) — Oenothera biennis Rosette",
+      "caption": "Oenothera biennis Rosette"
+    }
+  ],
+  "quickFacts": {
+    "Family": "Onagraceae",
+    "Plant type": "Flowering perennial or annual herb",
+    "Native range": "Americas",
+    "Genus": "Oenothera",
+    "Scientific name": "Oenothera biennis",
+    "Known aliases": "common evening-primrose"
+  },
+  "sections": [
+    {
+      "id": "introduction",
+      "heading": "Introduction",
+      "paragraphs": [
+        "Oenothera is a genus of about 160 species of herbaceous flowering plants native to the Americas. The genus includes the plants known as common evening primrose, narrow-leaved sundrops and white gaura. It is the type genus of the family Onagraceae. They are not closely related to the true primroses (genus Primula)."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "description",
+      "heading": "Botanical description",
+      "paragraphs": [
+        "The species vary in size from small alpine plants 10 centimeters tall, such as O. acaulis from Chile, to vigorous lowland species growing to around 3 meters talls, such as O. stubbei from Mexico. The leaves form a basal rosette at ground level and spiral up to the flowering stems. The blades are dentate or deeply lobed (pinnatifid). The flowers of many species open in the evening, hence the name \"evening primrose\". They may open in under a minute. Most species have yellow flowers, but some have white, purple, pink, or red. Most native desert species are white. Oenothera cespitosa, a species of western North America, produces white flowers that turn pink with age.",
+        "One of the most distinctive features of the flower is the stigma, which has four branches in an X shape."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "classification",
+      "heading": "Scientific classification",
+      "paragraphs": [
+        "Evening Primrose (Oenothera biennis) belongs to the family Onagraceae in the order Myrtales. Its scientific classification is listed below.",
+        "The genus Oenothera may have originated in Mexico and Central America, and spread farther north in North America and into South America. With the advent of international travel, species are now found in most temperate regions of the world. In Europe alone there are about 70 introduced species of Oenothera. During the Pleistocene era a succession of ice ages swept down across North America, with intervening warm periods. This occurred four times, and the genus experienced four separate waves of colonization, each hybridizing with the survivors of previous waves."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "ecology",
+      "heading": "Ecology and reproduction",
+      "paragraphs": [
+        "Oenothera flowers are pollinated by insects, such as moths and bees. Like many other members of the Onagraceae, however, the pollen grains are loosely held together by viscin threads, so only insects that are morphologically specialized to gather this pollen can effectively pollinate the flowers. Bees with typical scopa cannot hold it. Also, the flowers open at a time when most bee species are inactive, so the bees which visit Oenothera are generally vespertine temporal specialists: bees that forage in the evening. The seeds ripen from late summer to fall.",
+        "Oenothera are used as food plants by the larvae of some Lepidoptera species, including the large white-lined sphinx (Hyles lineata). The flower moths Schinia felicitata and S. florida both feed exclusively on the genus, and the former is limited to O. deltoides.",
+        "In the wild, some species of evening primrose act as primary colonizers, quickly appearing in recently cleared areas. They germinate in disturbed soils, and can be found in habitat types such as dunes, roadsides, railway embankments, and waste areas. They are often casual and are eventually out competed by other species."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Origins",
+        "buttonLabel": "Explore Evolution & Ecology of Evening Primrose",
+        "url": "https://shahjahankabir22459-ship-it.github.io/plantipedia-origin/",
+        "live": true,
+        "summary": "Pollination relationships, ecological niches, and the deep evolutionary story connecting Evening Primrose to early plant lineages."
+      }
+    },
+    {
+      "id": "uses",
+      "heading": "Uses and importance",
+      "paragraphs": [
+        "Certain Oenothera plants have edible parts. The roots of O. biennis are reportedly edible in young plants. So are the flowers which have a sweet, crunchy taste.",
+        "The common evening primrose, O. biennis, is commonly sold as a dietary supplement in capsules containing the seed oil. The main phytochemical in this evening primrose seed oil is gamma-linolenic acid."
+      ],
+      "bullets": [
+        "There is no high-quality scientific evidence that O. biennis or evening primrose oil has any effect on human diseases or promotion of health, and specifically no evidence that it is effective to treat atopic dermatitis or cancer.",
+        "Research indicates that orally-administered evening primrose oil does not relieve symptoms of premenstrual syndrome, and does not have an effect on shortening the length of pregnancy or labor.",
+        "Consuming evening primrose oil may cause headache or stomach upset, may increase the risk of complications during pregnancy, and may increase the risk of bleeding in people given prescription drugs as anticoagulants, such as warfarin."
+      ],
+      "topicLink": {
+        "siteName": "Herbal & Uses",
+        "buttonLabel": "Full Uses & Ethnobotany article on Evening Primrose",
+        "url": "https://uses.plantipedia.org/species/evening-primrose",
+        "live": false,
+        "summary": "Cultural history, horticultural roles, documented traditional uses, and practical safety guidance for Evening Primrose."
+      }
+    },
+    {
+      "id": "cultivation",
+      "heading": "Cultivation and care",
+      "paragraphs": [
+        "A number of perennial members of the genus are commonly cultivated and used in landscaping in the southwestern United States. Popular species include tufted evening primrose (Oenothera cespitosa), Mexican evening primrose (Oenothera berlandieri), and Saltillo evening primrose (Oenothera stubbei).",
+        "Annual evening primroses are also popular ornamental plants in gardens. Many are fairly drought-resistant."
+      ],
+      "bullets": [
+        "The first plants to arrive in Europe reached Padua from Virginia in 1614 and were described by the English botanist John Goodyer in 1621.",
+        "Some species are now also naturalized in parts of Europe and Asia, and can be grown as far north as 65°N in Finland.",
+        "The UK National Council for the Conservation of Plants and Gardens, based at Wisley, maintains an Oenothera collection as part of its National Collections scheme."
+      ],
+      "topicLink": {
+        "siteName": "Plantipedia Grow",
+        "buttonLabel": "Full Cultivation & Care guide for Evening Primrose",
+        "url": "https://grow.plantipedia.org/species/evening-primrose",
+        "live": false,
+        "summary": "Detailed watering cadence, soil recipes, fertilizer schedules, pruning calendars, and propagation methods for Evening Primrose."
+      }
+    },
+    {
+      "id": "facts",
+      "heading": "Interesting facts",
+      "paragraphs": [],
+      "bullets": [
+        "The first species called by the common name evening primrose was Oenothera biennis from eastern North America with the first use recorded by the Oxford English Dictionary dating to 1761 in The Calendar of Flora, Swedish and English by Benjamin Stillingfleet.",
+        "Though there are stories of uncertain veracity that attribute the coinage to the botanist John Goodyer in the 1600s.",
+        "Older common names included tree primrose and night primrose.",
+        "Species that open in the morning rather than the evening are often called sundrops, though most often in the United States.",
+        "This name was first used in print in 1785."
+      ]
+    }
+  ],
+  "relatedSlugs": [
+    "hollyhock"
+  ]
+}

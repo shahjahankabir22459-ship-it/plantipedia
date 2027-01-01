@@ -1,0 +1,189 @@
+{
+  "schemaVersion": "2.0",
+  "slug": "oak",
+  "legacyId": 333,
+  "status": "published",
+  "inMyGarden": false,
+  "updatedAt": "2027-01-01",
+  "names": {
+    "common": "Oak",
+    "scientific": "Quercus robur",
+    "synonyms": [
+      "English oak",
+      "pedunculate oak"
+    ]
+  },
+  "classification": {
+    "Kingdom": "Plantae",
+    "Clade": "Eudicots",
+    "Order": "Fagales",
+    "Family": "Fagaceae",
+    "Genus": "Quercus",
+    "Species": "Quercus robur"
+  },
+  "category": "Tree",
+  "groups": [
+    "trees-palms"
+  ],
+  "featured": false,
+  "summary": "An oak is a hardwood tree or shrub in the genus Quercus of the beech family. They have spirally arranged leaves, often with lobed edges, and a nut called an acorn, borne within a cup.",
+  "theme": {
+    "accent": "#166534",
+    "surface": "#edf7f0",
+    "ink": "#0c3b1e"
+  },
+  "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Philbhu_P9020127_Knopper_Gall_-_Andricus_quercuscalicis.jpg/960px-Philbhu_P9020127_Knopper_Gall_-_Andricus_quercuscalicis.jpg",
+  "images": [
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Quercus_robur_acorns_in_Tuntorp_1.jpg/960px-Quercus_robur_acorns_in_Tuntorp_1.jpg",
+      "alt": "Oak (Quercus robur) — Quercus robur acorns in Tuntorp",
+      "caption": "Quercus robur acorns in Tuntorp"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Quercus_robur_flowers_kz01.jpg/960px-Quercus_robur_flowers_kz01.jpg",
+      "alt": "Oak (Quercus robur) — Quercus robur flowers kz01",
+      "caption": "Quercus robur flowers kz01"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Leaf_of_Willow_Oak_Quercus_phellos_white_background.jpg/960px-Leaf_of_Willow_Oak_Quercus_phellos_white_background.jpg",
+      "alt": "Oak (Quercus robur) — Leaf of Willow Oak Quercus phellos white background",
+      "caption": "Leaf of Willow Oak Quercus phellos white background"
+    },
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/a/af/Quercus_robur.jpg",
+      "alt": "Oak (Quercus robur) — Quercus robur",
+      "caption": "Quercus robur"
+    }
+  ],
+  "quickFacts": {
+    "Family": "Fagaceae",
+    "Plant type": "Woody tree",
+    "Native range": "Northern Hemisphere",
+    "Genus": "Quercus",
+    "Scientific name": "Quercus robur",
+    "Known aliases": "English oak, pedunculate oak"
+  },
+  "sections": [
+    {
+      "id": "introduction",
+      "heading": "Introduction",
+      "paragraphs": [
+        "An oak is a hardwood tree or shrub in the genus Quercus of the beech family. They have spirally arranged leaves, often with lobed edges, and a nut called an acorn, borne within a cup. The genus is widely distributed in the Northern Hemisphere, with some 475 species, both deciduous and evergreen. Fossil oaks date back to the Middle Eocene. Molecular phylogeny shows that the genus is divided into Old World and New World clades, but many oak species hybridise freely, making the genus's history difficult to resolve.",
+        "Ecologically, oaks are keystone species in habitats from Mediterranean semi-desert to subtropical rainforest. They live in association with many kinds of fungi, including truffles. Oaks support more than 950 species of caterpillar, many kinds of gall wasp which form distinctive galls (roundish woody lumps such as the oak apple), and a large number of pests and diseases. Oak leaves and acorns contain enough tannin to be toxic to cattle, but pigs are able to digest them safely. Oak timber is strong and hard, and has found many uses in construction and furniture-making.",
+        "In culture, the oak tree is a symbol of strength and serves as the national tree of many countries. In Indo-European and related religions, the oak is associated with thunder gods. Individual oak trees of cultural significance include the Royal Oak in Britain, the Charter Oak in the United States, and the Guernica Oak in the Basque Country."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "description",
+      "heading": "Botanical description",
+      "paragraphs": [
+        "Oaks are hardwood (dicotyledonous) trees, deciduous or evergreen, with spirally arranged leaves, often with lobate margins; some have serrated leaves or entire leaves with smooth margins. Many deciduous species are marcescent, not dropping dead leaves until spring. Oaks can be grouped into \"red oaks\" that have soft bristles on their leaves' lobes, and \"white oaks\" that don't have those bristles.",
+        "In spring, a single oak tree produces both male and female flowers. The staminate (male) flowers are arranged in catkins, while the small pistillate (female) flowers produce an acorn (a kind of nut) contained in a capped peduncle called a cupule. Each acorn usually contains one seed. The acorns and leaves contain tannic acid, which helps to guard against fungi and insects. There are some 500 extant species of oaks.",
+        "Trees in the genus are usually large and slow-growing; Q. alba can reach an age of 600 years, a diameter of 4 metres (13 ft) and a height of 44 metres (144 ft). The Granit oak in Bulgaria, a Q. robur specimen, has an estimated age of 1,637 years, making it the oldest oak in Europe. The Wi'aaSal tree, a live oak in the reservation of the Pechanga Band of Indians, California, is at least 1,000 years old, and might be as much as 2,000 years old, which would make it the oldest oak in the US. Among the smallest oaks is Q. acuta, the Japanese evergreen oak. It forms a bush or small tree to a height of some 9 metres (30 ft)."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "classification",
+      "heading": "Scientific classification",
+      "paragraphs": [
+        "Oak (Quercus robur) belongs to the family Fagaceae in the order Fagales. Its scientific classification is listed below.",
+        "Quercus forms part, or rather two parts, of the Quercoideae subfamily of the Fagaceae, the beech family. Modern molecular phylogenetics suggests the following relationships:"
+      ],
+      "bullets": []
+    },
+    {
+      "id": "habitat",
+      "heading": "Habitat and distribution",
+      "paragraphs": [
+        "The genus Quercus is native to the Northern Hemisphere and includes deciduous and evergreen species extending from cool temperate to tropical latitudes in the Americas, Asia, Europe, and North Africa. North America has the largest number of oak species, with approximately 160 species in Mexico, of which 109 are endemic, and about 90 in the United States. The second greatest area of oak diversity is China, with approximately 100 species.",
+        "In the Americas, Quercus is widespread from Vancouver and Nova Scotia in the south of Canada, south to Mexico and across the whole of the eastern United States. It is present in a small area of the west of Cuba; in Mesoamerica it occurs mainly above 1,000 metres (3,300 ft). The genus crossed the isthmus of Panama when the northern and southern continents came together and is present as one species, Q. humboldtii, above 1,000 metres in Colombia. The oaks of North America are of many sections (Protobalanus, Lobatae, Ponticae, Quercus, and Virentes) along with related genera such as Notholithocarpus.",
+        "In the Old World, oaks of section Quercus extend across the whole of Europe including European Russia apart from the far north, and north Africa (north of the Sahara) from Morocco to Libya. In Mediterranean Europe, they are joined by oaks of the sections Cerris and Ilex, which extend across Turkey, the Middle East, Iran, Afghanistan and Pakistan, while section Ponticae is endemic to the western Caucasus in Turkey and Georgia. Oaks of section Cyclobalanopsis extend in a narrow belt along the Himalayas to cover mainland and island Southeast Asia as far as Sumatra, Java, Borneo, and Palawan."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Atlas",
+        "buttonLabel": "Full Habitat & Distribution guide for Oak",
+        "url": "https://atlas.plantipedia.org/species/oak",
+        "live": false,
+        "summary": "Native range maps, climate suitability zones, soil ecology, and global distribution history for Oak."
+      }
+    },
+    {
+      "id": "ecology",
+      "heading": "Ecology and reproduction",
+      "paragraphs": [
+        "Oaks are keystone species in a wide range of habitats from Mediterranean semi-desert to subtropical rainforest. They are important components of hardwood forests; some species grow in associations with members of the Ericaceae in oak–heath forests. Several kinds of truffles, including two well-known varieties – black Périgord truffle and the white Piedmont truffle – have symbiotic relationships with oak trees. Similarly, many other fungi, such as Ramaria flavosaponaria, associate with oaks.",
+        "Oaks support more than 950 species of caterpillars, an important food source for many birds. Mature oak trees shed widely varying numbers of acorns (known collectively as mast) annually, with large quantities in mast years. This may be a predator satiation strategy, increasing the chance that some acorns will survive to germination.",
+        "Animals including squirrels and jays – Eurasian jays in the Old World, blue jays in North America – feed on acorns, and are important agents of seed dispersal as they carry the acorns away and bury many of them as food stores. However, some species of squirrel selectively excise the embryos from the acorns that they store, meaning that the food store lasts longer and that the acorns will never germinate."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Origins",
+        "buttonLabel": "Explore Evolution & Ecology of Oak",
+        "url": "https://shahjahankabir22459-ship-it.github.io/plantipedia-origin/",
+        "live": true,
+        "summary": "Pollination relationships, ecological niches, and the deep evolutionary story connecting Oak to early plant lineages."
+      }
+    },
+    {
+      "id": "uses",
+      "heading": "Uses and importance",
+      "paragraphs": [
+        "The leaves and acorns of oaks are poisonous to livestock, including cattle and horses, if eaten in large amounts, due to the toxin tannic acid, which causes kidney damage and gastroenteritis. An exception is the domestic pig, which, under the right conditions, may be fed entirely on acorns, and has traditionally been pastured in oak woodlands (such as the Spanish dehesa and the English system of pannage). Humans can eat acorns after leaching out the tannins in water.",
+        "Oak timber is a strong and hard wood with many uses, such as for furniture, floors, building frames, and veneers. The wood of Quercus cerris (the Turkey oak) has better mechanical properties than those of the white oaks Q. petraea and Q. robur; the heartwood and sapwood have similar mechanical properties. Of the North American red oaks, the northern red oak, Quercus rubra, is highly prized for lumber. The wood is resistant to insect and fungal attack. Wood from Q. robur and Q. petraea was used in Europe for shipbuilding, especially of naval men of war, until the 19th century."
+      ],
+      "bullets": [
+        "Oak bark, with its high tannin content, was traditionally used in the Old World for tanning leather.",
+        "The best bark material came from trees aged twenty years of age that grew from coppicing older trees, bark from old trees that fell naturally have less quality.",
+        "Oak galls were used for centuries as a main ingredient in iron gall ink for manuscripts, harvested at a specific time of year.",
+        "In Korea, sawtooth oak bark is used to make shingles for traditional roof construction.",
+        "The dried bark of the white oak was used in traditional medical preparations; its tannic acid content made it astringent and antiseptic."
+      ],
+      "topicLink": {
+        "siteName": "Herbal & Uses",
+        "buttonLabel": "Full Uses & Ethnobotany article on Oak",
+        "url": "https://uses.plantipedia.org/species/oak",
+        "live": false,
+        "summary": "Cultural history, horticultural roles, documented traditional uses, and practical safety guidance for Oak."
+      }
+    },
+    {
+      "id": "cultivation",
+      "heading": "Cultivation and care",
+      "paragraphs": [
+        "Oaks are affected by a large number of pests and diseases. For instance, Q. robur and Q. petraea in Britain host 423 insect species. This diversity includes 106 macro-moths, 83 micro-moths, 67 beetles, 53 cynipoidean wasps, 38 heteropteran bugs, 21 auchenorrhynchan bugs, 17 sawflies, and 15 aphids. The insect numbers are seasonal: in spring, chewing insects such as caterpillars become numerous, followed by insects with sucking mouthparts such as aphids, then by leaf miners, and finally by gall wasps such as Neuroterus. Several powdery mildews affect oak species. In Europe, the species Erysiphe alphitoides is the most common. It reduces the ability of leaves to photosynthesize, and infected leaves are shed early.",
+        "Another significant threat, the oak processionary moth (Thaumetopoea processionea), has emerged in the UK since 2006. The caterpillars of this species defoliate the trees and are hazardous to human health; their bodies are covered with poisonous hairs which can cause rashes and respiratory problems. A little-understood disease of mature oaks, acute oak decline, has affected the UK since 2009."
+      ],
+      "bullets": [
+        "In California, goldspotted oak borer (Agrilus auroguttatus) has destroyed many oak trees, while sudden oak death, caused by the oomycete pathogen Phytophthora ramorum, has devastated oaks in California and Oregon, and is present in Europe.",
+        "Japanese oak wilt, caused by the fungus Raffaelea quercivora, has rapidly killed trees across Japan."
+      ],
+      "topicLink": {
+        "siteName": "Plantipedia Grow",
+        "buttonLabel": "Full Cultivation & Care guide for Oak",
+        "url": "https://grow.plantipedia.org/species/oak",
+        "live": false,
+        "summary": "Detailed watering cadence, soil recipes, fertilizer schedules, pruning calendars, and propagation methods for Oak."
+      }
+    },
+    {
+      "id": "facts",
+      "heading": "Interesting facts",
+      "paragraphs": [],
+      "bullets": [
+        "The generic name Quercus is Latin for \"oak\", derived from Proto-Indo-European *perkʷ-, \"oak\", which is also the origin of the name \"fir\", another important or sacred tree in Indo-European culture.",
+        "The common name \"oak\" is from Old English ac (seen in placenames such as Acton, from ac + tun, \"oak town/village\"), which in turn is from Proto-Germanic *aiks, \"oak\".",
+        "Potential records of Quercus have been reported from Late Cretaceous deposits in North America and East Asia.",
+        "These are not considered definitive, as macrofossils older than the Paleogene, and possibly from before the Eocene are mostly poorly preserved without critical features for certain identification.",
+        "Amongst the oldest unequivocal records of Quercus are pollen from Austria, dating to the Paleocene-Eocene boundary, around 55 million years ago."
+      ]
+    }
+  ],
+  "relatedSlugs": [
+    "cinnamon-tree",
+    "dragon-tree",
+    "giant-sequoia"
+  ]
+}

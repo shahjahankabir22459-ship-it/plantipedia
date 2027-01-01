@@ -1,0 +1,173 @@
+{
+  "schemaVersion": "2.0",
+  "slug": "kiwifruit",
+  "legacyId": 247,
+  "status": "published",
+  "inMyGarden": false,
+  "updatedAt": "2027-01-01",
+  "names": {
+    "common": "Kiwifruit",
+    "scientific": "Actinidia deliciosa",
+    "synonyms": [
+      "kiwi",
+      "Chinese gooseberry"
+    ]
+  },
+  "classification": {
+    "Kingdom": "Plantae",
+    "Clade": "Eudicots",
+    "Order": "Ericales",
+    "Family": "Actinidiaceae",
+    "Genus": "Actinidia",
+    "Species": "Actinidia deliciosa"
+  },
+  "category": "Fruit Climber",
+  "groups": [
+    "fruit-plants",
+    "indoor-climbers"
+  ],
+  "featured": false,
+  "summary": "Kiwifruit (or kiwi in some regions), or Chinese gooseberry (traditional Chinese: 獼猴桃; simplified Chinese: 猕猴桃; pinyin: míhóutáo), is the edible fruit (botanically, a berry) of several species of woody vines in the genus Actinidia.",
+  "theme": {
+    "accent": "#c26b0c",
+    "surface": "#fef5e8",
+    "ink": "#5c2f05"
+  },
+  "heroImage": "https://upload.wikimedia.org/wikipedia/commons/c/c8/Actinidia_chinensis_C.jpg",
+  "images": [
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Actinidia_deliciosa_13_R.jpg/960px-Actinidia_deliciosa_13_R.jpg",
+      "alt": "Kiwifruit (Actinidia deliciosa) — Actinidia deliciosa",
+      "caption": "Actinidia deliciosa"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Kiwi_%28Actinidia_chinensis%29_1_Luc_Viatour.jpg/960px-Kiwi_%28Actinidia_chinensis%29_1_Luc_Viatour.jpg",
+      "alt": "Kiwifruit (Actinidia deliciosa) — Kiwi (Actinidia chinensis) 1 Luc Viatour",
+      "caption": "Kiwi (Actinidia chinensis) 1 Luc Viatour"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Kiwi_%28Actinidia_chinensis%29_2_Luc_Viatour.jpg/960px-Kiwi_%28Actinidia_chinensis%29_2_Luc_Viatour.jpg",
+      "alt": "Kiwifruit (Actinidia deliciosa) — Kiwi (Actinidia chinensis) 2 Luc Viatour",
+      "caption": "Kiwi (Actinidia chinensis) 2 Luc Viatour"
+    },
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/5/58/Kiwifruit-Actinidia_deliciosa-plantation.jpg",
+      "alt": "Kiwifruit (Actinidia deliciosa) — Kiwifruit-Actinidia deliciosa-plantation",
+      "caption": "Kiwifruit-Actinidia deliciosa-plantation"
+    }
+  ],
+  "quickFacts": {
+    "Family": "Actinidiaceae",
+    "Plant type": "Fruit-bearing climbing vine",
+    "Native range": "Central and eastern China, with the first recorded description dati",
+    "Genus": "Actinidia",
+    "Scientific name": "Actinidia deliciosa",
+    "Known aliases": "kiwi, Chinese gooseberry"
+  },
+  "sections": [
+    {
+      "id": "introduction",
+      "heading": "Introduction",
+      "paragraphs": [
+        "Kiwifruit (or kiwi in some regions), or Chinese gooseberry (traditional Chinese: 獼猴桃; simplified Chinese: 猕猴桃; pinyin: míhóutáo), is the edible fruit (botanically, a berry) of several species of woody vines in the genus Actinidia. The most common cultivar group of kiwifruit (Actinidia chinensis var. deliciosa 'Hayward') is oval, about the size of a large hen's egg: 5–8 centimetres (2–3 inches) in length and 4.5–5.5 cm (1+3⁄4–2+1⁄4 in) in diameter. Kiwifruit has a thin, fuzzy, fibrous, light brown skin that is tart but edible, and light green or golden flesh that contains rows of tiny black edible seeds. The fruit has a soft texture with a sweet, sour and unique flavour.",
+        "Kiwifruit is native to central and eastern China, with the first recorded description dating back to the 12th century during the Song dynasty. In the early 20th century, cultivation of kiwifruit spread from China to New Zealand, where the first commercial plantings took place. It gained popularity among British and American servicemen stationed in New Zealand during World War II, and later became commonly exported, first to the United Kingdom and Australia from 1953, followed by California in 1959.",
+        "From the late 20th century, countries beyond New Zealand initiated independent kiwifruit breeding programmes, including China and Italy. As of 2023, China accounted for 55% of the world's total kiwifruit production, making it the largest global producer."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "description",
+      "heading": "Botanical description",
+      "paragraphs": [
+        "Most kiwifruit sold belongs to a few cultivars of Actinidia chinensis var. deliciosa (fuzzy kiwifruit): 'Hayward', 'Blake' and 'Saanichton 12'. They have a fuzzy, dull brown skin and bright green flesh. The familiar cultivar 'Hayward' was developed by Hayward Wright in Avondale, New Zealand, around 1924. It was initially grown in domestic gardens, but commercial planting began in the 1940s.",
+        "'Hayward' is the most commonly available cultivar in stores. It is a large, egg-shaped fruit with a sweet flavour. 'Saanichton 12', from British Columbia, is somewhat more rectangular than 'Hayward' and comparably sweet, but the inner core of the fruit can be tough. 'Blake' can self-pollinate, but has a smaller, more oval fruit, and the flavour is considered inferior.",
+        "The gold kiwifruit, also known as the yellow kiwi or golden kiwifruit, has smooth, bronze skin, with a beak shape at the stem attachment. Gold varieties are typically cultivars of Actinidia chinensis var. chinensis. The flesh colour varies from bright green to a clear, intense yellow. This species is 'sweeter and more aromatic' in flavour compared to Actinidia chinensis var. deliciosa. One of the most attractive varieties has a red 'iris' around the centre of the fruit and yellow flesh outside. The yellow fruit obtains a higher market price and, being less hairy than the fuzzy kiwifruit, tastes better without peeling.",
+        "Hort16A is a golden kiwifruit cultivar developed by HortResearch, now Plant & Food Research Institute, during the 1980s and 1990s. It is marketed worldwide as Zespri Gold. This cultivar suffered significant losses in New Zealand in 2010–2013 due to the PSA bacterium. A new cultivar of golden kiwifruit, Gold3, was found to be more disease-resistant, and most growers have now changed to this cultivar. 'Gold3', marketed by Zespri as SunGold is not quite as sweet as 'Hort16A', and lacks its usually slightly pointed tip."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "classification",
+      "heading": "Scientific classification",
+      "paragraphs": [
+        "Kiwifruit (Actinidia deliciosa) belongs to the family Actinidiaceae in the order Ericales. Its scientific classification is listed below."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "ecology",
+      "heading": "Ecology and reproduction",
+      "paragraphs": [
+        "Kiwifruit plants generally are dioecious, meaning a plant is either male or female. The male plants have flowers that produce pollen, the females receive the pollen to fertilise their ovules and grow fruit; most kiwifruit requires a male plant to pollinate the female plant. For a good yield of fruit, one male vine for every three to eight female vines is considered adequate. Some varieties can self-pollinate, but even they produce a greater and more reliable yield when pollinated by male kiwifruit. Cross-species pollination is often (but not always) successful as long as bloom times are synchronised.",
+        "In nature, the species are pollinated by birds and native bumblebees, which visit the flowers for pollen, not nectar. The female flowers produce fake anthers with what appears to be pollen on the tips to attract the pollinators, although these fake anthers lack the DNA and food value of the male anthers.",
+        "Kiwifruit growers rely on honey bees, the principal 'for-hire' pollinator, but commercially grown kiwifruit is notoriously difficult to pollinate. The flowers are not very attractive to honey bees, partly because the flowers do not produce nectar, and bees quickly learn to prefer flowers with nectar."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Origins",
+        "buttonLabel": "Explore Evolution & Ecology of Kiwifruit",
+        "url": "https://shahjahankabir22459-ship-it.github.io/plantipedia-origin/",
+        "live": true,
+        "summary": "Pollination relationships, ecological niches, and the deep evolutionary story connecting Kiwifruit to early plant lineages."
+      }
+    },
+    {
+      "id": "uses",
+      "heading": "Uses and importance",
+      "paragraphs": [
+        "In 2023, world kiwifruit production was 4.4 million tonnes, led by China with 55% of the total (table). In China, kiwifruit is grown mainly in the mountainous area upstream of the Yangtze River, as well as Sichuan. Other major producers were New Zealand and Italy (table).",
+        "Raw green kiwifruit is 83% water and 15% carbohydrates, with negligible protein and fat (table). In a reference amount of 100 grams (3.5 oz), kiwifruit provides 61 calories of food energy, and is rich (20% or more of the Daily Value, DV) in vitamin C (103% DV) and vitamin K (34% DV), with moderate content of vitamin E (10% DV), copper (14% DV), and potassium (10% DV), with no other micronutrients in significant content (green, table). Gold kiwifruit has similar nutritional content, but contains a higher level of vitamin C (179% DV) and insignificant vitamin K (gold, table). Both types of kiwifruit supply dietary fibre."
+      ],
+      "bullets": [
+        "Kiwifruit seed oil contains, on average, 62% alpha-linolenic acid, an omega-3 fatty acid.",
+        "Kiwifruit pulp contains carotenoids, such as provitamin A beta-carotene, lutein and zeaxanthin."
+      ],
+      "topicLink": {
+        "siteName": "Herbal & Uses",
+        "buttonLabel": "Full Uses & Ethnobotany article on Kiwifruit",
+        "url": "https://uses.plantipedia.org/species/kiwifruit",
+        "live": false,
+        "summary": "Cultural history, horticultural roles, documented traditional uses, and practical safety guidance for Kiwifruit."
+      }
+    },
+    {
+      "id": "cultivation",
+      "heading": "Cultivation and care",
+      "paragraphs": [
+        "Kiwifruit can be grown in most temperate climates with adequate summer heat. Where fuzzy kiwifruit (Actinidia chinensis var. deliciosa) is not hardy, other species can be grown as substitutes.",
+        "Kiwifruit is picked by hand and commercially grown on sturdy support structures, as it can produce several tonnes per hectare, more than the rather weak vines can support. These are generally equipped with a watering system for irrigation and frost protection in the spring."
+      ],
+      "bullets": [
+        "Kiwifruit vines require vigorous pruning, similar to that of grapevines.",
+        "Fruit is borne on 'one-year-old and older' canes, but production declines as each cane ages.",
+        "Canes should be pruned off and replaced after their third year.",
+        "In the northern hemisphere, the fruit ripens in November, while in the southern hemisphere it ripens in May.",
+        "Four-year-old plants can produce 15 tonnes of fruit per hectare (14,000 lb per acre) while eight-year-old plants can produce 20 tonnes (18,000 lb per acre)."
+      ],
+      "topicLink": {
+        "siteName": "Plantipedia Grow",
+        "buttonLabel": "Full Cultivation & Care guide for Kiwifruit",
+        "url": "https://grow.plantipedia.org/species/kiwifruit",
+        "live": false,
+        "summary": "Detailed watering cadence, soil recipes, fertilizer schedules, pruning calendars, and propagation methods for Kiwifruit."
+      }
+    },
+    {
+      "id": "facts",
+      "heading": "Interesting facts",
+      "paragraphs": [],
+      "bullets": [
+        "In 1959, Turners & Growers, a major New Zealand exporter, began using the name \"kiwifruit\" after being advised by a United States client, Norman Sondag, that products with the name Chinese gooseberry may have been having difficulty passing through quarantine.",
+        "Kiwifruit eventually became a common name for all commercially grown kiwifruit from the genus Actinidia.",
+        "In the United States and Canada, the shortened name kiwi is commonly used when referring to the fruit.",
+        "Numerous myths are associated with the naming of kiwifruit, including that it is a reference to New Zealand's furry, brown, national bird – the kiwi, or that the name Chinese gooseberry was replaced in response to anti-Chinese sentiment in the United States.",
+        "In New Zealand and Australia, the word kiwi alone either refers to the bird or is used as a nickname for New Zealanders."
+      ]
+    }
+  ],
+  "relatedSlugs": [
+    "pear",
+    "pomegranate",
+    "rose-apple"
+  ]
+}

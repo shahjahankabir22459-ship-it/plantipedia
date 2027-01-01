@@ -1,0 +1,116 @@
+{
+  "schemaVersion": "2.0",
+  "slug": "pincushion-flower",
+  "legacyId": 193,
+  "status": "published",
+  "inMyGarden": false,
+  "updatedAt": "2027-01-01",
+  "names": {
+    "common": "Pincushion Flower",
+    "scientific": "Scabiosa atropurpurea",
+    "synonyms": [
+      "mourning bride",
+      "sweet scabious"
+    ]
+  },
+  "classification": {
+    "Kingdom": "Plantae",
+    "Clade": "Eudicots",
+    "Order": "Dipsacales",
+    "Family": "Caprifoliaceae",
+    "Genus": "Sixalix",
+    "Species": "Scabiosa atropurpurea"
+  },
+  "category": "Flowering Plant",
+  "groups": [
+    "flowering-plants"
+  ],
+  "featured": false,
+  "summary": "Scabiosa atropurpurea (syn. Sixalix atropurpurea), the mourningbride, mournful widow, pincushion flower, or sweet scabious, is an ornamental plant of the genus Scabiosa in the family Caprifoliaceae. It is native to southern Europe.",
+  "theme": {
+    "accent": "#be123c",
+    "surface": "#fff1f3",
+    "ink": "#59081d"
+  },
+  "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Scabiosa_atropurpurea_MHNT.BOT.2011.3.30.jpg/960px-Scabiosa_atropurpurea_MHNT.BOT.2011.3.30.jpg",
+  "images": [
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Scabiosa_atropurpurea_maritima_%22pincushion_flowers%22.jpg/960px-Scabiosa_atropurpurea_maritima_%22pincushion_flowers%22.jpg",
+      "alt": "Pincushion Flower (Scabiosa atropurpurea) — Scabiosa atropurpurea maritima \"pincushion flowers\"",
+      "caption": "Scabiosa atropurpurea maritima \"pincushion flowers\""
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/%28MHNT%29_Knautia_integrifolia_-_flower.jpg/960px-%28MHNT%29_Knautia_integrifolia_-_flower.jpg",
+      "alt": "Pincushion Flower (Scabiosa atropurpurea) — (MHNT) Knautia integrifolia - flower",
+      "caption": "(MHNT) Knautia integrifolia - flower"
+    }
+  ],
+  "quickFacts": {
+    "Family": "Caprifoliaceae",
+    "Plant type": "Flowering perennial or annual herb",
+    "Native range": "Southern Europe",
+    "Genus": "Sixalix",
+    "Scientific name": "Scabiosa atropurpurea",
+    "Known aliases": "mourning bride, sweet scabious"
+  },
+  "sections": [
+    {
+      "id": "introduction",
+      "heading": "Introduction",
+      "paragraphs": [
+        "Scabiosa atropurpurea (syn. Sixalix atropurpurea), the mourningbride, mournful widow, pincushion flower, or sweet scabious, is an ornamental plant of the genus Scabiosa in the family Caprifoliaceae. It is native to southern Europe."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "description",
+      "heading": "Botanical description",
+      "paragraphs": [
+        "Scabiosa atropurpurea has cauline leaves that are pinnately dissected, plants have red to purple flowers. It is native to southern Europe. It propagates by seeds which are dispersed by animals."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "classification",
+      "heading": "Scientific classification",
+      "paragraphs": [
+        "Pincushion Flower (Scabiosa atropurpurea) belongs to the family Caprifoliaceae in the order Dipsacales. Its scientific classification is listed below."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "habitat",
+      "heading": "Habitat and distribution",
+      "paragraphs": [
+        "It has become an invasive species outside of its native range, including the US state of California where it has invaded grasslands. It ranks as one of South Australia's most commonly recorded weeds."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Atlas",
+        "buttonLabel": "Full Habitat & Distribution guide for Pincushion Flower",
+        "url": "https://atlas.plantipedia.org/species/pincushion-flower",
+        "live": false,
+        "summary": "Native range maps, climate suitability zones, soil ecology, and global distribution history for Pincushion Flower."
+      }
+    },
+    {
+      "id": "cultivation",
+      "heading": "Cultivation and care",
+      "paragraphs": [
+        "It prefers cooler climates; high temperatures and humidity negatively impact its growth. Scabiosa atropurpurea grows best in rich, alkaline soils high in organic matter with good drainage. It makes a good cut flower.",
+        "Scabiosa atropurpurea 'Beaujolais Bonnets' is a cultivar grown for its long blooming period and burgundy flowers."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Grow",
+        "buttonLabel": "Full Cultivation & Care guide for Pincushion Flower",
+        "url": "https://grow.plantipedia.org/species/pincushion-flower",
+        "live": false,
+        "summary": "Detailed watering cadence, soil recipes, fertilizer schedules, pruning calendars, and propagation methods for Pincushion Flower."
+      }
+    }
+  ],
+  "relatedSlugs": [
+    "heliotrope"
+  ]
+}

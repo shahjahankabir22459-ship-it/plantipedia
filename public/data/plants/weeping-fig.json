@@ -1,0 +1,133 @@
+{
+  "schemaVersion": "2.0",
+  "slug": "weeping-fig",
+  "legacyId": 499,
+  "status": "published",
+  "inMyGarden": false,
+  "updatedAt": "2027-01-01",
+  "names": {
+    "common": "Weeping Fig",
+    "scientific": "Ficus benjamina",
+    "synonyms": [
+      "benjamin fig"
+    ]
+  },
+  "classification": {
+    "Kingdom": "Plantae",
+    "Clade": "Eudicots",
+    "Order": "Rosales",
+    "Family": "Moraceae",
+    "Genus": "Ficus",
+    "Species": "Ficus benjamina"
+  },
+  "category": "Indoor Plant",
+  "groups": [
+    "indoor-climbers",
+    "trees-palms"
+  ],
+  "featured": false,
+  "summary": "Ficus benjamina, commonly known as weeping fig, benjamin fig or ficus tree and often sold in stores as just ficus, is a species of flowering plant in the family Moraceae, native to Asia and Australia. It is the official tree of Bangkok.",
+  "theme": {
+    "accent": "#0f766e",
+    "surface": "#effaf8",
+    "ink": "#073c38"
+  },
+  "heroImage": "https://upload.wikimedia.org/wikipedia/commons/2/25/Ficus_benjamina.jpg",
+  "images": [
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Ficus_benjamina_%27Starlight%27_kz01.jpg/960px-Ficus_benjamina_%27Starlight%27_kz01.jpg",
+      "alt": "Weeping Fig (Ficus benjamina) — Ficus benjamina 'Starlight' kz01",
+      "caption": "Ficus benjamina 'Starlight' kz01"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Ficus_benjamina_1.jpg/960px-Ficus_benjamina_1.jpg",
+      "alt": "Weeping Fig (Ficus benjamina) — Ficus benjamina",
+      "caption": "Ficus benjamina"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Ficus_benjamina_Sukabumi.jpg/960px-Ficus_benjamina_Sukabumi.jpg",
+      "alt": "Weeping Fig (Ficus benjamina) — Ficus benjamina Sukabumi",
+      "caption": "Ficus benjamina Sukabumi"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Starr-080608-7576-Ficus_benjamina-habit_with_Laysan_albatross-Gym_Sand_Island-Midway_Atoll_%2824823189861%29.jpg/960px-Starr-080608-7576-Ficus_benjamina-habit_with_Laysan_albatross-Gym_Sand_Island-Midway_Atoll_%2824823189861%29.jpg",
+      "alt": "Weeping Fig (Ficus benjamina) — -Ficus benjamina-habit with Laysan albatross-Gym Sand Island-Midway Atoll",
+      "caption": "-Ficus benjamina-habit with Laysan albatross-Gym Sand Island-Midway Atoll"
+    }
+  ],
+  "quickFacts": {
+    "Family": "Moraceae",
+    "Plant type": "Ornamental foliage plant",
+    "Native range": "Asia and Australia",
+    "Genus": "Ficus",
+    "Scientific name": "Ficus benjamina",
+    "Known aliases": "benjamin fig"
+  },
+  "sections": [
+    {
+      "id": "introduction",
+      "heading": "Introduction",
+      "paragraphs": [
+        "Ficus benjamina, commonly known as weeping fig, benjamin fig or ficus tree and often sold in stores as just ficus, is a species of flowering plant in the family Moraceae, native to Asia and Australia. It is the official tree of Bangkok. The species is also naturalized in the West Indies and in the states of Florida and Arizona in the United States. Its small fruit are favored by some birds. Ficus trees have proved to have environmental benefits in urban areas, such as acting as biomonitors. The species is also associated with some allergens."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "description",
+      "heading": "Botanical description",
+      "paragraphs": [
+        "Ficus benjamina is a tree reaching 30 m (98 feet) tall in natural conditions, with gracefully drooping branchlets and glossy leaves 6–13 cm (2+3⁄8–5+1⁄8 inches), oval with an acuminate tip. The bark is light gray and smooth. The bark of young branches is brownish. The widely spread, highly branching tree top often covers a diameter of 10 metres (33 ft). It is a relatively small-leaved fig. The changeable leaves are simple, entire and stalked.",
+        "F. benjamina is monoecious. The inflorescences are spherical to egg-shaped, shiny green, and have a diameter of 1.5 cm (1⁄2 inch). In the inflorescences are three types of flowers: male and fertile and sterile female flowers. The scattered, inflorescences, stalked, male flowers have free sepals and a stamen. Many fertile female flowers are sessile and have three or four sepals and an egg-shaped ovary. The more or less lateral style ends in an enlarged scar. Pollination of F. benjamina only occurs with a specific type of wasp that live symbiotically together.",
+        "The ripe figs (collective fruit) are orange-red and have a diameter of 2.0 to 2.5 cm (3⁄4 to 1 inch).",
+        "F. benjamina is capable of high soil carbon sequestration."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "classification",
+      "heading": "Scientific classification",
+      "paragraphs": [
+        "Weeping Fig (Ficus benjamina) belongs to the family Moraceae in the order Rosales. Its scientific classification is listed below."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "cultivation",
+      "heading": "Cultivation and care",
+      "paragraphs": [
+        "In tropical, subtropical and warm temperate latitudes, the weeping fig makes a very large and stately tree for parks and other urban situations, such as wide roads. It is often cultivated for this purpose, such as in Bourbong Street Weeping Figs in Bundaberg, where it is heritage listed.",
+        "F. benjamina is a very popular houseplant in temperate areas because of its elegant growth and tolerance of poor growing conditions; it does best in bright, sunny conditions, but it also tolerates considerable shade. It requires a moderate amount of watering in summer and only enough to keep it from drying out in the winter. Longer days, rather high daytime and moderate night-time temperatures constitute favorable conditions for appreciable growth in a short time. It does not need to be misted. The plant is sensitive to cold and should be protected from strong drafts."
+      ],
+      "bullets": [
+        "The fruit is edible, but the species is not usually grown for its fruit.",
+        "The leaves have been known to have pharmaceutical benefits such as anti-oxidant properties.",
+        "The leaves are very sensitive to small changes in light.",
+        "When a tree is turned around or relocated, it reacts by dropping many of its leaves and replacing them with new leaves adapted to the new light intensity.",
+        "The plant is also sensitive to changes in other environmental factors such as temperature, humidity and relocation (citation needed)."
+      ],
+      "topicLink": {
+        "siteName": "Plantipedia Grow",
+        "buttonLabel": "Full Cultivation & Care guide for Weeping Fig",
+        "url": "https://grow.plantipedia.org/species/weeping-fig",
+        "live": false,
+        "summary": "Detailed watering cadence, soil recipes, fertilizer schedules, pruning calendars, and propagation methods for Weeping Fig."
+      }
+    },
+    {
+      "id": "facts",
+      "heading": "Interesting facts",
+      "paragraphs": [],
+      "bullets": [
+        "Numerous cultivars are available (e.g. 'Danielle', 'Naomi', 'Exotica', and 'Golden King').",
+        "Some cultivars include different patterns of colouration on the leaves, ranging from light green to dark green, and various forms of white variegation.",
+        "In cultivation in the UK, this plant and the variegated cultivar 'Starlight' have earned the Royal Horticultural Society's Award of Garden Merit.",
+        "Miniature cultivars, especially 'Too Little', are among the most popular plants for indoor bonsai."
+      ]
+    }
+  ],
+  "relatedSlugs": [
+    "peperomia",
+    "dracaena-marginata",
+    "zz-plant"
+  ]
+}

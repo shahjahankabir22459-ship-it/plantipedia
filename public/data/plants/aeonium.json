@@ -1,0 +1,130 @@
+{
+  "schemaVersion": "2.0",
+  "slug": "aeonium",
+  "legacyId": 433,
+  "status": "published",
+  "inMyGarden": false,
+  "updatedAt": "2027-01-01",
+  "names": {
+    "common": "Aeonium",
+    "scientific": "Aeonium arboreum",
+    "synonyms": [
+      "tree aeonium",
+      "Irish rose"
+    ]
+  },
+  "classification": {
+    "Kingdom": "Plantae",
+    "Clade": "Eudicots",
+    "Order": "Saxifragales",
+    "Family": "Crassulaceae",
+    "Genus": "Aeonium",
+    "Species": "Aeonium arboreum"
+  },
+  "category": "Succulent Shrub",
+  "groups": [
+    "succulents-cacti"
+  ],
+  "featured": false,
+  "summary": "Aeonium arboreum, the tree aeonium, tree houseleek, or Irish rose, is a succulent, subtropical subshrub in the flowering plant family Crassulaceae.",
+  "theme": {
+    "accent": "#b45309",
+    "surface": "#fdf4eb",
+    "ink": "#572804"
+  },
+  "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/AEONIUM_ARBOREUM_MEDUSAweb.jpg/960px-AEONIUM_ARBOREUM_MEDUSAweb.jpg",
+  "images": [
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/Aeonium_arboreum_%27Atropurpureum%27_001.JPG/960px-Aeonium_arboreum_%27Atropurpureum%27_001.JPG",
+      "alt": "Aeonium (Aeonium arboreum) — Aeonium arboreum 'Atropurpureum' 001",
+      "caption": "Aeonium arboreum 'Atropurpureum' 001"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Aeonium_arboreum_%283%29.jpg/960px-Aeonium_arboreum_%283%29.jpg",
+      "alt": "Aeonium (Aeonium arboreum) — Aeonium arboreum",
+      "caption": "Aeonium arboreum"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Aeonium_arboreum_-_Jard%C3%ADn_Bot%C3%A1nico_Canario_Viera_y_Clavijo_-_Gran_Canaria_-_01.jpg/960px-Aeonium_arboreum_-_Jard%C3%ADn_Bot%C3%A1nico_Canario_Viera_y_Clavijo_-_Gran_Canaria_-_01.jpg",
+      "alt": "Aeonium (Aeonium arboreum) — Aeonium arboreum - Jardín Botánico Canario Viera y Clavijo - Gran Canaria -",
+      "caption": "Aeonium arboreum - Jardín Botánico Canario Viera y Clavijo - Gran Canaria -"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Aeonium_arboreum_albovariegatum.jpg/960px-Aeonium_arboreum_albovariegatum.jpg",
+      "alt": "Aeonium (Aeonium arboreum) — Aeonium arboreum albovariegatum",
+      "caption": "Aeonium arboreum albovariegatum"
+    }
+  ],
+  "quickFacts": {
+    "Family": "Crassulaceae",
+    "Plant type": "Woody succulent shrub",
+    "Native range": "Western Canary Islands of Tenerife",
+    "Genus": "Aeonium",
+    "Scientific name": "Aeonium arboreum",
+    "Known aliases": "tree aeonium, Irish rose"
+  },
+  "sections": [
+    {
+      "id": "introduction",
+      "heading": "Introduction",
+      "paragraphs": [
+        "Aeonium arboreum, the tree aeonium, tree houseleek, or Irish rose, is a succulent, subtropical subshrub in the flowering plant family Crassulaceae."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "description",
+      "heading": "Botanical description",
+      "paragraphs": [
+        "Aeonium arboreum grows as a less branched subshrub and reaches stature heights of up to 2 metres. The more or less upright or ascending, smooth, not net-like patterned stem axes have a diameter of 1 to 3 centimetres.",
+        "Their leaves are in flattened rosettes with diameters of 10 to 25 centimetres at the end of the stem axes together. Young leaves are pressed tightly together. The obovate to oblate lanceolate leaf blade is pointed toward its apex and wedge-shaped at the base. It is 130 to 380 mm (5 to 15 in) long, 25 to 115 mm (1 to 4+1⁄2 in) wide and 1.5 to 3 millimetres thick. The green, usually purple-colored, glossy leaf surface is almost bare. The leaf margin is set with curved eyelashes.",
+        "The conical to ovate inflorescence has a length of 10 to 25 centimetres and a diameter of 10 to 15 centimetres. The inflorescence stem is 130 to 510 mm (5 to 20 in) long. The flowers sit on a 2-to-12-millimetre-long, slightly fluffy flower stem. Its sepals are also slightly fluff-haired with a pointed top and wedge-shaped base that is smooth and shiny green, red or purple. The yellow, narrow oblong to lanceolate, pointed petals are 5 to 7 millimetres long and 1.5 to 2 millimetres wide. The stamens are bare. It bears rosettes of leaves and large pyramidal panicles of bright yellow flowers in the spring."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "classification",
+      "heading": "Scientific classification",
+      "paragraphs": [
+        "Aeonium (Aeonium arboreum) belongs to the family Crassulaceae in the order Saxifragales. Its scientific classification is listed below."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "habitat",
+      "heading": "Habitat and distribution",
+      "paragraphs": [
+        "The plant is endemic to the western Canary Islands of Tenerife, La Palma, El Hierro, La Gomera and Gran Canaria. The populations found on the Iberian Peninsula, the Moroccan coast and the Mediterranean are likely to be considered neophytes. In colder temperate regions it needs to be grown under glass; however, in temperate regions with mild winters they are perennial."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Atlas",
+        "buttonLabel": "Full Habitat & Distribution guide for Aeonium",
+        "url": "https://atlas.plantipedia.org/species/aeonium",
+        "live": false,
+        "summary": "Native range maps, climate suitability zones, soil ecology, and global distribution history for Aeonium."
+      }
+    },
+    {
+      "id": "cultivation",
+      "heading": "Cultivation and care",
+      "paragraphs": [
+        "Aeonium arboreum is summer-dormant and grows primarily during the cooler months. Best temperatures for growth are approximately 10–24 °C. Survives frosts up to approximately −2 to −3 °C. Prolonged summer heat can induce dormancy. Plants tolerate prolonged drought with intense sunlight, making it suitable for low-maintenance, unirrigated Mediterranean gardens. The species is widely cultivated in Mediterranean-climate regions. Commonly cultivated purple-leaved cultivars include 'Atropurpureum' and 'Zwartkop'.",
+        "Aeonium arboreum grows in sunny or slightly shaded places on weathered volcanic soil. The purple cultivar 'Zwartkop' ('Schwartzkopf') has gained the Royal Horticultural Society's Award of Garden Merit. A variegated form is grown as cultivar 'variegatum'."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Grow",
+        "buttonLabel": "Full Cultivation & Care guide for Aeonium",
+        "url": "https://grow.plantipedia.org/species/aeonium",
+        "live": false,
+        "summary": "Detailed watering cadence, soil recipes, fertilizer schedules, pruning calendars, and propagation methods for Aeonium."
+      }
+    }
+  ],
+  "relatedSlugs": [
+    "portulaca",
+    "tiger-aloe",
+    "burro-tail"
+  ]
+}

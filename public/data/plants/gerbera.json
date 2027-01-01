@@ -1,0 +1,131 @@
+{
+  "schemaVersion": "2.0",
+  "slug": "gerbera",
+  "legacyId": 159,
+  "status": "published",
+  "inMyGarden": false,
+  "updatedAt": "2027-01-01",
+  "names": {
+    "common": "Gerbera",
+    "scientific": "Gerbera jamesonii",
+    "synonyms": [
+      "Transvaal daisy",
+      "Barberton daisy"
+    ]
+  },
+  "classification": {
+    "Kingdom": "Plantae",
+    "Clade": "Eudicots",
+    "Order": "Asterales",
+    "Family": "Asteraceae",
+    "Genus": "Gerbera",
+    "Species": "Gerbera jamesonii"
+  },
+  "category": "Flowering Plant",
+  "groups": [
+    "flowering-plants"
+  ],
+  "featured": false,
+  "summary": "Gerbera L. is a genus of plants in the Asteraceae (Compositae) family.",
+  "theme": {
+    "accent": "#be123c",
+    "surface": "#fff1f3",
+    "ink": "#59081d"
+  },
+  "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Gerbera_Daisy_%281462369476%29.jpg/960px-Gerbera_Daisy_%281462369476%29.jpg",
+  "images": [
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Gerbera_ambigua.jpg/960px-Gerbera_ambigua.jpg",
+      "alt": "Gerbera (Gerbera jamesonii) — Gerbera ambigua",
+      "caption": "Gerbera ambigua"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Gerbera_pappus_02.jpg/960px-Gerbera_pappus_02.jpg",
+      "alt": "Gerbera (Gerbera jamesonii) — Gerbera pappus",
+      "caption": "Gerbera pappus"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Gerbera_pappus_04.jpg/960px-Gerbera_pappus_04.jpg",
+      "alt": "Gerbera (Gerbera jamesonii) — Gerbera pappus",
+      "caption": "Gerbera pappus"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Orange_Gerbera_growing_in_a_pot_in_Calcutta.jpg/960px-Orange_Gerbera_growing_in_a_pot_in_Calcutta.jpg",
+      "alt": "Gerbera (Gerbera jamesonii) — Orange Gerbera growing in a pot in Calcutta",
+      "caption": "Orange Gerbera growing in a pot in Calcutta"
+    }
+  ],
+  "quickFacts": {
+    "Family": "Asteraceae",
+    "Plant type": "Flowering perennial or annual herb",
+    "Native range": "Tropical regions of Africa",
+    "Genus": "Gerbera",
+    "Scientific name": "Gerbera jamesonii",
+    "Known aliases": "Transvaal daisy, Barberton daisy"
+  },
+  "sections": [
+    {
+      "id": "introduction",
+      "heading": "Introduction",
+      "paragraphs": [
+        "Gerbera L. is a genus of plants in the Asteraceae (Compositae) family. The first scientific description of a Gerbera was made by J. D. Hooker in Curtis's Botanical Magazine in 1889 when he described Gerbera jamesonii, a South African species also known as Transvaal daisy or Barberton daisy. Gerbera is also commonly known as the African daisy."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "description",
+      "heading": "Botanical description",
+      "paragraphs": [
+        "Gerbera species are tufted, caulescent, perennial herbs, often with woolly crown, up to 80 cm high. Leaves are all in rosette, elliptical with entire or toothed margin or lobed, petiolate or with a petaloid base, pinnately veined, often leathery and felted beneath. Single to several flowering stems from each rosette bear bracteate or ebracteate, simple, one-headed inflorescence-capitulum. Capitula are radiate, with several rows of bracts. Ray florets are female, 2-lipped, the outer lip is large and strap-shaped, inner lip consists of two small, thread-like lobes of white, pink or red, rarely yellow colour. Disc florets are fertile, five-lobed and irregularly 2-lipped with curled petals."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "classification",
+      "heading": "Scientific classification",
+      "paragraphs": [
+        "Gerbera (Gerbera jamesonii) belongs to the family Asteraceae in the order Asterales. Its scientific classification is listed below."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "habitat",
+      "heading": "Habitat and distribution",
+      "paragraphs": [
+        "Gerbera is native to tropical regions of Africa. It was introduced into countries of Latin America and Southeast Asia."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Atlas",
+        "buttonLabel": "Full Habitat & Distribution guide for Gerbera",
+        "url": "https://atlas.plantipedia.org/species/gerbera",
+        "live": false,
+        "summary": "Native range maps, climate suitability zones, soil ecology, and global distribution history for Gerbera."
+      }
+    },
+    {
+      "id": "uses",
+      "heading": "Uses and importance",
+      "paragraphs": [
+        "Gerbera is very popular and widely used as a decorative garden plant or as cut flowers. The domesticated cultivars are mostly a result of a cross between Gerbera jamesonii and another South African species Gerbera viridifolia. The cross is known as Gerbera × hybrida. Thousands of cultivars exist, varying greatly in shape, size, and color, which include white, yellow, orange, red, and pink. The centre of the flower is sometimes black. Often the same flower can have petals of several different colours. The flower-heads (capitula) can be as small as 7 cm (Gerbera 'mini Harley') in diameter or up to 12 cm (Gerbera ‘Golden Serena’).",
+        "Gerbera is important commercially. It is the fifth most used cut flower in the world (after rose, carnation, chrysanthemum, and tulip). It is also used as a model organism in studying flower formation."
+      ],
+      "bullets": [
+        "Gerbera contains naturally occurring coumarin derivatives.",
+        "It is attractive to bees, butterflies, and birds, but resistant to deer."
+      ],
+      "topicLink": {
+        "siteName": "Herbal & Uses",
+        "buttonLabel": "Full Uses & Ethnobotany article on Gerbera",
+        "url": "https://uses.plantipedia.org/species/gerbera",
+        "live": false,
+        "summary": "Cultural history, horticultural roles, documented traditional uses, and practical safety guidance for Gerbera."
+      }
+    }
+  ],
+  "relatedSlugs": [
+    "water-lily",
+    "allamanda",
+    "anthurium"
+  ]
+}

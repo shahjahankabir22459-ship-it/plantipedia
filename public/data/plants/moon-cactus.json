@@ -1,0 +1,122 @@
+{
+  "schemaVersion": "2.0",
+  "slug": "moon-cactus",
+  "legacyId": 449,
+  "status": "published",
+  "inMyGarden": false,
+  "updatedAt": "2027-01-01",
+  "names": {
+    "common": "Moon Cactus",
+    "scientific": "Gymnocalycium mihanovichii",
+    "synonyms": [
+      "hibotan"
+    ]
+  },
+  "classification": {
+    "Kingdom": "Plantae",
+    "Clade": "Eudicots",
+    "Order": "Caryophyllales",
+    "Family": "Cactaceae",
+    "Genus": "Gymnocalycium",
+    "Species": "Gymnocalycium mihanovichii"
+  },
+  "category": "Succulent Plant",
+  "groups": [
+    "succulents-cacti"
+  ],
+  "featured": false,
+  "summary": "Gymnocalycium mihanovichii is a species of cactus from South America.",
+  "theme": {
+    "accent": "#b45309",
+    "surface": "#fdf4eb",
+    "ink": "#572804"
+  },
+  "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Gymnocalycium_mihanovichii_1.JPG/960px-Gymnocalycium_mihanovichii_1.JPG",
+  "images": [
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Gymnocalycium_mihanovichii_16.JPG/960px-Gymnocalycium_mihanovichii_16.JPG",
+      "alt": "Moon Cactus (Gymnocalycium mihanovichii) — Gymnocalycium mihanovichii",
+      "caption": "Gymnocalycium mihanovichii"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Gymnocalycium_mihanovichii_61.JPG/960px-Gymnocalycium_mihanovichii_61.JPG",
+      "alt": "Moon Cactus (Gymnocalycium mihanovichii) — Gymnocalycium mihanovichii",
+      "caption": "Gymnocalycium mihanovichii"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/Gymnocalycium_mihanovichii_8823.jpg/960px-Gymnocalycium_mihanovichii_8823.jpg",
+      "alt": "Moon Cactus (Gymnocalycium mihanovichii) — Gymnocalycium mihanovichii 8823",
+      "caption": "Gymnocalycium mihanovichii 8823"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Moon_Cactus_Gymnocalycium_Mihanovichii_Variegata_Fortie.jpg/960px-Moon_Cactus_Gymnocalycium_Mihanovichii_Variegata_Fortie.jpg",
+      "alt": "Moon Cactus (Gymnocalycium mihanovichii) — Moon Cactus Gymnocalycium Mihanovichii Variegata Fortie",
+      "caption": "Moon Cactus Gymnocalycium Mihanovichii Variegata Fortie"
+    }
+  ],
+  "quickFacts": {
+    "Family": "Cactaceae",
+    "Plant type": "Succulent plant",
+    "Genus": "Gymnocalycium",
+    "Scientific name": "Gymnocalycium mihanovichii",
+    "Known aliases": "hibotan"
+  },
+  "sections": [
+    {
+      "id": "introduction",
+      "heading": "Introduction",
+      "paragraphs": [
+        "Gymnocalycium mihanovichii is a species of cactus from South America.",
+        "The most popular cultivars are varied mutants which completely lack chlorophyll, exposing the pink, red, orange, or yellow pigmentation; coming from the betalains in the plant becoming exposed.",
+        "These mutants, which normally would be unable to survive for even a few days, are often grafted onto a Hylocereus cactus, and the combined plant is called a \"moon cactus\". Hylocereus is practically an arbitrary choice, as its only purpose in the graft is to provide nutrients for the mutated plant above it. Trichocereus or Cereus can also be used."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "description",
+      "heading": "Botanical description",
+      "paragraphs": [
+        "The individually growing Gymnocalycium mihanovichii have a broad-spherical, gray-green, often reddish overgrown plant body, which reaches stature heights and diameter of 3 to 5 centimeters. The usually 8 ribs are narrow-edged and slightly notched. The 5 to 6 weak, pliable, and slightly curved thorns are greyish-yellow, between 0.8 and 1 centimeter long and partly fall off. The 4 to 5 cm long, bell-shaped to funnel-shaped flowers are yellowish-olive to light olive green. The light green stamens are in two rows. The stylus is also light green; the scar yellowish. The fruits are spindle-shaped."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "classification",
+      "heading": "Scientific classification",
+      "paragraphs": [
+        "Moon Cactus (Gymnocalycium mihanovichii) belongs to the family Cactaceae in the order Caryophyllales. Its scientific classification is listed below."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "habitat",
+      "heading": "Habitat and distribution",
+      "paragraphs": [
+        "A number of Gymnocalyciums prefer shade in the wild, being cloaked under shrubs or grasses, while others prefer abundant sunlight. Moon cactus, for one, thrives best in bright, indirect light, and can be grown indoors year round. Those preferring plentiful sunshine may need covering from the sun in the hottest months, but exaggerating this will result in loss of flowers. The balance of the potting medium should be adequate to allow decent drainage so that the plants do not sit in marshy soil for more than a day or two after watering. During the summer months, the plant may need frequent watering, though those in small pots would need weekly watering."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Atlas",
+        "buttonLabel": "Full Habitat & Distribution guide for Moon Cactus",
+        "url": "https://atlas.plantipedia.org/species/moon-cactus",
+        "live": false,
+        "summary": "Native range maps, climate suitability zones, soil ecology, and global distribution history for Moon Cactus."
+      }
+    },
+    {
+      "id": "facts",
+      "heading": "Interesting facts",
+      "paragraphs": [],
+      "bullets": [
+        "Cactus can be easily propagated by cutting or offset propagating method.",
+        "Gymnocalycium produces offsets easily, even when grafted, which can then be grafted to a new base, perpetuating the plant.",
+        "Even the best grafts only last a few years, as the base grows faster than the Gymnocalycium.",
+        "After that point, the difference in speed between the two becomes too great for the graft to hold together, and so they split apart.",
+        "The scion can, however, be re-grafted back on to the rootstock after this."
+      ]
+    }
+  ],
+  "relatedSlugs": [
+    "aeonium"
+  ]
+}

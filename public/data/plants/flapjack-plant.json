@@ -1,0 +1,95 @@
+{
+  "schemaVersion": "2.0",
+  "slug": "flapjack-plant",
+  "legacyId": 442,
+  "status": "published",
+  "inMyGarden": false,
+  "updatedAt": "2027-01-01",
+  "names": {
+    "common": "Flapjack Plant",
+    "scientific": "Kalanchoe luciae",
+    "synonyms": [
+      "paddle plant"
+    ]
+  },
+  "classification": {
+    "Kingdom": "Plantae",
+    "Clade": "Eudicots",
+    "Order": "Saxifragales",
+    "Family": "Crassulaceae",
+    "Genus": "Kalanchoe",
+    "Species": "Kalanchoe luciae"
+  },
+  "category": "Succulent Plant",
+  "groups": [
+    "succulents-cacti"
+  ],
+  "featured": false,
+  "summary": "Kalanchoe luciae, the paddle plant or flapjacks, is a species of flowering plant in the genus Kalanchoe, native to northeast South Africa, Eswatini, Mozambique and Zimbabwe. It has gained the Royal Horticultural Society's Award of Garden Merit.",
+  "theme": {
+    "accent": "#b45309",
+    "surface": "#fdf4eb",
+    "ink": "#572804"
+  },
+  "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Kalanchoe_%28Kalanchoe_thyrsiflora%29%2C_jard%C3%ADn_del_molino%2C_Sierra_de_San_Felipe%2C_Set%C3%BAbal%2C_Portugal%2C_2012-05-11%2C_DD_0201.JPG/960px-Kalanchoe_%28Kalanchoe_thyrsiflora%29%2C_jard%C3%ADn_del_molino%2C_Sierra_de_San_Felipe%2C_Set%C3%BAbal%2C_Portugal%2C_2012-05-11%2C_DD_0201.JPG",
+  "images": [
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Kalanchoe_luciae_-_%D0%91%D0%BE%D1%82%D0%B0%D0%BD%D0%B8%D1%87%D0%BA%D0%B0_%D0%B3%D1%80%D0%B0%D0%B4%D0%B8%D0%BD%D0%B0_%D0%A1%D0%BA%D0%BE%D0%BF%D1%98%D0%B5_%283%29.jpg/960px-Kalanchoe_luciae_-_%D0%91%D0%BE%D1%82%D0%B0%D0%BD%D0%B8%D1%87%D0%BA%D0%B0_%D0%B3%D1%80%D0%B0%D0%B4%D0%B8%D0%BD%D0%B0_%D0%A1%D0%BA%D0%BE%D0%BF%D1%98%D0%B5_%283%29.jpg",
+      "alt": "Flapjack Plant (Kalanchoe luciae) — Kalanchoe luciae - Ботаничка градина Скопје",
+      "caption": "Kalanchoe luciae - Ботаничка градина Скопје"
+    },
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/9/9c/Kalanchoe_thyrsiflora_%28K._tetraphylla%29_%2814019895008%29.jpg",
+      "alt": "Flapjack Plant (Kalanchoe luciae) — Kalanchoe thyrsiflora (K. tetraphylla)",
+      "caption": "Kalanchoe thyrsiflora (K. tetraphylla)"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Starr-090713-2595-Kalanchoe_thyrsiflora-flowering_habit-Lahaina-Maui_%2824943078916%29.jpg/960px-Starr-090713-2595-Kalanchoe_thyrsiflora-flowering_habit-Lahaina-Maui_%2824943078916%29.jpg",
+      "alt": "Flapjack Plant (Kalanchoe luciae) — -Kalanchoe thyrsiflora-flowering habit-Lahaina-Maui",
+      "caption": "-Kalanchoe thyrsiflora-flowering habit-Lahaina-Maui"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Starr_070906-9041_Kalanchoe_thyrsiflora.jpg/960px-Starr_070906-9041_Kalanchoe_thyrsiflora.jpg",
+      "alt": "Flapjack Plant (Kalanchoe luciae) — Kalanchoe thyrsiflora",
+      "caption": "Kalanchoe thyrsiflora"
+    }
+  ],
+  "quickFacts": {
+    "Family": "Crassulaceae",
+    "Plant type": "Succulent plant",
+    "Native range": "Northeast South Africa, Eswatini",
+    "Genus": "Kalanchoe",
+    "Scientific name": "Kalanchoe luciae",
+    "Known aliases": "paddle plant"
+  },
+  "sections": [
+    {
+      "id": "introduction",
+      "heading": "Introduction",
+      "paragraphs": [
+        "Kalanchoe luciae, the paddle plant or flapjacks, is a species of flowering plant in the genus Kalanchoe, native to northeast South Africa, Eswatini, Mozambique and Zimbabwe. It has gained the Royal Horticultural Society's Award of Garden Merit.",
+        "K. luciae is often mistaken for a similar but rarely cultivated species, Kalanchoe thyrsiflora. K. luciae has larger, more vibrant leaves and develops white flowers with no noticeable scent, while K. thyrsiflora has fragrant, yellow flowers."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "description",
+      "heading": "Botanical description",
+      "paragraphs": [
+        "K. luciae is often mistaken for a similar but rarely cultivated species, Kalanchoe thyrsiflora. K. luciae has larger, more vibrant leaves and develops white flowers with no noticeable scent, while K. thyrsiflora has fragrant, yellow flowers."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "classification",
+      "heading": "Scientific classification",
+      "paragraphs": [
+        "Flapjack Plant (Kalanchoe luciae) belongs to the family Crassulaceae in the order Saxifragales. Its scientific classification is listed below."
+      ],
+      "bullets": []
+    }
+  ],
+  "relatedSlugs": [
+    "aeonium"
+  ]
+}

@@ -1,0 +1,171 @@
+{
+  "schemaVersion": "2.0",
+  "slug": "cranberry",
+  "legacyId": 236,
+  "status": "published",
+  "inMyGarden": false,
+  "updatedAt": "2027-01-01",
+  "names": {
+    "common": "Cranberry",
+    "scientific": "Vaccinium macrocarpon",
+    "synonyms": [
+      "American cranberry"
+    ]
+  },
+  "classification": {
+    "Kingdom": "Plantae",
+    "Clade": "Eudicots",
+    "Order": "Ericales",
+    "Family": "Ericaceae",
+    "Genus": "Vaccinium",
+    "Species": "Vaccinium macrocarpon"
+  },
+  "category": "Fruit Shrub",
+  "groups": [
+    "fruit-plants",
+    "herbs-shrubs"
+  ],
+  "featured": false,
+  "summary": "Cranberries are a group of evergreen dwarf shrubs or trailing vines in the subgenus Oxycoccus of the genus Vaccinium in the heather family.",
+  "theme": {
+    "accent": "#c26b0c",
+    "surface": "#fef5e8",
+    "ink": "#5c2f05"
+  },
+  "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/American_Cranberry_%28Vaccinium_macrocarpon%29_-_Tor_Bay_Provincial_Park%2C_Nova_Scotia_2022-07-28.jpg/960px-American_Cranberry_%28Vaccinium_macrocarpon%29_-_Tor_Bay_Provincial_Park%2C_Nova_Scotia_2022-07-28.jpg",
+  "images": [
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Cranberry_bog.jpg/960px-Cranberry_bog.jpg",
+      "alt": "Cranberry (Vaccinium macrocarpon) — Cranberry bog",
+      "caption": "Cranberry bog"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Cranberry_farm.jpg/960px-Cranberry_farm.jpg",
+      "alt": "Cranberry (Vaccinium macrocarpon) — Cranberry farm",
+      "caption": "Cranberry farm"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Cranberry_harvest%2C_Kingston_Massachusetts.jpg/960px-Cranberry_harvest%2C_Kingston_Massachusetts.jpg",
+      "alt": "Cranberry (Vaccinium macrocarpon) — Cranberry harvest, Kingston Massachusetts",
+      "caption": "Cranberry harvest, Kingston Massachusetts"
+    },
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/c/cf/Cranberrymap.jpg",
+      "alt": "Cranberry (Vaccinium macrocarpon) — Cranberrymap",
+      "caption": "Cranberrymap"
+    }
+  ],
+  "quickFacts": {
+    "Family": "Ericaceae",
+    "Plant type": "Fruit-bearing shrub",
+    "Genus": "Vaccinium",
+    "Scientific name": "Vaccinium macrocarpon",
+    "Known aliases": "American cranberry"
+  },
+  "sections": [
+    {
+      "id": "introduction",
+      "heading": "Introduction",
+      "paragraphs": [
+        "Cranberries are a group of evergreen dwarf shrubs or trailing vines in the subgenus Oxycoccus of the genus Vaccinium in the heather family. Cranberries are low, creeping shrubs or vines up to 2 meters (7 ft) long and 5 to 20 centimeters (2 to 8 in) in height; they have slender stems that are not thickly woody and have small evergreen leaves. The flowers are dark pink. The fruit is a berry that is larger than the leaves of the plant; it is initially light green, turning red when ripe. The raw berry is edible and has a tart taste due to the low sugar content and high acidity.",
+        "In Britain, cranberry may refer to the native species Vaccinium oxycoccos, while in North America, it may refer to V. macrocarpon. The former is cultivated in central and northern Europe, while the latter is cultivated throughout the northern United States, Canada, and Chile. In 2020, the U.S., Canada, and Chile accounted for 97% of the world production of cranberries. Most cranberries are processed into products such as juice, sauce, jam, and sweetened dried cranberries, with the remainder sold fresh to consumers. Cranberry sauce is a traditional accompaniment to turkey at Christmas and Thanksgiving dinners in the U.S. and Canada, and at Christmas dinners in the United Kingdom."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "description",
+      "heading": "Botanical description",
+      "paragraphs": [
+        "Cranberries are low, creeping shrubs or vines up to 2 meters (7 ft) long and 5 to 20 centimeters (2 to 8 in) in height; they have slender, wiry stems that are not thickly woody and have small evergreen leaves. The flowers are dark pink, with very distinct reflexed petals, leaving the style and stamens fully exposed and pointing forward. They are pollinated by bees. The fruit is a berry that is larger than the leaves of the plant; it is initially light green, turning red when ripe. It has an acidic taste which usually overwhelms its sweetness."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "classification",
+      "heading": "Scientific classification",
+      "paragraphs": [
+        "Cranberry (Vaccinium macrocarpon) belongs to the family Ericaceae in the order Ericales. Its scientific classification is listed below.",
+        "In some methods of classification, Oxycoccus is regarded as a genus in its own right."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "habitat",
+      "heading": "Habitat and distribution",
+      "paragraphs": [
+        "Cranberries can be found in acidic bogs throughout the cooler regions of the Northern Hemisphere.",
+        "Historically, cranberry beds were constructed in wetlands. Today's cranberry beds are constructed in upland areas with a shallow water table. The topsoil is scraped off to form dykes around the bed perimeter. Clean sand is hauled in and spread to a depth of 10 to 20 centimeters (4 to 8 in). The surface is laser leveled flat to provide even drainage. Beds are frequently drained with socked tile in addition to the perimeter ditch. In addition to making it possible to hold water, the dykes allow equipment to service the beds without driving on the vines. Irrigation equipment is installed in the bed to provide irrigation for vine growth and for spring and autumn frost protection.",
+        "A common misconception about cranberry production is that the beds remain flooded throughout the year. During the growing season cranberry beds are not flooded, but are irrigated regularly to maintain soil moisture. Beds are flooded in the autumn to facilitate harvest and again during the winter to protect against low temperatures. In cold climates like Wisconsin, New England, and eastern Canada, the winter flood typically freezes into ice, while in warmer climates the water remains liquid. When ice forms on the beds, trucks can be driven onto the ice to spread a thin layer of sand to control pests and rejuvenate the vines. Sanding is done every three to five years."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Atlas",
+        "buttonLabel": "Full Habitat & Distribution guide for Cranberry",
+        "url": "https://atlas.plantipedia.org/species/cranberry",
+        "live": false,
+        "summary": "Native range maps, climate suitability zones, soil ecology, and global distribution history for Cranberry."
+      }
+    },
+    {
+      "id": "uses",
+      "heading": "Uses and importance",
+      "paragraphs": [
+        "In 2024, world production of cranberry was 621,495 tonnes, with the United States (65%) and Canada (34%) together accounting for 99% of the total. Wisconsin (59% of US production) and Quebec (60% of Canadian production) are the largest producers of cranberries in the two countries, respectively. Cranberries are also a major commercial crop in Massachusetts, New Jersey, Oregon, and Washington, as well as in the Canadian province of British Columbia (33% of Canadian production).",
+        "Raw cranberries are 87% water, 12% carbohydrates, and contain negligible protein and fat (table). In a reference amount of 100 g (3.5 oz), raw cranberries supply 46 calories and moderate levels of vitamin C, dietary fiber, and the dietary mineral manganese (each with 16% of its Daily Value), while other micronutrients are low in content (table)."
+      ],
+      "bullets": [
+        "Dried cranberries are commonly sweetened by adding sucrose with up to 17 times of their natural sugar content.",
+        "The drying process also eliminates vitamin C content.",
+        "As fresh cranberries are hard, sour, and bitter, about 95% of cranberries are processed and used to make cranberry juice and sauce.",
+        "They are also sold dried and sweetened.",
+        "Cranberry juice is usually sweetened or blended with other fruit juices to reduce its natural tartness."
+      ],
+      "topicLink": {
+        "siteName": "Herbal & Uses",
+        "buttonLabel": "Full Uses & Ethnobotany article on Cranberry",
+        "url": "https://uses.plantipedia.org/species/cranberry",
+        "live": false,
+        "summary": "Cultural history, horticultural roles, documented traditional uses, and practical safety guidance for Cranberry."
+      }
+    },
+    {
+      "id": "cultivation",
+      "heading": "Cultivation and care",
+      "paragraphs": [
+        "American Revolutionary War veteran Henry Hall first cultivated cranberries in the Cape Cod town of Dennis around 1816. In the 1820s, Hall was shipping cranberries to New York City and Boston from which shipments were also sent to Europe. In 1843, Eli Howes planted his own crop of cranberries on Cape Cod, using the \"Howes\" variety. In 1847, Cyrus Cahoon planted a crop of \"Early Black\" variety near Pleasant Lake, Harwich, Massachusetts.",
+        "By 1900, 8,700 hectares (21,500 acres) were under cultivation in the New England region. In 2021, the total output of cranberries harvested in the United States was 360,000 metric tons (790 million pounds), with Wisconsin as the largest state producer (59% of total), followed by Massachusetts, New Jersey, and Oregon."
+      ],
+      "bullets": [
+        "Cranberries have had two major breeding events.",
+        "The first occurred in the 1920s, with aims to create a crop that was more insect-resistant, specifically to blunt-nosed leafhopper (Limotettix vaccinii), the vector of a phytoplasma that causes cranberry false blossom disease.",
+        "This resulted in cultivars such as \"Stevens\" and \"Franklin\".",
+        "As such, cultivars like \"Howes\" tend to be more susceptible to insects than \"Stevens\".",
+        "However, with the introduction of many broad-spectrum pesticides in the 1940s and 1950s, breeders eventually stopped breeding for pest resistance."
+      ],
+      "topicLink": {
+        "siteName": "Plantipedia Grow",
+        "buttonLabel": "Full Cultivation & Care guide for Cranberry",
+        "url": "https://grow.plantipedia.org/species/cranberry",
+        "live": false,
+        "summary": "Detailed watering cadence, soil recipes, fertilizer schedules, pruning calendars, and propagation methods for Cranberry."
+      }
+    },
+    {
+      "id": "facts",
+      "heading": "Interesting facts",
+      "paragraphs": [],
+      "bullets": [
+        "The name cranberry derives from the Middle Low German kraanbere (English translation, craneberry), first named as cranberry in English by the missionary John Eliot in 1647.",
+        "Around 1694, German and Dutch colonists in New England used the word, cranberry, to represent the expanding flower, stem, calyx, and petals resembling the neck, head, and bill of a crane.",
+        "The traditional English name for the plant more common in Europe, Vaccinium oxycoccos, fenberry, originated from plants with small red berries found growing in fen (marsh) lands of England.",
+        "In North America, the Narragansett people of the Algonquian nation in the regions of New England appeared to be using cranberries in pemmican for food and for dye.",
+        "Calling the red berries sasemineash, the Narragansett people may have introduced cranberries to colonists in Massachusetts."
+      ]
+    }
+  ],
+  "relatedSlugs": [
+    "rambutan",
+    "soursop",
+    "yuzu"
+  ]
+}

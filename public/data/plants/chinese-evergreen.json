@@ -1,0 +1,117 @@
+{
+  "schemaVersion": "2.0",
+  "slug": "chinese-evergreen",
+  "legacyId": 469,
+  "status": "published",
+  "inMyGarden": false,
+  "updatedAt": "2027-01-01",
+  "names": {
+    "common": "Chinese Evergreen",
+    "scientific": "Aglaonema commutatum",
+    "synonyms": [
+      "silver evergreen"
+    ]
+  },
+  "classification": {
+    "Kingdom": "Plantae",
+    "Clade": "Monocots",
+    "Order": "Alismatales",
+    "Family": "Araceae",
+    "Genus": "Aglaonema",
+    "Species": "Aglaonema commutatum"
+  },
+  "category": "Indoor Plant",
+  "groups": [
+    "indoor-climbers"
+  ],
+  "featured": false,
+  "summary": "Aglaonema is a genus of flowering plants in the arum family, Araceae. They are native to tropical and subtropical regions of Asia and New Guinea.",
+  "theme": {
+    "accent": "#0f766e",
+    "surface": "#effaf8",
+    "ink": "#073c38"
+  },
+  "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Aglaonema_commutatum%2C_Botanischer_Garten_Dresden_%282%29.jpg/960px-Aglaonema_commutatum%2C_Botanischer_Garten_Dresden_%282%29.jpg",
+  "images": [
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Aglaonema_commutatum_kz1.jpg/960px-Aglaonema_commutatum_kz1.jpg",
+      "alt": "Chinese Evergreen (Aglaonema commutatum) — Aglaonema commutatum kz1",
+      "caption": "Aglaonema commutatum kz1"
+    },
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/0/07/Aglaonema_commutatum2.jpg",
+      "alt": "Chinese Evergreen (Aglaonema commutatum) — Aglaonema commutatum2",
+      "caption": "Aglaonema commutatum2"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Starr_070906-8788_Aglaonema_commutatum_crop.jpg/960px-Starr_070906-8788_Aglaonema_commutatum_crop.jpg",
+      "alt": "Chinese Evergreen (Aglaonema commutatum) — Aglaonema commutatum crop",
+      "caption": "Aglaonema commutatum crop"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/%E7%99%BD%E9%A6%AC%E7%B2%97%E8%82%8B%E8%8D%89_Aglaonema_commutatum_%27White_Tip%27_-%E9%A6%99%E6%B8%AF%E5%85%AC%E5%9C%92_Hong_Kong_Park-_%2814599546520%29.jpg/960px-%E7%99%BD%E9%A6%AC%E7%B2%97%E8%82%8B%E8%8D%89_Aglaonema_commutatum_%27White_Tip%27_-%E9%A6%99%E6%B8%AF%E5%85%AC%E5%9C%92_Hong_Kong_Park-_%2814599546520%29.jpg",
+      "alt": "Chinese Evergreen (Aglaonema commutatum) — 白馬粗肋草 Aglaonema commutatum 'White Tip' -香港公園 Hong Kong Park-",
+      "caption": "白馬粗肋草 Aglaonema commutatum 'White Tip' -香港公園 Hong Kong Park-"
+    }
+  ],
+  "quickFacts": {
+    "Family": "Araceae",
+    "Plant type": "Ornamental foliage plant",
+    "Native range": "Tropical and subtropical regions of Asia and New Guinea",
+    "Genus": "Aglaonema",
+    "Scientific name": "Aglaonema commutatum",
+    "Known aliases": "silver evergreen"
+  },
+  "sections": [
+    {
+      "id": "introduction",
+      "heading": "Introduction",
+      "paragraphs": [
+        "Aglaonema is a genus of flowering plants in the arum family, Araceae. They are native to tropical and subtropical regions of Asia and New Guinea. They are known commonly as Chinese evergreens."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "description",
+      "heading": "Botanical description",
+      "paragraphs": [
+        "These are evergreen perennials with stems growing erect or decumbent and creeping. Stems that grow along the ground may root at the nodes. There is generally a crown of wide leaf blades which in wild species are often variegated with silver and green coloration. The inflorescence bears unisexual flowers in a spadix, with a short zone of female flowers near the base and a wider zone of male flowers nearer the tip. The fruit is a fleshy berry that ripens red. The fruit is a thin layer covering one large seed.",
+        "Plants of the genus are native to humid, shady tropical forest habitat."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "classification",
+      "heading": "Scientific classification",
+      "paragraphs": [
+        "Chinese Evergreen (Aglaonema commutatum) belongs to the family Araceae in the order Alismatales. Its scientific classification is listed below."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "uses",
+      "heading": "Uses and importance",
+      "paragraphs": [
+        "Aglaonema have been grown as luck-bringing ornamental plants in Asia for centuries. They were introduced to the West in 1885, when they were first brought to the Royal Botanic Gardens, Kew. They have been cultivated, hybridized, and bred into a wide array of cultivars. They live in low-light conditions and are popular houseplants.",
+        "This mainly tropical genus is known for its intolerance of cold temperatures. Chilling injury can begin at 15 °C (59 °F). The injury manifests in dark, greasy-looking patches on the foliage."
+      ],
+      "bullets": [
+        "Cultivars have been selected for their shape and size, and especially for the color and pattern of the leaves.",
+        "Many have white or cream-colored stems.",
+        "Some have also been developed to tolerate colder temperatures.",
+        "The most common cultivar is 'Silver Queen', which has gained the Royal Horticultural Society's Award of Garden Merit.",
+        "Most propagation of Aglaonema is done with cuttings and by dividing the basal shoots."
+      ],
+      "topicLink": {
+        "siteName": "Herbal & Uses",
+        "buttonLabel": "Full Uses & Ethnobotany article on Chinese Evergreen",
+        "url": "https://uses.plantipedia.org/species/chinese-evergreen",
+        "live": false,
+        "summary": "Cultural history, horticultural roles, documented traditional uses, and practical safety guidance for Chinese Evergreen."
+      }
+    }
+  ],
+  "relatedSlugs": [
+    "zebra-plant"
+  ]
+}

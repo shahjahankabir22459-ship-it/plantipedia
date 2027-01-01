@@ -1,0 +1,161 @@
+{
+  "schemaVersion": "2.0",
+  "slug": "european-larch",
+  "legacyId": 311,
+  "status": "published",
+  "inMyGarden": false,
+  "updatedAt": "2027-01-01",
+  "names": {
+    "common": "European Larch",
+    "scientific": "Larix decidua",
+    "synonyms": [
+      "common larch"
+    ]
+  },
+  "classification": {
+    "Kingdom": "Plantae",
+    "Clade": "Gymnosperms",
+    "Order": "Pinales",
+    "Family": "Pinaceae",
+    "Genus": "Larix",
+    "Species": "Larix decidua"
+  },
+  "category": "Tree",
+  "groups": [
+    "trees-palms"
+  ],
+  "featured": false,
+  "summary": "Larix decidua, the European larch, is a species of larch native to the mountains of central Europe, in the Alps and Carpathian Mountains, with small disjunct lowland populations in northern Poland.",
+  "theme": {
+    "accent": "#166534",
+    "surface": "#edf7f0",
+    "ink": "#0c3b1e"
+  },
+  "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/L%27A_de_Bran%2C_%281798_m%29_Val_d%27Anniviers._Europese_larix_%28Larix_decidua%29_01.JPG/960px-L%27A_de_Bran%2C_%281798_m%29_Val_d%27Anniviers._Europese_larix_%28Larix_decidua%29_01.JPG",
+  "images": [
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Bergtocht_van_Peio_Paese_naar_Lago_Covel_in_het_Nationaal_park_Stelvio_%28Itali%C3%AB%29._Wond_van_een_afgebroken_tak._Europese_larix_%28Larix_decidua%29_02.jpg/960px-Bergtocht_van_Peio_Paese_naar_Lago_Covel_in_het_Nationaal_park_Stelvio_%28Itali%C3%AB%29._Wond_van_een_afgebroken_tak._Europese_larix_%28Larix_decidua%29_02.jpg",
+      "alt": "European Larch (Larix decidua) — Bergtocht van Peio Paese naar Lago Covel in het Nationaal park Stelvio (Ita…",
+      "caption": "Bergtocht van Peio Paese naar Lago Covel in het Nationaal park Stelvio (Ita…"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Siskin_eating_European_Larch_seeds_%2827476733%29.jpg/960px-Siskin_eating_European_Larch_seeds_%2827476733%29.jpg",
+      "alt": "European Larch (Larix decidua) — Siskin eating European Larch seeds",
+      "caption": "Siskin eating European Larch seeds"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Alpine_European_Larch_flowering_-_Larix_decidua_var._decidua.jpg/960px-Alpine_European_Larch_flowering_-_Larix_decidua_var._decidua.jpg",
+      "alt": "European Larch (Larix decidua) — Alpine European Larch flowering - Larix decidua var. decidua",
+      "caption": "Alpine European Larch flowering - Larix decidua var. decidua"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Larix-decidua_0088_S.jpg/960px-Larix-decidua_0088_S.jpg",
+      "alt": "European Larch (Larix decidua) — Larix-decidua 0088",
+      "caption": "Larix-decidua 0088"
+    }
+  ],
+  "quickFacts": {
+    "Family": "Pinaceae",
+    "Plant type": "Woody tree",
+    "Native range": "Mountains of central Europe, in the Alps and Carpathian Mountains",
+    "Genus": "Larix",
+    "Scientific name": "Larix decidua",
+    "Known aliases": "common larch"
+  },
+  "sections": [
+    {
+      "id": "introduction",
+      "heading": "Introduction",
+      "paragraphs": [
+        "Larix decidua, the European larch, is a species of larch native to the mountains of central Europe, in the Alps and Carpathian Mountains, with small disjunct lowland populations in northern Poland. Its life span has been confirmed to be close to 1000 years, with ages of around 2000 years likely."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "description",
+      "heading": "Botanical description",
+      "paragraphs": [
+        "Larix decidua is a medium-size to large deciduous coniferous tree reaching 25–45 metres (82–148 ft) tall, with a trunk up to 1.5 metres (5 ft) diameter (exceptionally, to 53.8 metres (176 ft 6 in) and 11.20 m girth (3.56 m diameter). The crown is conic when young, becoming broad and often irregular with age; the main branches are level to upswept, with the side branches often pendulous. The shoots are dimorphic, with growth divided into long shoots (typically 10–50 cm (4–20 in) long) and bearing several buds, and short shoots only 1–2 mm long with only a single bud. The leaves are needle-like, light green, 2–4 centimetres (3⁄4–1+5⁄8 in) long which turn bright yellow before they fall in the autumn, leaving the pale yellow-buff shoots bare until the next spring.",
+        "The cones are erect, ovoid-conic, 2–6 centimetres (3⁄4–2+3⁄8 in) long, with 10-90 erect or slightly incurved (not reflexed) seed scales; they are bright pinkish-red at pollination, then green variably flushed red to purplish when immature, and turn brown and opening to release the seeds when mature, 4–6 months after pollination. The old cones commonly remain on the tree for many years, turning dull grey-black.",
+        "It is very cold tolerant, able to survive winter temperatures down to at least −50 °C (−58 °F), and is among the tree line trees in the Alps, reaching 2,400 m (7,900 ft) altitude, though most abundant from 1,000–2,000 m (3,300–6,600 ft). It only grows on well-drained soils, avoiding waterlogged ground and is not shade tolerant.",
+        "It is closely related to Siberian larch Larix sibirica and similar in morphology; the two are best distinguished by the dense pubescence on the cone scales of L. sibirica, compared to the glabrous or only thinly pubescent cone scales of L. decidua."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "classification",
+      "heading": "Scientific classification",
+      "paragraphs": [
+        "European Larch (Larix decidua) belongs to the family Pinaceae in the order Pinales. Its scientific classification is listed below."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "habitat",
+      "heading": "Habitat and distribution",
+      "paragraphs": [
+        "In New Zealand, Larix decidua is classed as a wilding conifer, an invasive species which spreads into the high country, where it had been planted by the New Zealand Forest Service for erosion control."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Atlas",
+        "buttonLabel": "Full Habitat & Distribution guide for European Larch",
+        "url": "https://atlas.plantipedia.org/species/european-larch",
+        "live": false,
+        "summary": "Native range maps, climate suitability zones, soil ecology, and global distribution history for European Larch."
+      }
+    },
+    {
+      "id": "ecology",
+      "heading": "Ecology and reproduction",
+      "paragraphs": [
+        "The seeds are an important food for some birds, notably siskin, redpoll, and citril finch, while the buds and immature cones are eaten by capercaillie.",
+        "Larch needles (including L. decidua and L. sibirica) are the only known food for caterpillars of the case-bearer moth Coleophora sibiricella; its cone scales are used as food by the caterpillars of the tortrix moth Cydia illutana.",
+        "It is susceptible to larch canker Lachnellula willkommii."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Origins",
+        "buttonLabel": "Explore Evolution & Ecology of European Larch",
+        "url": "https://shahjahankabir22459-ship-it.github.io/plantipedia-origin/",
+        "live": true,
+        "summary": "Pollination relationships, ecological niches, and the deep evolutionary story connecting European Larch to early plant lineages."
+      }
+    },
+    {
+      "id": "uses",
+      "heading": "Uses and importance",
+      "paragraphs": [
+        "The wood is tough and durable, but also flexible in thin strips, and is particularly valued for yacht building; wood used for this, known as 'boatskin larch', must be free of knots, and can only be obtained from old trees that were pruned when young to remove side branches. Small larch poles are widely used for rustic fencing.",
+        "Because of its fast juvenile growth and its pioneer character, larch has found numerous applications in forestry and agroforestry. It is used as a 'preparatory species' to afforest open land, abandoned farmland or disturbed land, and as a 'nurse species' prior to the introduction of more demanding species."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Herbal & Uses",
+        "buttonLabel": "Full Uses & Ethnobotany article on European Larch",
+        "url": "https://uses.plantipedia.org/species/european-larch",
+        "live": false,
+        "summary": "Cultural history, horticultural roles, documented traditional uses, and practical safety guidance for European Larch."
+      }
+    },
+    {
+      "id": "cultivation",
+      "heading": "Cultivation and care",
+      "paragraphs": [
+        "Larix decidua is widely cultivated as an ornamental tree for planting in gardens and parks. It was first cultivated in Britain in or shortly before 1629. John Evelyn encouraged its wider planting and use. Three successive Dukes of Atholl planted it widely and the fourth Duke wrote \"Observations on Larch\" in 1807 further encouraged its cultivation, which he practiced on a large scale. One of the larches planted by the second Duke of Atholl at Dunkeld in 1737 is still standing, as are two slightly older specimens planted in 1725 at Kailzie, near Peebles in southern Scotland.",
+        "European larch is now widely naturalised in northern Europe, including Britain, Scandinavia, and in Germany north of its native range. It is also widely cultivated in southern Canada and the northeastern United States, and is naturalised in Maine, Michigan, New York, Pennsylvania, Connecticut, New Hampshire, Vermont, and Rhode Island. In the northern Appalachian Mountains it is often used for the reforestation of surface mines. European larch can grow on drier soils and tolerate warmer climates than tamarack (Larix laricina) or Siberian larch (Larix sibirica), being better suited to non-boreal climates."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Grow",
+        "buttonLabel": "Full Cultivation & Care guide for European Larch",
+        "url": "https://grow.plantipedia.org/species/european-larch",
+        "live": false,
+        "summary": "Detailed watering cadence, soil recipes, fertilizer schedules, pruning calendars, and propagation methods for European Larch."
+      }
+    }
+  ],
+  "relatedSlugs": [
+    "ash-tree"
+  ]
+}

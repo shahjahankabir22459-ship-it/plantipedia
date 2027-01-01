@@ -1,0 +1,171 @@
+{
+  "schemaVersion": "2.0",
+  "slug": "durian",
+  "legacyId": 238,
+  "status": "published",
+  "inMyGarden": false,
+  "updatedAt": "2027-01-01",
+  "names": {
+    "common": "Durian",
+    "scientific": "Durio zibethinus",
+    "synonyms": [
+      "king of fruits"
+    ]
+  },
+  "classification": {
+    "Kingdom": "Plantae",
+    "Clade": "Eudicots",
+    "Order": "Malvales",
+    "Family": "Malvaceae",
+    "Genus": "Durio",
+    "Species": "Durio zibethinus"
+  },
+  "category": "Fruit Tree",
+  "groups": [
+    "fruit-plants",
+    "trees-palms"
+  ],
+  "featured": false,
+  "summary": "The durian is the edible fruit of trees in the genus Durio, most often applying to those of Durio zibethinus, the only species available on the international market. Other species are sold in their local regions.",
+  "theme": {
+    "accent": "#c26b0c",
+    "surface": "#fef5e8",
+    "ink": "#5c2f05"
+  },
+  "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/201906_Durian_vendor_in_Forest_City%2C_Johor%2C_Malaysia_%28cropped%29.jpg/960px-201906_Durian_vendor_in_Forest_City%2C_Johor%2C_Malaysia_%28cropped%29.jpg",
+  "images": [
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/4SeasonsDurians22102009-02_%284034657521%29.jpg/960px-4SeasonsDurians22102009-02_%284034657521%29.jpg",
+      "alt": "Durian (Durio zibethinus) — 4Seasons Durians22102009-02",
+      "caption": "4Seasons Durians22102009-02"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Durian_Gelato.JPG/960px-Durian_Gelato.JPG",
+      "alt": "Durian (Durio zibethinus) — Durian Gelato",
+      "caption": "Durian Gelato"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Durian_at_Magsaysay_Park.jpg/960px-Durian_at_Magsaysay_Park.jpg",
+      "alt": "Durian (Durio zibethinus) — Durian at Magsaysay Park",
+      "caption": "Durian at Magsaysay Park"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Durian_candy_%28Durian_pastillas%29_-_Philippines_001_%283%29_01.jpg/960px-Durian_candy_%28Durian_pastillas%29_-_Philippines_001_%283%29_01.jpg",
+      "alt": "Durian (Durio zibethinus) — Durian candy (Durian pastillas) - Philippines 001",
+      "caption": "Durian candy (Durian pastillas) - Philippines 001"
+    }
+  ],
+  "quickFacts": {
+    "Family": "Malvaceae",
+    "Plant type": "Fruit-bearing tree",
+    "Genus": "Durio",
+    "Scientific name": "Durio zibethinus",
+    "Known aliases": "king of fruits"
+  },
+  "sections": [
+    {
+      "id": "introduction",
+      "heading": "Introduction",
+      "paragraphs": [
+        "The durian is the edible fruit of trees in the genus Durio, most often applying to those of Durio zibethinus, the only species available on the international market. Other species are sold in their local regions.",
+        "Known in some regions as the \"king of fruits\", the durian is distinctive for its large size, strong odour, and thorn-covered rind. The fruit can grow as large as 30 cm (12 in) long and 15 cm (6 in) in diameter, and it typically weighs 1 to 3 kg (2 to 7 lb). Its shape ranges from oblong to round, the colour of its husk from green to brown, and its flesh from pale yellow to red, depending on the species. The flavour of the flesh is complex with savoury notes. The texture is creamy and pudding-like.",
+        "Some people regard the durian as having a pleasantly sweet fragrance, whereas many others find the aroma overpowering and unpleasant. The persistence of its strong odour, which may linger for several days, has led some hotels and public transportation services in Southeast Asia, such as in Singapore and Bangkok, to ban the fruit. The flesh can be consumed at various stages of ripeness, and it is used to flavour a wide variety of sweet desserts and savoury dishes in Southeast Asian cuisines. The seeds can be eaten when cooked."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "description",
+      "heading": "Botanical description",
+      "paragraphs": [
+        "Durian trees are large, growing to 25–50 metres (80–165 feet) in height depending on the species. The leaves are evergreen, elliptic to oblong and 10–18 centimetres (4–7 inches) long. The flowers are produced in three to thirty clusters together on large branches and directly on the trunk, with each flower having a calyx (sepals) and five (rarely four or six) petals. Durian trees have one or two flowering and fruiting periods per year, although the timing varies depending on the species, cultivars, and localities. Durian flowers are large and feathery, with copious nectar; they give off a heavy, sour, buttery odour. These features are typical of flowers pollinated by certain species of bats that eat nectar and pollen.",
+        "A typical durian tree can bear fruit after four or five years. The fruit can hang from any branch, and matures roughly three months after pollination. The fruit can grow up to 30 cm (12 in) long and 15 cm (6 in) in diameter, and typically weighs 1 to 3 kilograms (2–7 lb). Its shape ranges from oblong to round, the colour of its husk green to brown, and its flesh pale-yellow to red, depending on the species. Among the thirty known species of Durio, eight produce edible fruits: D. zibethinus, D. dulcis, D. graveolens, D. kutejensis, D. lowianus, D. macrantha, D. oxleyanus and D. testudinarius."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "classification",
+      "heading": "Scientific classification",
+      "paragraphs": [
+        "Durian (Durio zibethinus) belongs to the family Malvaceae in the order Malvales. Its scientific classification is listed below.",
+        "The origin of the durian is thought to be in the region of Borneo and Sumatra, with wild trees in the Malay Peninsula and orchards commonly cultivated in a wide region from India to New Guinea. Four hundred years ago, it was traded across present-day Myanmar and was actively cultivated especially in Thailand and South Vietnam."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "ecology",
+      "heading": "Ecology and reproduction",
+      "paragraphs": [
+        "Durians can be pollinated by bats (the cave nectar bat Eonycteris spelaea, the lesser short-nosed fruit bat Cynopterus brachyotis, and the large flying fox, Pteropus vampyrus). Two species, D. grandiflorus and D. oblongus, are pollinated by spiderhunter birds (Nectariniidae), while D. kutejensis is pollinated by giant honey bees and birds as well as by bats. Some scientists have hypothesised that the development of monothecate anthers and larger flowers (compared with those of the remaining genera in Durioneae) in the clade consisting of Durio, Boschia, and Cullenia was in conjunction with a transition from beetle pollination to vertebrate pollination."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Origins",
+        "buttonLabel": "Explore Evolution & Ecology of Durian",
+        "url": "https://shahjahankabir22459-ship-it.github.io/plantipedia-origin/",
+        "live": true,
+        "summary": "Pollination relationships, ecological niches, and the deep evolutionary story connecting Durian to early plant lineages."
+      }
+    },
+    {
+      "id": "uses",
+      "heading": "Uses and importance",
+      "paragraphs": [
+        "Hundreds of phytochemicals are responsible for durian flavour and aroma. They include diverse volatile compounds, such as esters, ketones, alcohols (primarily ethanol), and organosulfur compounds. Ethyl 2-methylbutanoate had the highest content among esters in a study of several varieties. Sugar content, primarily sucrose, has a range of 8–20% among different durian varieties. Durian flesh contains diverse polyphenols, especially myricetin, and various carotenoids, including a rich content of beta-carotene.",
+        "People in Southeast Asia with frequent exposures to durian are able to easily distinguish the sweet-like scent of its ketones and esters from rotten or putrescine odours which are from volatile amines and fatty acids. Some individuals are unable to differentiate these smells and find this fruit noxious, whereas others find it pleasant and appealing."
+      ],
+      "bullets": [
+        "This strong odour can be detected half a mile away by animals, thus luring them.",
+        "In addition, the fruit is highly appetising to diverse animals, including black hornbills, squirrels, mouse deer, wild boars, sun bears, viverrids, orangutans, elephants, crab-eating macaques, and even carnivorous tigers.",
+        "In Thailand, durians are eaten fresh with sweet sticky rice, and blocks of durian paste are sold in the markets, though much of the paste has pumpkin as an adulterant.",
+        "Unripe durians are cooked as a vegetable, except in the Philippines, where all uses are sweet rather than savoury.",
+        "Malaysians make both sugared and salted preserves from durian."
+      ],
+      "topicLink": {
+        "siteName": "Herbal & Uses",
+        "buttonLabel": "Full Uses & Ethnobotany article on Durian",
+        "url": "https://uses.plantipedia.org/species/durian",
+        "live": false,
+        "summary": "Cultural history, horticultural roles, documented traditional uses, and practical safety guidance for Durian."
+      }
+    },
+    {
+      "id": "cultivation",
+      "heading": "Cultivation and care",
+      "paragraphs": [
+        "D. zibethinus is the only species commercially cultivated on a large scale and available outside its native region.",
+        "In 2018, Thailand was ranked the world's number one exporter of durians, producing around 700,000 tonnes of durians per year, 400,000 tonnes of which are exported to mainland China and Hong Kong. Chantaburi in Thailand holds the World Durian Festival in early May each year. This single province is responsible for half of the durian production of Thailand. The Davao Region is the top producer of the fruit in the Philippines, producing 60% of the country's total."
+      ],
+      "bullets": [
+        "In Brunei, consumers prefer D. graveolens, D. kutejensis, and D. oxleyanus.",
+        "These species constitute a genetically diverse crop source.",
+        "The durian was introduced into Australia in the early 1960s, and clonal material followed in 1975.",
+        "Over thirty clones of D. zibethinus and six other Durio species have been subsequently introduced into Australia.",
+        "The durian was introduced to the Hawaiian islands through a gift by Chulalongkorn to King Kalākaua while the latter stopped by Bangkok during his 1881 world diplomatic tour."
+      ],
+      "topicLink": {
+        "siteName": "Plantipedia Grow",
+        "buttonLabel": "Full Cultivation & Care guide for Durian",
+        "url": "https://grow.plantipedia.org/species/durian",
+        "live": false,
+        "summary": "Detailed watering cadence, soil recipes, fertilizer schedules, pruning calendars, and propagation methods for Durian."
+      }
+    },
+    {
+      "id": "facts",
+      "heading": "Interesting facts",
+      "paragraphs": [],
+      "bullets": [
+        "The name durian is derived from the Malay word duri 'thorn', a reference to the numerous prickly thorns on the fruit's rind, combined with the noun-building suffix -an.",
+        "The Oxford English Dictionary first cites the word from a 1588 translation of Juan González de Mendoza's Historie of the Great and Mightie Kingdome of China.",
+        "Variant spellings, largely historical, include durion, duryoen, duroyen, durean, and dorian.",
+        "The species name of the type species, Durio zibethinus, refers either to the Italian zibetto 'civet' or specifically the Indian civet, Viverra zibetha.",
+        "There is disagreement over whether the name, bestowed by Carl Linnaeus, alludes to civets being fond of the durian, or whether strong pungent odour of the fruit reminded people of the smell of the animal."
+      ]
+    }
+  ],
+  "relatedSlugs": [
+    "strawberry",
+    "ackee",
+    "barbados-cherry"
+  ]
+}

@@ -1,0 +1,159 @@
+{
+  "schemaVersion": "2.0",
+  "slug": "alder",
+  "legacyId": 283,
+  "status": "published",
+  "inMyGarden": false,
+  "updatedAt": "2027-01-01",
+  "names": {
+    "common": "Alder",
+    "scientific": "Alnus glutinosa",
+    "synonyms": [
+      "common alder",
+      "black alder"
+    ]
+  },
+  "classification": {
+    "Kingdom": "Plantae",
+    "Clade": "Eudicots",
+    "Order": "Fagales",
+    "Family": "Betulaceae",
+    "Genus": "Alnus",
+    "Species": "Alnus glutinosa"
+  },
+  "category": "Tree",
+  "groups": [
+    "trees-palms"
+  ],
+  "featured": false,
+  "summary": "Alnus glutinosa, the common alder, black alder, European alder, European black alder, or just alder, is a species of tree in the family Betulaceae, native to most of Europe, southwest Asia and northern Africa.",
+  "theme": {
+    "accent": "#166534",
+    "surface": "#edf7f0",
+    "ink": "#0c3b1e"
+  },
+  "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/20120904Alnus_glutinosa14.jpg/960px-20120904Alnus_glutinosa14.jpg",
+  "images": [
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/20120904Alnus_glutinosa16.jpg/960px-20120904Alnus_glutinosa16.jpg",
+      "alt": "Alder (Alnus glutinosa) — 20120904Alnus glutinosa16",
+      "caption": "20120904Alnus glutinosa16"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Alder_nodules2.JPG/960px-Alder_nodules2.JPG",
+      "alt": "Alder (Alnus glutinosa) — Alder nodules2",
+      "caption": "Alder nodules2"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Alnus_glutinosa%2C_Munkholmen.jpg/960px-Alnus_glutinosa%2C_Munkholmen.jpg",
+      "alt": "Alder (Alnus glutinosa) — Alnus glutinosa, Munkholmen",
+      "caption": "Alnus glutinosa, Munkholmen"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/Alnus_glutinosa_MHNT.BOT.2004.0.10a.jpg/960px-Alnus_glutinosa_MHNT.BOT.2004.0.10a.jpg",
+      "alt": "Alder (Alnus glutinosa) — Alnus glutinosa MHNT.BOT.2004.0.10a",
+      "caption": "Alnus glutinosa MHNT.BOT.2004.0.10a"
+    }
+  ],
+  "quickFacts": {
+    "Family": "Betulaceae",
+    "Plant type": "Woody tree",
+    "Native range": "Almost the whole of continental Europe (except for both the extre",
+    "Genus": "Alnus",
+    "Scientific name": "Alnus glutinosa",
+    "Known aliases": "common alder, black alder"
+  },
+  "sections": [
+    {
+      "id": "introduction",
+      "heading": "Introduction",
+      "paragraphs": [
+        "Alnus glutinosa, the common alder, black alder, European alder, European black alder, or just alder, is a species of tree in the family Betulaceae, native to most of Europe, southwest Asia and northern Africa. It thrives in wet locations where its association with the bacterium Frankia alni enables it to grow in poor quality soils. It is a medium-sized, short-lived tree growing to a height of up to 30 metres (98 feet). It has short-stalked rounded leaves and separate male and female flowers in the form of catkins. The small, rounded fruits are cone-like and the seeds are dispersed by wind and water.",
+        "The common alder provides food and shelter for wildlife, with a number of insects, lichens and fungi being completely dependent on the tree. It is a pioneer species, colonising vacant land and forming mixed forests as other trees appear in its wake. Eventually common alder dies out of woodlands because the seedlings need more light than is available on the forest floor. Its more usual habitat is forest edges, swamps and riverside corridors. The timber has been used in underwater foundations and for manufacture of paper and fibreboard, for smoking foods, for joinery, turnery and carving."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "description",
+      "heading": "Botanical description",
+      "paragraphs": [
+        "A. glutinosa is a tree that thrives in moist soils, and grows under favourable circumstances to a height of 20 to 30 metres (66 to 98 feet) and exceptionally up to 37 m (121 ft). Young trees have an upright habit of growth with a main axial stem but older trees develop an arched crown with crooked branches. The base of the trunk produces adventitious roots which grow down to the soil and may appear to be propping the trunk up. The bark of young trees is smooth, glossy and greenish-brown while in older trees it is dark grey and fissured. The branches are smooth and somewhat sticky, being scattered with resinous warts.",
+        "The leaves of the common alder are short-stalked, rounded, up to 10 centimetres (4 inches) long with a slightly wedge-shaped base and a wavy, serrated margin. They have a glossy dark green upper surface and paler green underside with rusty-brown hairs in the angles of the veins. As with some other trees growing near water, the common alder keeps its leaves longer than do trees in drier situations, and the leaves remain green late into the autumn. As the Latin name glutinosa implies, the buds and young leaves are sticky with a resinous gum.",
+        "The species is monoecious and the flowers are wind-pollinated; the slender cylindrical male catkins are pendulous, reddish in colour and 5 to 10 cm (2 to 4 in) long; the female flowers are upright, broad and green, with short stalks. During the autumn they become dark brown to black in colour, hard, somewhat woody, and superficially similar to small conifer cones. They last through the winter and the small winged seeds are mostly scattered the following spring. The seeds are flattened reddish-brown nuts edged with webbing filled with pockets of air. This enables them to float for about a month which allows the seed to disperse widely.",
+        "Unlike some other species of tree, common alders do not produce shade leaves. The respiration rate of shaded foliage is the same as well-lit leaves but the rate of assimilation is lower. This means that as a tree in woodland grows taller, the lower branches die and soon decay, leaving a small crown and unbranched trunk."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "classification",
+      "heading": "Scientific classification",
+      "paragraphs": [
+        "Alder (Alnus glutinosa) belongs to the family Betulaceae in the order Fagales. Its scientific classification is listed below.",
+        "A. glutinosa was first described by Carl Linnaeus in 1753, as one of two varieties of alder (the other being Alnus incana), which he regarded as a single species Betula alnus. In 1785, Jean-Baptiste Lamarck treated it as a full species under the name Betula glutinosa. Its present scientific name is due to Joseph Gaertner, who in 1791 accepted the separation of alders from birches, and transferred the species to Alnus. The epithet glutinosa means \"sticky\", referring particularly to the young shoots."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "habitat",
+      "heading": "Habitat and distribution",
+      "paragraphs": [
+        "The common alder is native to almost the whole of continental Europe (except for both the extreme north and south) as well as the United Kingdom and Ireland. In Asia its range includes Turkey, Iran and Kazakhstan, and in Africa it is found in Tunisia, Algeria and Morocco. It is naturalised in the Azores. It has been introduced, either by accident or by intent, to Canada, the United States, Chile, South Africa, Australia and New Zealand. Its natural habitat is in moist ground near rivers, ponds and lakes but it can also grow in drier locations and sometimes occurs in mixed woodland and on forest edges.",
+        "It tolerates a range of soil types and grows best at a pH of between 5.5 and 7.2. Because of its association with the nitrogen-fixing bacterium Frankia alni, it can grow in nutrient-poor soils where few other trees thrive.",
+        "European alder does not usually grow in areas where the average daily temperature is below freezing for longer than six months; its range is mainly restricted in Scandinavia, but it also habitats other regions.",
+        "It requires 500 millimeters of rain to fall annually in the southeastern boundary distribution of Eurasia. Although European alder can withstand winter temperatures as low as −54 °C, winter damage causes 80% of young European alder plantings in North Carolina to die back."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Atlas",
+        "buttonLabel": "Full Habitat & Distribution guide for Alder",
+        "url": "https://atlas.plantipedia.org/species/alder",
+        "live": false,
+        "summary": "Native range maps, climate suitability zones, soil ecology, and global distribution history for Alder."
+      }
+    },
+    {
+      "id": "ecology",
+      "heading": "Ecology and reproduction",
+      "paragraphs": [
+        "The common alder is most noted for its symbiotic relationship with the bacterium Frankia alni, which forms nodules on the tree's roots. This bacterium absorbs nitrogen from the air and fixes it in a form available to the tree. In return, the bacterium receives carbon products produced by the tree through photosynthesis. This relationship, which improves the fertility of the soil, has established the common alder as an important pioneer species in ecological succession.",
+        "The common alder is susceptible to Phytophthora alni, a recently evolved species of oomycete plant pathogen probably of hybrid origin. This is the causal agent of phytophthora disease of alder which is causing extensive mortality of the trees in some parts of Europe. The symptoms of this infection include the death of roots and of patches of bark, dark spots near the base of the trunk, yellowing of leaves and in subsequent years, the death of branches and sometimes the whole tree. Taphrina alni is a fungal plant pathogen that causes alder tongue gall, a chemically induced distortion of female catkins. The gall develops on the maturing fruits and produces spores which are carried by the wind to other trees.",
+        "The common alder is important to wildlife all year round and the seeds are a useful winter food for birds. Deer, hares and rabbits feed on the tree, and it provides shelter for pheasants. It shades the water of rivers and streams, moderating the water temperature, and this benefits fish which also find safety among its exposed roots in times of flood. The common alder is the foodplant of the larvae of a number of different butterflies and moths and is associated with over 140 species of plant-eating insect. The tree is also a host to a variety of mosses and lichens which particularly flourish in the humid moist environment of streamside trees."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Origins",
+        "buttonLabel": "Explore Evolution & Ecology of Alder",
+        "url": "https://shahjahankabir22459-ship-it.github.io/plantipedia-origin/",
+        "live": true,
+        "summary": "Pollination relationships, ecological niches, and the deep evolutionary story connecting Alder to early plant lineages."
+      }
+    },
+    {
+      "id": "uses",
+      "heading": "Uses and importance",
+      "paragraphs": [
+        "Pollen from the common alder, along with that from birch and hazel, is one of the many sources of tree pollen allergy. As pollen is often present in the atmosphere at the same time as that of hazel, hornbeam and oak, and they have similar physicochemical properties, it is difficult to separate out their individual effects. In central Europe, these tree pollens are the second most common cause of allergic conditions after grass pollen.",
+        "The common alder is used as a pioneer species and to stabilise river banks, to assist in flood control, to purify water in waterlogged soils and to moderate the temperature and nutrient status of water bodies. It can be grown by itself or in mixed species plantations, and the nitrogen-rich leaves falling to the ground enrich the soil and increase the production of such trees as walnut, Douglas-fir and poplar on poor quality soils. Although the tree can live for up to 160 years, it is best felled for timber at 60 to 70 years before heart rot sets in."
+      ],
+      "bullets": [
+        "On marshy ground it is important as coppice-wood, being cut near the base to encourage the production of straight poles.",
+        "It is capable of enduring clipping as well as marine climatic conditions and may be cultivated as a fast-growing windbreak.",
+        "In woodland natural regeneration is not possible as the seeds need sufficient nutrients, water and light to germinate.",
+        "Such conditions are rarely found at the forest floor and as the forest matures, the alder trees in it die out.",
+        "The species is cultivated as a specimen tree in parks and gardens, and the cultivar 'Imperialis' has gained the Royal Horticultural Society's Award of Garden Merit."
+      ],
+      "topicLink": {
+        "siteName": "Herbal & Uses",
+        "buttonLabel": "Full Uses & Ethnobotany article on Alder",
+        "url": "https://uses.plantipedia.org/species/alder",
+        "live": false,
+        "summary": "Cultural history, horticultural roles, documented traditional uses, and practical safety guidance for Alder."
+      }
+    }
+  ],
+  "relatedSlugs": [
+    "camphor-tree",
+    "cypress",
+    "eucalyptus"
+  ]
+}

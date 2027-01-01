@@ -1,0 +1,131 @@
+{
+  "schemaVersion": "2.0",
+  "slug": "rain-tree",
+  "legacyId": 339,
+  "status": "published",
+  "inMyGarden": false,
+  "updatedAt": "2027-01-01",
+  "names": {
+    "common": "Rain Tree",
+    "scientific": "Samanea saman",
+    "synonyms": [
+      "raintree",
+      "monkey pod"
+    ]
+  },
+  "classification": {
+    "Kingdom": "Plantae",
+    "Clade": "Eudicots",
+    "Order": "Fabales",
+    "Family": "Fabaceae",
+    "Genus": "Samanea",
+    "Species": "Samanea saman"
+  },
+  "category": "Tree",
+  "groups": [
+    "trees-palms"
+  ],
+  "featured": false,
+  "summary": "Samanea saman is a semi-deciduous species of flowering tree in the pea family, Fabaceae, now in the Mimosoid clade and is native to Central and South America. It is often placed in the genus Samanea, which by yet other authors is subsumed in Albizia entirely.",
+  "theme": {
+    "accent": "#166534",
+    "surface": "#edf7f0",
+    "ink": "#0c3b1e"
+  },
+  "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/2021_%E0%B8%95%E0%B9%89%E0%B8%99%E0%B8%88%E0%B8%B2%E0%B8%A1%E0%B8%88%E0%B8%B8%E0%B8%A3%E0%B8%B5%E0%B8%A2%E0%B8%B1%E0%B8%81%E0%B8%A9%E0%B9%8C_%E0%B8%81%E0%B8%B2%E0%B8%8D%E0%B8%88%E0%B8%99%E0%B8%9A%E0%B8%B8%E0%B8%A3%E0%B8%B5_Giant_Samanea_saman_%28CHAMCHURI%29_%40_Kanchanaburi_02.jpg/960px-2021_%E0%B8%95%E0%B9%89%E0%B8%99%E0%B8%88%E0%B8%B2%E0%B8%A1%E0%B8%88%E0%B8%B8%E0%B8%A3%E0%B8%B5%E0%B8%A2%E0%B8%B1%E0%B8%81%E0%B8%A9%E0%B9%8C_%E0%B8%81%E0%B8%B2%E0%B8%8D%E0%B8%88%E0%B8%99%E0%B8%9A%E0%B8%B8%E0%B8%A3%E0%B8%B5_Giant_Samanea_saman_%28CHAMCHURI%29_%40_Kanchanaburi_02.jpg",
+  "images": [
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/8/89/During_falling_leaf_period_Samanea_saman.jpg",
+      "alt": "Rain Tree (Samanea saman) — During falling leaf period Samanea saman",
+      "caption": "During falling leaf period Samanea saman"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Flooded_Albizia_Saman_%28rain_tree%29_in_the_Mekong.jpg/960px-Flooded_Albizia_Saman_%28rain_tree%29_in_the_Mekong.jpg",
+      "alt": "Rain Tree (Samanea saman) — Flooded Albizia Saman (rain tree) in the Mekong",
+      "caption": "Flooded Albizia Saman (rain tree) in the Mekong"
+    },
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/b/b7/Flower_%26_flower_buds-_Samanea_saman_I_IMG_3407.jpg",
+      "alt": "Rain Tree (Samanea saman) — Flower & flower buds- Samanea saman I",
+      "caption": "Flower & flower buds- Samanea saman I"
+    },
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/1/14/RainTree-2019-5-8_21-33-26-01.jpg",
+      "alt": "Rain Tree (Samanea saman) — Rain Tree-2019-5-8 21-33-26-01",
+      "caption": "Rain Tree-2019-5-8 21-33-26-01"
+    }
+  ],
+  "quickFacts": {
+    "Family": "Fabaceae",
+    "Plant type": "Woody tree",
+    "Native range": "Central and South America",
+    "Genus": "Samanea",
+    "Scientific name": "Samanea saman",
+    "Known aliases": "raintree, monkey pod"
+  },
+  "sections": [
+    {
+      "id": "introduction",
+      "heading": "Introduction",
+      "paragraphs": [
+        "Samanea saman is a semi-deciduous species of flowering tree in the pea family, Fabaceae, now in the Mimosoid clade and is native to Central and South America. It is often placed in the genus Samanea, which by yet other authors is subsumed in Albizia entirely.",
+        "Its range extends from Mexico south to Peru and Brazil, but it has been widely introduced to South and Southeast Asia, as well as the Pacific Islands, including Hawaii. It is a well-known tree, rivaled perhaps only by lebbeck and pink siris among its genus. It is well represented in many languages and has numerous local names in its native range; common English names include saman, rain tree and monkeypod (see also § Names below).",
+        "In Cambodia it is colloquially known as the Chankiri Tree (can be written ចន្ទគិរី or ចន្ទ៍គីរី)."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "description",
+      "heading": "Botanical description",
+      "paragraphs": [
+        "The tree has pinkish flowers with white and red stamens, set on heads with around 12–25 flowers per head. These heads may number in the thousands, covering the whole tree.",
+        "The seed pods of the tree are curved and leathery; they contain sticky, edible flesh covering the flat, oval seeds."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "classification",
+      "heading": "Scientific classification",
+      "paragraphs": [
+        "Rain Tree (Samanea saman) belongs to the family Fabaceae in the order Fabales. Its scientific classification is listed below."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "uses",
+      "heading": "Uses and importance",
+      "paragraphs": [
+        "The edible fruit pulp can be made into a beverage that tastes like lemons; the pulp is also an additive to gasoline.",
+        "Its wood shows high chatoyance, and it is used for carving and making furniture."
+      ],
+      "bullets": [
+        "The \"Samanea saman\" tree is one of several types of host plants that allows lac insects (Kerria lacca) infestation.",
+        "The resultant copious sap/insect discharge caused by this insect is a harden material that is subsequently collected and processed into lac/shellac and used in making lacquerware and wood finishes."
+      ],
+      "topicLink": {
+        "siteName": "Herbal & Uses",
+        "buttonLabel": "Full Uses & Ethnobotany article on Rain Tree",
+        "url": "https://uses.plantipedia.org/species/rain-tree",
+        "live": false,
+        "summary": "Cultural history, horticultural roles, documented traditional uses, and practical safety guidance for Rain Tree."
+      }
+    },
+    {
+      "id": "facts",
+      "heading": "Interesting facts",
+      "paragraphs": [],
+      "bullets": [
+        "In English, it is usually known as rain tree or saman.",
+        "It is also known as \"monkey pod\", \"giant thibet\", \"inga saman\", \"cow tamarind\", East Indian walnut, \"soar\", or \"suar\".",
+        "In English-speaking regions of the Caribbean, it is known as coco tamarind in Grenada; French tamarind in Guyana; and samaan tree in Trinidad.",
+        "In Philippine English, it is confusingly simply known as \"acacia\", due to its resemblance to native Acacia species.",
+        "The original name, saman - known in many languages and used for the specific epithet - derives from zamang, meaning \"Mimosoideae tree\" in some Cariban languages of northern Venezuela."
+      ]
+    }
+  ],
+  "relatedSlugs": [
+    "holly",
+    "kapok-tree",
+    "monkey-puzzle-tree"
+  ]
+}

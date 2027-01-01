@@ -1,0 +1,132 @@
+{
+  "schemaVersion": "2.0",
+  "slug": "lobelia",
+  "legacyId": 180,
+  "status": "published",
+  "inMyGarden": false,
+  "updatedAt": "2027-01-01",
+  "names": {
+    "common": "Lobelia",
+    "scientific": "Lobelia erinus",
+    "synonyms": [
+      "edging lobelia",
+      "garden lobelia"
+    ]
+  },
+  "classification": {
+    "Kingdom": "Plantae",
+    "Clade": "Eudicots",
+    "Order": "Asterales",
+    "Family": "Campanulaceae",
+    "Genus": "Lobelia",
+    "Species": "Lobelia erinus"
+  },
+  "category": "Flowering Plant",
+  "groups": [
+    "flowering-plants"
+  ],
+  "featured": false,
+  "summary": "Lobelia is a genus of flowering plants in the family Campanulaceae comprising 444 species, with a subcosmopolitan distribution primarily in tropical to warm temperate regions of the world, a few species extending into cooler temperate regions.",
+  "theme": {
+    "accent": "#be123c",
+    "surface": "#fff1f3",
+    "ink": "#59081d"
+  },
+  "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Lobelia_026.jpg/960px-Lobelia_026.jpg",
+  "images": [
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Lobelia_close-up_%28aka%29.jpg/960px-Lobelia_close-up_%28aka%29.jpg",
+      "alt": "Lobelia (Lobelia erinus) — Lobelia close-up (aka)",
+      "caption": "Lobelia close-up (aka)"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Lobelia_erinus_0.02.jpg/960px-Lobelia_erinus_0.02.jpg",
+      "alt": "Lobelia (Lobelia erinus) — Lobelia erinus 0.02",
+      "caption": "Lobelia erinus 0.02"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Lobelia_%28aka%29.jpg/960px-Lobelia_%28aka%29.jpg",
+      "alt": "Lobelia (Lobelia erinus) — Lobelia (aka)",
+      "caption": "Lobelia (aka)"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Lobelia_erinus_in_an_alpine_border.jpg/960px-Lobelia_erinus_in_an_alpine_border.jpg",
+      "alt": "Lobelia (Lobelia erinus) — Lobelia erinus in an alpine border",
+      "caption": "Lobelia erinus in an alpine border"
+    }
+  ],
+  "quickFacts": {
+    "Family": "Campanulaceae",
+    "Plant type": "Flowering perennial or annual herb",
+    "Genus": "Lobelia",
+    "Scientific name": "Lobelia erinus",
+    "Known aliases": "edging lobelia, garden lobelia"
+  },
+  "sections": [
+    {
+      "id": "introduction",
+      "heading": "Introduction",
+      "paragraphs": [
+        "Lobelia is a genus of flowering plants in the family Campanulaceae comprising 444 species, with a subcosmopolitan distribution primarily in tropical to warm temperate regions of the world, a few species extending into cooler temperate regions. They are known generally as lobelias."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "description",
+      "heading": "Botanical description",
+      "paragraphs": [
+        "The genus Lobelia comprises a substantial number of large and small annual, perennial and shrubby species, hardy and tender, from a variety of habitats, in a range of colours. Many species appear totally dissimilar from each other. However, all have simple, alternate leaves and two-lipped tubular flowers, each with five lobes. The upper two lobes may be erect while the lower three lobes may be fanned out. Flowering is often abundant and the flower colour intense, hence their popularity as ornamental garden subjects."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "classification",
+      "heading": "Scientific classification",
+      "paragraphs": [
+        "Lobelia (Lobelia erinus) belongs to the family Campanulaceae in the order Asterales. Its scientific classification is listed below.",
+        "The genus Lobelia was first formally described in 1753 by Carl Linnaeus in Species plantarum and was named after the Flemish botanist Matthias de Lobel (1538–1616)."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "ecology",
+      "heading": "Ecology and reproduction",
+      "paragraphs": [
+        "Lobelia species are used as food plants by the larvae of some Lepidoptera species including the Setaceous Hebrew Character."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Origins",
+        "buttonLabel": "Explore Evolution & Ecology of Lobelia",
+        "url": "https://shahjahankabir22459-ship-it.github.io/plantipedia-origin/",
+        "live": true,
+        "summary": "Pollination relationships, ecological niches, and the deep evolutionary story connecting Lobelia to early plant lineages."
+      }
+    },
+    {
+      "id": "uses",
+      "heading": "Uses and importance",
+      "paragraphs": [
+        "Several species are cultivated as ornamental plants in gardens. These include Lobelia cardinalis syn. Lobelia fulgens (cardinal flower or Indian pink), Lobelia siphilitica (blue lobelia), and Lobelia erinus, which is used for edging and window boxes.",
+        "The species used most commonly in modern herbalism is Lobelia inflata (Indian tobacco). Use of lobelia for cardiovascular diseases may cause adverse effects."
+      ],
+      "bullets": [
+        "Lobelia has been used as an \"asthmador\" in Appalachian traditional medicine.",
+        "Two species, L. siphilitica and L. cardinalis, were once considered a cure for syphilis.",
+        "Herbalist Samuel Thomson popularized medicinal use of lobelia in the United States in the early 19th century."
+      ],
+      "topicLink": {
+        "siteName": "Herbal & Uses",
+        "buttonLabel": "Full Uses & Ethnobotany article on Lobelia",
+        "url": "https://uses.plantipedia.org/species/lobelia",
+        "live": false,
+        "summary": "Cultural history, horticultural roles, documented traditional uses, and practical safety guidance for Lobelia."
+      }
+    }
+  ],
+  "relatedSlugs": [
+    "flamingo-flower",
+    "gardenia",
+    "golden-rain-tree"
+  ]
+}

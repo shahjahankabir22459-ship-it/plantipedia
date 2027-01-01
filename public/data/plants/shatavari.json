@@ -1,0 +1,97 @@
+{
+  "schemaVersion": "2.0",
+  "slug": "shatavari",
+  "legacyId": 419,
+  "status": "published",
+  "inMyGarden": false,
+  "updatedAt": "2027-01-01",
+  "names": {
+    "common": "Shatavari",
+    "scientific": "Asparagus racemosus",
+    "synonyms": [
+      "wild asparagus"
+    ]
+  },
+  "classification": {
+    "Kingdom": "Plantae",
+    "Clade": "Monocots",
+    "Order": "Asparagales",
+    "Family": "Asparagaceae",
+    "Genus": "Asparagus",
+    "Species": "Asparagus racemosus"
+  },
+  "category": "Medicinal Herb",
+  "groups": [
+    "herbs-shrubs"
+  ],
+  "featured": false,
+  "summary": "Asparagus racemosus (shatavari, asparagus fern) is a species of asparagus native from Africa through southern Asia, including the Indian subcontinent, to northern Australia.",
+  "theme": {
+    "accent": "#15803d",
+    "surface": "#eef9f1",
+    "ink": "#0b3d1e"
+  },
+  "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Asparagus_racemosus.JPG/960px-Asparagus_racemosus.JPG",
+  "images": [
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Asparagus_racemosus_fleurs.JPG/960px-Asparagus_racemosus_fleurs.JPG",
+      "alt": "Shatavari (Asparagus racemosus) — Asparagus racemosus fleurs",
+      "caption": "Asparagus racemosus fleurs"
+    }
+  ],
+  "quickFacts": {
+    "Family": "Asparagaceae",
+    "Plant type": "Medicinal herb",
+    "Genus": "Asparagus",
+    "Scientific name": "Asparagus racemosus",
+    "Known aliases": "wild asparagus"
+  },
+  "sections": [
+    {
+      "id": "introduction",
+      "heading": "Introduction",
+      "paragraphs": [
+        "Asparagus racemosus (shatavari, asparagus fern) is a species of asparagus native from Africa through southern Asia, including the Indian subcontinent, to northern Australia. It grows 1–2 m (3 ft 3 in – 6 ft 7 in) tall and prefers to take root in gravelly, rocky soils high up in piedmont plains, at 1,300–1,400 m (4,300–4,600 ft) elevation. It was botanically described in 1799.88"
+      ],
+      "bullets": []
+    },
+    {
+      "id": "description",
+      "heading": "Botanical description",
+      "paragraphs": [
+        "Asparagus racemosus is a climber having stems up to 4 m long. Its roots are both fibrous and tuberous.",
+        "Shatavari has small pine-needle-like phylloclades (photosynthetic branches) that are uniform and shiny green. In July, it produces minute, white flowers on short, spiky stems, and in September it fruits, producing blackish-purple, globular berries. It has an adventitious root system with tuberous roots that measure about one metre in length, tapering at both ends, with roughly dozens on each plant."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "classification",
+      "heading": "Scientific classification",
+      "paragraphs": [
+        "Shatavari (Asparagus racemosus) belongs to the family Asparagaceae in the order Asparagales. Its scientific classification is listed below.",
+        "The roots of Asparagus racemosus are boiled and give a liquid used as an external wash to treat colds and other sicknesses, by the Aboriginal people of the Moyle River area in the Northern Territory. (The Ngan'gi name for the plant is yerrwuwu.)"
+      ],
+      "bullets": []
+    },
+    {
+      "id": "uses",
+      "heading": "Uses and importance",
+      "paragraphs": [
+        "Shatavari is used in Indian traditional medicine for menstrual, pregnancy and other health benefits. A recent randomized, double-blind, placebo-controlled trial by Mhatre et.al ni 2026 has found that it decreased follicular count and increased endometrial thickness Some claim less high-quality clinical evidence to support using shatavari as a safe or effective therapy for any condition or disease. Studies of its effects on lactation have shown no significant effects. Its safety has not been well-studied, with two small trials finding no adverse effects in mothers or their babies."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Herbal & Uses",
+        "buttonLabel": "Full Uses & Ethnobotany article on Shatavari",
+        "url": "https://uses.plantipedia.org/species/shatavari",
+        "live": false,
+        "summary": "Cultural history, horticultural roles, documented traditional uses, and practical safety guidance for Shatavari."
+      }
+    }
+  ],
+  "relatedSlugs": [
+    "garlic",
+    "hops",
+    "lemon-verbena"
+  ]
+}

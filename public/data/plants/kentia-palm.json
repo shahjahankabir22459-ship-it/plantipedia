@@ -1,0 +1,127 @@
+{
+  "schemaVersion": "2.0",
+  "slug": "kentia-palm",
+  "legacyId": 482,
+  "status": "published",
+  "inMyGarden": false,
+  "updatedAt": "2027-01-01",
+  "names": {
+    "common": "Kentia Palm",
+    "scientific": "Howea forsteriana",
+    "synonyms": [
+      "thatch palm"
+    ]
+  },
+  "classification": {
+    "Kingdom": "Plantae",
+    "Clade": "Monocots",
+    "Order": "Arecales",
+    "Family": "Arecaceae",
+    "Genus": "Howea",
+    "Species": "Howea forsteriana"
+  },
+  "category": "Indoor Plant",
+  "groups": [
+    "indoor-climbers",
+    "trees-palms"
+  ],
+  "featured": false,
+  "summary": "Howea forsteriana, the Kentia palm, thatch palm or palm court palm, is a species of flowering plant in the palm family, Arecaceae, endemic to Lord Howe Island in Australia. It is also widely grown on Norfolk Island.",
+  "theme": {
+    "accent": "#0f766e",
+    "surface": "#effaf8",
+    "ink": "#073c38"
+  },
+  "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Endemic_Howea_forsteriana_Palms-_Neds_Beach%2CLord_Howe_Island.jpg/960px-Endemic_Howea_forsteriana_Palms-_Neds_Beach%2CLord_Howe_Island.jpg",
+  "images": [
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Howea_forsteriana_Lord_Howe_Island.jpg/960px-Howea_forsteriana_Lord_Howe_Island.jpg",
+      "alt": "Kentia Palm (Howea forsteriana) — Howea forsteriana Lord Howe Island",
+      "caption": "Howea forsteriana Lord Howe Island"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Howea_forsteriana_Palms3.jpg/960px-Howea_forsteriana_Palms3.jpg",
+      "alt": "Kentia Palm (Howea forsteriana) — Howea forsteriana Palms3",
+      "caption": "Howea forsteriana Palms3"
+    },
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/0/08/Lord_Howe_Island.PNG",
+      "alt": "Kentia Palm (Howea forsteriana) — Lord Howe Island",
+      "caption": "Lord Howe Island"
+    }
+  ],
+  "quickFacts": {
+    "Family": "Arecaceae",
+    "Plant type": "Ornamental foliage plant",
+    "Native range": "Lord Howe Island in Australia",
+    "Genus": "Howea",
+    "Scientific name": "Howea forsteriana",
+    "Known aliases": "thatch palm"
+  },
+  "sections": [
+    {
+      "id": "introduction",
+      "heading": "Introduction",
+      "paragraphs": [
+        "Howea forsteriana, the Kentia palm, thatch palm or palm court palm, is a species of flowering plant in the palm family, Arecaceae, endemic to Lord Howe Island in Australia. It is also widely grown on Norfolk Island. It is a relatively slow-growing palm, eventually growing up to 10 m (33 ft) tall by 6 m (20 ft) wide. Its fronds can reach 3 m (10 ft) long. The palm gets its common name from the capital of Lord Howe Island, Kentia, and the genus name, Howea, from the island itself. The species name forsteriana is after Johann Reinhold Forster and Georg Forster, father and son, who accompanied Captain Cook as naturalists on his second voyage to the Pacific in 1772–1775. The seeds require six years to mature.",
+        "The species is considered vulnerable by the World Conservation Union. It is cultivated on Lord Howe Island by collecting wild seeds and germinating them for export worldwide as an ornamental garden or houseplant. The trade in the seeds and seedlings is tightly regulated. This plant has gained the Royal Horticultural Society's Award of Garden Merit."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "description",
+      "heading": "Botanical description",
+      "paragraphs": [
+        "The species is considered vulnerable by the World Conservation Union. It is cultivated on Lord Howe Island by collecting wild seeds and germinating them for export worldwide as an ornamental garden or houseplant. The trade in the seeds and seedlings is tightly regulated. This plant has gained the Royal Horticultural Society's Award of Garden Merit."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "classification",
+      "heading": "Scientific classification",
+      "paragraphs": [
+        "Kentia Palm (Howea forsteriana) belongs to the family Arecaceae in the order Arecales. Its scientific classification is listed below."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "cultivation",
+      "heading": "Cultivation and care",
+      "paragraphs": [
+        "The palm is an elegant plant, and is popular for growing indoors, requiring little light. Out of doors, it prefers a tropical region but will also grow in a cooler climate, and can tolerate temperatures down to -5 °C, but only for a few hours; normal temperatures should not go below 10 °C. It grows readily outside in areas such as southern Australia and northern New Zealand, where it is fairly common in private gardens or as a street tree.",
+        "In the Northern Hemisphere, it can be grown as far north as southwest England, and grows well in the south of Spain and the southern United States, and will bear flowers and fruit. The coasts of the southeastern Azores and Madeira offer climates similar to its original habitat. It is slow growing, but will eventually reach heights of 6 to 18 metres. Under natural conditions, it grows as a solitary tree. Germination of the seeds is erratic."
+      ],
+      "bullets": [
+        "The closely related Belmore sentry palm (Howea belmoreana), also endemic on Lord Howe Island, is a smaller species to 7 metres tall, found mainly as an understorey plant in moist forests.",
+        "A potted Kentia palm sold in modern-day garden centers generally does not consist of one palm but two to five, planted in clusters as seedlings to give the plant a shrubbier look.",
+        "They remain relatively expensive to purchase, because the export of seeds from Lord Howe Island is strictly controlled, the germination rate for seeds is low, and the plant is a slow grower, requiring years of nurturing to reach saleable size.",
+        "In Europe Kentias are primarily nursery-grown in Holland and then sold throughout the continent.",
+        "They are more popular, less expensive, and easier to purchase in European countries than they are in the United States, where much of the commercial growing is done in Hawaii before plants are brought to the mainland."
+      ],
+      "topicLink": {
+        "siteName": "Plantipedia Grow",
+        "buttonLabel": "Full Cultivation & Care guide for Kentia Palm",
+        "url": "https://grow.plantipedia.org/species/kentia-palm",
+        "live": false,
+        "summary": "Detailed watering cadence, soil recipes, fertilizer schedules, pruning calendars, and propagation methods for Kentia Palm."
+      }
+    },
+    {
+      "id": "facts",
+      "heading": "Interesting facts",
+      "paragraphs": [],
+      "bullets": [
+        "Howea forsteriana gained great popularity as a houseplant in Europe and the United States during the Victorian era, at a time when exotic palms and other plants were avidly collected in England and elsewhere.",
+        "The Kentia became the quintessential 'parlour palm' beginning in the 1870s, when seed exports from Lord Howe Island first started.",
+        "In part this was because the plant thrived in interiors where low light, low humidity, poor air quality and cool temperatures made palms otherwise impossible to grow.",
+        "One of the earliest growers were the De Clerc family in Belgium, who remained one of the dominant growers of the palm in Europe for the next century.",
+        "By 1885 the palm had achieved preeminence in Britain, where the Journal of Horticulture commented that: \"These Kentias are in greater demand than almost any other palm on account of their great beauty and enduring properties\"."
+      ]
+    }
+  ],
+  "relatedSlugs": [
+    "weeping-fig",
+    "pink-princess",
+    "dracaena-marginata"
+  ]
+}

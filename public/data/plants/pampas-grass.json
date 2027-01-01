@@ -1,0 +1,134 @@
+{
+  "schemaVersion": "2.0",
+  "slug": "pampas-grass",
+  "legacyId": 410,
+  "status": "published",
+  "inMyGarden": false,
+  "updatedAt": "2027-01-01",
+  "names": {
+    "common": "Pampas Grass",
+    "scientific": "Cortaderia selloana",
+    "synonyms": [
+      "silver pampas grass"
+    ]
+  },
+  "classification": {
+    "Kingdom": "Plantae",
+    "Clade": "Monocots",
+    "Order": "Poales",
+    "Family": "Poaceae",
+    "Genus": "Cortaderia",
+    "Species": "Cortaderia selloana"
+  },
+  "category": "Grass",
+  "groups": [
+    "herbs-shrubs"
+  ],
+  "featured": false,
+  "summary": "Cortaderia selloana is a species of flowering plant in the family Poaceae. It is referred to by the common name pampas grass, and is native to southern South America, including the Pampas region after which it is named.",
+  "theme": {
+    "accent": "#15803d",
+    "surface": "#eef9f1",
+    "ink": "#0b3d1e"
+  },
+  "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Cortaderia_selloana_002.JPG/960px-Cortaderia_selloana_002.JPG",
+  "images": [
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Cortaderia_selloana_003.JPG/960px-Cortaderia_selloana_003.JPG",
+      "alt": "Pampas Grass (Cortaderia selloana) — Cortaderia selloana 003",
+      "caption": "Cortaderia selloana 003"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Cortaderia_selloana%2C_Serbia.jpg/960px-Cortaderia_selloana%2C_Serbia.jpg",
+      "alt": "Pampas Grass (Cortaderia selloana) — Cortaderia selloana, Serbia",
+      "caption": "Cortaderia selloana, Serbia"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Cortaderia_selloana_001.JPG/960px-Cortaderia_selloana_001.JPG",
+      "alt": "Pampas Grass (Cortaderia selloana) — Cortaderia selloana 001",
+      "caption": "Cortaderia selloana 001"
+    },
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/5/53/PampasGrass.jpg",
+      "alt": "Pampas Grass (Cortaderia selloana) — Pampas Grass",
+      "caption": "Pampas Grass"
+    }
+  ],
+  "quickFacts": {
+    "Family": "Poaceae",
+    "Plant type": "Grass (Poaceae or fibre crop)",
+    "Native range": "Southern South America",
+    "Genus": "Cortaderia",
+    "Scientific name": "Cortaderia selloana",
+    "Known aliases": "silver pampas grass"
+  },
+  "sections": [
+    {
+      "id": "introduction",
+      "heading": "Introduction",
+      "paragraphs": [
+        "Cortaderia selloana is a species of flowering plant in the family Poaceae. It is referred to by the common name pampas grass, and is native to southern South America, including the Pampas region after which it is named. It is widely distributed throughout the world as a cultivated ornamental and invasive species."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "classification",
+      "heading": "Scientific classification",
+      "paragraphs": [
+        "Pampas Grass (Cortaderia selloana) belongs to the family Poaceae in the order Poales. Its scientific classification is listed below."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "ecology",
+      "heading": "Ecology and reproduction",
+      "paragraphs": [
+        "The native range of C. selloana includes Argentina, Bolivia, Brazil, Chile, Paraguay, and Uruguay. This region is dominated by subtropical forests and grasslands, but C. selloana is typically restricted to moist soil within riparian areas. It is found at lower elevations and at moister sites than the closely related C. jubata. It requires areas with plentiful light and soil moisture. It is a common invasive species in temperate regions around the world, where it can be found growing in moist, disturbed soil.",
+        "Okada et al., 2007 find C. selloana populations are best distinguished by a Bayesian analysis of genetic features such as microsatellites. Algorithms such as STRUCTURE are suitable for this."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Origins",
+        "buttonLabel": "Explore Evolution & Ecology of Pampas Grass",
+        "url": "https://shahjahankabir22459-ship-it.github.io/plantipedia-origin/",
+        "live": true,
+        "summary": "Pollination relationships, ecological niches, and the deep evolutionary story connecting Pampas Grass to early plant lineages."
+      }
+    },
+    {
+      "id": "cultivation",
+      "heading": "Cultivation and care",
+      "paragraphs": [
+        "Several cultivars are available, of which the following have gained the Royal Horticultural Society's Award of Garden Merit:",
+        "Sunningdale Silver—grows to a height of 4 m (13.1 ft) and has particularly dense flowering plumes"
+      ],
+      "bullets": [
+        "O'Donnell et al., 2004 first isolated Fusarium cortaderiae from this species.",
+        "F. cortaderiae is the cause of Fusarium head blight (FHB) of C. selloana."
+      ],
+      "topicLink": {
+        "siteName": "Plantipedia Grow",
+        "buttonLabel": "Full Cultivation & Care guide for Pampas Grass",
+        "url": "https://grow.plantipedia.org/species/pampas-grass",
+        "live": false,
+        "summary": "Detailed watering cadence, soil recipes, fertilizer schedules, pruning calendars, and propagation methods for Pampas Grass."
+      }
+    },
+    {
+      "id": "facts",
+      "heading": "Interesting facts",
+      "paragraphs": [],
+      "bullets": [
+        "Cortaderia is derived from the Argentine Spanish name cortadera, meaning 'cutter', in reference to its razor-sharp leaf margins.",
+        "Selloana is named for Friedrich Sellow (1789–1831), a German botanist and naturalist from Potsdam who worked as a plant collector in Brazil.",
+        "He studied the flora of South America, especially that of Brazil.",
+        "The specific epithet selloana was given by Josef August and Julius Hermann Schultes in 1827.",
+        "Author Li Hengrui (李恒瑞), whose work Kite Capriccio (風箏暢想曲) describes life as a child in 1950s Fengtai County, Anhui, mentions the use of the long stem of the Puwei (蒲葦, Chinese for Cortaderia selloana) in the construction of kites."
+      ]
+    }
+  ],
+  "relatedSlugs": [
+    "carrot",
+    "catnip"
+  ]
+}

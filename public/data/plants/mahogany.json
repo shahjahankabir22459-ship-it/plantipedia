@@ -1,0 +1,169 @@
+{
+  "schemaVersion": "2.0",
+  "slug": "mahogany",
+  "legacyId": 328,
+  "status": "published",
+  "inMyGarden": false,
+  "updatedAt": "2027-01-01",
+  "names": {
+    "common": "Mahogany",
+    "scientific": "Swietenia macrophylla",
+    "synonyms": [
+      "big-leaf mahogany",
+      "mehegoni"
+    ]
+  },
+  "classification": {
+    "Kingdom": "Plantae",
+    "Clade": "Eudicots",
+    "Order": "Sapindales",
+    "Family": "Meliaceae",
+    "Genus": "Swietenia",
+    "Species": "Swietenia macrophylla"
+  },
+  "category": "Tree",
+  "groups": [
+    "trees-palms"
+  ],
+  "featured": false,
+  "summary": "Mahogany is a straight‑grained, reddish‑brown timber produced by three tropical hardwood species of the genus Swietenia, native to the Americas and belonging to the pantropical chinaberry family, Meliaceae.",
+  "theme": {
+    "accent": "#166534",
+    "surface": "#edf7f0",
+    "ink": "#0c3b1e"
+  },
+  "heroImage": "https://upload.wikimedia.org/wikipedia/commons/5/59/Big-leaved_Mahogany.jpg",
+  "images": [
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/d/d7/Current_range_of_big-leaf_mahogany_in_South_America.jpg",
+      "alt": "Mahogany (Swietenia macrophylla) — Current range of big-leaf mahogany in South America",
+      "caption": "Current range of big-leaf mahogany in South America"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Swietenia_macrophylla_at_Kadavoor.jpg/960px-Swietenia_macrophylla_at_Kadavoor.jpg",
+      "alt": "Mahogany (Swietenia macrophylla) — Swietenia macrophylla at Kadavoor",
+      "caption": "Swietenia macrophylla at Kadavoor"
+    },
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/3/34/Swietenia_macrophylla_wood.jpg",
+      "alt": "Mahogany (Swietenia macrophylla) — Swietenia macrophylla wood",
+      "caption": "Swietenia macrophylla wood"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/%E5%A4%A7%E8%91%89%E6%A1%83%E8%8A%B1%E5%BF%83%E6%9C%A8_Swietenia_macrophylla_20210327101510_02.jpg/960px-%E5%A4%A7%E8%91%89%E6%A1%83%E8%8A%B1%E5%BF%83%E6%9C%A8_Swietenia_macrophylla_20210327101510_02.jpg",
+      "alt": "Mahogany (Swietenia macrophylla) — 大葉桃花心木 Swietenia macrophylla 20210327101510",
+      "caption": "大葉桃花心木 Swietenia macrophylla 20210327101510"
+    }
+  ],
+  "quickFacts": {
+    "Family": "Meliaceae",
+    "Plant type": "Woody tree",
+    "Native range": "Seasonally dry regions of the Pacific coast of Central Americ",
+    "Genus": "Swietenia",
+    "Scientific name": "Swietenia macrophylla",
+    "Known aliases": "big-leaf mahogany, mehegoni"
+  },
+  "sections": [
+    {
+      "id": "introduction",
+      "heading": "Introduction",
+      "paragraphs": [
+        "Mahogany is a straight‑grained, reddish‑brown timber produced by three tropical hardwood species of the genus Swietenia, native to the Americas and belonging to the pantropical chinaberry family, Meliaceae. The term refers specifically to wood from Swietenia macrophylla (Honduran or big‑leaf mahogany), Swietenia mahagoni (West Indian or small-leaf mahogany), and Swietenia humilis (Pacific coast mahogany). Of these, S. macrophylla is the most widespread and the only species widely grown commercially.",
+        "Mahogany is valued for its color, durability, and workability, and is used for furniture, cabinetry, boats, musical instruments, and other high‑quality wood products. Swietenia species have been introduced widely outside their native range since the 19th century, becoming naturalized in parts of Asia, Oceania, and the Pacific. In some regions, particularly the Philippines, mahogany is considered environmentally problematic due to its ecological impacts. All species of Swietenia are listed under the CITES appendices because of concerns about overharvesting and illegal logging.",
+        "European use of mahogany began in the late 16th century, and commercial trade expanded significantly after the mid‑17th century, especially under British colonial rule in the Caribbean. By the 18th and 19th centuries, mahogany had become a major global commodity, prized in Europe and North America. Overexploitation and habitat loss eventually led to international regulation of the trade, and conservation concerns continue into the present."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "description",
+      "heading": "Botanical description",
+      "paragraphs": [
+        "Mahogany is an important timber for commercial use, prized by most people for its durability and reddish‑brown color which deepens with age and develops a warm-colored sheen when polished. It has a straight, fine, and sometimes grainy texture, and is generally free of holes, and has excellent workability. These qualities made it a favored wood for high‑quality furniture, paneling, boatbuilding, and musical instruments. It is often called \"The Premier Cabinetwood of the World.\"",
+        "Historically, the large girth of mature trees allowed for wide boards, making mahogany a preferred wood for high‑quality furniture and cabinetry.",
+        "The density of mahogany varies by species: African mahogany ranges from 500–850 kg/m³; Cuban mahogany averages 660 kg/m³; Honduran mahogany about 650 kg/m³; and Spanish mahogany about 850 kg/m³."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "classification",
+      "heading": "Scientific classification",
+      "paragraphs": [
+        "Mahogany (Swietenia macrophylla) belongs to the family Meliaceae in the order Sapindales. Its scientific classification is listed below.",
+        "The genus Swietenia contains three species recognized as “genuine mahogany”:"
+      ],
+      "bullets": []
+    },
+    {
+      "id": "habitat",
+      "heading": "Habitat and distribution",
+      "paragraphs": [
+        "The natural distributions of the Swietenia species within the Americas are geographically distinct. S. mahagoni grows on the West Indies islands, extending north to the Bahamas, the Florida Keys, and parts of southern Florida. S. humilis is native to the seasonally dry regions of the Pacific coast of Central America, from southwestern Mexico to Costa Rica. S. macrophylla ranges from the Yucatán Peninsula southward through Central America and into South America, reaching Peru, Bolivia, and western Brazil.",
+        "In the 20th century, some botanists attempted to distinguish additional South American species such as S. candollei Pittier and S. tessmannii Harms, but these are generally considered synonymous with S. macrophylla. Record and Hess concluded that all continental American mahogany belongs to Swietenia macrophylla King.",
+        "In the Philippines, mahogany (primarily S. macrophylla) has been widely planted for reforestation, but environmentalists have raised concerns about its ecological impact. Critics argue that mahogany plantations may acidify soil, suppress native vegetation, and provide little benefit to local wildlife.",
+        "Mahogany’s ability to naturalize in disturbed habitats, combined with its dense shade and slow leaf decomposition, has led some ecologists to classify it as an invasive species in parts of Southeast Asia."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Atlas",
+        "buttonLabel": "Full Habitat & Distribution guide for Mahogany",
+        "url": "https://atlas.plantipedia.org/species/mahogany",
+        "live": false,
+        "summary": "Native range maps, climate suitability zones, soil ecology, and global distribution history for Mahogany."
+      }
+    },
+    {
+      "id": "ecology",
+      "heading": "Ecology and reproduction",
+      "paragraphs": [
+        "Mahogany species can hybridize when grown in proximity, particularly S. mahagoni and S. macrophylla. Their hybrid is widely planted for timber due to desirable growth and wood characteristics.",
+        "In their native range, Swietenia species face significant ecological pressures. The most serious is attack by the shoot borer Hypsipyla grandella, which damages young trees and has hindered reforestation efforts throughout the Neotropics. A related species, Hypsipyla robusta, causes similar damage in Africa. These pests have contributed to the failure of many conservation and replanting programs.",
+        "Long‑term overharvesting and habitat degradation have also caused genetic loss in wild populations, reducing seed viability and resilience. Soil erosion in heavily logged areas further limits natural regeneration."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Origins",
+        "buttonLabel": "Explore Evolution & Ecology of Mahogany",
+        "url": "https://shahjahankabir22459-ship-it.github.io/plantipedia-origin/",
+        "live": true,
+        "summary": "Pollination relationships, ecological niches, and the deep evolutionary story connecting Mahogany to early plant lineages."
+      }
+    },
+    {
+      "id": "cultivation",
+      "heading": "Cultivation and care",
+      "paragraphs": [
+        "Swietenia species were introduced widely outside the Americas during the 19th and early 20th centuries, often using seeds from the Caribbean and South America. Many of these plantings later became naturalized forests.",
+        "India introduced both S. macrophylla and S. mahagoni in 1865 using West Indian seed stock; both species naturalized in some regions."
+      ],
+      "bullets": [
+        "Indonesia received S. mahagoni and S. macrophylla in 1870 via India; S. macrophylla was planted extensively from the 1920s to 1940s.",
+        "Bangladesh introduced S. macrophylla in 1872, where it also naturalized.",
+        "Sri Lanka planted S. macrophylla in 1897; plantations expanded after the 1950s."
+      ],
+      "topicLink": {
+        "siteName": "Plantipedia Grow",
+        "buttonLabel": "Full Cultivation & Care guide for Mahogany",
+        "url": "https://grow.plantipedia.org/species/mahogany",
+        "live": false,
+        "summary": "Detailed watering cadence, soil recipes, fertilizer schedules, pruning calendars, and propagation methods for Mahogany."
+      }
+    },
+    {
+      "id": "facts",
+      "heading": "Interesting facts",
+      "paragraphs": [],
+      "bullets": [
+        "The origin of the word mahogany is uncertain and debated.",
+        "The term first appeared as \"Mohogeney\" in John Ogilby’s America (1670), describing a “curious and rich wood” from Jamaica.",
+        "Early references to the tree itself date to 1731, with the first detailed description in 1743, later attributed to Swietenia mahagoni by Kemp Malone in 1940.",
+        "Malone proposed that the word derived from a Bahamian term for “wood.”",
+        "F. Bruce Lamb argued instead for a West African origin, linking the term to the Yoruba word oganwo (collectively m'oganwo), used for trees of the genus Khaya, whose timber is today called African mahogany."
+      ]
+    }
+  ],
+  "relatedSlugs": [
+    "linden",
+    "oak",
+    "rain-tree"
+  ]
+}

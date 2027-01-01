@@ -1,0 +1,103 @@
+{
+  "schemaVersion": "2.0",
+  "slug": "fan-palm",
+  "legacyId": 312,
+  "status": "published",
+  "inMyGarden": false,
+  "updatedAt": "2027-01-01",
+  "names": {
+    "common": "Fan Palm",
+    "scientific": "Livistona chinensis",
+    "synonyms": [
+      "Chinese fan palm",
+      "fountain palm"
+    ]
+  },
+  "classification": {
+    "Kingdom": "Plantae",
+    "Clade": "Monocots",
+    "Order": "Arecales",
+    "Family": "Arecaceae",
+    "Genus": "Livistona",
+    "Species": "Livistona chinensis"
+  },
+  "category": "Palm",
+  "groups": [
+    "trees-palms"
+  ],
+  "featured": false,
+  "summary": "Livistona chinensis, the Chinese fan palm or fountain palm, is a species of subtropical palm tree of east Asia. It is native to southern Japan, Taiwan, the Ryukyu Islands, southeastern China and Hainan.",
+  "theme": {
+    "accent": "#166534",
+    "surface": "#edf7f0",
+    "ink": "#0c3b1e"
+  },
+  "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Livistona_chinensis_MHNT.BOT.2017.10.17.jpg/960px-Livistona_chinensis_MHNT.BOT.2017.10.17.jpg",
+  "images": [
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/f/f6/Livistona-chinensis.jpg",
+      "alt": "Fan Palm (Livistona chinensis) — Livistona-chinensis",
+      "caption": "Livistona-chinensis"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Palm_tree.jpg/960px-Palm_tree.jpg",
+      "alt": "Fan Palm (Livistona chinensis) — Palm tree",
+      "caption": "Palm tree"
+    }
+  ],
+  "quickFacts": {
+    "Family": "Arecaceae",
+    "Plant type": "Palm tree",
+    "Native range": "Southern Japan, Taiwan",
+    "Genus": "Livistona",
+    "Scientific name": "Livistona chinensis",
+    "Known aliases": "Chinese fan palm, fountain palm"
+  },
+  "sections": [
+    {
+      "id": "introduction",
+      "heading": "Introduction",
+      "paragraphs": [
+        "Livistona chinensis, the Chinese fan palm or fountain palm, is a species of subtropical palm tree of east Asia. It is native to southern Japan, Taiwan, the Ryukyu Islands, southeastern China and Hainan. In Japan, two notable populations occupy islands near the coast of Miyazaki Prefecture, Aoshima and Tsuki Shima. It is also reportedly naturalized in South Africa, Mauritius, Réunion, the Andaman Islands, Java, New Caledonia, Micronesia, Hawaii, Florida, Bermuda, Puerto Rico and the Dominican Republic."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "description",
+      "heading": "Botanical description",
+      "paragraphs": [
+        "Livistona chinensis can attain heights of about 9 to 15 m (30 to 50 ft) and a spread of 4 m (12 ft). The leaves are fan shaped."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "classification",
+      "heading": "Scientific classification",
+      "paragraphs": [
+        "Fan Palm (Livistona chinensis) belongs to the family Arecaceae in the order Arecales. Its scientific classification is listed below."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "cultivation",
+      "heading": "Cultivation and care",
+      "paragraphs": [
+        "The palm is cultivated as an ornamental tree in gardens and conservatories. It is hardy in USDA zones 9-11, tolerating temperatures down to about 22 °F (−6 °C). They are often grown as a landscape palm in hot and wet tropical and subtropical climates like eastern Australia, Southeast Asia, and the southeast United States.",
+        "This plant can become a weed, or in some ecosystems an invasive species, in places such as Bermuda, Hawaii, Florida wetlands and on some Caribbean Islands."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Grow",
+        "buttonLabel": "Full Cultivation & Care guide for Fan Palm",
+        "url": "https://grow.plantipedia.org/species/fan-palm",
+        "live": false,
+        "summary": "Detailed watering cadence, soil recipes, fertilizer schedules, pruning calendars, and propagation methods for Fan Palm."
+      }
+    }
+  ],
+  "relatedSlugs": [
+    "hawthorn",
+    "japanese-maple",
+    "majesty-palm"
+  ]
+}

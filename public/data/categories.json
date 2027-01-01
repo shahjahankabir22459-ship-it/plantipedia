@@ -11,7 +11,7 @@
       "Flowering Tree",
       "Aquatic Plant"
     ],
-    "count": 57
+    "count": 181
   },
   {
     "slug": "fruit-plants",
@@ -26,7 +26,7 @@
       "Fruit Cactus",
       "Fruit Palm"
     ],
-    "count": 18
+    "count": 83
   },
   {
     "slug": "trees-palms",
@@ -41,7 +41,7 @@
       "Palm",
       "Fruit Palm"
     ],
-    "count": 20
+    "count": 155
   },
   {
     "slug": "herbs-shrubs",
@@ -58,7 +58,7 @@
       "Vegetable Plant",
       "Grass"
     ],
-    "count": 24
+    "count": 151
   },
   {
     "slug": "succulents-cacti",
@@ -70,7 +70,7 @@
       "Succulent Shrub",
       "Fruit Cactus"
     ],
-    "count": 8
+    "count": 40
   },
   {
     "slug": "indoor-climbers",
@@ -82,6 +82,6 @@
       "Flowering Climber",
       "Fruit Climber"
     ],
-    "count": 17
+    "count": 84
   }
 ]

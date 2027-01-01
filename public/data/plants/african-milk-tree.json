@@ -1,0 +1,125 @@
+{
+  "schemaVersion": "2.0",
+  "slug": "african-milk-tree",
+  "legacyId": 434,
+  "status": "published",
+  "inMyGarden": false,
+  "updatedAt": "2027-01-01",
+  "names": {
+    "common": "African Milk Tree",
+    "scientific": "Euphorbia trigona",
+    "synonyms": [
+      "cathedral cactus"
+    ]
+  },
+  "classification": {
+    "Kingdom": "Plantae",
+    "Clade": "Eudicots",
+    "Order": "Malpighiales",
+    "Family": "Euphorbiaceae",
+    "Genus": "Euphorbia",
+    "Species": "Euphorbia trigona"
+  },
+  "category": "Succulent Shrub",
+  "groups": [
+    "succulents-cacti",
+    "indoor-climbers"
+  ],
+  "featured": false,
+  "summary": "Euphorbia trigona, the African milk tree, cathedral cactus, or Abyssinian euphorbia, is a species of flowering plant that originates from Central Africa.",
+  "theme": {
+    "accent": "#b45309",
+    "surface": "#fdf4eb",
+    "ink": "#572804"
+  },
+  "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/T%C3%ADas-Yaiza_-_LZ-2-LZ-706_-_Euphorbia_trigona_02_ies.jpg/960px-T%C3%ADas-Yaiza_-_LZ-2-LZ-706_-_Euphorbia_trigona_02_ies.jpg",
+  "images": [
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/EuphorbiaTrigona.png/960px-EuphorbiaTrigona.png",
+      "alt": "African Milk Tree (Euphorbia trigona) — Euphorbia Trigona",
+      "caption": "Euphorbia Trigona"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/%E5%BD%A9%E9%9B%B2%E9%96%A3_20191029181503_06.jpg/960px-%E5%BD%A9%E9%9B%B2%E9%96%A3_20191029181503_06.jpg",
+      "alt": "African Milk Tree (Euphorbia trigona) — 彩雲閣 20191029181503",
+      "caption": "彩雲閣 20191029181503"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Euphorbia_trigona_Wilczomlecz_tr%C3%B3j%C5%BCebrowy_2024-01-20_Malaga_03.jpg/960px-Euphorbia_trigona_Wilczomlecz_tr%C3%B3j%C5%BCebrowy_2024-01-20_Malaga_03.jpg",
+      "alt": "African Milk Tree (Euphorbia trigona) — Euphorbia trigona Wilczomlecz trójżebrowy 2024-01-20 Malaga",
+      "caption": "Euphorbia trigona Wilczomlecz trójżebrowy 2024-01-20 Malaga"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Euphorbia_trigona_3zz.jpg/960px-Euphorbia_trigona_3zz.jpg",
+      "alt": "African Milk Tree (Euphorbia trigona) — Euphorbia trigona 3zz",
+      "caption": "Euphorbia trigona 3zz"
+    }
+  ],
+  "quickFacts": {
+    "Family": "Euphorbiaceae",
+    "Plant type": "Woody succulent shrub",
+    "Genus": "Euphorbia",
+    "Scientific name": "Euphorbia trigona",
+    "Known aliases": "cathedral cactus"
+  },
+  "sections": [
+    {
+      "id": "introduction",
+      "heading": "Introduction",
+      "paragraphs": [
+        "Euphorbia trigona, the African milk tree, cathedral cactus, or Abyssinian euphorbia, is a species of flowering plant that originates from Central Africa. Somewhat common in cultivation as a houseplant or as a hedge, the species is one of the euphorbias with succulent stems and branches as an adaptation to arid climates."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "description",
+      "heading": "Botanical description",
+      "paragraphs": [
+        "This succulent shrub has an upright stem and many branches that also grow upward. The stem and branches can have two or three sides. The stem itself is dark green with V-shaped light green patterns. The 5 mm (1⁄4 in) thorns occur in pairs on the stem's ridges. The drop shaped leaves grow from between the two thorns on each ridge. The plant has never been known to flower, and is possibly a hybrid."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "classification",
+      "heading": "Scientific classification",
+      "paragraphs": [
+        "African Milk Tree (Euphorbia trigona) belongs to the family Euphorbiaceae in the order Malpighiales. Its scientific classification is listed below."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "uses",
+      "heading": "Uses and importance",
+      "paragraphs": [
+        "As with many other Euphorbia species, the latex from the plant is poisonous and can cause skin irritation. It is a pest-free plant. A problem that some face is that they are susceptible to falling over when fully grown because of their shallow and small root system.",
+        "The plant is known only in human cultivation and is commonly used as a house plant. It is used as a ritual plant and a hedge in Gabon."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Herbal & Uses",
+        "buttonLabel": "Full Uses & Ethnobotany article on African Milk Tree",
+        "url": "https://uses.plantipedia.org/species/african-milk-tree",
+        "live": false,
+        "summary": "Cultural history, horticultural roles, documented traditional uses, and practical safety guidance for African Milk Tree."
+      }
+    },
+    {
+      "id": "cultivation",
+      "heading": "Cultivation and care",
+      "paragraphs": [
+        "Euphorbia trigona can withstand brief cold temperatures of down to −3 °C (27 °F). It prefers sandy soil but can cope with most types of well-drained soil. It can root easily from stem cuttings, if allowed to dry for 3–7 days before planting so that it can form a callus and not rot. It grows to a height of 1.5–3 m (4 ft 11 in – 9 ft 10 in)."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Grow",
+        "buttonLabel": "Full Cultivation & Care guide for African Milk Tree",
+        "url": "https://grow.plantipedia.org/species/african-milk-tree",
+        "live": false,
+        "summary": "Detailed watering cadence, soil recipes, fertilizer schedules, pruning calendars, and propagation methods for African Milk Tree."
+      }
+    }
+  ],
+  "relatedSlugs": [
+    "aeonium"
+  ]
+}

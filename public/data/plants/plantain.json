@@ -1,0 +1,79 @@
+{
+  "schemaVersion": "2.0",
+  "slug": "plantain",
+  "legacyId": 264,
+  "status": "published",
+  "inMyGarden": false,
+  "updatedAt": "2027-01-01",
+  "names": {
+    "common": "Plantain",
+    "scientific": "Musa × paradisiaca",
+    "synonyms": [
+      "cooking banana",
+      "kanch kola"
+    ]
+  },
+  "classification": {
+    "Kingdom": "Plantae",
+    "Clade": "Monocots",
+    "Order": "Zingiberales",
+    "Family": "Musaceae",
+    "Genus": "Musa",
+    "Species": "Musa × paradisiaca"
+  },
+  "category": "Fruit Plant",
+  "groups": [
+    "fruit-plants"
+  ],
+  "featured": false,
+  "summary": "Musa × paradisiaca is a species as well as a cultivar, originating as the hybrid between Musa acuminata and Musa balbisiana, cultivated and domesticated by humans very early.",
+  "theme": {
+    "accent": "#c26b0c",
+    "surface": "#fef5e8",
+    "ink": "#5c2f05"
+  },
+  "heroImage": "https://upload.wikimedia.org/wikipedia/commons/c/c5/Banana_ancestors_%28Musa_acuminata_and_Musa_balbisiana%29_original_range.png",
+  "images": [
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/2018_06_TropicalIslands_IMG_2170.jpg/960px-2018_06_TropicalIslands_IMG_2170.jpg",
+      "alt": "Plantain (Musa × paradisiaca) — 2018 06 Tropical Islands",
+      "caption": "2018 06 Tropical Islands"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Banana-Single.jpg/960px-Banana-Single.jpg",
+      "alt": "Plantain (Musa × paradisiaca) — Banana-Single",
+      "caption": "Banana-Single"
+    }
+  ],
+  "quickFacts": {
+    "Family": "Musaceae",
+    "Plant type": "Fruit-bearing plant",
+    "Genus": "Musa",
+    "Scientific name": "Musa × paradisiaca",
+    "Known aliases": "cooking banana, kanch kola"
+  },
+  "sections": [
+    {
+      "id": "introduction",
+      "heading": "Introduction",
+      "paragraphs": [
+        "Musa × paradisiaca is a species as well as a cultivar, originating as the hybrid between Musa acuminata and Musa balbisiana, cultivated and domesticated by humans very early. Most cultivated bananas and plantains are polyploid cultivars either of this hybrid or of M. acuminata alone. Linnaeus originally used the name M. paradisiaca only for plantains or cooking bananas, but the modern usage includes hybrid cultivars used both for cooking and as dessert bananas. Linnaeus's name for dessert bananas, Musa sapientum, is thus a synonym of Musa × paradisiaca."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "classification",
+      "heading": "Scientific classification",
+      "paragraphs": [
+        "Plantain (Musa × paradisiaca) belongs to the family Musaceae in the order Zingiberales. Its scientific classification is listed below.",
+        "Almost all cultivated plantains and many cultivated bananas are cultivars of the hybrid between two wild species, M. acuminata and M. balbisiana. It is believed that Southeast Asian farmers first domesticated M. acuminata. When the cultivated plants spread north-west into areas where M.balbisiana was native (see map), hybrids between the two species occurred and were then developed further into a wide range of cultivars."
+      ],
+      "bullets": []
+    }
+  ],
+  "relatedSlugs": [
+    "olive",
+    "pineapple",
+    "rambutan"
+  ]
+}

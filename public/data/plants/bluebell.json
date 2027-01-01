@@ -1,0 +1,148 @@
+{
+  "schemaVersion": "2.0",
+  "slug": "bluebell",
+  "legacyId": 125,
+  "status": "published",
+  "inMyGarden": false,
+  "updatedAt": "2027-01-01",
+  "names": {
+    "common": "Bluebell",
+    "scientific": "Hyacinthoides non-scripta",
+    "synonyms": [
+      "common bluebell",
+      "English bluebell"
+    ]
+  },
+  "classification": {
+    "Kingdom": "Plantae",
+    "Clade": "Monocots",
+    "Order": "Asparagales",
+    "Family": "Asparagaceae",
+    "Genus": "Hyacinthoides",
+    "Species": "Hyacinthoides non-scripta"
+  },
+  "category": "Flowering Plant",
+  "groups": [
+    "flowering-plants"
+  ],
+  "featured": false,
+  "summary": "Hyacinthoides non-scripta (formerly Endymion non-scriptus or Scilla non-scripta) is a bulbous perennial plant found in Atlantic areas from the north-western part of the Iberian Peninsula to the British Isles, and also frequently used as a garden plant.",
+  "theme": {
+    "accent": "#be123c",
+    "surface": "#fff1f3",
+    "ink": "#59081d"
+  },
+  "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/Pryor%27s_Wood_Bluebells_2017-04-22-7.jpg/960px-Pryor%27s_Wood_Bluebells_2017-04-22-7.jpg",
+  "images": [
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/d/d5/Ulbhabluebells.jpg",
+      "alt": "Bluebell (Hyacinthoides non-scripta) — Ulbhabluebells",
+      "caption": "Ulbhabluebells"
+    },
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/8/8d/Hyacinthoides_hispanica_pm.jpg",
+      "alt": "Bluebell (Hyacinthoides non-scripta) — Hyacinthoides hispanica pm",
+      "caption": "Hyacinthoides hispanica pm"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Hyacinthoides_non-scripta_%28Common_Bluebell%29.jpg/960px-Hyacinthoides_non-scripta_%28Common_Bluebell%29.jpg",
+      "alt": "Bluebell (Hyacinthoides non-scripta) — Hyacinthoides non-scripta (Common Bluebell)",
+      "caption": "Hyacinthoides non-scripta (Common Bluebell)"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Geopende_zaaddoos_van_een_wilde_hyacint_24-07-2022._%28d.j.b%29.jpg/960px-Geopende_zaaddoos_van_een_wilde_hyacint_24-07-2022._%28d.j.b%29.jpg",
+      "alt": "Bluebell (Hyacinthoides non-scripta) — Geopende zaaddoos van een wilde hyacint 24-07-2022. (d.j.b)",
+      "caption": "Geopende zaaddoos van een wilde hyacint 24-07-2022. (d.j.b)"
+    }
+  ],
+  "quickFacts": {
+    "Family": "Asparagaceae",
+    "Plant type": "Flowering perennial or annual herb",
+    "Genus": "Hyacinthoides",
+    "Scientific name": "Hyacinthoides non-scripta",
+    "Known aliases": "common bluebell, English bluebell"
+  },
+  "sections": [
+    {
+      "id": "introduction",
+      "heading": "Introduction",
+      "paragraphs": [
+        "Hyacinthoides non-scripta (formerly Endymion non-scriptus or Scilla non-scripta) is a bulbous perennial plant found in Atlantic areas from the north-western part of the Iberian Peninsula to the British Isles, and also frequently used as a garden plant. It is known in English as the common bluebell, English bluebell or simply bluebell, a name which is used in Scotland to refer to the harebell, Campanula rotundifolia. In spring, H. non-scripta produces a nodding, one-sided inflorescence of 5–12 tubular, sweet-scented violet–blue flowers, with strongly recurved tepals, and 3–6 long, linear, basal leaves.",
+        "H. non-scripta is particularly associated with ancient woodland where it may dominate the understory to produce carpets of violet–blue flowers in \"bluebell woods\", but also occurs in more open habitats in western regions. It is protected under UK law, and in some other parts of its range. A related species, H. hispanica, has also been introduced to Britain and Ireland and hybridises with H. non-scripta to produce intermediates known as H. × massartiana."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "description",
+      "heading": "Botanical description",
+      "paragraphs": [
+        "Hyacinthoides non-scripta is a perennial plant that grows from a bulb. It produces 3–6 linear leaves, all growing from the base of the plant, and each 7–16 millimetres (0.28–0.63 in) wide. An inflorescence of 5–12 (exceptionally 3–32) flowers is borne on a stem up to 500 mm (20 in) tall, which droops towards the tip; the flowers are arranged in a 1-sided nodding raceme. Each flower is 14–20 mm (0.55–0.79 in) long, with two bracts at the base, and the six tepals are strongly recurved at their tips. The tepals are violet–blue.",
+        "The bulbs produce contractile roots; when these roots contract, they draw the bulbs down into deeper layers of the soil where there is greater moisture, reaching depths of 10–12 cm (3.9–4.7 in). This may explain the absence of H. non-scripta from some thin soils over chalk in South East England, since the bulbs are unable to penetrate into sufficiently deep soils.",
+        "H. non-scripta differs from H. hispanica, which occurs as an introduced species in Britain and Ireland, in a number of ways. H. hispanica has paler flowers which are borne in radially symmetrical racemes; their tepals are less recurved, and are only faintly scented. The outer stamens are fused with the tepals for less than 75% of their length, and the anthers are the same colour as the tepals. These two species are thought to have diverged 8000 years ago. The two species hybridise readily to produce fertile offspring known as Hyacinthoides × massartiana; the hybrids are intermediate between the parental species, forming a spectrum of variation which connects the two."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "classification",
+      "heading": "Scientific classification",
+      "paragraphs": [
+        "Bluebell (Hyacinthoides non-scripta) belongs to the family Asparagaceae in the order Asparagales. Its scientific classification is listed below.",
+        "Hyacinthoides non-scripta was first described by Carl Linnaeus in his 1753 work Species Plantarum, as a species in the genus Hyacinthus. The specific epithet non-scripta means \"unlettered\" or \"unmarked\" and was intended to distinguish this plant from the classical hyacinth of Greek mythology. This mythical flower, which was almost certainly not the modern hyacinth, sprang up from the blood of the dying prince Hyacinthus. His lover, the god Apollo, shed tears that marked the new flower's petals with the letters \"AIAI\" (\"alas\") as a sign of his grief."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "habitat",
+      "heading": "Habitat and distribution",
+      "paragraphs": [
+        "Hyacinthoides non-scripta is native to the western parts of Atlantic Europe, from north-western Spain and north-western Portugal, to the Netherlands, Great Britain, and Ireland. It is found in Belgium, Great Britain, France, Ireland, Portugal, the Netherlands and Spain, and also occurs as a naturalized species in Germany, Italy and Romania. It has also been introduced (and can be highly invasive) into various parts of North America, in both the Pacific Northwest (British Columbia, Washington and Oregon), the Great Lakes region (Ontario, New York, Ohio and Pennsylvania) and other parts of the United States (the Virginias, Kentucky and Indiana) it has been introduced as well to New Zealand.",
+        "Despite the wide distribution of H. non-scripta, it reaches its greatest densities in Britain and Ireland, where \"bluebell woods\" (woodland with the understory dominated by H. non-scripta in spring) are a familiar sight. H. non-scripta is found throughout Britain and Ireland, with the exception of the northern Outer Hebrides (Lewis and Harris), Orkney and Shetland, and it is estimated that 25%–50% of all common bluebells may be found in Britain and Ireland.",
+        "Bluebells are a species of deciduous woodland over much of their range, flowering and leafing early before the canopy closes in late spring. They may also be found growing under bracken or Japanese knotweed, perennial plants which also form stands with a dense summer canopy. They are most successful on slightly acid soils; the same niche in alkaline conditions may be occupied by other species such as Mercurialis perennis. As a species adapted to woodlands, the young shoots are able to penetrate through a thick layer of leaf litter, and bluebells are often used as an indicator species to identify ancient woodland."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Atlas",
+        "buttonLabel": "Full Habitat & Distribution guide for Bluebell",
+        "url": "https://atlas.plantipedia.org/species/bluebell",
+        "live": false,
+        "summary": "Native range maps, climate suitability zones, soil ecology, and global distribution history for Bluebell."
+      }
+    },
+    {
+      "id": "uses",
+      "heading": "Uses and importance",
+      "paragraphs": [
+        "Bluebells have had numerous uses over the centuries. There is little evidence of widespread medicinal use, but the bulbs contain mucilage and inulin, a starchy substance which was used as a glue for bookbinding. The Elizabethans also used the starch from the bluebell bulb to stiffen the fabrics of ruffs and collars.",
+        "Bluebells are widely planted as garden plants, either among trees or in herbaceous borders. They flower at the same time as hyacinths, Narcissus and some tulips. They produce seed and reproduce vegetatively using bulb offsets, so can spread rapidly, and may need to be controlled as weeds."
+      ],
+      "bullets": [
+        "In common with other members of their genus, bluebells - particularly their bulbs - are normally considered to be toxic.",
+        "Bluebells synthesise a wide range of chemicals with potential medicinal properties: they contain at least 15 biologically active compounds that may provide them with protection against insects and animals.",
+        "Certain extracts – water-soluble pyrrolidine alkaloids – are similar to compounds tested for use in combating HIV and cancer.",
+        "The bulbs of bluebells are used in folk medicine as a remedy for leucorrhoea, and as a diuretic or styptic, while the sap can be used as an adhesive."
+      ],
+      "topicLink": {
+        "siteName": "Herbal & Uses",
+        "buttonLabel": "Full Uses & Ethnobotany article on Bluebell",
+        "url": "https://uses.plantipedia.org/species/bluebell",
+        "live": false,
+        "summary": "Cultural history, horticultural roles, documented traditional uses, and practical safety guidance for Bluebell."
+      }
+    },
+    {
+      "id": "facts",
+      "heading": "Interesting facts",
+      "paragraphs": [],
+      "bullets": [
+        "The bluebell may be regarded as the United Kingdom's \"favourite flower\".",
+        "A stylised bluebell is used as the logo for the Botanical Society of Britain and Ireland.",
+        "In and Out the Dusting Bluebells, also known as In and Out the Dusty Bluebells, is a children's playground song and dance."
+      ]
+    }
+  ],
+  "relatedSlugs": [
+    "gulmohar",
+    "honesty",
+    "ixora"
+  ]
+}

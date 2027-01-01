@@ -1,0 +1,186 @@
+{
+  "schemaVersion": "2.0",
+  "slug": "yarrow",
+  "legacyId": 216,
+  "status": "published",
+  "inMyGarden": false,
+  "updatedAt": "2027-01-01",
+  "names": {
+    "common": "Yarrow",
+    "scientific": "Achillea millefolium",
+    "synonyms": [
+      "common yarrow",
+      "milfoil"
+    ]
+  },
+  "classification": {
+    "Kingdom": "Plantae",
+    "Clade": "Eudicots",
+    "Order": "Asterales",
+    "Family": "Asteraceae",
+    "Genus": "Achillea",
+    "Species": "Achillea millefolium"
+  },
+  "category": "Flowering Plant",
+  "groups": [
+    "flowering-plants",
+    "herbs-shrubs"
+  ],
+  "featured": false,
+  "summary": "Achillea millefolium, commonly known as yarrow or common yarrow, is a flowering plant in the family Asteraceae. Growing to 1 metre (3+1⁄3 feet) tall, it is characterized by small whitish flowers, a tall stem of fernlike leaves, and a pungent odor.",
+  "theme": {
+    "accent": "#be123c",
+    "surface": "#fff1f3",
+    "ink": "#59081d"
+  },
+  "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Achillea20090912_079.jpg/960px-Achillea20090912_079.jpg",
+  "images": [
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/Achillea_millefolium_-_leaves_close-up_%2818736673602%29.jpg/960px-Achillea_millefolium_-_leaves_close-up_%2818736673602%29.jpg",
+      "alt": "Yarrow (Achillea millefolium) — Achillea millefolium - leaves close-up",
+      "caption": "Achillea millefolium - leaves close-up"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Achillea_millefolium_3.jpg/960px-Achillea_millefolium_3.jpg",
+      "alt": "Yarrow (Achillea millefolium) — Achillea millefolium",
+      "caption": "Achillea millefolium"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Achillea_millefolium_4.jpg/960px-Achillea_millefolium_4.jpg",
+      "alt": "Yarrow (Achillea millefolium) — Achillea millefolium",
+      "caption": "Achillea millefolium"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Achillea_millefolium_5.jpg/960px-Achillea_millefolium_5.jpg",
+      "alt": "Yarrow (Achillea millefolium) — Achillea millefolium",
+      "caption": "Achillea millefolium"
+    }
+  ],
+  "quickFacts": {
+    "Family": "Asteraceae",
+    "Plant type": "Flowering perennial or annual herb",
+    "Native range": "Temperate regions of the Northern Hemisphere, being found in Europe",
+    "Genus": "Achillea",
+    "Scientific name": "Achillea millefolium",
+    "Known aliases": "common yarrow, milfoil"
+  },
+  "sections": [
+    {
+      "id": "introduction",
+      "heading": "Introduction",
+      "paragraphs": [
+        "Achillea millefolium, commonly known as yarrow or common yarrow, is a flowering plant in the family Asteraceae. Growing to 1 metre (3+1⁄3 feet) tall, it is characterized by small whitish flowers, a tall stem of fernlike leaves, and a pungent odor.",
+        "The plant is native to temperate regions of Eurasia and North America. It has been introduced as feed for livestock in New Zealand and Australia. It has some potential uses, including in traditional medicine."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "description",
+      "heading": "Botanical description",
+      "paragraphs": [
+        "Achillea millefolium is an erect, herbaceous, perennial plant that produces one to several stems 0.2–1 metre (8–40 inches) in height, and has a spreading rhizomatous growth form. Cauline and more or less clasping, the leaves appear spirally and evenly along the stem, with the largest and most petiolate towards the base; they are 5–20 centimetres (2–8 in) long and fernlike, divided bipinnately or tripinnately.",
+        "The inflorescence has 4 to 9 phyllaries and contains ray and disk flowers which are white to pink, blooming from March to October. There are generally 3 to 8 ray flowers, which are 3 millimetres (1⁄8 in) long and ovate to round. The tiny disk flowers range from 10 to 40. The inflorescence is produced in a flat-topped capitulum cluster and the inflorescences are visited by many insect species, and has a generalized pollination system. The small achene-like fruits are called cypsela.",
+        "The plant has a distinct spicy scent that persists when dried and may be irritating to some."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "classification",
+      "heading": "Scientific classification",
+      "paragraphs": [
+        "Yarrow (Achillea millefolium) belongs to the family Asteraceae in the order Asterales. Its scientific classification is listed below."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "habitat",
+      "heading": "Habitat and distribution",
+      "paragraphs": [
+        "Yarrow is native to temperate regions of the Northern Hemisphere, being found in Europe, Asia, and North America.",
+        "The plant grows from sea level to 3,500 m (11,500 ft) in elevation. Common yarrow is frequently found in the mildly disturbed soil of grasslands and open forests. Active growth occurs in the spring.",
+        "In North America, both native and introduced genotypes, and both diploid and polyploid plants are found. It is found in every habitat throughout California except the Colorado and Mojave Deserts.",
+        "It has been introduced as a feed for livestock in New Zealand and Australia, where it is a common weed of both wet and dry areas, such as roadsides, meadows, fields and coastal places."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Atlas",
+        "buttonLabel": "Full Habitat & Distribution guide for Yarrow",
+        "url": "https://atlas.plantipedia.org/species/yarrow",
+        "live": false,
+        "summary": "Native range maps, climate suitability zones, soil ecology, and global distribution history for Yarrow."
+      }
+    },
+    {
+      "id": "ecology",
+      "heading": "Ecology and reproduction",
+      "paragraphs": [
+        "Several cavity-nesting birds, including the common starling, use yarrow to line their nests. Experiments conducted on the tree swallow, which does not use yarrow, suggest that adding yarrow to nests inhibits the growth of parasites.",
+        "Achillea millefolium is a food source for many species of insects, including the larvae of a number of moths, although is not particularly attractive to ladybirds.",
+        "Aceria kiefferi (Nalepa, 1891) is a mite that causes galls on A. millefolium."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Origins",
+        "buttonLabel": "Explore Evolution & Ecology of Yarrow",
+        "url": "https://shahjahankabir22459-ship-it.github.io/plantipedia-origin/",
+        "live": true,
+        "summary": "Pollination relationships, ecological niches, and the deep evolutionary story connecting Yarrow to early plant lineages."
+      }
+    },
+    {
+      "id": "uses",
+      "heading": "Uses and importance",
+      "paragraphs": [
+        "The dark blue essential oil of yarrow contains chemicals called proazulenes.",
+        "Chamazulene and δ-cadinol are chemical compounds found in A. millefolium. The chromophore of azulene was discovered in yarrow and wormwood and named in 1863 by Septimus Piesse."
+      ],
+      "bullets": [
+        "Yarrow contains isovaleric acid, salicylic acid, asparagine, sterols, and flavonoids.",
+        "According to the American Society for the Prevention of Cruelty to Animals, yarrow is toxic to dogs, cats, and horses, causing increased urination, vomiting, diarrhea and dermatitis.",
+        "When consumed by cows, an unfavorable flavor is given to their milk.",
+        "Additionally, due to its superficial similarity to the highly toxic hemlock, the confusion of the two species can be deadly.",
+        "A. millefolium was used in traditional medicine, in part due to its astringent properties and the mild laxative effect of its leaves."
+      ],
+      "topicLink": {
+        "siteName": "Herbal & Uses",
+        "buttonLabel": "Full Uses & Ethnobotany article on Yarrow",
+        "url": "https://uses.plantipedia.org/species/yarrow",
+        "live": false,
+        "summary": "Cultural history, horticultural roles, documented traditional uses, and practical safety guidance for Yarrow."
+      }
+    },
+    {
+      "id": "cultivation",
+      "heading": "Cultivation and care",
+      "paragraphs": [
+        "Achillea millefolium is cultivated as an ornamental plant by many plant nurseries. It is planted in gardens and natural landscaping settings of diverse climates and styles. They include native plant, drought-tolerant, and wildlife gardens. The plant is a frequent component of butterfly gardens. The plant prefers well-drained soil in full sun, but can be grown in less ideal conditions. Field trials in Kansas found yarrow produced an average yield of 110,000 plants per hectare (43,000/acre), with a total dry weight of 11,800 kg/ha (10,500 pounds per acre).",
+        "For propagation, seeds require light for germination, so optimal germination occurs when planted no deeper than 6 mm (1⁄4 in). Seeds also require a germination temperature of 18–24 °C (64–75 °F). It has a relatively short life in some situations, but may be prolonged by division in the spring every other year, and planting 30 to 46 cm (12–18 in) apart. It can become invasive."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Grow",
+        "buttonLabel": "Full Cultivation & Care guide for Yarrow",
+        "url": "https://grow.plantipedia.org/species/yarrow",
+        "live": false,
+        "summary": "Detailed watering cadence, soil recipes, fertilizer schedules, pruning calendars, and propagation methods for Yarrow."
+      }
+    },
+    {
+      "id": "facts",
+      "heading": "Interesting facts",
+      "paragraphs": [],
+      "bullets": [
+        "The genus name Achillea (Latin for 'Achillean') is derived from mythical Greek character Achilles who, by legend, carried it with his army to treat battle wounds.",
+        "The specific epithet millefolium (Latin for 'thousand-leaves') comes from the featherlike leaves which are minutely divided.",
+        "The species use in traditional gardens has generally been superseded by cultivars with specific 'improved' qualities.",
+        "Some are used as drought-tolerant lawns, with periodic mowing.",
+        "The many different ornamental cultivars include: 'Paprika', 'Cerise Queen', 'Red Beauty', 'Red Velvet', 'Saucy Seduction', 'Strawberry Seduction' (red), 'Island Pink' (pink), 'Calistoga' (white), and 'Sonoma Coast' (white)."
+      ]
+    }
+  ],
+  "relatedSlugs": [
+    "nasturtium",
+    "passion-flower",
+    "plumeria"
+  ]
+}

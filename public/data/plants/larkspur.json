@@ -1,0 +1,97 @@
+{
+  "schemaVersion": "2.0",
+  "slug": "larkspur",
+  "legacyId": 176,
+  "status": "published",
+  "inMyGarden": false,
+  "updatedAt": "2027-01-01",
+  "names": {
+    "common": "Larkspur",
+    "scientific": "Consolida ajacis",
+    "synonyms": [
+      "doubtful knight spur",
+      "rocket larkspur"
+    ]
+  },
+  "classification": {
+    "Kingdom": "Plantae",
+    "Clade": "Eudicots",
+    "Order": "Ranunculales",
+    "Family": "Ranunculaceae",
+    "Genus": "Delphinium",
+    "Species": "Consolida ajacis"
+  },
+  "category": "Flowering Plant",
+  "groups": [
+    "flowering-plants"
+  ],
+  "featured": false,
+  "summary": "Consolida ajacis (doubtful knight's spur or rocket larkspur) is an annual flowering plant of the family Ranunculaceae native to Eurasia. It is widespread in other areas, including much of North America, where it is an introduced species.",
+  "theme": {
+    "accent": "#be123c",
+    "surface": "#fff1f3",
+    "ink": "#59081d"
+  },
+  "heroImage": "https://upload.wikimedia.org/wikipedia/commons/5/58/Consolida_ajacis_espol%C3%B3n.jpg",
+  "images": [
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/Consolida_ajacis_fleur.jpg/960px-Consolida_ajacis_fleur.jpg",
+      "alt": "Larkspur (Consolida ajacis) — Consolida ajacis fleur",
+      "caption": "Consolida ajacis fleur"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Consolida_ajacis_20190518.jpg/960px-Consolida_ajacis_20190518.jpg",
+      "alt": "Larkspur (Consolida ajacis) — Consolida ajacis",
+      "caption": "Consolida ajacis"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Consolida_ajacis_MHNT.BOT.2004.0.jpg/960px-Consolida_ajacis_MHNT.BOT.2004.0.jpg",
+      "alt": "Larkspur (Consolida ajacis) — Consolida ajacis MHNT.BOT.2004.0",
+      "caption": "Consolida ajacis MHNT.BOT.2004.0"
+    },
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/7/75/Consolida_ajacis_habito.jpg",
+      "alt": "Larkspur (Consolida ajacis) — Consolida ajacis habito",
+      "caption": "Consolida ajacis habito"
+    }
+  ],
+  "quickFacts": {
+    "Family": "Ranunculaceae",
+    "Plant type": "Flowering perennial or annual herb",
+    "Native range": "Eurasia",
+    "Genus": "Delphinium",
+    "Scientific name": "Consolida ajacis",
+    "Known aliases": "doubtful knight spur, rocket larkspur"
+  },
+  "sections": [
+    {
+      "id": "introduction",
+      "heading": "Introduction",
+      "paragraphs": [
+        "Consolida ajacis (doubtful knight's spur or rocket larkspur) is an annual flowering plant of the family Ranunculaceae native to Eurasia. It is widespread in other areas, including much of North America, where it is an introduced species. It is frequently grown in gardens as an ornamental for its spikes of blue, pink or white flowers. It may reach a meter in height. Since the aerial parts and seeds of C. ajacis have been found to contain diterpenoid alkaloids (see chemical constituents below), including the highly toxic methyllycaconitine, the plants should be considered as poisonous."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "description",
+      "heading": "Botanical description",
+      "paragraphs": [
+        "In Europe, it flowers between June and October."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "classification",
+      "heading": "Scientific classification",
+      "paragraphs": [
+        "Larkspur (Consolida ajacis) belongs to the family Ranunculaceae in the order Ranunculales. Its scientific classification is listed below."
+      ],
+      "bullets": []
+    }
+  ],
+  "relatedSlugs": [
+    "aster",
+    "bellflower",
+    "bougainvillea"
+  ]
+}

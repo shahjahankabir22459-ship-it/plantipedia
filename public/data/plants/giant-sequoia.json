@@ -1,0 +1,169 @@
+{
+  "schemaVersion": "2.0",
+  "slug": "giant-sequoia",
+  "legacyId": 314,
+  "status": "published",
+  "inMyGarden": false,
+  "updatedAt": "2027-01-01",
+  "names": {
+    "common": "Giant Sequoia",
+    "scientific": "Sequoiadendron giganteum",
+    "synonyms": [
+      "giant redwood",
+      "Sierra redwood"
+    ]
+  },
+  "classification": {
+    "Kingdom": "Plantae",
+    "Clade": "Gymnosperms",
+    "Order": "Pinales",
+    "Family": "Cupressaceae",
+    "Genus": "Sequoiadendron",
+    "Species": "Sequoiadendron giganteum"
+  },
+  "category": "Tree",
+  "groups": [
+    "trees-palms"
+  ],
+  "featured": false,
+  "summary": "Sequoiadendron giganteum (also known as the giant sequoia, giant redwood, Sierra redwood or Wellingtonia) is a species of coniferous tree, classified in the family Cupressaceae in the subfamily Sequoioideae. Giant sequoia specimens are the largest trees on Earth.",
+  "theme": {
+    "accent": "#166534",
+    "surface": "#edf7f0",
+    "ink": "#0c3b1e"
+  },
+  "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Sequoiadendron_giganteum_MHNT.BOT.2004.0.191_%28cropped%29.jpg/960px-Sequoiadendron_giganteum_MHNT.BOT.2004.0.191_%28cropped%29.jpg",
+  "images": [
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Albert_Bierstadt_-_Giant_Redwood_Trees_of_California_-_Google_Art_Project.jpg/960px-Albert_Bierstadt_-_Giant_Redwood_Trees_of_California_-_Google_Art_Project.jpg",
+      "alt": "Giant Sequoia (Sequoiadendron giganteum) — Albert Bierstadt - Giant Redwood Trees of California - Google Art Project",
+      "caption": "Albert Bierstadt - Giant Redwood Trees of California - Google Art Project"
+    },
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/0/06/2020_09_16-14.10.29.329-CDT.jpg",
+      "alt": "Giant Sequoia (Sequoiadendron giganteum) — 2020 09 16-14.10.29.329-CDT",
+      "caption": "2020 09 16-14.10.29.329-CDT"
+    },
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/6/69/A014%2C_Sequoia_National_Park%2C_California%2C_USA%2C_1998.jpg",
+      "alt": "Giant Sequoia (Sequoiadendron giganteum) — A014, Sequoia National Park, California, USA, 1998",
+      "caption": "A014, Sequoia National Park, California, USA, 1998"
+    },
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/c/c0/Benmore.jpg",
+      "alt": "Giant Sequoia (Sequoiadendron giganteum) — Benmore",
+      "caption": "Benmore"
+    }
+  ],
+  "quickFacts": {
+    "Family": "Cupressaceae",
+    "Plant type": "Woody tree",
+    "Native range": "Groves on the western slopes of the Sierra Nevada mountain ra",
+    "Genus": "Sequoiadendron",
+    "Scientific name": "Sequoiadendron giganteum",
+    "Known aliases": "giant redwood, Sierra redwood"
+  },
+  "sections": [
+    {
+      "id": "introduction",
+      "heading": "Introduction",
+      "paragraphs": [
+        "Sequoiadendron giganteum (also known as the giant sequoia, giant redwood, Sierra redwood or Wellingtonia) is a species of coniferous tree, classified in the family Cupressaceae in the subfamily Sequoioideae. Giant sequoia specimens are the largest trees on Earth. They are native to the groves on the western slopes of the Sierra Nevada mountain range of California but have been introduced, planted, and grown around the world.",
+        "The giant sequoia is listed as an endangered species by the IUCN, with fewer than 80,000 remaining in its native California.",
+        "The giant sequoia grow to an average height of 50–85 m (164–279 ft) with trunk diameters ranging from 6–8 m (20–26 ft). Record trees have been measured at 94.8 m (311 ft) tall. The specimen known to have the greatest diameter at breast height is the General Grant tree at 8.8 m (29 ft). Giant sequoias are among the oldest living organisms on Earth. The oldest known giant sequoia is 3,200–3,266 years old."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "description",
+      "heading": "Botanical description",
+      "paragraphs": [
+        "Giant sequoia specimens are the most massive individual trees in the world. They grow to an average height of 50–85 m (164–279 ft) with trunk diameters ranging from 6–8 m (20–26 ft). Record trees have been measured at 94.8 m (311 ft) tall. Trunk diameters of 17 m (56 ft) have been claimed via research figures taken out of context. The specimen known to have the greatest diameter at breast height is the General Grant Tree at 8.8 m (28.9 ft).",
+        "The oldest known giant sequoia is 3,200–3,266 years old based on dendrochronology. That tree has been verified to have the fourth-largest lifespan of any tree, after individuals of Great Basin bristlecone pine and alerce. Giant sequoia bark is fibrous, furrowed, and may be 90 cm (3 ft) thick at the base of the columnar trunk. The sap contains tannic acid, which provides significant protection from fire damage. The leaves are evergreen, awl-shaped, 3–6 mm (1⁄8–1⁄4 in) long, and arranged spirally on the shoots.",
+        "The wood is famously resistant to decay. A \"nearly complete\" S. giganteum log has been discovered 800 m (0.50 mi) south of the Nelder Grove which gave a radiocarbon-14 date of 10,000 years. Due to the longevity, fast growth, and large growth of this species, it also has high carbon storage potential for carbon sequestration.",
+        "The giant sequoia regenerates by seed. The seed cones are 4–7 cm (1+1⁄2–3 in) long and mature in 18–20 months, though they typically remain green and closed for as long as 20 years. Each cone has 30–50 spirally arranged scales, with several seeds on each scale, giving an average of 230 seeds per cone. Seeds are dark brown, 4–5 mm (0.16–0.20 in) long, and 1 mm (0.04 in) broad, with a 1-millimeter (0.04 in) wide, yellow-brown wing along each side. Some seeds shed when the cone scales shrink during hot weather in late summer, but most are liberated by insect damage or when the cone dries from the heat of fire. The trees do not begin to bear cones until they are 12 years old."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "classification",
+      "heading": "Scientific classification",
+      "paragraphs": [
+        "Giant Sequoia (Sequoiadendron giganteum) belongs to the family Cupressaceae in the order Pinales. Its scientific classification is listed below.",
+        "A close relative to the giganteum is the Sequoia sempervirens, which lives in an area on the coast of the Pacific Coast of North America. The earliest relatives of the giganteum existed in the Cretaceous Period. The oldest fossil in the Sequoiadendron genus is from the Miocene Epoch. These existed roughly 10-20 million years ago and are likely the direct ancestor of the giganteum. The fossil belongs to a tree from the Sequoiadendron chaneyi."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "habitat",
+      "heading": "Habitat and distribution",
+      "paragraphs": [
+        "The natural distribution of giant sequoias is restricted to a limited area of the western Sierra Nevada, California. As a paleoendemic species, they occur in scattered groves, with a total of 81 groves (see list of sequoia groves for a full inventory), comprising a total area of only 144.16 km2 (35,620 acres). Nowhere does it grow in pure stands, although in a few small areas, stands do approach a pure condition. The northern two-thirds of its range, from the American River in Placer County southward to the Kings River, has only eight disjunct groves. The remaining southern groves are concentrated between the Kings River and the Deer Creek Grove in southern Tulare County.",
+        "The giant sequoia is usually found in a humid climate characterized by dry summers and snowy winters. Most giant sequoia groves are on granitic-based residual and alluvial soils. The elevation of the giant sequoia groves generally ranges from 1,400–2,000 m (4,600–6,600 ft) in the north, to 1,700–2,150 metres (5,580–7,050 ft) to the south. Giant sequoias generally occur on the south-facing sides of northern mountains, and on the northern faces of more southerly slopes.",
+        "High levels of reproduction are not necessary to maintain the present population levels. Few groves, however, have sufficient young trees to maintain the present density of mature giant sequoias for the future. The majority of giant sequoia groves are currently undergoing a gradual decline in density since European settlement.",
+        "While the present day distribution of this species is limited to a small area of California, it was once much more widely distributed in prehistoric times, and was a reasonably common species in North American and Eurasian coniferous forests until its range was greatly reduced by the last ice age. Older fossil specimens reliably identified as giant sequoia have been found in Cretaceous era sediments from a number of sites in North America and Europe, and even as far afield as New Zealand and Australia."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Atlas",
+        "buttonLabel": "Full Habitat & Distribution guide for Giant Sequoia",
+        "url": "https://atlas.plantipedia.org/species/giant-sequoia",
+        "live": false,
+        "summary": "Native range maps, climate suitability zones, soil ecology, and global distribution history for Giant Sequoia."
+      }
+    },
+    {
+      "id": "ecology",
+      "heading": "Ecology and reproduction",
+      "paragraphs": [
+        "Giant sequoias are in many ways adapted to forest fires. Their bark is unusually fire resistant, and their cones will normally open immediately after a fire. Giant sequoias are a pioneer species, and are having difficulty reproducing in their original habitat (and very rarely reproduce in cultivation) due to the seeds only being able to grow successfully in full sun and in mineral-rich soils, free from competing vegetation. Although the seeds can germinate in moist needle humus in the spring, these seedlings will die as the duff dries in the summer. They therefore require periodic wildfire to clear competing vegetation and soil humus before successful regeneration can occur.",
+        "Fires also bring hot air high into the canopy via convection, which in turn dries and opens the cones. The subsequent release of large quantities of seeds coincides with the optimal postfire seedbed conditions. Loose ground ash may also act as a cover to protect the fallen seeds from ultraviolet radiation damage. Due to fire suppression efforts and livestock grazing during the early and mid-20th century, low-intensity fires no longer occurred naturally in many groves, and still do not occur in some groves today. The suppression of fires leads to ground fuel build-up and the dense growth of fire-sensitive white fir, which increases the risk of more intense fires that can use the firs as ladders to threaten mature giant sequoia crowns.",
+        "In 1970, the National Park Service began controlled burns of its groves to correct these problems. Current policies also allow natural fires to burn. One of these untamed burns severely damaged the second-largest tree in the world, the Washington tree, in September 2003, 45 days after the fire started. This damage made it unable to withstand the snowstorm of January 2005, leading to the collapse of over half the trunk."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Origins",
+        "buttonLabel": "Explore Evolution & Ecology of Giant Sequoia",
+        "url": "https://shahjahankabir22459-ship-it.github.io/plantipedia-origin/",
+        "live": true,
+        "summary": "Pollination relationships, ecological niches, and the deep evolutionary story connecting Giant Sequoia to early plant lineages."
+      }
+    },
+    {
+      "id": "uses",
+      "heading": "Uses and importance",
+      "paragraphs": [
+        "Wood from mature giant sequoias is highly resistant to decay, but due to being fibrous and brittle, it is generally unsuitable for construction. From the 1880s through the 1920s, logging took place in many groves in spite of marginal commercial returns. The Hume-Bennett Lumber Company was the last to harvest giant sequoia, going out of business in 1924. Due to their weight and brittleness, trees would often shatter when they hit the ground, wasting much of the wood. Loggers attempted to cushion the impact by digging trenches and filling them with branches. Still, as little as 50% of the timber is estimated to have made it from groves to the mill. The wood was used mainly for shingles and fence posts, or even for matchsticks.",
+        "Pictures of the once majestic trees broken and abandoned in formerly pristine groves, and the thought of the giants put to such modest use, spurred the public outcry that caused most of the groves to be preserved as protected land. The public can visit an example of 1880s clear-cutting at Big Stump Grove near General Grant Grove. As late as the 1980s, some immature trees were logged in Sequoia National Forest, publicity of which helped lead to the creation of Giant Sequoia National Monument."
+      ],
+      "bullets": [
+        "The wood from immature trees is less brittle, with recent tests on young plantation-grown trees showing it similar to coast redwood wood in quality.",
+        "This is resulting in some interest in cultivating giant sequoia as a very high-yielding timber crop tree, both in California and also in parts of western Europe, where it may grow more efficiently than coast redwoods.",
+        "In the northwest United States, some entrepreneurs have also begun growing giant sequoias for Christmas trees.",
+        "Besides these attempts at tree farming, the principal economic uses for giant sequoia today are tourism and horticulture."
+      ],
+      "topicLink": {
+        "siteName": "Herbal & Uses",
+        "buttonLabel": "Full Uses & Ethnobotany article on Giant Sequoia",
+        "url": "https://uses.plantipedia.org/species/giant-sequoia",
+        "live": false,
+        "summary": "Cultural history, horticultural roles, documented traditional uses, and practical safety guidance for Giant Sequoia."
+      }
+    },
+    {
+      "id": "facts",
+      "heading": "Interesting facts",
+      "paragraphs": [],
+      "bullets": [
+        "The etymology of the genus name was long presumed, initially in The Yosemite Book by Josiah Whitney in 1868, to be in honor of Sequoyah (1767–1843), who was the inventor of the Cherokee syllabary.",
+        "In 1974, a group of giant sequoias was planted by the United States Forest Service in the San Jacinto Mountains of Southern California in the immediate aftermath of a wildfire that left the landscape barren.",
+        "The giant sequoias were rediscovered in 2008 by botanist Rudolf Schmidt and his daughter Mena Schmidt while hiking on Black Mountain Trail through Hall Canyon.",
+        "Black Mountain Grove is home to over 150 giant sequoias, some of which stand over 6.1 m (20 ft) tall.",
+        "This grove is not to be confused with the Black Mountain Grove in the southern Sierra."
+      ]
+    }
+  ],
+  "relatedSlugs": [
+    "oil-palm"
+  ]
+}

@@ -1,0 +1,151 @@
+{
+  "schemaVersion": "2.0",
+  "slug": "heather",
+  "legacyId": 164,
+  "status": "published",
+  "inMyGarden": false,
+  "updatedAt": "2027-01-01",
+  "names": {
+    "common": "Heather",
+    "scientific": "Calluna vulgaris",
+    "synonyms": [
+      "common heather",
+      "ling",
+      "Scots heather"
+    ]
+  },
+  "classification": {
+    "Kingdom": "Plantae",
+    "Clade": "Eudicots",
+    "Order": "Ericales",
+    "Family": "Ericaceae",
+    "Genus": "Calluna",
+    "Species": "Calluna vulgaris"
+  },
+  "category": "Flowering Shrub",
+  "groups": [
+    "flowering-plants",
+    "herbs-shrubs"
+  ],
+  "featured": false,
+  "summary": "Calluna vulgaris, common heather, ling, or simply heather, is the only accepted species in the genus Calluna in the flowering plant family Ericaceae.",
+  "theme": {
+    "accent": "#be123c",
+    "surface": "#fff1f3",
+    "ink": "#59081d"
+  },
+  "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/CallunaVulgaris.jpg/960px-CallunaVulgaris.jpg",
+  "images": [
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/First_Snow_on_Broughton_Moor.jpg/960px-First_Snow_on_Broughton_Moor.jpg",
+      "alt": "Heather (Calluna vulgaris) — First Snow on Broughton Moor",
+      "caption": "First Snow on Broughton Moor"
+    }
+  ],
+  "quickFacts": {
+    "Family": "Ericaceae",
+    "Plant type": "Flowering shrub",
+    "Native range": "Europe, Iceland",
+    "Genus": "Calluna",
+    "Scientific name": "Calluna vulgaris",
+    "Known aliases": "common heather, ling, Scots heather"
+  },
+  "sections": [
+    {
+      "id": "introduction",
+      "heading": "Introduction",
+      "paragraphs": [
+        "Calluna vulgaris, common heather, ling, or simply heather, is the only accepted species in the genus Calluna in the flowering plant family Ericaceae. It is a low-growing evergreen shrub growing to 20 to 50 centimetres (8 to 20 in) tall, or rarely to 1 metre (40 in) and taller, and is found widely in Europe and Asia Minor on acidic soils in open sunny situations and in moderate shade.",
+        "It is the dominant plant in most heathland and moorland in Europe, and in some bog vegetation and acidic pine and oak woodland. It is tolerant of grazing and regenerates following occasional burning, and is often managed in nature reserves and grouse moors by sheep or cattle grazing, and also by light burning."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "description",
+      "heading": "Botanical description",
+      "paragraphs": [
+        "Calluna can reach 60 centimetres (24 in) in height. It has small scale leaves (less than 2–3 mm long) borne in opposite and decussate pairs, whereas those of Erica are generally larger and in whorls of 3–4, sometimes 5. It flowers from July to September. In wild plants these are normally mauve, but white-flowered plants also occur occasionally. They are terminal in racemes with sepal-like bracts at the base with a superior ovary, the fruit a capsule. Unlike Erica, Calluna sometimes sports double flowers. Calluna is sometimes referred to as Summer (or Autumn) heather to distinguish it from winter or spring flowering species of Erica."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "classification",
+      "heading": "Scientific classification",
+      "paragraphs": [
+        "Heather (Calluna vulgaris) belongs to the family Ericaceae in the order Ericales. Its scientific classification is listed below.",
+        "Calluna was separated from the closely related genus Erica by Richard Anthony Salisbury, who devised the generic name Calluna probably from Ancient Greek καλλύνω (kallýnō) 'beautify, sweep clean', in reference to its traditional use in besoms. The specific epithet vulgaris is Latin for 'common'. Calluna is differentiated from Erica by its corolla and calyx each being in four parts instead of five."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "habitat",
+      "heading": "Habitat and distribution",
+      "paragraphs": [
+        "Calluna vulgaris is native to Europe, Iceland, the Faroe Islands, and the Azores. It has been introduced into many other places worldwide with suitable climates, including North America, Australia, New Zealand and the Falkland Islands. It is extremely cold-hardy, surviving severe exposure and freezing conditions well below −20 °C (−4 °F).",
+        "The plant was introduced to New Zealand and has become an invasive weed in some areas, notably the Tongariro National Park and Mount Ruapehu in the North Island, as well as the Wilderness Reserve (Te Anau) in the South Island, overgrowing native plants. Heather beetles have been released to stop the heather, with preliminary trials successful to date."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Atlas",
+        "buttonLabel": "Full Habitat & Distribution guide for Heather",
+        "url": "https://atlas.plantipedia.org/species/heather",
+        "live": false,
+        "summary": "Native range maps, climate suitability zones, soil ecology, and global distribution history for Heather."
+      }
+    },
+    {
+      "id": "ecology",
+      "heading": "Ecology and reproduction",
+      "paragraphs": [
+        "Heather is an important food source for various sheep and deer which can graze the tips of the plants when snow covers low-growing vegetation. Willow grouse and red grouse feed on the young shoots and seeds of this plant. Both adult and larva of the heather beetle (Lochmaea suturalis) feed on it, and can cause extensive mortality in some instances. The larvae of a number of Lepidoptera species also feed on the plant, notably the small emperor moth Saturnia pavonia."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Origins",
+        "buttonLabel": "Explore Evolution & Ecology of Heather",
+        "url": "https://shahjahankabir22459-ship-it.github.io/plantipedia-origin/",
+        "live": true,
+        "summary": "Pollination relationships, ecological niches, and the deep evolutionary story connecting Heather to early plant lineages."
+      }
+    },
+    {
+      "id": "uses",
+      "heading": "Uses and importance",
+      "paragraphs": [
+        "Phenolic compounds in the shoots of Calluna vulgaris include chlorogenic acid and a novel phenolic glycoside, most of which are found in greater number during the summer.",
+        "The nectar of Calluna vulgaris contains a megastigmane, callunene, that is inhibitory at naturally occurring concentrations to a common trypanosome parasite of bumble bees, Crithidia bombi. Koch et al. elucidate the mechanism of activity that results in the loss of the parasite's flagellum, leading to reduced infectivity, because the flagellum is crucial to anchoring in the insect gut."
+      ],
+      "bullets": [
+        "Formerly heather was used to dye wool yellow and to tan leather.",
+        "With malt, heather is an ingredient in gruit, a mixture of flavourings used in the brewing of heather ale during the Middle Ages before the use of hops.",
+        "Thomas Pennant wrote in A Tour in Scotland (1769) that on the Scottish island of Islay \"ale is frequently made of the young tops of heath, mixing two thirds of that plant with one of malt, sometimes adding hops\".",
+        "\"Heath Beer\" is mentioned in the recipe book of Lady Ann Fanshawe (compiled from 1651).",
+        "From time immemorial heather has been used for making besoms, a practice recorded in \"Buy Broom Buzzems\" a song probably written by William Purvis (Blind Willie) (1752–1832) from Newcastle-upon-Tyne, England."
+      ],
+      "topicLink": {
+        "siteName": "Herbal & Uses",
+        "buttonLabel": "Full Uses & Ethnobotany article on Heather",
+        "url": "https://uses.plantipedia.org/species/heather",
+        "live": false,
+        "summary": "Cultural history, horticultural roles, documented traditional uses, and practical safety guidance for Heather."
+      }
+    },
+    {
+      "id": "facts",
+      "heading": "Interesting facts",
+      "paragraphs": [],
+      "bullets": [
+        "There are many named cultivars, selected for variation in flower colour and for different foliage colour and growing habits.",
+        "Different cultivars have flower colours ranging from white, through pink and a wide range of purples, and including reds.",
+        "The flowering season with different cultivars extends from late July to November in the northern hemisphere.",
+        "The flowers may turn brown but still remain on the plants over winter, and this can lead to interesting decorative effects.",
+        "Cultivars with ornamental foliage are usually selected for reddish and golden leaf colour."
+      ]
+    }
+  ],
+  "relatedSlugs": [
+    "madhabilata",
+    "morning-glory",
+    "orchid"
+  ]
+}

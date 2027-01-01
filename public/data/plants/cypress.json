@@ -1,0 +1,151 @@
+{
+  "schemaVersion": "2.0",
+  "slug": "cypress",
+  "legacyId": 304,
+  "status": "published",
+  "inMyGarden": false,
+  "updatedAt": "2027-01-01",
+  "names": {
+    "common": "Cypress",
+    "scientific": "Cupressus sempervirens",
+    "synonyms": [
+      "Mediterranean cypress",
+      "Italian cypress"
+    ]
+  },
+  "classification": {
+    "Kingdom": "Plantae",
+    "Clade": "Gymnosperms",
+    "Order": "Pinales",
+    "Family": "Cupressaceae",
+    "Genus": "Cupressus",
+    "Species": "Cupressus sempervirens"
+  },
+  "category": "Tree",
+  "groups": [
+    "trees-palms"
+  ],
+  "featured": false,
+  "summary": "Cupressus sempervirens, the Mediterranean cypress, Italian cypress, Tuscan cypress, or Persian cypress, is a species of conifer in the family Cupressaceae, a cypress native to the eastern Mediterranean region and Iran.",
+  "theme": {
+    "accent": "#166534",
+    "surface": "#edf7f0",
+    "ink": "#0c3b1e"
+  },
+  "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Cupressus_sempervirens_cone_and_seeds.jpg/960px-Cupressus_sempervirens_cone_and_seeds.jpg",
+  "images": [
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/9/9d/Nootka_Cypress.jpg",
+      "alt": "Cypress (Cupressus sempervirens) — Nootka Cypress",
+      "caption": "Nootka Cypress"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Cypress_of_Abarqu.JPG/960px-Cypress_of_Abarqu.JPG",
+      "alt": "Cypress (Cupressus sempervirens) — Cypress of Abarqu",
+      "caption": "Cypress of Abarqu"
+    },
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/f/f1/Lone_Cypress_Sunset.JPG",
+      "alt": "Cypress (Cupressus sempervirens) — Lone Cypress Sunset",
+      "caption": "Lone Cypress Sunset"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Autumn_images_-_panoramio.jpg/960px-Autumn_images_-_panoramio.jpg",
+      "alt": "Cypress (Cupressus sempervirens) — Autumn images - panoramio",
+      "caption": "Autumn images - panoramio"
+    }
+  ],
+  "quickFacts": {
+    "Family": "Cupressaceae",
+    "Plant type": "Woody tree",
+    "Native range": "Greece in such places as Crete, where a wild population continually rege",
+    "Genus": "Cupressus",
+    "Scientific name": "Cupressus sempervirens",
+    "Known aliases": "Mediterranean cypress, Italian cypress"
+  },
+  "sections": [
+    {
+      "id": "introduction",
+      "heading": "Introduction",
+      "paragraphs": [
+        "Cupressus sempervirens, the Mediterranean cypress, Italian cypress, Tuscan cypress, or Persian cypress, is a species of conifer in the family Cupressaceae, a cypress native to the eastern Mediterranean region and Iran. It is widespread throughout the Mediterranean basin and has become endemic in similar dry summer climates due to its ability to survive in both acidic and alkaline soils and withstand drought.",
+        "Cupressus sempervirens is important in Mediterranean and Middle Eastern culture; it has long been valued for its role in symbolism, various rituals, and folk medicine. In Iran it is both a sacred tree and a metaphor for \"the graceful figure of the beloved\". It is popular around the world as an ornamental tree and has been studied for possible medicinal properties.",
+        "In Israel, vestiges of wild specimens can be found but the majority of Mediterranean cypress trees are the result of intentional reforestation on the behalf of the JNF, and are common at cemeteries, parks, and within wooded areas."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "description",
+      "heading": "Botanical description",
+      "paragraphs": [
+        "Cupressus sempervirens is a medium-sized coniferous tree growing up to 35 m (115 ft) tall, with a conic crown with level branches and variably loosely hanging branchlets. It is very long-lived, with some trees reported to be over 1,000 years old.",
+        "Cupressis sempervirens produces lateral shoots, or branches, which often grow upwards towards a light source. The foliage grows in dense, dark green sprays. The leaves are scale-like, 2–5 mm long, and produced on rounded (not flattened) shoots. The seed cones are ovoid or oblong and 25–40 mm long. The cones have 10–14 scales, which are green at first and mature to brown about 20–24 months after pollination."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "classification",
+      "heading": "Scientific classification",
+      "paragraphs": [
+        "Cypress (Cupressus sempervirens) belongs to the family Cupressaceae in the order Pinales. Its scientific classification is listed below."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "habitat",
+      "heading": "Habitat and distribution",
+      "paragraphs": [
+        "Cupressus sempervirens grows primarily in places with wet winters and hot summers; in the spring and autumn, the tree grows out its roots, stems, and leaves. Like most plants, it requires light for such growth. Because the tree must survive wet winters and hot, dry summers, its roots are adapted to be stout and shallow for easier gathering of the nutrients in the soil. The roots are adapted to function in both acidic and alkaline soils.",
+        "The species is indigenous to the eastern Mediterranean, i.e. Lebanon,Turkey, Iran, and Iraq, right through to the Himalayas. It is also native to Greece in such places as Crete, where a wild population continually regenerates. It is also found in Libya, Algeria and Morocco in North Africa.",
+        "Some claim that the tree was a major component of the ancient Israelite forest. However, based on ancient writings, pollen grain analysis, and ancient wooden remnants, there are others who disagree, claiming that cypress wood used in ancient Israelite construction was imported. In any case, it is certainly a component of forested areas in modern Israel, particularly on the Betset Stream Cliffs in the mountainous Upper Galilee, as well as on Mount Hermon in the Golan Heights."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Atlas",
+        "buttonLabel": "Full Habitat & Distribution guide for Cypress",
+        "url": "https://atlas.plantipedia.org/species/cypress",
+        "live": false,
+        "summary": "Native range maps, climate suitability zones, soil ecology, and global distribution history for Cypress."
+      }
+    },
+    {
+      "id": "uses",
+      "heading": "Uses and importance",
+      "paragraphs": [
+        "C. sempervirens has been widely cultivated as an ornamental tree for millennia outside its native range, mainly throughout the Mediterranean region and in other areas with similar hot, dry summers and mild, rainy winters, including California, southwest South Africa, and southern Australia. It can also be grown successfully in areas with cooler, moister summers, such as the British Isles, New Zealand, and the Pacific Northwest, as well as in humid, subtropical environments such as the coastal southern United States. In some areas, particularly the United States, it is known as \"Italian\" or \"Tuscan cypress\". Within its native range, C. sempervirens has historically been planted in gardens and cemeteries and used as a windbreak alongside roads.",
+        "The vast majority of the trees in cultivation are selected cultivars with a fastigiate crown, with erect branches forming a narrow to very narrow crown often less than a tenth as wide as the tree is tall. The dark green \"exclamation mark\" shape of these trees is a highly characteristic signature of Mediterranean landscapes."
+      ],
+      "bullets": [
+        "A 2009 investigation discovered two new species of fungi on the tree, including Phaeobotryon cupressi.",
+        "While some studies show C. sempervirens has modern medicinal properties, it is most noted for uses in folk medicine, where the dried leaves of the plant are used to treat various ailments.",
+        "In cosmetics, it is used as an astringent, for firming, as an anti-seborrheic, for anti-dandruff, for anti-aging and as a fragrance.",
+        "It is also the traditional wood used for Italian harpsichords.",
+        "Dried seeds of Cupressus sempervirens are sometimes used to help people control skin conditions such as acne and to heal cuts or scrapes."
+      ],
+      "topicLink": {
+        "siteName": "Herbal & Uses",
+        "buttonLabel": "Full Uses & Ethnobotany article on Cypress",
+        "url": "https://uses.plantipedia.org/species/cypress",
+        "live": false,
+        "summary": "Cultural history, horticultural roles, documented traditional uses, and practical safety guidance for Cypress."
+      }
+    },
+    {
+      "id": "facts",
+      "heading": "Interesting facts",
+      "paragraphs": [],
+      "bullets": [
+        "In classical antiquity, the cypress was a symbol of mourning, and in the modern era, it remains the principal cemetery tree in both the Muslim world and Europe.",
+        "This afterlife association also exists within the Jewish tradition, and since the tree approximates the shape of a candle, a representation of the soul in both Judaism and Islam, it is also common in cemeteries of both faiths in Israel.",
+        "In the classical tradition, the cypress was associated with death and the underworld because it cannot regenerate when cut back too severely.",
+        "Athenian households in mourning were garlanded with boughs of cypress.",
+        "Cypress was used to fumigate the air during cremations."
+      ]
+    }
+  ],
+  "relatedSlugs": [
+    "foxtail-palm",
+    "horse-chestnut",
+    "linden"
+  ]
+}

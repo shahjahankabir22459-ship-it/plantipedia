@@ -1,0 +1,146 @@
+{
+  "schemaVersion": "2.0",
+  "slug": "bitter-gourd",
+  "legacyId": 363,
+  "status": "published",
+  "inMyGarden": false,
+  "updatedAt": "2027-01-01",
+  "names": {
+    "common": "Bitter Gourd",
+    "scientific": "Momordica charantia",
+    "synonyms": [
+      "karela",
+      "korola",
+      "bitter melon"
+    ]
+  },
+  "classification": {
+    "Kingdom": "Plantae",
+    "Clade": "Eudicots",
+    "Order": "Cucurbitales",
+    "Family": "Cucurbitaceae",
+    "Genus": "Momordica",
+    "Species": "Momordica charantia"
+  },
+  "category": "Vegetable Plant",
+  "groups": [
+    "herbs-shrubs",
+    "indoor-climbers"
+  ],
+  "featured": false,
+  "summary": "Momordica charantia (commonly called bitter melon, gouya, cerassee, goya, bitter apple, bitter gourd, bitter squash, balsam-pear, karela, karavila and many more names listed below) is a tropical and subtropical vine of the family Cucurbitaceae, widely grown in Asia, Africa, and the Caribbean for its edible fruit.",
+  "theme": {
+    "accent": "#15803d",
+    "surface": "#eef9f1",
+    "ink": "#0b3d1e"
+  },
+  "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Bitter_gourd_%28Momordica_charantia%29.jpg/960px-Bitter_gourd_%28Momordica_charantia%29.jpg",
+  "images": [
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/8/81/Bitter_gourd_%28Momordica_charantia%29_seeds.jpg",
+      "alt": "Bitter Gourd (Momordica charantia) — Bitter gourd (Momordica charantia) seeds",
+      "caption": "Bitter gourd (Momordica charantia) seeds"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Bittermelloncloseup.jpg/960px-Bittermelloncloseup.jpg",
+      "alt": "Bitter Gourd (Momordica charantia) — Bittermelloncloseup",
+      "caption": "Bittermelloncloseup"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Bittermelonsambal.jpg/960px-Bittermelonsambal.jpg",
+      "alt": "Bitter Gourd (Momordica charantia) — Bittermelonsambal",
+      "caption": "Bittermelonsambal"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Flower_of_Bitter_melon.jpg/960px-Flower_of_Bitter_melon.jpg",
+      "alt": "Bitter Gourd (Momordica charantia) — Flower of Bitter melon",
+      "caption": "Flower of Bitter melon"
+    }
+  ],
+  "quickFacts": {
+    "Family": "Cucurbitaceae",
+    "Plant type": "Cultivated vegetable plant",
+    "Native range": "Africa and Asia",
+    "Genus": "Momordica",
+    "Scientific name": "Momordica charantia",
+    "Known aliases": "karela, korola, bitter melon"
+  },
+  "sections": [
+    {
+      "id": "introduction",
+      "heading": "Introduction",
+      "paragraphs": [
+        "Momordica charantia (commonly called bitter melon, gouya, cerassee, goya, bitter apple, bitter gourd, bitter squash, balsam-pear, karela, karavila and many more names listed below) is a tropical and subtropical vine of the family Cucurbitaceae, widely grown in Asia, Africa, and the Caribbean for its edible fruit. Its many varieties differ substantially in the shape and bitterness of the fruit.",
+        "Its native range is distributed from Tropical and Subtropical Old World to South Pacific.",
+        "Bitter melon originated in Africa and Asia, where it was a dry-season staple food of ǃKung hunter-gatherers. Wild or semi-domesticated variants spread across Asia in prehistory, and it was likely fully domesticated in Southeast Asia. It is widely used in the cuisines of East Asia, South Asia, and Southeast Asia."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "description",
+      "heading": "Botanical description",
+      "paragraphs": [
+        "This herbaceous, tendril-bearing vine grows up to 5 m (16 ft) in length. It bears simple, alternate leaves 4–12 cm (1.6–4.7 in) across, with three to seven deeply separated lobes. Each plant bears separate yellow male and female flowers. In the Northern Hemisphere, flowering occurs from June to July, and fruiting from September to November. It is a frost-tender annual in the temperate zone and a perennial in the tropics. It grows best in the USDA zones 9 to 11.",
+        "The fruit has a distinctive warty exterior and an oblong shape. It is hollow in cross-section, with a relatively thin layer of flesh surrounding a central seed cavity filled with large, flat seeds and pith. The fruit is most often eaten green, or as it is beginning to turn yellow. At this stage, the fruit's flesh is crunchy and watery in texture, similar to cucumber, chayote, or green bell pepper, but bitter. The skin is tender and edible. Seeds and pith appear white in unripe fruits; they are not intensely bitter and can be removed before cooking.",
+        "Some sources claim the flesh (rind) becomes somewhat tougher and more bitter with age, but other sources claim that at least for the common Chinese variety the skin does not change and bitterness decreases with age. The Chinese variety is best harvested light green possibly with a slight yellow tinge or just before. The pith becomes sweet and intensely red; it can be eaten uncooked in this state and is a popular ingredient in some Southeast Asian salads.",
+        "When the fruit is fully ripe, it turns orange and soft and splits into segments that curl back to expose seeds covered in bright red pulp."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "classification",
+      "heading": "Scientific classification",
+      "paragraphs": [
+        "Bitter Gourd (Momordica charantia) belongs to the family Cucurbitaceae in the order Cucurbitales. Its scientific classification is listed below."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "uses",
+      "heading": "Uses and importance",
+      "paragraphs": [
+        "Bitter melon is generally consumed cooked in the green or early yellowing stage. The young shoots and leaves of the bitter melon may also be eaten as greens. The raw fruit is bitter and can be soaked in cold water and drained to remove some of those strong flavours.",
+        "Bitter melon has been used in Asian, African, and Caribbean folk medicine."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Herbal & Uses",
+        "buttonLabel": "Full Uses & Ethnobotany article on Bitter Gourd",
+        "url": "https://uses.plantipedia.org/species/bitter-gourd",
+        "live": false,
+        "summary": "Cultural history, horticultural roles, documented traditional uses, and practical safety guidance for Bitter Gourd."
+      }
+    },
+    {
+      "id": "cultivation",
+      "heading": "Cultivation and care",
+      "paragraphs": [
+        "M. charantia is one of the main hosts of Bactrocera tau, a fly known to prefer Cucurbitaceae."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Grow",
+        "buttonLabel": "Full Cultivation & Care guide for Bitter Gourd",
+        "url": "https://grow.plantipedia.org/species/bitter-gourd",
+        "live": false,
+        "summary": "Detailed watering cadence, soil recipes, fertilizer schedules, pruning calendars, and propagation methods for Bitter Gourd."
+      }
+    },
+    {
+      "id": "facts",
+      "heading": "Interesting facts",
+      "paragraphs": [],
+      "bullets": [
+        "Bitter melons come in a variety of shapes and sizes.",
+        "The common Chinese variety is 20–30 cm (7.9–11.8 in) long, oblong with blunt ends, pale green in color, and has a slightly undulating warty surface.",
+        "The common Indian bitter melon is narrower in shape, pointed at both ends, and covered with jagged, triangular \"teeth\" and ridges.",
+        "It ranges from green to white in color.",
+        "There are many intermediate shapes between these two extremes."
+      ]
+    }
+  ],
+  "relatedSlugs": [
+    "basil",
+    "bay-laurel"
+  ]
+}

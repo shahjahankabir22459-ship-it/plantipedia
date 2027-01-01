@@ -1,0 +1,191 @@
+{
+  "schemaVersion": "2.0",
+  "slug": "carob-tree",
+  "legacyId": 299,
+  "status": "published",
+  "inMyGarden": false,
+  "updatedAt": "2027-01-01",
+  "names": {
+    "common": "Carob Tree",
+    "scientific": "Ceratonia siliqua",
+    "synonyms": [
+      "St John bread",
+      "locust bean"
+    ]
+  },
+  "classification": {
+    "Kingdom": "Plantae",
+    "Clade": "Eudicots",
+    "Order": "Fabales",
+    "Family": "Fabaceae",
+    "Genus": "Ceratonia",
+    "Species": "Ceratonia siliqua"
+  },
+  "category": "Tree",
+  "groups": [
+    "trees-palms"
+  ],
+  "featured": false,
+  "summary": "The carob is a flowering evergreen tree or shrub in the Caesalpinioideae subfamily of the legume family, Fabaceae. The carob tree is native to the Mediterranean region and the Middle East.",
+  "theme": {
+    "accent": "#166534",
+    "surface": "#edf7f0",
+    "ink": "#0c3b1e"
+  },
+  "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Blooming_carob_tree.jpg/960px-Blooming_carob_tree.jpg",
+  "images": [
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Carob_cauliflory.jpg/960px-Carob_cauliflory.jpg",
+      "alt": "Carob Tree (Ceratonia siliqua) — Carob cauliflory",
+      "caption": "Carob cauliflory"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/Carob_chocolate_chip_cookies_with_coconut_and_cranberries.jpg/960px-Carob_chocolate_chip_cookies_with_coconut_and_cranberries.jpg",
+      "alt": "Carob Tree (Ceratonia siliqua) — Carob chocolate chip cookies with coconut and cranberries",
+      "caption": "Carob chocolate chip cookies with coconut and cranberries"
+    },
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/c/c8/Carob_tree_leaf.JPG",
+      "alt": "Carob Tree (Ceratonia siliqua) — Carob tree leaf",
+      "caption": "Carob tree leaf"
+    },
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/5/5b/Carobs.JPG",
+      "alt": "Carob Tree (Ceratonia siliqua) — Carobs",
+      "caption": "Carobs"
+    }
+  ],
+  "quickFacts": {
+    "Family": "Fabaceae",
+    "Plant type": "Woody tree",
+    "Native range": "Mediterranean region and the Middle East",
+    "Genus": "Ceratonia",
+    "Scientific name": "Ceratonia siliqua",
+    "Known aliases": "St John bread, locust bean"
+  },
+  "sections": [
+    {
+      "id": "introduction",
+      "heading": "Introduction",
+      "paragraphs": [
+        "The carob is a flowering evergreen tree or shrub in the Caesalpinioideae subfamily of the legume family, Fabaceae. The carob tree is native to the Mediterranean region and the Middle East. It is widely cultivated for its edible fruit, which takes the form of seed pods, and as an ornamental tree in gardens and landscapes. Spain is its largest producer, followed by Italy and Morocco.",
+        "Carob pods have a number of culinary applications, including a powder or chips that can be used as a chocolate alternative. The seeds are used to produce locust bean gum or carob gum, a common thickening agent used in food processing."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "description",
+      "heading": "Botanical description",
+      "paragraphs": [
+        "The carob tree grows up to 15 metres (50 feet) tall. The crown is broad and semispherical, supported by a thick trunk with rough brown bark and sturdy branches. Its leaves are 10 to 20 centimetres (4 to 8 inches) long, alternate, pinnate, and may or may not have a terminal leaflet. It is frost-tolerant to roughly −7 °C (19 °F).",
+        "Most carob trees are dioecious, so strictly male trees do not produce fruit, but some are hermaphroditic. When the trees blossom in autumn, the flowers are small and numerous, spirally arranged along the inflorescence axis in catkin-like racemes borne on spurs from old wood and even on the trunk (cauliflory); they are pollinated by both wind and insects. The male flowers smell like human semen, an odor that is caused in part by amines.",
+        "The fruit is a legume (also known commonly, but less accurately, as a pod), that is elongated, compressed, straight, or curved, and thickened at the sutures. The pods take a full year to develop and ripen. When the sweet, ripe pods eventually fall to the ground, they are eaten by various mammals, such as swine, thereby dispersing the hard inner seed in the excrement.",
+        "The seeds of the carob tree contain leucodelphinidin, a colourless flavanol precursor related to leucoanthocyanidins."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "classification",
+      "heading": "Scientific classification",
+      "paragraphs": [
+        "Carob Tree (Ceratonia siliqua) belongs to the family Fabaceae in the order Fabales. Its scientific classification is listed below."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "habitat",
+      "heading": "Habitat and distribution",
+      "paragraphs": [
+        "The carob tree is native to the Mediterranean region and the Middle East. Although cultivated extensively, carob can still be found growing wild in eastern Mediterranean regions, and has become naturalized in the western Mediterranean.",
+        "The tree is typical in the southern Portugal region of the Algarve, where the tree is called alfarrobeira, and the fruit alfarroba.",
+        "The various trees known as algarrobo in Latin America (Samanea saman in Cuba, Prosopis pallida in Peru, and four species of Prosopis in Argentina and Paraguay) belong to a different subfamily of the Fabaceae: Mimosoideae. Early Spanish settlers named them algarrobo after the carob tree because they also produce pods with sweet pulp."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Atlas",
+        "buttonLabel": "Full Habitat & Distribution guide for Carob Tree",
+        "url": "https://atlas.plantipedia.org/species/carob-tree",
+        "live": false,
+        "summary": "Native range maps, climate suitability zones, soil ecology, and global distribution history for Carob Tree."
+      }
+    },
+    {
+      "id": "ecology",
+      "heading": "Ecology and reproduction",
+      "paragraphs": [
+        "The carob genus, Ceratonia, belongs to the legume family, Fabaceae, and is believed to be an archaic remnant of a part of this family now generally considered extinct. It grows well in warm temperate and subtropical areas, and tolerates hot and humid coastal areas. As a xerophyte (drought-resistant species), carob is well adapted to the conditions of the Mediterranean region with just 250 to 500 millimetres (10 to 20 in) of rainfall per year.",
+        "Carob trees can survive long periods of drought, but in order to grow fruit they need 500 to 550 millimetres (20 to 22 in) of rainfall per year. They prefer well-drained, sandy loams and are intolerant of waterlogging, but the deep root systems can adapt to a wide variety of soil conditions and are fairly salt-tolerant (up to 3% in soil). After being irrigated with saline water in the summer, carob trees could possibly recover during winter rainfalls. In some experiments, young carob trees were capable of basic physiological functions under high-salt conditions (40 mmol NaCl/L).",
+        "Not all legume species can develop a symbiotic relationship with rhizobia to make use of atmospheric nitrogen. It remains unclear whether carob trees have this ability; some findings suggest that it is not able to form root nodules with rhizobia, while in another more recent study, trees have been identified with nodules containing bacteria believed to be from the genus Rhizobium. However, a study measuring the 15N-signal (isotopic signature) in the tissue of the carob tree did not support the theory that carob trees naturally use atmospheric nitrogen."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Origins",
+        "buttonLabel": "Explore Evolution & Ecology of Carob Tree",
+        "url": "https://shahjahankabir22459-ship-it.github.io/plantipedia-origin/",
+        "live": true,
+        "summary": "Pollination relationships, ecological niches, and the deep evolutionary story connecting Carob Tree to early plant lineages."
+      }
+    },
+    {
+      "id": "uses",
+      "heading": "Uses and importance",
+      "paragraphs": [
+        "In 2022, world production of carob (as locust beans) was estimated to be 56,423 tonnes, although not all countries known to grow carob reported their results to the UN Food and Agriculture Organization. Production amounts for Turkey and Morocco accounted for nearly all the world total reported in 2022.",
+        "Most of the roughly 50 known cultivars are of unknown origin and only regionally distributed. The cultivars show high genetic and therefore morphological and agronomical variation. No conventional breeding by controlled crossing has been reported, but selection from orchards or wild populations has been done. Domesticated carobs (C. s. var. edulis) can be distinguished from their wild relatives (C. s. var. silvestris) by some fruit-yielding traits such as building of greater beans, more pulp, and higher sugar contents. Also, genetic adaptation of some varieties to the climatic requirements of their growing regions has occurred."
+      ],
+      "bullets": [
+        "Carob products consumed by humans come from the dried (and sometimes roasted) pod, which has two main parts: the pulp accounts for 90% and the seeds 10% by weight.",
+        "Carob pulp is sold either as flour or \"chunks\".",
+        "The flour of the carob embryo (seed) can also be used for human and animal nutrition, but the seed is often separated before making carob powder.",
+        "In Malta, a traditional sweet called karamelli tal-harrub and eaten during the Christian holy days of Lent and Good Friday is made from carob pods.",
+        "Dried carob fruit is traditionally eaten on the Jewish holiday of Tu Bishvat."
+      ],
+      "topicLink": {
+        "siteName": "Herbal & Uses",
+        "buttonLabel": "Full Uses & Ethnobotany article on Carob Tree",
+        "url": "https://uses.plantipedia.org/species/carob-tree",
+        "live": false,
+        "summary": "Cultural history, horticultural roles, documented traditional uses, and practical safety guidance for Carob Tree."
+      }
+    },
+    {
+      "id": "cultivation",
+      "heading": "Cultivation and care",
+      "paragraphs": [
+        "The vegetative propagation of carob is naturally restricted due to its low adventitious rooting potential. Therefore, grafting and air-layering may prove to be more effective methods of asexual propagation. Seeds are commonly used as the propagation medium. The sowing occurs in pot nurseries in early spring and the cooling- and drying-sensitive seedlings are then transplanted to the field in the next year after the last frost. Carob trees enter slowly into production phase.",
+        "Intercropping with other tree species is widely spread. Not much cultivation management is required. Only light pruning and occasional tilling to reduce weeds is necessary. Nitrogen-fertilizing of the plants has been shown to have positive impacts on yield performance. Although it is native to moderately dry climates, two or three summers' irrigation greatly aid the development, hasten the fruiting, and increase the yield of a carob tree."
+      ],
+      "bullets": [
+        "The most labour-intensive part of carob cultivation is harvesting, which is often done by knocking the fruit down with a long stick and gathering them together with the help of laid-out nets.",
+        "This is a delicate task because the trees are flowering at the same time and care has to be taken not to damage the flowers and the next year's crop.",
+        "The literature recommends research to get the fruit to ripen more uniformly or also for cultivars which can be mechanically harvested (by shaking).",
+        "Freshly harvested carob pods have a moisture content of 10–20% and should be dried down to a moisture content of 8% so they do not rot.",
+        "Further processing separates the kernels (seeds) from the pulp."
+      ],
+      "topicLink": {
+        "siteName": "Plantipedia Grow",
+        "buttonLabel": "Full Cultivation & Care guide for Carob Tree",
+        "url": "https://grow.plantipedia.org/species/carob-tree",
+        "live": false,
+        "summary": "Detailed watering cadence, soil recipes, fertilizer schedules, pruning calendars, and propagation methods for Carob Tree."
+      }
+    },
+    {
+      "id": "facts",
+      "heading": "Interesting facts",
+      "paragraphs": [],
+      "bullets": [
+        "Ceratonia siliqua, the scientific name of the carob tree, derives from the Greek κερατωνία keratōnía, \"carob-tree\" (cf. κέρας kéras, \"horn\"), and Latin siliqua \"pod, carob\".",
+        "In English, it is also known as \"St. John's bread\" and \"locust tree\" (not to be confused with African locust bean).",
+        "The latter designation also applies to several other trees from the same family.",
+        "In Yiddish, it is called באקסער bokser, derived from the Middle High German bokshornboum \"ram's horn tree\" (in reference to the shape of the carob).",
+        "The carat, a unit of mass for gemstones, and a measurement of purity for gold, takes its name via the Arabic qīrāṭ from the Greek name for the carob seed κεράτιον (lit. \"small horn\")."
+      ]
+    }
+  ],
+  "relatedSlugs": [
+    "indian-laurel",
+    "mahogany",
+    "oil-palm"
+  ]
+}

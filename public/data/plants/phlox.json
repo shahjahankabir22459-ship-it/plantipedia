@@ -1,0 +1,121 @@
+{
+  "schemaVersion": "2.0",
+  "slug": "phlox",
+  "legacyId": 192,
+  "status": "published",
+  "inMyGarden": false,
+  "updatedAt": "2027-01-01",
+  "names": {
+    "common": "Phlox",
+    "scientific": "Phlox paniculata",
+    "synonyms": [
+      "garden phlox",
+      "tall phlox"
+    ]
+  },
+  "classification": {
+    "Kingdom": "Plantae",
+    "Clade": "Eudicots",
+    "Order": "Ericales",
+    "Family": "Polemoniaceae",
+    "Genus": "Phlox",
+    "Species": "Phlox paniculata"
+  },
+  "category": "Flowering Plant",
+  "groups": [
+    "flowering-plants"
+  ],
+  "featured": false,
+  "summary": "Phlox (Ancient Greek: φλόξ \"flame\"; plural \"phlox\" or \"phloxes\", Ancient Greek: φλόγες phlóges) is a genus of 68 species of perennial and annual plants in the family Polemoniaceae.",
+  "theme": {
+    "accent": "#be123c",
+    "surface": "#fff1f3",
+    "ink": "#59081d"
+  },
+  "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/Phlox_paniculata_Kentucky.jpg/960px-Phlox_paniculata_Kentucky.jpg",
+  "images": [
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/3/3d/Phlox_paniculata_eva_cullum.jpeg",
+      "alt": "Phlox (Phlox paniculata) — Phlox paniculata eva cullum",
+      "caption": "Phlox paniculata eva cullum"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Phlox_paniculata_fruit_and_seeds.jpg/960px-Phlox_paniculata_fruit_and_seeds.jpg",
+      "alt": "Phlox (Phlox paniculata) — Phlox paniculata fruit and seeds",
+      "caption": "Phlox paniculata fruit and seeds"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Phlox_divaricata_1.jpg/960px-Phlox_divaricata_1.jpg",
+      "alt": "Phlox (Phlox paniculata) — Phlox divaricata",
+      "caption": "Phlox divaricata"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Phlox_on_a_patio.jpg/960px-Phlox_on_a_patio.jpg",
+      "alt": "Phlox (Phlox paniculata) — Phlox on a patio",
+      "caption": "Phlox on a patio"
+    }
+  ],
+  "quickFacts": {
+    "Family": "Polemoniaceae",
+    "Plant type": "Flowering perennial or annual herb",
+    "Genus": "Phlox",
+    "Scientific name": "Phlox paniculata",
+    "Known aliases": "garden phlox, tall phlox"
+  },
+  "sections": [
+    {
+      "id": "introduction",
+      "heading": "Introduction",
+      "paragraphs": [
+        "Phlox (Ancient Greek: φλόξ \"flame\"; plural \"phlox\" or \"phloxes\", Ancient Greek: φλόγες phlóges) is a genus of 68 species of perennial and annual plants in the family Polemoniaceae. They are found mostly in North America (one in Siberia) in diverse habitats from alpine tundra to open woodland and prairie. Some flower in spring, others in summer and fall. Flowers may be pale blue, violet, pink, bright red, or white. Many are fragrant."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "description",
+      "heading": "Botanical description",
+      "paragraphs": [
+        "The name is derived from the Ancient Greek word phlox meaning flame in reference to the intense flower colors of some varieties. Fertilized flowers typically produce one relatively large seed. The fruit is a longitudinally dehiscent capsule with three or more valves that sometimes separate explosively.",
+        "Some species such as P. paniculata (garden phlox) grow upright, while others such as P. subulata (moss phlox, moss pink, mountain phlox) grow short and matlike. Paniculata or tall phlox, is a native American wildflower that is native from New York to Iowa south to Georgia, Mississippi and Arkansas. It blooms from July to September.",
+        "Creeping phlox spreads rapidly and makes great ground cover. It can be planted to cover banks, fill spaces under tall trees, and spill and trail over slopes. Creeping phlox blooms in spring and produces long, spreading stems, which become woody with age. It was introduced into cultivation by the late 1700s.",
+        "The foliage of Phlox is a food for the larvae of some Lepidoptera species including dot moth, Gazoryctra wielgusi, hummingbird hawk-moth and Schinia indiana (which feeds exclusively on P. pilosa). Phlox species are also a popular food source for groundhogs, rabbits and deer."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "classification",
+      "heading": "Scientific classification",
+      "paragraphs": [
+        "Phlox (Phlox paniculata) belongs to the family Polemoniaceae in the order Ericales. Its scientific classification is listed below."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "cultivation",
+      "heading": "Cultivation and care",
+      "paragraphs": [
+        "Phlox species are widely grown for their abundant, colorful blooms and adaptability to a range of garden conditions. Their growth requirements vary by species, with low-growing forms such as Phlox subulata thriving in full sun and well-drained soil, while woodland species like Phlox divaricata prefer partial shade and moist, humus-rich conditions. Taller species such as Phlox paniculata perform best in fertile, evenly moist soil and full to partial sunlight.",
+        "Most cultivated phlox, with the notable exception of Phlox drummondii, are perennial. Species from alpine habitats (and cultivars derived from them) require full sun and good drainage. Those from woodland habitats (such as Phlox divaricata) require partial shade and soil rich in humus. Those from waterside habitats (such as P. paniculata) require full sun and moisture at the roots. Phlox are valued in the garden for their ability to attract butterflies. Phlox are propagated from stem cuttings, clump division, and seeds."
+      ],
+      "bullets": [
+        "Cultivated plants are spaced to allow good air circulation, which helps reduce susceptibility to powdery mildew—a common problem among taller varieties.",
+        "Regular watering during dry periods and the application of compost or mulch in spring help maintain soil moisture and suppress weeds.",
+        "Removing spent flower clusters can encourage extended flowering.",
+        "Garden phlox benefits from periodic division every few years to maintain vigor and prevent overcrowding.",
+        "After the flowering season, stems can be cut back to near ground level."
+      ],
+      "topicLink": {
+        "siteName": "Plantipedia Grow",
+        "buttonLabel": "Full Cultivation & Care guide for Phlox",
+        "url": "https://grow.plantipedia.org/species/phlox",
+        "live": false,
+        "summary": "Detailed watering cadence, soil recipes, fertilizer schedules, pruning calendars, and propagation methods for Phlox."
+      }
+    }
+  ],
+  "relatedSlugs": [
+    "poppy",
+    "rose",
+    "spider-lily"
+  ]
+}

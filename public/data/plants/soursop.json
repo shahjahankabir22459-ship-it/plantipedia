@@ -1,0 +1,155 @@
+{
+  "schemaVersion": "2.0",
+  "slug": "soursop",
+  "legacyId": 276,
+  "status": "published",
+  "inMyGarden": false,
+  "updatedAt": "2027-01-01",
+  "names": {
+    "common": "Soursop",
+    "scientific": "Annona muricata",
+    "synonyms": [
+      "graviola",
+      "guanabana"
+    ]
+  },
+  "classification": {
+    "Kingdom": "Plantae",
+    "Clade": "Eudicots",
+    "Order": "Magnoliales",
+    "Family": "Annonaceae",
+    "Genus": "Annona",
+    "Species": "Annona muricata"
+  },
+  "category": "Fruit Tree",
+  "groups": [
+    "fruit-plants",
+    "trees-palms"
+  ],
+  "featured": false,
+  "summary": "Soursop (also called graviola, guyabano, and in Hispanic America guanábana) is the fruit of Annona muricata, a broadleaf, flowering, evergreen tree. It is native to the tropical Americas and is widely propagated.",
+  "theme": {
+    "accent": "#c26b0c",
+    "surface": "#fef5e8",
+    "ink": "#5c2f05"
+  },
+  "heroImage": "https://upload.wikimedia.org/wikipedia/commons/6/6d/Annona_muricata_1.jpg",
+  "images": [
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Annona_muricata_fleur2.jpg/960px-Annona_muricata_fleur2.jpg",
+      "alt": "Soursop (Annona muricata) — Annona muricata fleur2",
+      "caption": "Annona muricata fleur2"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Soursop_fruit2.jpg/960px-Soursop_fruit2.jpg",
+      "alt": "Soursop (Annona muricata) — Soursop fruit2",
+      "caption": "Soursop fruit2"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Annona_muricata_Blanco1.196.png/960px-Annona_muricata_Blanco1.196.png",
+      "alt": "Soursop (Annona muricata) — Annona muricata Blanco1.196",
+      "caption": "Annona muricata Blanco1.196"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Guan%C3%A1bana_on_sale_04.jpg/960px-Guan%C3%A1bana_on_sale_04.jpg",
+      "alt": "Soursop (Annona muricata) — Guanábana on sale",
+      "caption": "Guanábana on sale"
+    }
+  ],
+  "quickFacts": {
+    "Family": "Annonaceae",
+    "Plant type": "Fruit-bearing tree",
+    "Native range": "Tropical regions of the continental Americas",
+    "Genus": "Annona",
+    "Scientific name": "Annona muricata",
+    "Known aliases": "graviola, guanabana"
+  },
+  "sections": [
+    {
+      "id": "introduction",
+      "heading": "Introduction",
+      "paragraphs": [
+        "Soursop (also called graviola, guyabano, and in Hispanic America guanábana) is the fruit of Annona muricata, a broadleaf, flowering, evergreen tree. It is native to the tropical Americas and is widely propagated. It is in the same genus, Annona, as cherimoya and is in the Annonaceae family.",
+        "The soursop is adapted to areas of high humidity and relatively warm winters; temperatures below 5 °C (41 °F) will cause damage to leaves and small branches, and temperatures below 3 °C (37 °F) can be fatal. The fruit becomes dry and is no longer good for concentrate.",
+        "With an aroma similar to pineapple, the flavor of the fruit has been described as a combination of strawberries and apple with sour citrus flavor notes, contrasting with an underlying thick creamy texture reminiscent of banana."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "description",
+      "heading": "Botanical description",
+      "paragraphs": [
+        "Annona muricata is a small, upright, evergreen tree that can grow to about 10 m (33 ft) tall.",
+        "Its young branches are hairy. The leaves are oblong to oval, 8 to 16 cm (3.1 to 6.3 in) long and 3 to 7 cm (1.2 to 2.8 in) wide. They are a glossy dark green with no hairs above, and paler and minutely hairy to no hairs below. The leaf stalks are 4 to 13 mm (0.16 to 0.51 in) long and without hairs.",
+        "Flower stalks (peduncles) are 2 to 5 mm (0.079 to 0.197 in) long and woody. They appear opposite from the leaves or as an extra from near the leaf stalk, each with one or two flowers, occasionally a third. Stalks for the individual flowers (pedicels) are stout and woody, minutely hairy to hairless and 15 to 20 mm (0.59 to 0.79 in) with small bractlets nearer to the base which are densely hairy.",
+        "The petals are thick and yellowish. Outer petals meet at the edges without overlapping and are broadly ovate, 2.8 to 3.3 cm (1.1 to 1.3 in) by 2.1 to 2.5 cm (0.83 to 0.98 in), tapering to a point with a heart shaped base. They are evenly thick, and are covered with long, slender, soft hairs externally and matted finely with soft hairs within. Inner petals are oval shaped and overlap. They measure roughly 2.5 to 2.8 cm (0.98 to 1.10 in) by 2 cm (0.79 in), and are sharply angled and tapering at the base."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "classification",
+      "heading": "Scientific classification",
+      "paragraphs": [
+        "Soursop (Annona muricata) belongs to the family Annonaceae in the order Magnoliales. Its scientific classification is listed below."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "habitat",
+      "heading": "Habitat and distribution",
+      "paragraphs": [
+        "Annona muricata is tolerant of poor soil and prefers lowland areas between the altitudes of 0 to 1,200 m (3,900 ft). The exact origin is unknown; it is native to the tropical regions of the continental Americas and is widely propagated. It is an introduced species on all temperate continents, especially in subtropical regions."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Atlas",
+        "buttonLabel": "Full Habitat & Distribution guide for Soursop",
+        "url": "https://atlas.plantipedia.org/species/soursop",
+        "live": false,
+        "summary": "Native range maps, climate suitability zones, soil ecology, and global distribution history for Soursop."
+      }
+    },
+    {
+      "id": "uses",
+      "heading": "Uses and importance",
+      "paragraphs": [
+        "The flesh of the fruit consists of an edible, white pulp, some fiber, and a core of indigestible black seeds. The pulp is also used to make fruit nectar, smoothies, fruit juice drinks, as well as candies, sorbets, and ice cream flavorings.",
+        "Raw soursop is 81% water, 17% carbohydrates, 1% protein, and has negligible fat (see table). In a reference amount of 100 g (3.5 oz), the raw fruit supplies 276 kilojoules (66 kilocalories) of food energy, and contains only vitamin C as a significant amount (23%) of the Daily Value, with no other micronutrients in appreciable amounts (table)."
+      ],
+      "bullets": [
+        "The neurotoxin annonacin is contained in the fruit, seeds, and leaves of soursop.",
+        "The leaves of Annona muricata contain annonamine, which is an aporphine-class alkaloid containing a quaternary ammonium group.",
+        "The plant also contains lichexanthone, a compound in the xanthone class.",
+        "The Memorial Sloan-Kettering Cancer Center cautions, \"alkaloids extracted from graviola may cause neuronal dysfunction\".",
+        "Annonacin has been shown in laboratory research to be neurotoxic."
+      ],
+      "topicLink": {
+        "siteName": "Herbal & Uses",
+        "buttonLabel": "Full Uses & Ethnobotany article on Soursop",
+        "url": "https://uses.plantipedia.org/species/soursop",
+        "live": false,
+        "summary": "Cultural history, horticultural roles, documented traditional uses, and practical safety guidance for Soursop."
+      }
+    },
+    {
+      "id": "cultivation",
+      "heading": "Cultivation and care",
+      "paragraphs": [
+        "The plant is grown for its 10–35 cm (3.9–13.8 in) long, prickly, green fruit, which can weigh up to 10 kg (22 lb), making it the largest Annona fruit, though not as large as the related junglesop Anonidium mannii. Away from its native area, some limited production occurs as far north as southern Florida within USDA Zone 10; however, these are mostly garden plantings for local consumption. It is also grown in parts of China and Southeast Asia and is abundant on the Island of Mauritius. The main suppliers of the fruit are Mexico followed by Peru, Brazil, Ecuador, Guatemala, and Haiti."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Grow",
+        "buttonLabel": "Full Cultivation & Care guide for Soursop",
+        "url": "https://grow.plantipedia.org/species/soursop",
+        "live": false,
+        "summary": "Detailed watering cadence, soil recipes, fertilizer schedules, pruning calendars, and propagation methods for Soursop."
+      }
+    }
+  ],
+  "relatedSlugs": [
+    "sapodilla",
+    "yuzu",
+    "banana"
+  ]
+}

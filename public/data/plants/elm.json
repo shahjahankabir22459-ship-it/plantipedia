@@ -1,0 +1,166 @@
+{
+  "schemaVersion": "2.0",
+  "slug": "elm",
+  "legacyId": 309,
+  "status": "published",
+  "inMyGarden": false,
+  "updatedAt": "2027-01-01",
+  "names": {
+    "common": "Elm",
+    "scientific": "Ulmus minor",
+    "synonyms": [
+      "field elm"
+    ]
+  },
+  "classification": {
+    "Kingdom": "Plantae",
+    "Clade": "Eudicots",
+    "Order": "Rosales",
+    "Family": "Ulmaceae",
+    "Genus": "Ulmus",
+    "Species": "Ulmus minor"
+  },
+  "category": "Tree",
+  "groups": [
+    "trees-palms"
+  ],
+  "featured": false,
+  "summary": "Elms are deciduous and semi-deciduous trees comprising the genus Ulmus in the family Ulmaceae.",
+  "theme": {
+    "accent": "#166534",
+    "surface": "#edf7f0",
+    "ink": "#0c3b1e"
+  },
+  "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/20170911Ulmus_minor2.jpg/960px-20170911Ulmus_minor2.jpg",
+  "images": [
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Ulmus-minor-foliage-mosaic.JPG/960px-Ulmus-minor-foliage-mosaic.JPG",
+      "alt": "Elm (Ulmus minor) — Ulmus-minor-foliage-mosaic",
+      "caption": "Ulmus-minor-foliage-mosaic"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Ulmus_carpinifolia_in_Golden_Valley_Tree_Park%2C_May_2022_01.jpg/960px-Ulmus_carpinifolia_in_Golden_Valley_Tree_Park%2C_May_2022_01.jpg",
+      "alt": "Elm (Ulmus minor) — Ulmus carpinifolia in Golden Valley Tree Park, May 2022",
+      "caption": "Ulmus carpinifolia in Golden Valley Tree Park, May 2022"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Ulmus_minor%2C_Nostra_Signora_di_Castro%2C_Oschiri%2C_Sardinia%2C_Italy.jpg/960px-Ulmus_minor%2C_Nostra_Signora_di_Castro%2C_Oschiri%2C_Sardinia%2C_Italy.jpg",
+      "alt": "Elm (Ulmus minor) — Ulmus minor, Nostra Signora di Castro, Oschiri, Sardinia, Italy",
+      "caption": "Ulmus minor, Nostra Signora di Castro, Oschiri, Sardinia, Italy"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Ulmus_minor_14.jpg/960px-Ulmus_minor_14.jpg",
+      "alt": "Elm (Ulmus minor) — Ulmus minor",
+      "caption": "Ulmus minor"
+    }
+  ],
+  "quickFacts": {
+    "Family": "Ulmaceae",
+    "Plant type": "Woody tree",
+    "Genus": "Ulmus",
+    "Scientific name": "Ulmus minor",
+    "Known aliases": "field elm"
+  },
+  "sections": [
+    {
+      "id": "introduction",
+      "heading": "Introduction",
+      "paragraphs": [
+        "Elms are deciduous and semi-deciduous trees comprising the genus Ulmus in the family Ulmaceae. They are distributed over most of the Northern Hemisphere, inhabiting the temperate and tropical-montane regions of North America and Eurasia, ranging southward in Western Asia to Iran, in Africa to Libya, and in Southeast Asia into Indonesia.",
+        "Elms are components of many kinds of natural forests. Moreover, during the 19th and early 20th centuries, many species and cultivars were also planted as ornamental street, garden, and park trees in Europe, North America, and parts of the Southern Hemisphere, notably Australasia. Some individual elms reached great size and age. However, in recent decades, most mature elms of European or North American origin have died from Dutch elm disease, caused by a microfungus dispersed by bark beetles. In response, disease-resistant cultivars have been developed, capable of restoring the elm to forestry and landscaping."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "description",
+      "heading": "Botanical description",
+      "paragraphs": [
+        "The genus is hermaphroditic, having apetalous perfect flowers which are wind-pollinated. Elm leaves are alternate, with simple, single- or, most commonly, doubly serrate margins, usually asymmetric at the base and acuminate at the apex. The fruit is a round wind-dispersed samara flushed with chlorophyll, facilitating photosynthesis before the leaves emerge. The samarae are very light, those of British elms numbering around 50,000 to the pound (454 g). (Very rarely anomalous samarae occur with more than two wings.) All species are tolerant of a wide range of soils and pH levels but, with few exceptions, demand good drainage.",
+        "Elm wood is valued for its interlocking grain, and consequent resistance to splitting, with significant uses in wagon-wheel hubs, chair seats, and coffins. The bodies of Japanese Taiko drums are often cut from the wood of old elm trees, as the wood's resistance to splitting is highly desired for nailing the skins to them, and a set of three or more is often cut from the same tree. The elm's wood bends well and distorts easily. The often long, straight trunks were favoured as a source of timber for keels in ship construction. Elm is also prized by bowyers; of the ancient bows found in Europe, a large portion are elm. During the Middle Ages, elm was also used to make longbows if yew was unavailable.",
+        "The first written references to elm occur in the Linear B lists of military equipment at Knossos in the Mycenaean period. Several of the chariots are of elm (\"πτε-ρε-ϝα\", pte-re-wa), and the lists twice mention wheels of elmwood. Hesiod says that ploughs in Ancient Greece were also made partly of elm.",
+        "The density of elm wood varies between species, but averages around 560 kg/m3."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "classification",
+      "heading": "Scientific classification",
+      "paragraphs": [
+        "Elm (Ulmus minor) belongs to the family Ulmaceae in the order Rosales. Its scientific classification is listed below.",
+        "There are about 30 to 40 species of Ulmus; the ambiguity in number results from difficulty in delineating species, owing to the ease of hybridization between them and the development of local seed-sterile vegetatively propagated microspecies in some areas, mainly in the field elm (Ulmus minor) group. Oliver Rackham describes Ulmus as the most critical genus in the entire British flora, adding that 'species and varieties are a distinction in the human mind rather than a measured degree of genetic variation'. Eight species are endemic to North America and three to Europe, but the greatest diversity is in Asia with approximately two dozen species. The oldest fossils of Ulmus are leaves dating Paleocene, found across the Northern Hemisphere."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "habitat",
+      "heading": "Habitat and distribution",
+      "paragraphs": [
+        "Elm has been listed as one of the 38 substances that are used to prepare Bach flower remedies, a kind of alternative medicine.",
+        "In 1997, a European Union elm project was initiated, its aim to coordinate the conservation of all the elm genetic resources of the member states and, among other things, to assess their resistance to Dutch elm disease. Accordingly, over 300 clones were selected and propagated for testing."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Atlas",
+        "buttonLabel": "Full Habitat & Distribution guide for Elm",
+        "url": "https://atlas.plantipedia.org/species/elm",
+        "live": false,
+        "summary": "Native range maps, climate suitability zones, soil ecology, and global distribution history for Elm."
+      }
+    },
+    {
+      "id": "uses",
+      "heading": "Uses and importance",
+      "paragraphs": [
+        "The mucilaginous inner bark of the slippery elm (Ulmus rubra) has long been used as a demulcent, and is still produced commercially for this purpose in the US with approval for sale as a nutritional supplement by the Food and Drug Administration.",
+        "Elm bark, cut into strips and boiled, sustained much of the rural population of Norway during the great famine of 1812. The seeds are particularly nutritious, containing 45% crude protein, and less than 7% fibre by dry mass."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Herbal & Uses",
+        "buttonLabel": "Full Uses & Ethnobotany article on Elm",
+        "url": "https://uses.plantipedia.org/species/elm",
+        "live": false,
+        "summary": "Cultural history, horticultural roles, documented traditional uses, and practical safety guidance for Elm."
+      }
+    },
+    {
+      "id": "cultivation",
+      "heading": "Cultivation and care",
+      "paragraphs": [
+        "Elm propagation methods vary according to elm type and location, and the plantsman's needs. Native species may be propagated by seed. In their natural setting, native species, such as wych elm and European white elm in central and northern Europe and field elm in southern Europe, set viable seed in \"favourable\" seasons. Optimal conditions occur after a late warm spring. After pollination, seeds of spring-flowering elms ripen and fall at the start of summer (June); they remain viable for only a few days.",
+        "Dutch elm disease (DED) devastated elms throughout Europe and much of North America in the second half of the 20th century. It derives its name \"Dutch\" from the first description of the disease and its cause in the 1920s by Dutch botanists Bea Schwarz and Christina Johanna Buisman. Owing to its geographical isolation and effective quarantine enforcement, Australia has so far remained unaffected by DED, as have the provinces of Alberta and British Columbia in western Canada."
+      ],
+      "bullets": [
+        "DED is caused by a microfungus transmitted by two species of Scolytus elm-bark beetles, which act as vectors.",
+        "The disease affects all species of elms native to North America and Europe, but many Asiatic species have evolved antifungal genes and are resistant.",
+        "Fungal spores, introduced into wounds in the tree caused by the beetles, invade the xylem or vascular system.",
+        "The tree responds by producing tyloses, effectively blocking the flow from roots to leaves.",
+        "Woodland trees in North America are not quite as susceptible to the disease because they usually lack the root grafting of the urban elms and are somewhat more isolated from each other."
+      ],
+      "topicLink": {
+        "siteName": "Plantipedia Grow",
+        "buttonLabel": "Full Cultivation & Care guide for Elm",
+        "url": "https://grow.plantipedia.org/species/elm",
+        "live": false,
+        "summary": "Detailed watering cadence, soil recipes, fertilizer schedules, pruning calendars, and propagation methods for Elm."
+      }
+    },
+    {
+      "id": "facts",
+      "heading": "Interesting facts",
+      "paragraphs": [],
+      "bullets": [
+        "In North America, careful selection has produced a number of trees resistant not only to DED, but also to the droughts and cold winters that occur on the continent.",
+        "Research in the United States has concentrated on the American elm (U. americana), resulting in the release of DED-resistant clones, notably the cultivars 'Valley Forge' and 'Jefferson'.",
+        "Much work has also been done into the selection of disease-resistant Asiatic species and cultivars.",
+        "In 2007, A. E. Newhouse and F. Schrodt of the State University of New York College of Environmental Science and Forestry in Syracuse reported that young transgenic American elm trees had shown reduced DED symptoms and normal mycorrhizal colonization.",
+        "In Europe, the European white elm (U. laevis) has received much attention."
+      ]
+    }
+  ],
+  "relatedSlugs": [
+    "norfolk-island-pine",
+    "queen-palm",
+    "sissoo"
+  ]
+}

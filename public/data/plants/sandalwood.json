@@ -1,0 +1,154 @@
+{
+  "schemaVersion": "2.0",
+  "slug": "sandalwood",
+  "legacyId": 343,
+  "status": "published",
+  "inMyGarden": false,
+  "updatedAt": "2027-01-01",
+  "names": {
+    "common": "Sandalwood",
+    "scientific": "Santalum album",
+    "synonyms": [
+      "chandan",
+      "Indian sandalwood"
+    ]
+  },
+  "classification": {
+    "Kingdom": "Plantae",
+    "Clade": "Eudicots",
+    "Order": "Santalales",
+    "Family": "Santalaceae",
+    "Genus": "Santalum",
+    "Species": "Santalum album"
+  },
+  "category": "Medicinal Tree",
+  "groups": [
+    "trees-palms",
+    "herbs-shrubs"
+  ],
+  "featured": false,
+  "summary": "Sandalwood is a class of woods from trees in the genus Santalum. The woods are heavy, yellow, and fine-grained, and, unlike many other aromatic woods, they retain their fragrance for decades.",
+  "theme": {
+    "accent": "#166534",
+    "surface": "#edf7f0",
+    "ink": "#0c3b1e"
+  },
+  "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/SantalumAlbumLeaf.jpg/960px-SantalumAlbumLeaf.jpg",
+  "images": [
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/c/c0/Santalum_album_%28Chandan%29_in_Hyderabad%2C_AP_W2_IMG_0023.jpg",
+      "alt": "Sandalwood (Santalum album) — Santalum album (Chandan) in Hyderabad, AP W2",
+      "caption": "Santalum album (Chandan) in Hyderabad, AP W2"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Santalum_album_Fruit_Krish.jpg/960px-Santalum_album_Fruit_Krish.jpg",
+      "alt": "Sandalwood (Santalum album) — Santalum album Fruit Krish",
+      "caption": "Santalum album Fruit Krish"
+    },
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/f/f5/SantalumAlbumSapling.jpg",
+      "alt": "Sandalwood (Santalum album) — Santalum Album Sapling",
+      "caption": "Santalum Album Sapling"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/%E6%AA%80%E9%A6%99_Santalum_album_20210712091332_04.jpg/960px-%E6%AA%80%E9%A6%99_Santalum_album_20210712091332_04.jpg",
+      "alt": "Sandalwood (Santalum album) — 檀香 Santalum album 20210712091332",
+      "caption": "檀香 Santalum album 20210712091332"
+    }
+  ],
+  "quickFacts": {
+    "Family": "Santalaceae",
+    "Plant type": "Aromatic and medicinal tree",
+    "Genus": "Santalum",
+    "Scientific name": "Santalum album",
+    "Known aliases": "chandan, Indian sandalwood"
+  },
+  "sections": [
+    {
+      "id": "introduction",
+      "heading": "Introduction",
+      "paragraphs": [
+        "Sandalwood is a class of woods from trees in the genus Santalum. The woods are heavy, yellow, and fine-grained, and, unlike many other aromatic woods, they retain their fragrance for decades. Sandalwood oil is extracted from the woods. Sandalwood is often cited as one of the most expensive woods in the world. Both the wood and the oil produce a distinctive fragrance that has been highly valued for centuries. Consequently, some species of these slow-growing trees have suffered over-harvesting in the past."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "description",
+      "heading": "Botanical description",
+      "paragraphs": [
+        "Sandalwoods are medium-sized hemiparasitic trees, and part of the same botanical family as European mistletoe. True sandalwoods are native to Insular Southeast Asia, Melanesia, Australia, and the Pacific Islands. The main cultivated species, Santalum album, were introduced in ancient times into mainland Asia by Austronesian traders and have since naturalized in South Asia, Mainland Southeast Asia, southeastern China, and Taiwan. The main distribution of both wild and introduced sandalwood trees are in the drier tropical regions of India and the Indonesian islands of Timor and Sumba.",
+        "S. album spread to other regions through the Austronesian maritime trade network, the incense trade route, and the Maritime Silk Road, until the sixteenth century CE. The sandalwood produced in peninsular India and the Malay Archipelago supported most consumption in East Asia and West Asia during the time of the incense trade route before the commercialization of Australian sandalwood (Santalum spicatum) in sandalwood plantations in Australia and China, although sandalwood album (Santalum album) is still considered to have the best and original quality in terms of religion and alternative medicine.",
+        "S. album is a threatened species native to dry tropical regions of Indonesia (Java and the Lesser Sunda Islands), the Philippines, and Western Australia. It was one of the plants exploited by Austronesian arboriculture and it was introduced by Austronesian sailors to Mainland Southeast Asia, South Asia and East Asia, during the ancient spice trade, becoming naturalized in South India by at least 1300 BCE. In India, the principal sandal tracts are most parts of Karnataka and adjoining districts of Maharashtra, Tamil Nadu, Kerala and Andhra Pradesh. The governments steward the land and regulate the harvest of sandalwood trees in India, Pakistan, and Nepal though many trees are illegally cut down.",
+        "S. ellipticum, S. freycinetianum, and S. paniculatum, the Hawaiian sandalwood (ʻiliahi), were also used and considered high quality. These three species were exploited between 1790 and 1825 before the supply of trees ran out (a fourth species, S. haleakalae, occurs only in subalpine areas and was never exported). Although S. freycinetianum and S. paniculatum are relatively common today, they have not regained their former abundance or size, and S. ellipticum remains rare."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "classification",
+      "heading": "Scientific classification",
+      "paragraphs": [
+        "Sandalwood (Santalum album) belongs to the family Santalaceae in the order Santalales. Its scientific classification is listed below.",
+        "The nomenclature and the taxonomy of the genus are derived from this species' historical and widespread use. Etymologically it is ultimately derived from Sanskrit चन्दन Chandana (čandana), meaning \"wood for burning incense\" and related to candrah, \"shining, glowing\" and the Latin candere, to shine or glow. It arrived in English via Late Greek, Medieval Latin and Old French in the 14th or 15th century."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "uses",
+      "heading": "Uses and importance",
+      "paragraphs": [
+        "Producing commercially valuable sandalwood with high levels of fragrance oils requires Indian sandalwood (S. album) trees to be a minimum of 15 years old – the yield, quality and volume are yet to be clearly understood. Yield of oil tends to vary depending on the age and location of the tree; usually, the older trees yield the highest oil content and quality. India continues to produce a superior quality of Santalum Album, with FP Aromatics being the largest exporter. Australia is the largest producer of S. album, with the majority grown around Kununurra, in the far north of Western Australia by Quintis (formerly Tropical Forestry Services) – which in 2017 controlled around 80% of the world's supply of Indian sandalwood – and the Santanol Group.",
+        "Australian sandalwood (S. spicatum) is grown in commercial plantations throughout the wheatbelt of Western Australia, where it has been an important part of the economy since colonial times. As of 2020 Western Australia has the largest plantation resource in the world."
+      ],
+      "bullets": [
+        "Sandalwood is expensive compared to other types of woods.",
+        "To maximize profit, sandalwood is harvested by removing the entire tree instead of felling at the trunk near ground level.",
+        "This way wood from the stump and root, which possesses high levels of sandalwood oil, can also be processed and sold.",
+        "Australian sandalwood is mostly harvested and sold in log form, graded for heartwood content.",
+        "The species is unique in that the white sapwood does not require removal before distilling the oil."
+      ],
+      "topicLink": {
+        "siteName": "Herbal & Uses",
+        "buttonLabel": "Full Uses & Ethnobotany article on Sandalwood",
+        "url": "https://uses.plantipedia.org/species/sandalwood",
+        "live": false,
+        "summary": "Cultural history, horticultural roles, documented traditional uses, and practical safety guidance for Sandalwood."
+      }
+    },
+    {
+      "id": "cultivation",
+      "heading": "Cultivation and care",
+      "paragraphs": [
+        "Various unrelated plants with scented wood and also referred to as \"sandalwood,\" but are not in the true sandalwood genus:",
+        "Adenanthera pavonina – sandalwood tree, red or false red sandalwood"
+      ],
+      "bullets": [
+        "Baphia nitida – camwood, also known as African sandalwood",
+        "Eremophila mitchellii – sandalwood; false sandalwood (also sandalbox)",
+        "Myoporum platycarpum – sandalwood; false sandalwood"
+      ],
+      "topicLink": {
+        "siteName": "Plantipedia Grow",
+        "buttonLabel": "Full Cultivation & Care guide for Sandalwood",
+        "url": "https://grow.plantipedia.org/species/sandalwood",
+        "live": false,
+        "summary": "Detailed watering cadence, soil recipes, fertilizer schedules, pruning calendars, and propagation methods for Sandalwood."
+      }
+    },
+    {
+      "id": "facts",
+      "heading": "Interesting facts",
+      "paragraphs": [],
+      "bullets": [
+        "In East Asia, sandalwood (檀木) is the most commonly used incense material by the Chinese, Korean and Japanese in worship and various ceremonies.",
+        "Some Taoist sects, following the Ming Dynasty Taoist Manual, avoid the use of sandalwood (as well as benzoin resin and frankincense) as incense in worship.",
+        "In Korean Shamanism, sandalwood is considered the Tree of Life.",
+        "It was transmitted to China, the Korean Peninsula, and Japan during the eastward expansion of Buddhism."
+      ]
+    }
+  ],
+  "relatedSlugs": [
+    "holly",
+    "kapok-tree",
+    "monkey-puzzle-tree"
+  ]
+}

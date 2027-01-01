@@ -1,0 +1,134 @@
+{
+  "schemaVersion": "2.0",
+  "slug": "mandarin",
+  "legacyId": 254,
+  "status": "published",
+  "inMyGarden": false,
+  "updatedAt": "2027-01-01",
+  "names": {
+    "common": "Mandarin",
+    "scientific": "Citrus reticulata",
+    "synonyms": [
+      "tangerine",
+      "komola"
+    ]
+  },
+  "classification": {
+    "Kingdom": "Plantae",
+    "Clade": "Eudicots",
+    "Order": "Sapindales",
+    "Family": "Rutaceae",
+    "Genus": "Citrus",
+    "Species": "Citrus reticulata"
+  },
+  "category": "Fruit Tree",
+  "groups": [
+    "fruit-plants",
+    "trees-palms"
+  ],
+  "featured": false,
+  "summary": "A mandarin orange (Citrus reticulata), often simply called mandarin, is a small, rounded citrus tree fruit, which is usually eaten plain or in fruit salads. The mandarin is small and oblate, unlike the roughly spherical sweet orange (which is a mandarin-pomelo hybrid).",
+  "theme": {
+    "accent": "#c26b0c",
+    "surface": "#fef5e8",
+    "ink": "#5c2f05"
+  },
+  "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Chocolate_coated_citrus_peel_01.jpg/960px-Chocolate_coated_citrus_peel_01.jpg",
+  "images": [
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Galler_Mandarine_Napol%C3%A9on_Lait_split_%2822567613826%29.jpg/960px-Galler_Mandarine_Napol%C3%A9on_Lait_split_%2822567613826%29.jpg",
+      "alt": "Mandarin (Citrus reticulata) — Galler Mandarine Napoléon Lait split",
+      "caption": "Galler Mandarine Napoléon Lait split"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Mandarins_-_whole_and_halved.jpg/960px-Mandarins_-_whole_and_halved.jpg",
+      "alt": "Mandarin (Citrus reticulata) — Mandarins - whole and halved",
+      "caption": "Mandarins - whole and halved"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Citrus_reticulata_%28Mandarine%29_1.jpg/960px-Citrus_reticulata_%28Mandarine%29_1.jpg",
+      "alt": "Mandarin (Citrus reticulata) — Citrus reticulata (Mandarine)",
+      "caption": "Citrus reticulata (Mandarine)"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Citrus_reticulata_April_2013_Nordbaden.JPG/960px-Citrus_reticulata_April_2013_Nordbaden.JPG",
+      "alt": "Mandarin (Citrus reticulata) — Citrus reticulata April 2013 Nordbaden",
+      "caption": "Citrus reticulata April 2013 Nordbaden"
+    }
+  ],
+  "quickFacts": {
+    "Family": "Rutaceae",
+    "Plant type": "Fruit-bearing tree",
+    "Genus": "Citrus",
+    "Scientific name": "Citrus reticulata",
+    "Known aliases": "tangerine, komola"
+  },
+  "sections": [
+    {
+      "id": "introduction",
+      "heading": "Introduction",
+      "paragraphs": [
+        "A mandarin orange (Citrus reticulata), often simply called mandarin, is a small, rounded citrus tree fruit, which is usually eaten plain or in fruit salads. The mandarin is small and oblate, unlike the roughly spherical sweet orange (which is a mandarin-pomelo hybrid). The taste is sweeter and stronger than the common orange. A ripe mandarin orange is firm to slightly soft, heavy for its size, and pebbly-skinned. The peel is thin and loose, with little white mesocarp, so they are usually easier to peel and to split into segments. Hybrids have these traits to lesser degrees. The mandarin orange is tender and is damaged easily by cold. It can be grown in tropical and subtropical areas.",
+        "According to genetic studies, the wild mandarin was one of the original citrus species; through breeding or natural hybridization, it is the ancestor of many hybrid citrus cultivars. With the citron and pomelo, it is the ancestor of the most commercially important hybrids. Though the ancestral mandarin orange was bitter, most commercial mandarin strains derive from hybridization with the pomelo, which gives them sweet fruit."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "description",
+      "heading": "Botanical description",
+      "paragraphs": [
+        "Mandarin orange fruits are small 40–80 millimeters (1.6–3.1 in). Their color is orange, yellow-orange, or red-orange. The skin is thin and peels off easily. Their easiness to peel is an important advantage of mandarin oranges over other citrus fruits. Just like with other citrus fruits, mandarin is separated easily from the segments.",
+        "The oils expressed from the peel/rind of mandarin are used as flavor and fragrance materials. Compositional differences arise from both cultivar and stage of fruit ripeness (green - unripe; yellow - partially ripe; and \"red\" - fully ripe). In general, the aroma of the peel oils are described as \"citrus, floral, bitter orange, orange, terpenic, aldehydic, orange rind, neroli\"."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "classification",
+      "heading": "Scientific classification",
+      "paragraphs": [
+        "Mandarin (Citrus reticulata) belongs to the family Rutaceae in the order Sapindales. Its scientific classification is listed below.",
+        "The wild mandarin is one of the pure ancestral citrus taxa."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "uses",
+      "heading": "Uses and importance",
+      "paragraphs": [
+        "In 2024, world production of mandarin oranges (combined with tangerines and clementines in reporting to FAOSTAT ) was approximately 50 million tonnes, led by China with 51% of the total. Turkey produced two million tonnes in 2024, with Spain and Egypt as other significant producers.",
+        "A raw mandarin orange is 85% water, 13% carbohydrates, and contains negligible amounts of fat and protein (table). In a reference amount of 100 g (3.5 oz), a mandarin orange supplies 53 calories of food energy, and only vitamin C as 30% of the Daily Value, with all other micronutrients in low amounts (table)."
+      ],
+      "bullets": [
+        "Mandarins have a stronger and sweeter taste than sweet oranges.",
+        "They are peeled and eaten fresh or used in salads, desserts and main dishes.",
+        "Fresh mandarins are used in the production of the liqueur Mandarine Napoléon.",
+        "The peel is used fresh, whole or as zest, or dried as chenpi.",
+        "It can be used as a spice for cooking, baking, drinks, or candy."
+      ],
+      "topicLink": {
+        "siteName": "Herbal & Uses",
+        "buttonLabel": "Full Uses & Ethnobotany article on Mandarin",
+        "url": "https://uses.plantipedia.org/species/mandarin",
+        "live": false,
+        "summary": "Cultural history, horticultural roles, documented traditional uses, and practical safety guidance for Mandarin."
+      }
+    },
+    {
+      "id": "facts",
+      "heading": "Interesting facts",
+      "paragraphs": [],
+      "bullets": [
+        "The name mandarin orange is a calque of Swedish mandarin apelsin [apelsin from German Apfelsine (Apfel + Sina), meaning Chinese apple], first attested in the 18th century.",
+        "The Imperial Chinese term \"mandarine\" was first adopted by the French for this fruit.",
+        "The reason for the epithet is not clear.",
+        "Citrus reticulata is from Latin, where reticulata means \"netted\".",
+        "In North America, mandarins are commonly purchased in 5- or 10-pound boxes, individually wrapped in soft green paper, and given in Christmas stockings."
+      ]
+    }
+  ],
+  "relatedSlugs": [
+    "fig",
+    "jabuticaba",
+    "lemon"
+  ]
+}

@@ -1,0 +1,112 @@
+{
+  "schemaVersion": "2.0",
+  "slug": "polka-dot-begonia",
+  "legacyId": 488,
+  "status": "published",
+  "inMyGarden": false,
+  "updatedAt": "2027-01-01",
+  "names": {
+    "common": "Polka Dot Begonia",
+    "scientific": "Begonia maculata",
+    "synonyms": [
+      "spotted begonia"
+    ]
+  },
+  "classification": {
+    "Kingdom": "Plantae",
+    "Clade": "Eudicots",
+    "Order": "Cucurbitales",
+    "Family": "Begoniaceae",
+    "Genus": "Begonia",
+    "Species": "Begonia maculata"
+  },
+  "category": "Indoor Plant",
+  "groups": [
+    "indoor-climbers",
+    "flowering-plants"
+  ],
+  "featured": false,
+  "summary": "Begonia maculata (maculata meaning \"spotted\"), the polka dot begonia, is a species of begonia native to southeast Brazil. It grows naturally in the understory of the Atlantic rainforest, with occurrences confirmed in the Brazilian states of Espírito Santo and Rio de Janeiro.",
+  "theme": {
+    "accent": "#0f766e",
+    "surface": "#effaf8",
+    "ink": "#073c38"
+  },
+  "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Begonia_Maculata_2023-03-26.jpg/960px-Begonia_Maculata_2023-03-26.jpg",
+  "images": [
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Begonia_maculata_2016.jpg/960px-Begonia_maculata_2016.jpg",
+      "alt": "Polka Dot Begonia (Begonia maculata) — Begonia maculata 2016",
+      "caption": "Begonia maculata 2016"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/%28MHNT%29_Begonia_maculata_-_young_leaf.jpg/960px-%28MHNT%29_Begonia_maculata_-_young_leaf.jpg",
+      "alt": "Polka Dot Begonia (Begonia maculata) — (MHNT) Begonia maculata - young leaf",
+      "caption": "(MHNT) Begonia maculata - young leaf"
+    },
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/d/df/Begonia_maculata3073316230.jpg",
+      "alt": "Polka Dot Begonia (Begonia maculata) — Begonia maculata3073316230",
+      "caption": "Begonia maculata3073316230"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Pink_variegated_begonia_maculata.jpg/960px-Pink_variegated_begonia_maculata.jpg",
+      "alt": "Polka Dot Begonia (Begonia maculata) — Pink variegated begonia maculata",
+      "caption": "Pink variegated begonia maculata"
+    }
+  ],
+  "quickFacts": {
+    "Family": "Begoniaceae",
+    "Plant type": "Ornamental foliage plant",
+    "Native range": "Southeast Brazil",
+    "Genus": "Begonia",
+    "Scientific name": "Begonia maculata",
+    "Known aliases": "spotted begonia"
+  },
+  "sections": [
+    {
+      "id": "introduction",
+      "heading": "Introduction",
+      "paragraphs": [
+        "Begonia maculata (maculata meaning \"spotted\"), the polka dot begonia, is a species of begonia native to southeast Brazil. It grows naturally in the understory of the Atlantic rainforest, with occurrences confirmed in the Brazilian states of Espírito Santo and Rio de Janeiro. It has been introduced into Mexico, Cuba, the Dominican Republic, and Argentina."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "description",
+      "heading": "Botanical description",
+      "paragraphs": [
+        "Begonia maculata has olive drab colored oblong leaves with silver dots. The undersides of the leaves are red-purple. The plant grows white or pink flowers in clusters with yellow centers on a single stem."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "classification",
+      "heading": "Scientific classification",
+      "paragraphs": [
+        "Polka Dot Begonia (Begonia maculata) belongs to the family Begoniaceae in the order Cucurbitales. Its scientific classification is listed below.",
+        "B. maculata is placed under Begonia sect. Gaerdtia, whose members are all mostly found in southern Brazil. Its closest relative is Begonia coccinea."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "cultivation",
+      "heading": "Cultivation and care",
+      "paragraphs": [
+        "B. maculata is a perennially popular houseplant. As early as 1871, the California Horticulturist described B. maculata as \"a very desirable variety,\" and as recently as 2023, #begoniamaculata was the second most popular species-specific begonia hashtag on Instagram.",
+        "The best conditions for propagating Begonia maculata are bright, indirect light and water poured just below the surface of the soil anytime it seems dry to the touch. Use filtered water or rainfall, it requires less water but more often than other tropical plants."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Grow",
+        "buttonLabel": "Full Cultivation & Care guide for Polka Dot Begonia",
+        "url": "https://grow.plantipedia.org/species/polka-dot-begonia",
+        "live": false,
+        "summary": "Detailed watering cadence, soil recipes, fertilizer schedules, pruning calendars, and propagation methods for Polka Dot Begonia."
+      }
+    }
+  ],
+  "relatedSlugs": [
+    "schefflera"
+  ]
+}

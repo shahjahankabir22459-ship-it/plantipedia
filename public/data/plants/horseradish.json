@@ -1,0 +1,147 @@
+{
+  "schemaVersion": "2.0",
+  "slug": "horseradish",
+  "legacyId": 394,
+  "status": "published",
+  "inMyGarden": false,
+  "updatedAt": "2027-01-01",
+  "names": {
+    "common": "Horseradish",
+    "scientific": "Armoracia rusticana",
+    "synonyms": [
+      "garden horseradish"
+    ]
+  },
+  "classification": {
+    "Kingdom": "Plantae",
+    "Clade": "Eudicots",
+    "Order": "Brassicales",
+    "Family": "Brassicaceae",
+    "Genus": "Armoracia",
+    "Species": "Armoracia rusticana"
+  },
+  "category": "Vegetable Plant",
+  "groups": [
+    "herbs-shrubs"
+  ],
+  "featured": false,
+  "summary": "Horseradish (Armoracia rusticana, syn. Cochlearia armoracia) is a perennial plant of the family Brassicaceae (which also includes mustard, wasabi, broccoli, cabbage, and radish). It is a root vegetable, cultivated and used worldwide as a spice and as a condiment.",
+  "theme": {
+    "accent": "#15803d",
+    "surface": "#eef9f1",
+    "ink": "#0b3d1e"
+  },
+  "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/Armoracia_rusticana_Lincolnshire_2026.jpg/960px-Armoracia_rusticana_Lincolnshire_2026.jpg",
+  "images": [
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Armoracia_rusticana.jpg/960px-Armoracia_rusticana.jpg",
+      "alt": "Horseradish (Armoracia rusticana) — Armoracia rusticana",
+      "caption": "Armoracia rusticana"
+    },
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/4/4f/Chrain3.jpg",
+      "alt": "Horseradish (Armoracia rusticana) — Chrain3",
+      "caption": "Chrain3"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Food_013_white.JPG/960px-Food_013_white.JPG",
+      "alt": "Horseradish (Armoracia rusticana) — Food 013 white",
+      "caption": "Food 013 white"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Kren_Verkauf.jpg/960px-Kren_Verkauf.jpg",
+      "alt": "Horseradish (Armoracia rusticana) — Kren Verkauf",
+      "caption": "Kren Verkauf"
+    }
+  ],
+  "quickFacts": {
+    "Family": "Brassicaceae",
+    "Plant type": "Cultivated vegetable plant",
+    "Native range": "Southeastern Europe and Western Asia",
+    "Genus": "Armoracia",
+    "Scientific name": "Armoracia rusticana",
+    "Known aliases": "garden horseradish"
+  },
+  "sections": [
+    {
+      "id": "introduction",
+      "heading": "Introduction",
+      "paragraphs": [
+        "Horseradish (Armoracia rusticana, syn. Cochlearia armoracia) is a perennial plant of the family Brassicaceae (which also includes mustard, wasabi, broccoli, cabbage, and radish). It is a root vegetable, cultivated and used worldwide as a spice and as a condiment. The species is likely native to Southeastern Europe and Western Asia."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "description",
+      "heading": "Botanical description",
+      "paragraphs": [
+        "Horseradish grows up to 1.5 meters (5 feet) tall, with hairless bright green unlobed leaves up to 1 m (3 ft 3 in) long that may be mistaken for docks (Rumex). It is cultivated primarily for its large, white, tapered root. The white four-petalled flowers are scented and are borne in dense panicles. Established plants may form extensive patches and may become invasive unless carefully managed.",
+        "Intact horseradish root has little aroma. When cut or grated, enzymes from within the plant cells digest sinigrin (a glucosinolate) to produce allyl isothiocyanate (mustard oil), which irritates the mucous membranes of the sinuses and eyes. Once exposed to air or heat, horseradish loses its pungency, darkens in color, and develops a bitter flavor."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "classification",
+      "heading": "Scientific classification",
+      "paragraphs": [
+        "Horseradish (Armoracia rusticana) belongs to the family Brassicaceae in the order Brassicales. Its scientific classification is listed below."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "uses",
+      "heading": "Uses and importance",
+      "paragraphs": [
+        "In the United States, horseradish is grown in several areas, such as Eau Claire, Wisconsin, and Tule Lake, California. The most concentrated growth occurs in the Collinsville, Illinois, region.",
+        "Thirty thousand metric tonnes of horseradish are produced in Europe annually, of which Hungary produces 12,000, making it the biggest single producer."
+      ],
+      "bullets": [
+        "The distinctive pungent taste of horseradish is from the compound allyl isothiocyanate.",
+        "Upon crushing the flesh of horseradish, the enzyme myrosinase is released and acts on the glucosinolates sinigrin and gluconasturtiin, which are precursors to the allyl isothiocyanate.",
+        "The allyl isothiocyanate serves the plant as a natural defense against herbivores.",
+        "Since allyl isothiocyanate hurts the plant, it is stored in the harmless form of glucosinolate, separate from the enzyme myrosinase.",
+        "When an animal chews the plant, the allyl isothiocyanate is released, repelling the animal."
+      ],
+      "topicLink": {
+        "siteName": "Herbal & Uses",
+        "buttonLabel": "Full Uses & Ethnobotany article on Horseradish",
+        "url": "https://uses.plantipedia.org/species/horseradish",
+        "live": false,
+        "summary": "Cultural history, horticultural roles, documented traditional uses, and practical safety guidance for Horseradish."
+      }
+    },
+    {
+      "id": "cultivation",
+      "heading": "Cultivation and care",
+      "paragraphs": [
+        "Horseradish is perennial in hardiness zones 2–9 and can be grown as an annual in other zones, although not as successfully as in zones with both a long growing season and winter temperatures cold enough to ensure plant dormancy. After the first frost in autumn kills the leaves, the root is dug and divided. The main root is harvested and one or more large offshoots of the main root are replanted to produce next year's crop. Horseradish left undisturbed in the garden spreads via underground shoots and can become invasive. Older roots left in the ground become woody, after which they are no longer culinarily useful, although older plants can be dug and re-divided to start new plants.",
+        "\"Cabbageworms\", the larvae of Pieris rapae, are a common caterpillar pest in horseradish. Mature caterpillars chew large, ragged holes in the leaves leaving the large veins intact. Handpicking is an effective control strategy in home gardens. Another common pest of horseradish is the mustard leaf beetle (Phaedon cochleariae). These beetles are undeterred by the defense mechanisms produced by Brassicaceae plants like horseradish."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Grow",
+        "buttonLabel": "Full Cultivation & Care guide for Horseradish",
+        "url": "https://grow.plantipedia.org/species/horseradish",
+        "live": false,
+        "summary": "Detailed watering cadence, soil recipes, fertilizer schedules, pruning calendars, and propagation methods for Horseradish."
+      }
+    },
+    {
+      "id": "facts",
+      "heading": "Interesting facts",
+      "paragraphs": [],
+      "bullets": [
+        "Horseradish has been cultivated since antiquity.",
+        "Dioscorides listed horseradish equally as Persicon sinapi (Diosc. 2.186) or Sinapi persicum (Diosc. 2.168), which Pliny's Natural History reported as Persicon napy; Cato discusses the plant in his treatises on agriculture.",
+        "A mural in Ostia Antica shows the plant.",
+        "Horseradish is probably the plant mentioned by Pliny the Elder in his Natural History under the name of Amoracia, and recommended by him for its medicinal qualities, and possibly the wild radish, or raphanos agrios of the Greeks.",
+        "The early Renaissance herbalists Pietro Andrea Mattioli and John Gerard showed it under Raphanus."
+      ]
+    }
+  ],
+  "relatedSlugs": [
+    "bay-laurel",
+    "ginger",
+    "rice"
+  ]
+}

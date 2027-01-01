@@ -1,0 +1,141 @@
+{
+  "schemaVersion": "2.0",
+  "slug": "bellflower",
+  "legacyId": 121,
+  "status": "published",
+  "inMyGarden": false,
+  "updatedAt": "2027-01-01",
+  "names": {
+    "common": "Bellflower",
+    "scientific": "Campanula medium",
+    "synonyms": [
+      "Canterbury bells"
+    ]
+  },
+  "classification": {
+    "Kingdom": "Plantae",
+    "Clade": "Eudicots",
+    "Order": "Asterales",
+    "Family": "Campanulaceae",
+    "Genus": "Campanula",
+    "Species": "Campanula medium"
+  },
+  "category": "Flowering Plant",
+  "groups": [
+    "flowering-plants"
+  ],
+  "featured": false,
+  "summary": "Campanula medium, common name Canterbury bells, is an annual or biennial flowering plant of the genus Campanula, belonging to the family Campanulaceae. In floriography, it represents gratitude, or faith and constancy.",
+  "theme": {
+    "accent": "#be123c",
+    "surface": "#fff1f3",
+    "ink": "#59081d"
+  },
+  "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Campanula_medium_0.0_R.jpg/960px-Campanula_medium_0.0_R.jpg",
+  "images": [
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Campanulaceae_-_Campanula_medium-1.JPG/960px-Campanulaceae_-_Campanula_medium-1.JPG",
+      "alt": "Bellflower (Campanula medium) — Campanulaceae - Campanula medium-1",
+      "caption": "Campanulaceae - Campanula medium-1"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Campanulaceae_-_Campanula_medium-2.JPG/960px-Campanulaceae_-_Campanula_medium-2.JPG",
+      "alt": "Bellflower (Campanula medium) — Campanulaceae - Campanula medium-2",
+      "caption": "Campanulaceae - Campanula medium-2"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Campanulaceae_-_Campanula_medium-3.JPG/960px-Campanulaceae_-_Campanula_medium-3.JPG",
+      "alt": "Bellflower (Campanula medium) — Campanulaceae - Campanula medium-3",
+      "caption": "Campanulaceae - Campanula medium-3"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Campanulaceae_-_Campanula_medium-5.JPG/960px-Campanulaceae_-_Campanula_medium-5.JPG",
+      "alt": "Bellflower (Campanula medium) — Campanulaceae - Campanula medium-5",
+      "caption": "Campanulaceae - Campanula medium-5"
+    }
+  ],
+  "quickFacts": {
+    "Family": "Campanulaceae",
+    "Plant type": "Flowering perennial or annual herb",
+    "Native range": "Southern Europe",
+    "Genus": "Campanula",
+    "Scientific name": "Campanula medium",
+    "Known aliases": "Canterbury bells"
+  },
+  "sections": [
+    {
+      "id": "introduction",
+      "heading": "Introduction",
+      "paragraphs": [
+        "Campanula medium, common name Canterbury bells, is an annual or biennial flowering plant of the genus Campanula, belonging to the family Campanulaceae. In floriography, it represents gratitude, or faith and constancy. It is the national flower of Monaco"
+      ],
+      "bullets": []
+    },
+    {
+      "id": "description",
+      "heading": "Botanical description",
+      "paragraphs": [
+        "Campanula medium reaches approximately 60–80 cm (24–31 in) in height. This biennial herbaceous plant forms rosettes of leaves in the first year, stems and flowers in the second one. The stem is erect, robust, reddish-brown and bristly hairy. The basal leaves are stalked and lanceolate to elliptical and 12–15 cm (5–6 in) long with serrated leaf edge. The upper leaves are smaller, lanceolate and sessile, almost embracing the stem.",
+        "The flowers are arranged in a racemose inflorescence of extremely long-lasting blooms. These attractive bell-shaped flowers are short-stalked, large and hermaphroditic, with different shades of violet-blue or rarely white. The corolla has five fused petals with lightly bent lobes (known as a coronate flower type).",
+        "The flowering period extends from May to July in the Northern Hemisphere. The flowers are either self-fertilized (autogamy) or pollinated by insects such as bees and butterflies (entomogamy). The seeds ripen from August to September and are dispersed by gravity alone (barochory)."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "classification",
+      "heading": "Scientific classification",
+      "paragraphs": [
+        "Bellflower (Campanula medium) belongs to the family Campanulaceae in the order Asterales. Its scientific classification is listed below."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "habitat",
+      "heading": "Habitat and distribution",
+      "paragraphs": [
+        "Campanula medium originates in southern Europe. It is naturalized in most of European countries and in North America and it is widely cultivated for its beautiful flowers.",
+        "It grows on stony, rocky and bushy slopes, at an altitude of 0–1,500 metres (0–4,921 ft) above sea level."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Atlas",
+        "buttonLabel": "Full Habitat & Distribution guide for Bellflower",
+        "url": "https://atlas.plantipedia.org/species/bellflower",
+        "live": false,
+        "summary": "Native range maps, climate suitability zones, soil ecology, and global distribution history for Bellflower."
+      }
+    },
+    {
+      "id": "uses",
+      "heading": "Uses and importance",
+      "paragraphs": [
+        "This flower works well cut in floral arrangements. Beekeepers sometimes use the Canterbury Bell for making potently sweet honey."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Herbal & Uses",
+        "buttonLabel": "Full Uses & Ethnobotany article on Bellflower",
+        "url": "https://uses.plantipedia.org/species/bellflower",
+        "live": false,
+        "summary": "Cultural history, horticultural roles, documented traditional uses, and practical safety guidance for Bellflower."
+      }
+    },
+    {
+      "id": "facts",
+      "heading": "Interesting facts",
+      "paragraphs": [],
+      "bullets": [
+        "The plant's common name originates from its resemblance to the bells of Canterbury Cathedral and the bells worn by pilgrims although some sources claim they were originally called Coventry bells.",
+        "The plant was brought into the UK in the 16th century while other sources state the plant arrived in the 19th century.",
+        "The specific epithet medium means that this plant has intermediate characteristics in respect of other species of the genus Campanula.",
+        "In Persian, it is called گل استکانی (gol-e estekani) meaning \"glass flower\", because the flower resembles a drinking glass.",
+        "Campanula medium 'Champion Blue (dark flowers)"
+      ]
+    }
+  ],
+  "relatedSlugs": [
+    "wallflower",
+    "african-violet",
+    "anemone"
+  ]
+}

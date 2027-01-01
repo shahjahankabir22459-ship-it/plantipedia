@@ -1,0 +1,193 @@
+{
+  "schemaVersion": "2.0",
+  "slug": "yucca",
+  "legacyId": 460,
+  "status": "published",
+  "inMyGarden": false,
+  "updatedAt": "2027-01-01",
+  "names": {
+    "common": "Yucca",
+    "scientific": "Yucca elephantipes",
+    "synonyms": [
+      "spineless yucca"
+    ]
+  },
+  "classification": {
+    "Kingdom": "Plantae",
+    "Clade": "Monocots",
+    "Order": "Asparagales",
+    "Family": "Asparagaceae",
+    "Genus": "Yucca",
+    "Species": "Yucca elephantipes"
+  },
+  "category": "Succulent Shrub",
+  "groups": [
+    "succulents-cacti",
+    "indoor-climbers"
+  ],
+  "featured": false,
+  "summary": "Yucca is both the scientific name and common name for a genus native to North America from Panama to southern Canada. It contains 50 accepted species.",
+  "theme": {
+    "accent": "#b45309",
+    "surface": "#fdf4eb",
+    "ink": "#572804"
+  },
+  "heroImage": "https://upload.wikimedia.org/wikipedia/commons/2/22/Yucca_elephantipes1.JPG",
+  "images": [
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Yucca_elephantipes_HRM2.JPG/960px-Yucca_elephantipes_HRM2.JPG",
+      "alt": "Yucca (Yucca elephantipes) — Yucca elephantipes HRM2",
+      "caption": "Yucca elephantipes HRM2"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Yucca_elata_seed_pod.jpg/960px-Yucca_elata_seed_pod.jpg",
+      "alt": "Yucca (Yucca elephantipes) — Yucca elata seed pod",
+      "caption": "Yucca elata seed pod"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Yucca_schidigera_24.jpg/960px-Yucca_schidigera_24.jpg",
+      "alt": "Yucca (Yucca elephantipes) — Yucca schidigera",
+      "caption": "Yucca schidigera"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Yucca_elephantipes_and_alow.jpg/960px-Yucca_elephantipes_and_alow.jpg",
+      "alt": "Yucca (Yucca elephantipes) — Yucca elephantipes and alow",
+      "caption": "Yucca elephantipes and alow"
+    }
+  ],
+  "quickFacts": {
+    "Family": "Asparagaceae",
+    "Plant type": "Woody succulent shrub",
+    "Native range": "Central America, other sources like World Plants list it",
+    "Genus": "Yucca",
+    "Scientific name": "Yucca elephantipes",
+    "Known aliases": "spineless yucca"
+  },
+  "sections": [
+    {
+      "id": "introduction",
+      "heading": "Introduction",
+      "paragraphs": [
+        "Yucca is both the scientific name and common name for a genus native to North America from Panama to southern Canada. It contains 50 accepted species. In addition to yucca, they are also known as Adam's needle or Spanish-bayonet. The genus is generally classified in the asparagus family in a subfamily with the Agave, though historically it was part of the lily family. The species range from small shrubby plants to tree-like giants, such as the Joshua tree. All yuccas have rosettes of leaves that taper to points and inflorescences with many flowers that are mainly cream white with thick petals. Though adapted to a wide range of climates the plants are xerophytes, ones that specialize in dry living conditions.",
+        "The tight relationship between the yucca plants and their pollinators, the yucca moths from the genera Tegeticula and Parategeticula, is a well known example of evolutionary mutualism. They are an important part of the ecology of North American deserts, providing shelter to small animals and creating habitats. The human uses of yuccas include garden plants, as food, and for extracts. The flower petals of various species are eaten as a part of local cuisine, particularly in Central America and Mexico. Historically, the yucca was extensively used for its fibers to make cords, baskets, mats, and sandals. It continues to be used by native peoples for traditional soaps."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "description",
+      "heading": "Botanical description",
+      "paragraphs": [
+        "Yuccas are perennial plants with long, pointed sword shaped leaves in one or more rosettes, circular arrangements of leaves. Usually the leaves are stiff and fibrous, but a few species have fleshy leaves. The leaves are numerous and arranged in spirals at the ends of stems or branches. Plants can be small shrubs or large resembling trees. The surface of the leaves are hairless, but some have a very rough surface.",
+        "Plants without stems or trunks grow from a thick underground caudex, a modified stem with growth at the end like in a palm tree. Species that do not have trunks tend to be found in colder areas such as the Rocky Mountains, Great Plains, and eastern United States. Species with trunks are more common in the subtropics, deserts, and tropics to the south. The largest of these tree yuccas is Yucca brevifolia, commonly known as the Joshua tree in the American southwest. The Joshua tree can reach up to 15 meters (49 ft) in height. Every species grows in soil, however Yucca lacandonica usually grows as an epiphyte.",
+        "Some species have a scape, a long flowering stem without any leaves or bracts along its length. These are always less than 2.5 centimeters (1 in) in diameter. The inflorescence is usually upright, but in a few species bends over and hangs downward. The inflorescence can be a panicle, where the flowers are on branches off the main stem, or a raceme, where the flowers are attached directly by flower stalks to the main stem. Though the plants live for many years and flower multiple times, each inflorescence dies after setting seed.",
+        "The flowers are large and showy, ranging from bell shaped to round like a globe. The six tepals are white to cream or slightly green in color. They are thick and leathery in texture, and in many species the three outermost tepals will have red, pink, maroon, purple, or brown streaks."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "classification",
+      "heading": "Scientific classification",
+      "paragraphs": [
+        "Yucca (Yucca elephantipes) belongs to the family Asparagaceae in the order Asparagales. Its scientific classification is listed below.",
+        "Yucca was first described and named by Carl Linnaeus in his book Species Plantarum, published in 1753. The first work on the genus as a whole was published by George Engelmann in 1873. A lectotype for the genus, a specimen of Yucca aloifolia, was designated by Nathaniel Lord Britton and John Adolph Shafer in 1908."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "habitat",
+      "heading": "Habitat and distribution",
+      "paragraphs": [
+        "The natural range of the yuccas stretches across much of southern North America from Panama in the south as far north as Alberta in Canada. The exact extent is disputed as though Yucca gigantea is listed by Plants of the World Online (POWO) and World Flora Online (WFO) as native to Central America, other sources like World Plants list it as introduced to all the nations of Central America. Likewise, Yucca flaccida is listed as native to Ontario by POWO, WFO, and World Plants, but is listed by the Database of Vascular Plants of Canada as introduced.",
+        "Yuccas are generally accepted to be introduced to the islands Caribbean. Various species have also escaped from cultivation in Europe as far east as Poland and Romania. They grow as an introduced species in Turkey, Pakistan, and Bangladesh in Asia. In Africa they are reported in Tunisia and KwaZulu-Natal and Free State in South Africa. They have been introduced to South America in Ecuador, Bolivia, Uruguay, and Argentina.",
+        "The yuccas are xerophytic, plants with adaptations to dry environments, with even those native to rainy habitats growing better when in drier areas. The smaller, freeze-tolerant species of yucca have two centers of diversity, one in Texas and the other on the Colorado Plateau. They are found generally to the north and east of the range in Chihuahuan Desert, the Trans-Pecos region, the Rocky Mountains, the Colorado Plateau, and the Great Plains. Tree-like yuccas with fleshy fruits have a center of diversity in the Sonoran Desert. They are found mainly in Mexico, while the tree like yuccas with spongy fruits are found only in the Mojave Desert.",
+        "According to the International Union for Conservation of Nature, only five species are endangered: plains yucca (Yucca campestris), nodding yucca (Yucca cernua), quim (Yucca lacandonica), pitilla (Yucca endlichiana), and Yucca queretaroensis."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Atlas",
+        "buttonLabel": "Full Habitat & Distribution guide for Yucca",
+        "url": "https://atlas.plantipedia.org/species/yucca",
+        "live": false,
+        "summary": "Native range maps, climate suitability zones, soil ecology, and global distribution history for Yucca."
+      }
+    },
+    {
+      "id": "ecology",
+      "heading": "Ecology and reproduction",
+      "paragraphs": [
+        "Yuccas have a very specialized mutualistic system of pollination. Yucca moths in genus Tegeticula or Parategeticula pollinate the flowers and then lay their eggs in the seed capsules of yuccas. Some species of Tegeticula provide no benefit to the yuccas, laying eggs but not pollinating the flowers due to lacking the specialized parts for carrying pollen. Almost all species are pollinated by one or more species of these moths with one species, Aloe yucca (Yucca aloifolia), documented to revert away from mutualism to a generalist pollinator when the moths are absent. This mutualism was first documented by Charles Valentine Riley in 1873, and its discovery elicited much excitement in the scientific community.",
+        "Instances of animal behavior that are exclusively aimed at pollination of plants, rather than just accompanying the animal gathering food, are quite rare. Female yucca moths have tentacle-like mouth parts that they use to gather pollen and then to deposit it on the reproductive parts. In the 150 years following the discovery of this relationship it became one of the most famous of the documented plant and animal mutualisms along with the fig wasps and fig trees. The association between the yuccas and the yucca moths is quite ancient, with a molecular clock estimate that it began between 51.3 and 31.7 million years ago with them becoming pollinators 35.6 million years ago ±9 million years.",
+        "About two-thirds of the moth species are limited to just one species of yucca. There is some evidence that the moths that visit a single species are guided to the flowers by distinct scents. All yucca moths species gather together inside of blooms to mate. The females of Tegeticula gather pollen and then pierce the yucca ovaries or styles to lay their eggs. After this, they deposit their load of pollen to ensure the development of seeds."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Origins",
+        "buttonLabel": "Explore Evolution & Ecology of Yucca",
+        "url": "https://shahjahankabir22459-ship-it.github.io/plantipedia-origin/",
+        "live": true,
+        "summary": "Pollination relationships, ecological niches, and the deep evolutionary story connecting Yucca to early plant lineages."
+      }
+    },
+    {
+      "id": "uses",
+      "heading": "Uses and importance",
+      "paragraphs": [
+        "Yuccas are widely grown as ornamental plants in gardens and landscaping. Yucca plants have provided food and fibers to humans. Several yucca species have fleshy fruits that are edible, although the seeds they contain are not. Additionally, the flowers are edible both cooked and raw. The young flowering stems of some species are edible when cooked. The leaves, roots, stems, and hearts of the plants are all inedible due to high levels of saponins.",
+        "Yucca rhizomes have been extensively used to produce soaps, shampoos, detergents and are still used to a lesser extent for this today. The leaves are still used to make trays and baskets in the southwestern US. Research efforts have been made into making use of the fibers as a substitute for sisal or abacá. Efforts to cultivate existing North American yucca plants for their fibers were abandoned after conclusion of the Second World War. While the strength of yucca fibers is good, their harvest is uneconomical unless alternatives are unavailable."
+      ],
+      "bullets": [
+        "Yucca extract, specifically from the rhizomes of Mojave yucca (Yucca schidigera), is used as a foaming agent in some beverages such as root beer and soda.",
+        "Yucca powder is produced from yucca plants.",
+        "Harvested logs are squeezed and the sap produced is then evaporated to produce the powder, which is used in food, cosmetics, pharmaceuticals, and as animal feed additives.",
+        "The extract is also used to reduce surface tension in water to allow it to more easily penetrate into heavy soils during irrigation.",
+        "Yuccas were and are one of the most important plants outside of cultivation for both ancient and contemporary native peoples in the Southwestern US."
+      ],
+      "topicLink": {
+        "siteName": "Herbal & Uses",
+        "buttonLabel": "Full Uses & Ethnobotany article on Yucca",
+        "url": "https://uses.plantipedia.org/species/yucca",
+        "live": false,
+        "summary": "Cultural history, horticultural roles, documented traditional uses, and practical safety guidance for Yucca."
+      }
+    },
+    {
+      "id": "cultivation",
+      "heading": "Cultivation and care",
+      "paragraphs": [
+        "Very soon after the start of the Columbian exchange of plants across the Atlantic Ocean, yuccas were planted in European gardens as ornamental plants with the first recorded bloom in England in 1604. Though they were planted for productive uses in Mexico prior to the Spanish Conquest, it is not recorded if they used them for ornamental purposes. The use of yucca as an ornamental was not well documented in the early early history of the United States, though Thomas Jefferson did grow Yucca filamentosa, which he called bear grass.",
+        "The spineless yucca (Yucca gigantea) is used as a common houseplant, though sometimes under the mistaken name of Yucca elephantipes. When tropical yuccas are grown indoors they do not reach the large sizes they can achieve outdoors."
+      ],
+      "bullets": [
+        "Yuccas are widely grown as architectural plants in landscape design due to the distinctive silhouette of their leaves.",
+        "They are also particularly valued for their resistance to high temperatures and drought conditions.",
+        "They tolerate a range of conditions but are best grown in full sun in subtropical or mild temperate areas.",
+        "Some of the larger species of yucca are used as living barriers and fences.",
+        "All yuccas require good drainage, but are tolerant of difficult conditions such as dry and poor soils."
+      ],
+      "topicLink": {
+        "siteName": "Plantipedia Grow",
+        "buttonLabel": "Full Cultivation & Care guide for Yucca",
+        "url": "https://grow.plantipedia.org/species/yucca",
+        "live": false,
+        "summary": "Detailed watering cadence, soil recipes, fertilizer schedules, pruning calendars, and propagation methods for Yucca."
+      }
+    },
+    {
+      "id": "facts",
+      "heading": "Interesting facts",
+      "paragraphs": [],
+      "bullets": [
+        "In 1737 Linnaeus, in setting out his rules for the names of genera, wrote, \"Generic names which have not a root derived from Greek or Latin are to be rejected\".",
+        "However, in the case of Yucca and several other names, he violated his own rule by adopting names derived from other languages.",
+        "The word was borrowed from the Carib language by Spanish as juca, starting with Amerigo Vespucci in 1497 referring to cassava.",
+        "It was first used to refer to the unrelated plants of the genus Yucca in a German travel account published in 1557.",
+        "This was used as the genus name by Linnaeus in Species Plantarum."
+      ]
+    }
+  ],
+  "relatedSlugs": [
+    "string-of-pearls",
+    "blue-chalksticks",
+    "gasteria"
+  ]
+}

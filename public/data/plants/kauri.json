@@ -1,0 +1,184 @@
+{
+  "schemaVersion": "2.0",
+  "slug": "kauri",
+  "legacyId": 325,
+  "status": "published",
+  "inMyGarden": false,
+  "updatedAt": "2027-01-01",
+  "names": {
+    "common": "Kauri",
+    "scientific": "Agathis australis",
+    "synonyms": [
+      "New Zealand kauri"
+    ]
+  },
+  "classification": {
+    "Kingdom": "Plantae",
+    "Clade": "Gymnosperms",
+    "Order": "Pinales",
+    "Family": "Araucariaceae",
+    "Genus": "Agathis",
+    "Species": "Agathis australis"
+  },
+  "category": "Tree",
+  "groups": [
+    "trees-palms"
+  ],
+  "featured": false,
+  "summary": "Agathis australis, the kauri, is a species of coniferous tree in the family Araucariaceae, most commonly found north of 38°S in the northern regions of New Zealand's North Island.",
+  "theme": {
+    "accent": "#166534",
+    "surface": "#edf7f0",
+    "ink": "#0c3b1e"
+  },
+  "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/Agathis_australis%2C_Christchurch_Botanic_Gardens%2C_New_Zealand_19.jpg/960px-Agathis_australis%2C_Christchurch_Botanic_Gardens%2C_New_Zealand_19.jpg",
+  "images": [
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Kauri_gum_nz_amber.jpg/960px-Kauri_gum_nz_amber.jpg",
+      "alt": "Kauri (Agathis australis) — Kauri gum nz amber",
+      "caption": "Kauri gum nz amber"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Waipoua_Forest%2C_North_Island%2C_New_Zealand_-kauri_dieback_disease_prevention-21March2011.jpg/960px-Waipoua_Forest%2C_North_Island%2C_New_Zealand_-kauri_dieback_disease_prevention-21March2011.jpg",
+      "alt": "Kauri (Agathis australis) — Waipoua Forest, North Island, New Zealand -kauri dieback disease prevention…",
+      "caption": "Waipoua Forest, North Island, New Zealand -kauri dieback disease prevention…"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Young_kauri_leaves.jpg/960px-Young_kauri_leaves.jpg",
+      "alt": "Kauri (Agathis australis) — Young kauri leaves",
+      "caption": "Young kauri leaves"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/AgathisMacroCones.jpg/960px-AgathisMacroCones.jpg",
+      "alt": "Kauri (Agathis australis) — Agathis Macro Cones",
+      "caption": "Agathis Macro Cones"
+    }
+  ],
+  "quickFacts": {
+    "Family": "Araucariaceae",
+    "Plant type": "Woody tree",
+    "Genus": "Agathis",
+    "Scientific name": "Agathis australis",
+    "Known aliases": "New Zealand kauri"
+  },
+  "sections": [
+    {
+      "id": "introduction",
+      "heading": "Introduction",
+      "paragraphs": [
+        "Agathis australis, the kauri, is a species of coniferous tree in the family Araucariaceae, most commonly found north of 38°S in the northern regions of New Zealand's North Island.",
+        "It is the largest (by volume) but not tallest species of tree in New Zealand, standing up to 50 metres (160 ft) tall in the emergent layer above the forest's main canopy. The tree has smooth bark and small narrow leaves. Other common names to distinguish A. australis from other members of Agathis are southern kauri and New Zealand kauri.",
+        "With its podsolization capability and regeneration pattern it can compete with faster growing angiosperms. Because it is such a conspicuous species, forest containing kauri is generally known as kauri forest, although kauri need not be the most abundant tree. In the warmer northern climate, kauri forests have a higher species richness than those found further south. Kauri even act as a foundation species that modify the soil under their canopy to create unique plant communities."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "description",
+      "heading": "Botanical description",
+      "paragraphs": [
+        "The young plant grows straight upwards and has the form of a narrow cone with branches going out along the length of the trunk. However, as it gains in height, the lowest branches are shed, preventing vines from climbing. By maturity, the top branches form an imposing crown that stands out over all other native trees, dominating the forest canopy.",
+        "The flaking bark of the kauri tree defends it from parasitic plants, and accumulates around the base of the trunk. On large trees it may pile up to a height of 2 metres (6 ft 7 in) or more. Kauri often form small clumps or patches scattered through mixed forests.",
+        "Kauri leaves are 3–7 centimetres (1.2–2.8 in) long and 1 centimetre (0.39 in) broad, tough and leathery in texture, with no midrib; they are arranged in opposite pairs or whorls of three on the stem. The seed cones are globose, 5–7 centimetres (2.0–2.8 in) diameter, and mature 18 to 20 months after pollination; the seed cones disintegrate at maturity to release winged seeds, which are then dispersed by the wind. A single tree produces both male and female seed cones. Fertilisation of the seeds occurs by pollination, which may be driven by the same or another tree's pollen.",
+        "Much like podocarps, it feeds in the organic litter near the surface of the soil through fine root hairs. This layer of the soil is composed of organic matter derived from falling leaves and branches as well as dead trees, and is constantly undergoing decomposition. On the other hand, broadleaf trees such as māhoe derive a good fraction of their nutrition in the deeper mineral layer of the soil. Although its feeding root system is very shallow, it also has several downwardly directed peg roots which anchor it firmly in the soil. Such a solid foundation is necessary to prevent a tree the size of a kauri from blowing over in storms and cyclones."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "classification",
+      "heading": "Scientific classification",
+      "paragraphs": [
+        "Kauri (Agathis australis) belongs to the family Araucariaceae in the order Pinales. Its scientific classification is listed below.",
+        "Scottish botanist David Don described the species as Dammara australis. The genus name Agathis is derived from Greek and means 'ball of twine', a reference to the shape of the male cones, which are also known by the botanical term strobili. The specific epithet australis translates in English to 'southern', and was used to distinguish the species from the other members of Agathis, which are typically found in more northern tropical areas."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "habitat",
+      "heading": "Habitat and distribution",
+      "paragraphs": [
+        "In terms of local topography, kauri is far from randomly dispersed. As mentioned above, kauri relies on depriving its competitors of nutrition in order to survive. However, one important consideration not discussed thus far is the slope of the land. Water on hills flows downward by the action of gravity, taking with it the nutrients in the soil. This results in a gradient from nutrient poor soil at the top of slopes to nutrient rich soils below.",
+        "Kauri is found growing in its natural ecosystem north of 38°S latitude. Its conventional southern limit stretches from the Kawhia Harbour in the west to the eastern Kaimai Range.",
+        "However, mature kauri can be found as far south as Christchurch and Dunedin, including in the Dunedin Botanic Gardens.",
+        "Its distribution has changed greatly over geological time because of climate change. This is shown in the recent Holocene epoch by the migration of kauri southwards after the peak of the last ice age. During this time, ice sheets covered much of the world's continents, kauri was able to survive only in isolated pockets, its main refuge being in the very far north. is one Scientists have used radiocarbon dating to uncover the history of the tree's distribution, with stump kauri from peat swamps used for measurement. The coldest period in recent times occurred about 15,000 to 20,000 years ago, during which time kauri was apparently confined north of Kaitaia, near the northernmost point of the North Island, North Cape."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Atlas",
+        "buttonLabel": "Full Habitat & Distribution guide for Kauri",
+        "url": "https://atlas.plantipedia.org/species/kauri",
+        "live": false,
+        "summary": "Native range maps, climate suitability zones, soil ecology, and global distribution history for Kauri."
+      }
+    },
+    {
+      "id": "ecology",
+      "heading": "Ecology and reproduction",
+      "paragraphs": [
+        "Kauri relies on wind for pollination and seed dispersal, while many other native trees have their seeds carried large distances by frugivores (animals which eat fruit) such as the kererū (native pigeon). However, kauri trees can produce seeds while relatively young, taking only 50 years or so before giving rise to their own offspring. This trait makes them somewhat like a pioneer species, despite the fact that their long lifespan is characteristic of K-selected species. In good conditions, where access to water and sunlight are above average, diameters in excess of 15 centimetres (5.9 in) and seed production can occur inside 15 years."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Origins",
+        "buttonLabel": "Explore Evolution & Ecology of Kauri",
+        "url": "https://shahjahankabir22459-ship-it.github.io/plantipedia-origin/",
+        "live": true,
+        "summary": "Pollination relationships, ecological niches, and the deep evolutionary story connecting Kauri to early plant lineages."
+      }
+    },
+    {
+      "id": "uses",
+      "heading": "Uses and importance",
+      "paragraphs": [
+        "Kauri wood was traditionally used to create large-scale waka by Māori, which could seat hundreds of people due to the size of the logs.",
+        "Although today its use is far more restricted, in the past the size and strength of kauri timber made it a popular wood for construction and ship building, particularly for masts of sailing ships because of its parallel grain and the absence of branches for much of its height. Kauri crown and stump wood was much appreciated for its beauty, and was sought after for ornamental wood panelling as well as high-end furniture."
+      ],
+      "bullets": [
+        "In the late 19th and early 20th centuries Kauri gum (semi-fossilised kauri resin) was a valuable commodity, particularly for varnish, spurring the development of a gum-digger industry.",
+        "Today, the kauri is being considered as a long-term carbon sink.",
+        "This is because estimates of the total carbon content in living above ground biomass and dead biomass of mature kauri forest are the second highest of any forest type recorded anywhere in the world.",
+        "The estimated total carbon capture is up to nearly 1000 tonnes per hectare.",
+        "In this capacity, kauri are bettered only by mature Eucalyptus regnans forest, and are far higher than any tropical or boreal forest type yet recorded."
+      ],
+      "topicLink": {
+        "siteName": "Herbal & Uses",
+        "buttonLabel": "Full Uses & Ethnobotany article on Kauri",
+        "url": "https://uses.plantipedia.org/species/kauri",
+        "live": false,
+        "summary": "Cultural history, horticultural roles, documented traditional uses, and practical safety guidance for Kauri."
+      }
+    },
+    {
+      "id": "cultivation",
+      "heading": "Cultivation and care",
+      "paragraphs": [
+        "In general over the lifetime of the tree the growth rate tends to increase, reach a maximum, then decline. A 1987 study measured mean annual diameter increments ranging from 1.5–4.6 millimetres (0.059–0.181 in) per year with an overall average of 2.3 millimetres (0.091 in) per year. This is equivalent to 8.7 annual rings per centimetre of core, said to be half the commonly quoted figure for growth rate. The same study found only a weak relationship between age and diameter. The growth of kauri in planted and second-growth natural forests has been reviewed and compared during the development of growth and yield models for the species.",
+        "Individuals in the same 10 centimetres (3.9 in) diameter class may vary in age by 300 years, and the largest individual on any particular site is often not the oldest. Trees can normally live longer than 600 years. Many individuals probably exceed 1000 years, but there is no conclusive evidence that trees can exceed 2000 years in age. By combining tree ring samples from living kauri, wooden buildings, and preserved swamp wood, a dendrochronology has been created which reaches back 4,500 years, the longest tree ring record of past climate change in the southern hemisphere."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Grow",
+        "buttonLabel": "Full Cultivation & Care guide for Kauri",
+        "url": "https://grow.plantipedia.org/species/kauri",
+        "live": false,
+        "summary": "Detailed watering cadence, soil recipes, fertilizer schedules, pruning calendars, and propagation methods for Kauri."
+      }
+    },
+    {
+      "id": "facts",
+      "heading": "Interesting facts",
+      "paragraphs": [],
+      "bullets": [
+        "The Māori name is descended from Proto-Polynesian *kauquli, a name used to describe various dark-coloured trees in Polynesian languages, including Samoan ebony, or Diospyros samoensis.",
+        "Just as the niche of kauri is differentiated through its interactions with the soil, it also has a separate regeneration 'strategy' compared to its broadleaf neighbours.",
+        "This relationship is very similar to the podocarp-broadleaf forests further south.",
+        "Kauri demand much more light and require larger gaps to regenerate than such broadleaf trees as pūriri and kohekohe, which show far more shade tolerance.",
+        "Unlike kauri, these broadleaf species can regenerate in areas where lower levels of light reach ground level, for example from a single branch falling off."
+      ]
+    }
+  ],
+  "relatedSlugs": [
+    "bald-cypress",
+    "black-walnut",
+    "chestnut"
+  ]
+}

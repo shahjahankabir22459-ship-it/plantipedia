@@ -1,0 +1,124 @@
+{
+  "schemaVersion": "2.0",
+  "slug": "protea",
+  "legacyId": 197,
+  "status": "published",
+  "inMyGarden": false,
+  "updatedAt": "2027-01-01",
+  "names": {
+    "common": "Protea",
+    "scientific": "Protea cynaroides",
+    "synonyms": [
+      "king protea",
+      "giant protea"
+    ]
+  },
+  "classification": {
+    "Kingdom": "Plantae",
+    "Clade": "Eudicots",
+    "Order": "Proteales",
+    "Family": "Proteaceae",
+    "Genus": "Protea",
+    "Species": "Protea cynaroides"
+  },
+  "category": "Flowering Shrub",
+  "groups": [
+    "flowering-plants"
+  ],
+  "featured": false,
+  "summary": "Protea is a genus of South African flowering plants, also called sugarbushes (Afrikaans: suikerbos). It is the type genus of the Proteaceae family.",
+  "theme": {
+    "accent": "#be123c",
+    "surface": "#fff1f3",
+    "ink": "#59081d"
+  },
+  "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Protea_P1010883.JPG/960px-Protea_P1010883.JPG",
+  "images": [
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Protea_cynaroides_1.jpg/960px-Protea_cynaroides_1.jpg",
+      "alt": "Protea (Protea cynaroides) — Protea cynaroides",
+      "caption": "Protea cynaroides"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Protea_cynaroides_4.jpg/960px-Protea_cynaroides_4.jpg",
+      "alt": "Protea (Protea cynaroides) — Protea cynaroides",
+      "caption": "Protea cynaroides"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Protea_cynaroides_5.jpg/960px-Protea_cynaroides_5.jpg",
+      "alt": "Protea (Protea cynaroides) — Protea cynaroides",
+      "caption": "Protea cynaroides"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Protea_cynaroides_6.jpg/960px-Protea_cynaroides_6.jpg",
+      "alt": "Protea (Protea cynaroides) — Protea cynaroides",
+      "caption": "Protea cynaroides"
+    }
+  ],
+  "quickFacts": {
+    "Family": "Proteaceae",
+    "Plant type": "Flowering shrub",
+    "Genus": "Protea",
+    "Scientific name": "Protea cynaroides",
+    "Known aliases": "king protea, giant protea"
+  },
+  "sections": [
+    {
+      "id": "introduction",
+      "heading": "Introduction",
+      "paragraphs": [
+        "Protea is a genus of South African flowering plants, also called sugarbushes (Afrikaans: suikerbos). It is the type genus of the Proteaceae family.",
+        "About 92% of the species occur only in the Cape Floristic Region, a narrow belt of mountainous coastal land from Clanwilliam to Grahamstown, South Africa. Most protea species are found south of the Limpopo River. Protea madiensis grows in Afromontane enclaves across tropical Africa, from Guinea to Sudan, Mozambique, and Angola. Protea afra ranges from the Cape region to Uganda and Kenya, including in the chaparral zone of Mount Kenya National Park. The extraordinary richness and diversity of species characteristic of the Cape flora are thought to be caused in part by the diverse landscape, where populations can become isolated from each other and in time develop into separate species."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "description",
+      "heading": "Botanical description",
+      "paragraphs": [
+        "Proteas usually flower during spring. Protea flowers have large heads made of small florets packed on a woody receptacle, each floret is reddish or pinkish in color and measures between 28.4 and 53.8 millimeters. The carpel in the flower's center is cream colored. The ovary is protected by the receptacle, and thus is not seen when looking at the flower, but the anthers are present at the top of the flower, which can then easily transfer the pollen to the vectors.",
+        "Proteas are predominantly pollinated by insects, though birds and wind also contribute. All the florets are large enough when open for small and medium beetles to land and feed on their nectar before flying to other heads pollinating them in the process. Some protea flower species, like the king protea flower, are self-pollinating flowers. Other protea species, however, such as P. cordata, P. decurrens, and P. scabra are self-incompatible, and thus rely on cross-pollination for successive seed sets. Some Protea species exhibit both self-pollination and cross-pollination as a method of reproduction."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "classification",
+      "heading": "Scientific classification",
+      "paragraphs": [
+        "Protea (Protea cynaroides) belongs to the family Proteaceae in the order Proteales. Its scientific classification is listed below.",
+        "The family Proteaceae to which Protea species belong is an ancient one among angiosperms. Evidence from pollen fossils suggests Proteaceae ancestors grew in Gondwana, in the Upper Cretaceous, 75–80 million years ago. The Proteaceae are divided into two subfamilies: the Proteoideae, best represented in southern Africa, and the Grevilleoideae, concentrated in Australia and South America and the other smaller segments of Gondwana that are now part of eastern Asia. Africa shares only one genus with Madagascar, whereas South America and Australia share many common genera – this indicates they separated from Africa before they separated from each other."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "cultivation",
+      "heading": "Cultivation and care",
+      "paragraphs": [
+        "Proteas are currently cultivated in over 20 countries. Cultivation is restricted to Mediterranean and subtropical climates. Three categories of traits have to be considered before developing a new cultivar. The yield or production capacity of the cultivar must be considered. The ease of handling and packaging of the cut stems and the last category is to consider the perceived market value of the cultivar. The cultivation of a Protea plant is time-consuming, so good planning when developing the cross combinations and goals are of great importance of the breeding programme."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Grow",
+        "buttonLabel": "Full Cultivation & Care guide for Protea",
+        "url": "https://grow.plantipedia.org/species/protea",
+        "live": false,
+        "summary": "Detailed watering cadence, soil recipes, fertilizer schedules, pruning calendars, and propagation methods for Protea."
+      }
+    },
+    {
+      "id": "facts",
+      "heading": "Interesting facts",
+      "paragraphs": [],
+      "bullets": [
+        "Linnaeus's genus was formed by merging several genera previously published by Herman Boerhaave, although precisely which of Boerhaave's genera were included in Linnaeus's Protea varied with each of Linnaeus's publications.",
+        "Proteas attracted the attention of botanists visiting the Cape of Good Hope in the 17th century.",
+        "Many species were introduced to Europe in the 18th century, enjoying a unique popularity at the time amongst botanists."
+      ]
+    }
+  ],
+  "relatedSlugs": [
+    "globe-amaranth",
+    "hellebore",
+    "ice-plant"
+  ]
+}

@@ -1,0 +1,148 @@
+{
+  "schemaVersion": "2.0",
+  "slug": "kamini",
+  "legacyId": 174,
+  "status": "published",
+  "inMyGarden": false,
+  "updatedAt": "2027-01-01",
+  "names": {
+    "common": "Kamini",
+    "scientific": "Murraya paniculata",
+    "synonyms": [
+      "orange jessamine",
+      "mock orange"
+    ]
+  },
+  "classification": {
+    "Kingdom": "Plantae",
+    "Clade": "Eudicots",
+    "Order": "Sapindales",
+    "Family": "Rutaceae",
+    "Genus": "Murraya",
+    "Species": "Murraya paniculata"
+  },
+  "category": "Flowering Shrub",
+  "groups": [
+    "flowering-plants",
+    "herbs-shrubs"
+  ],
+  "featured": false,
+  "summary": "Murraya paniculata, commonly known as orange jasmine, orange jessamine, china box, cosmetic barktree, or mock orange, is a species of shrub or small tree in the family Rutaceae and is native to South Asia, Southeast Asia and Australia.",
+  "theme": {
+    "accent": "#be123c",
+    "surface": "#fff1f3",
+    "ink": "#59081d"
+  },
+  "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Feuillage_de_Murraya_paniculata.jpg/960px-Feuillage_de_Murraya_paniculata.jpg",
+  "images": [
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Flor-Murraya_manipulata.JPG/960px-Flor-Murraya_manipulata.JPG",
+      "alt": "Kamini (Murraya paniculata) — Flor-Murraya manipulata",
+      "caption": "Flor-Murraya manipulata"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Murraya_paniculata_%28kamuning%29_flowers_and_foliage.jpg/960px-Murraya_paniculata_%28kamuning%29_flowers_and_foliage.jpg",
+      "alt": "Kamini (Murraya paniculata) — Murraya paniculata (kamuning) flowers and foliage",
+      "caption": "Murraya paniculata (kamuning) flowers and foliage"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Murraya_paniculata_05.jpg/960px-Murraya_paniculata_05.jpg",
+      "alt": "Kamini (Murraya paniculata) — Murraya paniculata",
+      "caption": "Murraya paniculata"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Murraya_paniculata_fruits_closeup.jpg/960px-Murraya_paniculata_fruits_closeup.jpg",
+      "alt": "Kamini (Murraya paniculata) — Murraya paniculata fruits closeup",
+      "caption": "Murraya paniculata fruits closeup"
+    }
+  ],
+  "quickFacts": {
+    "Family": "Rutaceae",
+    "Plant type": "Flowering shrub",
+    "Native range": "South and Southeast Asia, China and Australasia",
+    "Genus": "Murraya",
+    "Scientific name": "Murraya paniculata",
+    "Known aliases": "orange jessamine, mock orange"
+  },
+  "sections": [
+    {
+      "id": "introduction",
+      "heading": "Introduction",
+      "paragraphs": [
+        "Murraya paniculata, commonly known as orange jasmine, orange jessamine, china box, cosmetic barktree, or mock orange, is a species of shrub or small tree in the family Rutaceae and is native to South Asia, Southeast Asia and Australia. It has smooth bark, pinnate leaves with up to seven egg-shaped to elliptical leaflets, fragrant white or cream-coloured flowers and oval, orange-red berries containing hairy seeds."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "description",
+      "heading": "Botanical description",
+      "paragraphs": [
+        "Murraya paniculata is a tree that typically grows to a height of 7 m (23 ft) but often flowers and forms fruit as a shrub, and has smooth pale to whitish bark. It has pinnate leaves up to 17 cm (6.7 in) long with up to seven egg-shaped to elliptical or rhombus-shaped. The leaflets are glossy green and glabrous, 2.5–10 cm (1–4 in) long and 12–50 mm (0.5–2.0 in) wide on a petiolule 2–6 mm (0.08–0.24 in) long.",
+        "The flowers are fragrant and are arranged in loose groups, each flower on a pedicel about 1.5 mm (0.06 in) long. There are five (sometimes four) sepals about 1 mm (0.04 in) long and five (sometimes four) white or cream-coloured petals 13–18 mm (0.5–0.7 in) long. and the fruit is an oval, glabrous, orange-red berry 12–14 mm (0.47–0.55 in) long containing densely hairy seeds."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "classification",
+      "heading": "Scientific classification",
+      "paragraphs": [
+        "Kamini (Murraya paniculata) belongs to the family Rutaceae in the order Sapindales. Its scientific classification is listed below.",
+        "This species was first described and illustrated by Georg Eberhard Rumphius in the latter half of the 17th century during his time in what was then known as the Dutch East Indies, and published posthumously in 1747. However the first formal description was produced in 1767 by the Swedish botanist Carl Linnaeus who gave it the name Chalcas paniculata and published it in his book Mantissa Plantarum, which is an appendix to the 12th edition of his earlier work Systema Naturae. In 1820 the Scottish botanist William Jack changed the name to Murraya paniculata in his book Descriptions of Malayan Plants [Malayan Miscellanies]."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "habitat",
+      "heading": "Habitat and distribution",
+      "paragraphs": [
+        "Murraya paniculata grows in rainforest, often as an understorey shrub in vine thickets, including behind beaches. It is native to South and Southeast Asia, China and Australasia, while the distribution area extends from Pakistan via India, Sri Lanka and southern China to Taiwan, the Philippines, where it is called kamuníng, the Ryūkyū Islands and the Mariana Islands, to the south via Malaysia and Indonesia to New Guinea and parts of Australia. In Australia, it is native to the Kimberley region of Western Australia, northern parts of the Northern Territory, and parts of Queensland. The species has been naturalised in other places, sometimes becoming an invasive weed, including on many Pacific islands."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Atlas",
+        "buttonLabel": "Full Habitat & Distribution guide for Kamini",
+        "url": "https://atlas.plantipedia.org/species/kamini",
+        "live": false,
+        "summary": "Native range maps, climate suitability zones, soil ecology, and global distribution history for Kamini."
+      }
+    },
+    {
+      "id": "ecology",
+      "heading": "Ecology and reproduction",
+      "paragraphs": [
+        "This species is one of the preferred hosts of the citrus pest Diaphorina citri, the citrus psyllid, which is the vector for the Citrus greening disease."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Origins",
+        "buttonLabel": "Explore Evolution & Ecology of Kamini",
+        "url": "https://shahjahankabir22459-ship-it.github.io/plantipedia-origin/",
+        "live": true,
+        "summary": "Pollination relationships, ecological niches, and the deep evolutionary story connecting Kamini to early plant lineages."
+      }
+    },
+    {
+      "id": "cultivation",
+      "heading": "Cultivation and care",
+      "paragraphs": [
+        "Murraya paniculata is cultivated as an ornamental tree or hedge because of its hardiness, wide range of soil tolerance (M. paniculata may grow in alkaline, clayey, sandy, acidic and loamy soils), and is suitable for larger hedges. The plant flowers throughout the year and produces small, fragrant flower clusters which attract bees, while the fruits attract small frugivorous birds.",
+        "The orange jessamine is sexually propagated by its seeds. The fruits are eaten by birds, which then pass the seeds out in their feces. It may also be asexually propagated by softwood cuttings."
+      ],
+      "bullets": [
+        "M. paniculata is vulnerable to soil nematodes, scales, sooty mold and whiteflies."
+      ],
+      "topicLink": {
+        "siteName": "Plantipedia Grow",
+        "buttonLabel": "Full Cultivation & Care guide for Kamini",
+        "url": "https://grow.plantipedia.org/species/kamini",
+        "live": false,
+        "summary": "Detailed watering cadence, soil recipes, fertilizer schedules, pruning calendars, and propagation methods for Kamini."
+      }
+    }
+  ],
+  "relatedSlugs": [
+    "crape-myrtle",
+    "delphinium",
+    "forget-me-not"
+  ]
+}

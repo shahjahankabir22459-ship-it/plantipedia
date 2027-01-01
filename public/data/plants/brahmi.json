@@ -1,0 +1,111 @@
+{
+  "schemaVersion": "2.0",
+  "slug": "brahmi",
+  "legacyId": 366,
+  "status": "published",
+  "inMyGarden": false,
+  "updatedAt": "2027-01-01",
+  "names": {
+    "common": "Brahmi",
+    "scientific": "Bacopa monnieri",
+    "synonyms": [
+      "water hyssop",
+      "herb of grace"
+    ]
+  },
+  "classification": {
+    "Kingdom": "Plantae",
+    "Clade": "Eudicots",
+    "Order": "Lamiales",
+    "Family": "Plantaginaceae",
+    "Genus": "Bacopa",
+    "Species": "Bacopa monnieri"
+  },
+  "category": "Medicinal Herb",
+  "groups": [
+    "herbs-shrubs"
+  ],
+  "featured": false,
+  "summary": "Brahmi ( BRAH-mee; 𑀩𑁆𑀭𑀸𑀳𑁆𑀫𑀻; ISO: Brāhmī) is a writing system from ancient India that appeared as a fully developed script in the 3rd century BCE. Its descendants, the Brahmic scripts, continue to be used today across South and Southeastern Asia.",
+  "theme": {
+    "accent": "#15803d",
+    "surface": "#eef9f1",
+    "ink": "#0b3d1e"
+  },
+  "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Starr_010818-0007_Bacopa_monnieri.jpg/960px-Starr_010818-0007_Bacopa_monnieri.jpg",
+  "images": [
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Brahmi_diacritic_vowels.jpg/960px-Brahmi_diacritic_vowels.jpg",
+      "alt": "Brahmi (Bacopa monnieri) — Brahmi diacritic vowels",
+      "caption": "Brahmi diacritic vowels"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Brahmi_pillar_inscription_in_Sarnath.jpg/960px-Brahmi_pillar_inscription_in_Sarnath.jpg",
+      "alt": "Brahmi (Bacopa monnieri) — Brahmi pillar inscription in Sarnath",
+      "caption": "Brahmi pillar inscription in Sarnath"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Brahmi_Varnamala.png/960px-Brahmi_Varnamala.png",
+      "alt": "Brahmi (Bacopa monnieri) — Brahmi Varnamala",
+      "caption": "Brahmi Varnamala"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Barabar_Caves_Gopika_Cave_Inscription_of_Anantavarman_5th-_or_6th-century_CE_Sanskrit_in_Gupta_script.jpg/960px-Barabar_Caves_Gopika_Cave_Inscription_of_Anantavarman_5th-_or_6th-century_CE_Sanskrit_in_Gupta_script.jpg",
+      "alt": "Brahmi (Bacopa monnieri) — Barabar Caves Gopika Cave Inscription of Anantavarman 5th- or 6th-century C…",
+      "caption": "Barabar Caves Gopika Cave Inscription of Anantavarman 5th- or 6th-century C…"
+    }
+  ],
+  "quickFacts": {
+    "Family": "Plantaginaceae",
+    "Plant type": "Medicinal herb",
+    "Genus": "Bacopa",
+    "Scientific name": "Bacopa monnieri",
+    "Known aliases": "water hyssop, herb of grace"
+  },
+  "sections": [
+    {
+      "id": "introduction",
+      "heading": "Introduction",
+      "paragraphs": [
+        "Brahmi ( BRAH-mee; 𑀩𑁆𑀭𑀸𑀳𑁆𑀫𑀻; ISO: Brāhmī) is a writing system from ancient India that appeared as a fully developed script in the 3rd century BCE. Its descendants, the Brahmic scripts, continue to be used today across South and Southeastern Asia.",
+        "Brahmi is an abugida and uses a system of diacritical marks to associate vowels with consonant symbols. The writing system only went through relatively minor evolutionary changes from the Mauryan period (3rd century BCE) down to the early Gupta period (4th century CE), and it is thought that as late as the 4th century CE, a literate person could still read and understand Mauryan inscriptions. Sometime thereafter, the ability to read the original Brahmi script was lost. The earliest (indisputably dated) and best-known Brahmi inscriptions are the rock-cut edicts of Ashoka in north-central India, dating to 250–232 BCE.",
+        "The decipherment of Brahmi became the focus of European scholarly attention in the early 19th century during East India Company rule in India, in particular in the Asiatic Society of Bengal in Calcutta. Brahmi was deciphered by James Prinsep, the secretary of the Society, in a series of scholarly articles in the Society's journal in the 1830s. His breakthroughs built on the epigraphic work of Christian Lassen, Edwin Norris, H. H. Wilson and Alexander Cunningham, among others."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "description",
+      "heading": "Botanical description",
+      "paragraphs": [
+        "Brahmi is usually written from left to right, as in the case of its descendants. However, an early coin found in Eran is inscribed with Brahmi running from right to left, as in Aramaic. Several other instances of variation in the writing direction are known, though directional instability is fairly common in ancient writing systems."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "classification",
+      "heading": "Scientific classification",
+      "paragraphs": [
+        "Brahmi (Bacopa monnieri) belongs to the family Plantaginaceae in the order Lamiales. Its scientific classification is listed below.",
+        "While the contemporary Kharoṣṭhī script is widely accepted to be a derivation of the Aramaic alphabet, the genesis of the Brahmi script is less straightforward. Salomon reviewed existing theories in 1998, while Falk provided an overview in 1993."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "facts",
+      "heading": "Interesting facts",
+      "paragraphs": [],
+      "bullets": [
+        "Several divergent accounts of the origin of the name \"Brahmi\" appear in history.",
+        "The term Brahmi (written ब्राह्मी in modern Devanagari) appears in Indian texts in different contexts.",
+        "According to the rules of the Sanskrit language, it is a feminine word meaning literally \"of Brahma\" or \"the female energy of the Brahman\".",
+        "In popular Hindu texts such as the Mahabharata, it appears in the sense of a goddess, particularly for Saraswati as the goddess of speech and elsewhere as \"personified Shakti (energy) of Brahma, the god of Hindu scriptures Veda and creation\".",
+        "Alternatively, some Buddhist sutras such as the Lalitavistara Sūtra (possibly 4th century CE), list Brāhmī and Kharoṣṭī as some of the sixty-four scripts the Buddha knew as a child."
+      ]
+    }
+  ],
+  "relatedSlugs": [
+    "ginger",
+    "horseradish",
+    "lemongrass"
+  ]
+}

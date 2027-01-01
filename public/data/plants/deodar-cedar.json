@@ -1,0 +1,173 @@
+{
+  "schemaVersion": "2.0",
+  "slug": "deodar-cedar",
+  "legacyId": 306,
+  "status": "published",
+  "inMyGarden": false,
+  "updatedAt": "2027-01-01",
+  "names": {
+    "common": "Deodar Cedar",
+    "scientific": "Cedrus deodara",
+    "synonyms": [
+      "Himalayan cedar",
+      "deodar"
+    ]
+  },
+  "classification": {
+    "Kingdom": "Plantae",
+    "Clade": "Gymnosperms",
+    "Order": "Pinales",
+    "Family": "Pinaceae",
+    "Genus": "Cedrus",
+    "Species": "Cedrus deodara"
+  },
+  "category": "Tree",
+  "groups": [
+    "trees-palms"
+  ],
+  "featured": false,
+  "summary": "Cedrus deodara, the deodar cedar, Himalayan cedar, or deodar, is a species of cedar, a conifer in the pine family, Pinaceae, native to the Himalayas.",
+  "theme": {
+    "accent": "#166534",
+    "surface": "#edf7f0",
+    "ink": "#0c3b1e"
+  },
+  "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Cedrus_deodara_India01.jpg/960px-Cedrus_deodara_India01.jpg",
+  "images": [
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Cedrus_deodara_India24.jpg/960px-Cedrus_deodara_India24.jpg",
+      "alt": "Deodar Cedar (Cedrus deodara) — Cedrus deodara India24",
+      "caption": "Cedrus deodara India24"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Cedrus_deodara_leaves_closeup.jpg/960px-Cedrus_deodara_leaves_closeup.jpg",
+      "alt": "Deodar Cedar (Cedrus deodara) — Cedrus deodara leaves closeup",
+      "caption": "Cedrus deodara leaves closeup"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Cedrus_deodara00.jpg/960px-Cedrus_deodara00.jpg",
+      "alt": "Deodar Cedar (Cedrus deodara) — Cedrus deodara00",
+      "caption": "Cedrus deodara00"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Cedrus_deodara_7zz.jpg/960px-Cedrus_deodara_7zz.jpg",
+      "alt": "Deodar Cedar (Cedrus deodara) — Cedrus deodara 7zz",
+      "caption": "Cedrus deodara 7zz"
+    }
+  ],
+  "quickFacts": {
+    "Family": "Pinaceae",
+    "Plant type": "Woody tree",
+    "Native range": "Himalayas",
+    "Genus": "Cedrus",
+    "Scientific name": "Cedrus deodara",
+    "Known aliases": "Himalayan cedar, deodar"
+  },
+  "sections": [
+    {
+      "id": "introduction",
+      "heading": "Introduction",
+      "paragraphs": [
+        "Cedrus deodara, the deodar cedar, Himalayan cedar, or deodar, is a species of cedar, a conifer in the pine family, Pinaceae, native to the Himalayas."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "description",
+      "heading": "Botanical description",
+      "paragraphs": [
+        "It is a large coniferous tree reaching 40–50 metres (131–164 feet) tall, exceptionally 60 m (197 ft) with a trunk up to 3 m (10 ft) in diameter. It has a conic crown with level branches and drooping branchlets.",
+        "The leaves are needle-like, mostly 2.5–5 centimetres (1–2 inches) long, occasionally up to 7 cm (3 in) long, slender (1 millimetre or 1⁄32 in thick), borne singly on long shoots, and in dense clusters of 20–30 on short shoots; they vary from bright green to glaucous blue-green in colour. The female cones are barrel-shaped, 7–13 cm (2+3⁄4–5 in) long and 5–9 cm (2–3+1⁄2 in) broad, and disintegrate when mature (in 12 months) to release the winged seeds. The male cones are 4–6 cm (1+1⁄2–2+1⁄4 in) long, and shed their pollen in autumn."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "classification",
+      "heading": "Scientific classification",
+      "paragraphs": [
+        "Deodar Cedar (Cedrus deodara) belongs to the family Pinaceae in the order Pinales. Its scientific classification is listed below."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "habitat",
+      "heading": "Habitat and distribution",
+      "paragraphs": [
+        "The species natively occurs in East-Afghanistan, South Western Tibet, Western Nepal, Northern Pakistan, and North-Central India.",
+        "It grows at elevations of 1,500–3,200 m (5,000–10,000 ft)."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Atlas",
+        "buttonLabel": "Full Habitat & Distribution guide for Deodar Cedar",
+        "url": "https://atlas.plantipedia.org/species/deodar-cedar",
+        "live": false,
+        "summary": "Native range maps, climate suitability zones, soil ecology, and global distribution history for Deodar Cedar."
+      }
+    },
+    {
+      "id": "ecology",
+      "heading": "Ecology and reproduction",
+      "paragraphs": [
+        "\"Deodar is a wind-pollinated monoecious species\"."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Origins",
+        "buttonLabel": "Explore Evolution & Ecology of Deodar Cedar",
+        "url": "https://shahjahankabir22459-ship-it.github.io/plantipedia-origin/",
+        "live": true,
+        "summary": "Pollination relationships, ecological niches, and the deep evolutionary story connecting Deodar Cedar to early plant lineages."
+      }
+    },
+    {
+      "id": "uses",
+      "heading": "Uses and importance",
+      "paragraphs": [
+        "The bark of Cedrus deodara contains large amounts of taxifolin. The wood contains cedeodarin, ampelopsin, cedrin, cedrinoside, and deodarin (3′,4′,5,6-tetrahydroxy-8-methyl dihydroflavonol). The main components of the needle essential oil include α-terpineol (30.2%), linalool (24.47%), limonene (17.01%), anethole (14.57%), caryophyllene (3.14%), and eugenol (2.14%). The deodar cedar also contains lignans and the phenolic sesquiterpene himasecolone, together with isopimaric acid. Other compounds have been identified, including (−)-matairesinol, (−)-nortrachelogenin, and a dibenzylbutyrolactollignan (4,4',9-trihydroxy-3,3'-dimethoxy-9,9'-epoxylignan)."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Herbal & Uses",
+        "buttonLabel": "Full Uses & Ethnobotany article on Deodar Cedar",
+        "url": "https://uses.plantipedia.org/species/deodar-cedar",
+        "live": false,
+        "summary": "Cultural history, horticultural roles, documented traditional uses, and practical safety guidance for Deodar Cedar."
+      }
+    },
+    {
+      "id": "cultivation",
+      "heading": "Cultivation and care",
+      "paragraphs": [
+        "It is widely grown as an ornamental tree, often planted in parks and large gardens for its drooping foliage. General cultivation is limited to areas with mild winters, with trees frequently killed by temperatures below about −25 °C (−13 °F), limiting it to USDA zone 7 and warmer for reliable growth. It can succeed in rather cool-summer climates, as in Ushuaia, Argentina.",
+        "The most cold-tolerant trees originate in the northwest of the species' range in Kashmir and Paktia Province, Afghanistan. Selected cultivars from this region are hardy to USDA zone 7 or even zone 6, tolerating temperatures down to about −30 °C (−22 °F). Named cultivars from this region include 'Eisregen', 'Eiswinter', 'Karl Fuchs', 'Kashmir', 'Polar Winter', and 'Shalimar'. Of these, 'Eisregen', 'Eiswinter', 'Karl Fuchs', and 'Polar Winter' were selected in Germany from seed collected in Paktia; 'Kashmir' was a selection of the nursery trade, whereas 'Shalimar' originated from seeds collected in 1964 from Shalimar Gardens, Kashmir and propagated at the Arnold Arboretum."
+      ],
+      "bullets": [
+        "C. deodara and the three cultivars 'Feelin' Blue', 'Pendula' and 'Aurea' have gained the Royal Horticultural Society's Award of Garden Merit (confirmed 2021)."
+      ],
+      "topicLink": {
+        "siteName": "Plantipedia Grow",
+        "buttonLabel": "Full Cultivation & Care guide for Deodar Cedar",
+        "url": "https://grow.plantipedia.org/species/deodar-cedar",
+        "live": false,
+        "summary": "Detailed watering cadence, soil recipes, fertilizer schedules, pruning calendars, and propagation methods for Deodar Cedar."
+      }
+    },
+    {
+      "id": "facts",
+      "heading": "Interesting facts",
+      "paragraphs": [],
+      "bullets": [
+        "The botanical name, which is also the English common name, is derived from the Sanskrit term devadāru, which means \"wood of the gods\", a compound of deva \"god\" and dāru \"wood and tree\".",
+        "Among Hindus, as the etymology of deodar suggests, it is worshiped as a divine tree.",
+        "Deva, the first half of the Sanskrit term, means divine, deity, or deus.",
+        "Dāru, the second part, is cognate with (related to) the words durum, druid, tree, and true.",
+        "Several Hindu legends refer to this tree."
+      ]
+    }
+  ],
+  "relatedSlugs": [
+    "douglas-fir",
+    "alder"
+  ]
+}

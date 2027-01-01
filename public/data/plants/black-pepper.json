@@ -1,0 +1,171 @@
+{
+  "schemaVersion": "2.0",
+  "slug": "black-pepper",
+  "legacyId": 364,
+  "status": "published",
+  "inMyGarden": false,
+  "updatedAt": "2027-01-01",
+  "names": {
+    "common": "Black Pepper",
+    "scientific": "Piper nigrum",
+    "synonyms": [
+      "golmorich",
+      "peppercorn"
+    ]
+  },
+  "classification": {
+    "Kingdom": "Plantae",
+    "Clade": "Eudicots",
+    "Order": "Piperales",
+    "Family": "Piperaceae",
+    "Genus": "Piper",
+    "Species": "Piper nigrum"
+  },
+  "category": "Fruit Climber",
+  "groups": [
+    "herbs-shrubs",
+    "indoor-climbers"
+  ],
+  "featured": false,
+  "summary": "Black pepper (Piper nigrum) is a flowering vine in the family Piperaceae, cultivated for its fruit (the peppercorn), which is usually dried and used as a spice and seasoning.",
+  "theme": {
+    "accent": "#15803d",
+    "surface": "#eef9f1",
+    "ink": "#0b3d1e"
+  },
+  "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Pimienta_negra_%28Piper_nigrum%29%2C_2020-06-12%2C_DD_20-40_FS.jpg/960px-Pimienta_negra_%28Piper_nigrum%29%2C_2020-06-12%2C_DD_20-40_FS.jpg",
+  "images": [
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Black_Pepper_Flower_-_Kerala_-_IMG_3622.jpg/960px-Black_Pepper_Flower_-_Kerala_-_IMG_3622.jpg",
+      "alt": "Black Pepper (Piper nigrum) — Black Pepper Flower - Kerala -",
+      "caption": "Black Pepper Flower - Kerala -"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Black_Pepper_on_Jackfruit_Tree_-_Kerala_-_IMG_3623.jpg/960px-Black_Pepper_on_Jackfruit_Tree_-_Kerala_-_IMG_3623.jpg",
+      "alt": "Black Pepper (Piper nigrum) — Black Pepper on Jackfruit Tree - Kerala -",
+      "caption": "Black Pepper on Jackfruit Tree - Kerala -"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/4_color_mix_of_peppercorns.jpg/960px-4_color_mix_of_peppercorns.jpg",
+      "alt": "Black Pepper (Piper nigrum) — 4 color mix of peppercorns",
+      "caption": "4 color mix of peppercorns"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Dried_red_Kampot_peppercorns.jpg/960px-Dried_red_Kampot_peppercorns.jpg",
+      "alt": "Black Pepper (Piper nigrum) — Dried red Kampot peppercorns",
+      "caption": "Dried red Kampot peppercorns"
+    }
+  ],
+  "quickFacts": {
+    "Family": "Piperaceae",
+    "Plant type": "Fruit-bearing climbing vine",
+    "Native range": "Tropical evergreen forests of the Malabar Coast in south",
+    "Genus": "Piper",
+    "Scientific name": "Piper nigrum",
+    "Known aliases": "golmorich, peppercorn"
+  },
+  "sections": [
+    {
+      "id": "introduction",
+      "heading": "Introduction",
+      "paragraphs": [
+        "Black pepper (Piper nigrum) is a flowering vine in the family Piperaceae, cultivated for its fruit (the peppercorn), which is usually dried and used as a spice and seasoning. The fruit is a drupe (stonefruit) which is about 5 mm (1⁄4 in) in diameter (fresh and fully mature), dark red, and contains a stone which encloses a single pepper seed. Peppercorns and the ground pepper derived from them may be described simply as pepper, or more precisely as black pepper (cooked and dried unripe fruit), green pepper (dried unripe fruit), or white pepper (ripe fruit seeds).",
+        "Black pepper is indigenous to the tropical evergreen forests of the Malabar Coast in southwestern India, where the region's heavy monsoons provided the ideal environment for the wild vine to flourish. Serving as the ancient world's sole geographic source of the spice, the Malabar region became the centre of the early global spice trade, exporting this highly prized \"black gold\" to the Middle East and Roman Empire. Ground, dried, and cooked peppercorns have been used since antiquity, both for flavour and as a traditional medicine. Black pepper is one of the most commonly traded spices in the world. Its spiciness is due to the chemical compound piperine, which is a different kind of spiciness from that of capsaicin characteristic of chilli peppers."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "description",
+      "heading": "Botanical description",
+      "paragraphs": [
+        "The pepper plant is a perennial woody vine growing up to 4 m (13 ft) in height on supporting trees, poles, or trellises. It is a spreading vine, rooting readily where trailing stems touch the ground. The leaves are alternate, entire, 5 to 10 cm (2 to 4 in) long and 3 to 6 cm (1 to 2+1⁄2 in) across.",
+        "The flowers are small, produced on pendulous spikes 4 to 8 cm (1+1⁄2 to 3 in) long at the leaf nodes, the spikes lengthening up to 7 to 15 cm (2+3⁄4 to 6 in) as the fruit matures. A single stem bears 20 to 30 fruiting spikes. The fruit of the black pepper is a drupe and when dried is known as a peppercorn.Within the genus Piper, black pepper is most closely related to other Asian species such as P. caninum."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "classification",
+      "heading": "Scientific classification",
+      "paragraphs": [
+        "Black Pepper (Piper nigrum) belongs to the family Piperaceae in the order Piperales. Its scientific classification is listed below."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "habitat",
+      "heading": "Habitat and distribution",
+      "paragraphs": [
+        "Black pepper is native either to Southeast Asia or South Asia, perhaps including the Malabar Coast of India where the Malabar pepper is extensively cultivated. Wild pepper grows in the Western Ghats region of India. Into the 19th century, the forests contained expansive wild pepper vines, as recorded by Scottish botanist Francis Buchanan. Deforestation resulted in wild pepper growing in more limited forest patches from Goa to Kerala, with the wild source gradually decreasing as the quality and yield of the cultivated variety improved. No successful grafting of commercial pepper on wild pepper has been achieved to date.",
+        "Pepper grows in soil that is neither too dry nor susceptible to flooding, moist, well-drained, and rich in organic matter. The vines grow best under 900 m (3,000 ft) above sea level."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Atlas",
+        "buttonLabel": "Full Habitat & Distribution guide for Black Pepper",
+        "url": "https://atlas.plantipedia.org/species/black-pepper",
+        "live": false,
+        "summary": "Native range maps, climate suitability zones, soil ecology, and global distribution history for Black Pepper."
+      }
+    },
+    {
+      "id": "uses",
+      "heading": "Uses and importance",
+      "paragraphs": [
+        "In 2023, world production of black peppercorns was 855,105 tonnes, led by Vietnam with 30% of the total, and Brazil, Indonesia, and India as secondary producers. Peppercorns are among the most widely traded spices in the world, accounting for 20% of all spice imports.",
+        "One tablespoon (6 grams) of ground black pepper contains moderate amounts of vitamin K (13% of the daily value or DV), iron (10% DV), and manganese (18% DV), with trace amounts of other essential nutrients, protein, and dietary fibre."
+      ],
+      "bullets": [
+        "Like many Eastern spices, pepper was historically both a seasoning and a traditional medicine.",
+        "Pepper appears in the Buddhist Samaññaphala Sutta, chapter five, as one of the few medicines a monk is allowed to carry.",
+        "Long pepper, being stronger, was often the preferred medication, but both were used.",
+        "Black pepper (or perhaps long pepper) was believed to cure several illnesses, such as constipation, insomnia, oral abscesses, sunburn, and toothaches, among others.",
+        "Pepper contains phytochemicals, including amides, piperidines, and pyrrolidines."
+      ],
+      "topicLink": {
+        "siteName": "Herbal & Uses",
+        "buttonLabel": "Full Uses & Ethnobotany article on Black Pepper",
+        "url": "https://uses.plantipedia.org/species/black-pepper",
+        "live": false,
+        "summary": "Cultural history, horticultural roles, documented traditional uses, and practical safety guidance for Black Pepper."
+      }
+    },
+    {
+      "id": "cultivation",
+      "heading": "Cultivation and care",
+      "paragraphs": [
+        "Pink peppercorns are the fruits of the Peruvian pepper tree, Schinus molle, or its relative, the Brazilian pepper tree, Schinus terebinthifolius, plants from a different family (Anacardiaceae). As they are members of the cashew family, they may cause allergic reactions, including anaphylaxis, for persons with a tree nut allergy.",
+        "The bark of Drimys winteri (\"canelo\" or \"winter's bark\") is used as a substitute for pepper in cold and temperate regions of Chile and Argentina, where it is easily found and readily available. In New Zealand, the seeds of kawakawa (Piper excelsum), a relative of black pepper, are sometimes used as pepper; the leaves of Pseudowintera colorata (\"mountain horopito\") are another replacement for pepper. Several plants in the United States are also used as pepper substitutes, such as field pepperwort, least pepperwort, shepherd's purse, horseradish, and field pennycress."
+      ],
+      "bullets": [
+        "The plants are propagated by cuttings about 40 to 50 cm (16 to 20 in) long, usually cultivars selected both for yield and quality of fruit.",
+        "These are tied up to neighbouring trees or climbing frames at distances of about 2 m (6+1⁄2 ft) apart; trees with rough bark are favoured over those with smooth bark, as the pepper plants climb rough bark more readily.",
+        "Competing plants are cleared away, leaving only sufficient trees to provide shade and permit free ventilation.",
+        "The roots are covered in leaf mulch and manure, and the shoots are trimmed twice a year.",
+        "On dry soils, the young plants require watering every other day during the dry season for the first three years."
+      ],
+      "topicLink": {
+        "siteName": "Plantipedia Grow",
+        "buttonLabel": "Full Cultivation & Care guide for Black Pepper",
+        "url": "https://grow.plantipedia.org/species/black-pepper",
+        "live": false,
+        "summary": "Detailed watering cadence, soil recipes, fertilizer schedules, pruning calendars, and propagation methods for Black Pepper."
+      }
+    },
+    {
+      "id": "facts",
+      "heading": "Interesting facts",
+      "paragraphs": [],
+      "bullets": [
+        "The word pepper derives from Old English pipor, Latin piper, and Greek πέπερι.",
+        "The Greek likely derives from Sanskrit.",
+        "In the 16th century, people began using pepper to also mean the New World chilli pepper (genus Capsicum), which is not closely related.",
+        "Processed peppercorns come in a variety of colours, any one of which may be used in food preparation, especially common peppercorn sauce.",
+        "Black pepper has been known to Indian cooking since at least 2000 BCE."
+      ]
+    }
+  ],
+  "relatedSlugs": [
+    "cardamom",
+    "carrot"
+  ]
+}

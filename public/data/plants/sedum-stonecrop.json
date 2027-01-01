@@ -1,0 +1,113 @@
+{
+  "schemaVersion": "2.0",
+  "slug": "sedum-stonecrop",
+  "legacyId": 455,
+  "status": "published",
+  "inMyGarden": false,
+  "updatedAt": "2027-01-01",
+  "names": {
+    "common": "Sedum Stonecrop",
+    "scientific": "Sedum spectabile",
+    "synonyms": [
+      "showy stonecrop"
+    ]
+  },
+  "classification": {
+    "Kingdom": "Plantae",
+    "Clade": "Eudicots",
+    "Order": "Saxifragales",
+    "Family": "Crassulaceae",
+    "Genus": "Hylotelephium",
+    "Species": "Sedum spectabile"
+  },
+  "category": "Succulent Plant",
+  "groups": [
+    "succulents-cacti",
+    "flowering-plants"
+  ],
+  "featured": false,
+  "summary": "Hylotelephium spectabile (syn. Sedum spectabile) is a species of flowering plant in the stonecrop family Crassulaceae, native to China and Korea. Its common names include showy stonecrop, iceplant, and butterfly stonecrop.",
+  "theme": {
+    "accent": "#b45309",
+    "surface": "#fdf4eb",
+    "ink": "#572804"
+  },
+  "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Fetthenne_Sedum_spectabile.jpg/960px-Fetthenne_Sedum_spectabile.jpg",
+  "images": [
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/Sedum_spectabile_-_blossom_top_%28aka%29.jpg/960px-Sedum_spectabile_-_blossom_top_%28aka%29.jpg",
+      "alt": "Sedum Stonecrop (Sedum spectabile) — Sedum spectabile - blossom top (aka)",
+      "caption": "Sedum spectabile - blossom top (aka)"
+    }
+  ],
+  "quickFacts": {
+    "Family": "Crassulaceae",
+    "Plant type": "Succulent plant",
+    "Native range": "China and Korea",
+    "Genus": "Hylotelephium",
+    "Scientific name": "Sedum spectabile",
+    "Known aliases": "showy stonecrop"
+  },
+  "sections": [
+    {
+      "id": "introduction",
+      "heading": "Introduction",
+      "paragraphs": [
+        "Hylotelephium spectabile (syn. Sedum spectabile) is a species of flowering plant in the stonecrop family Crassulaceae, native to China and Korea. Its common names include showy stonecrop, iceplant, and butterfly stonecrop."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "description",
+      "heading": "Botanical description",
+      "paragraphs": [
+        "Growing to 45 cm (18 in) tall and broad, it is an herbaceous perennial with alternate, simple, toothed leaves on erect, unbranched succulent stems and has a tuber root rhizome. The leaves are usually arranged opposite or in threes, simple and more or less wedge-shaped at the base, and frosted blue above; they are 2.5 to 10 cm long and 0.8 to 5 cm wide. The leaf margin is smooth or serrated towards the tip. Stipules are missing.",
+        "The star-shaped pink flowers are borne in flat cymes 15 cm (6 in) across from summer until first frost. The many-flowered, zymous inflorescence is about 7 to 11 cm wide. The hermaphrodite, radially symmetrical flowers have a diameter of about 1 cm and are usually five-fold. The sepals are about 1 cm long. The petals are (rarely 5) usually 6 to 8.5 millimeters long. There are two circles 6 to 8 mm long stamens, which are significantly longer than the petals. The anthers are purple. The free carpels are about 3 mm long. The style is about 1.2 mm long. This self-fertile species is pollinated by insects.",
+        "The specific epithet spectabile means \"showy\"."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "classification",
+      "heading": "Scientific classification",
+      "paragraphs": [
+        "Sedum Stonecrop (Sedum spectabile) belongs to the family Crassulaceae in the order Saxifragales. Its scientific classification is listed below."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "uses",
+      "heading": "Uses and importance",
+      "paragraphs": [
+        "It has also been widely used as a laboratory plant where it is studied for its synthesis of sedoheptulose. Phytopurification and phytostabilisation of soils: the effects of heavy metals on the plant and their kinetics in the parts of the plants have been studied."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Herbal & Uses",
+        "buttonLabel": "Full Uses & Ethnobotany article on Sedum Stonecrop",
+        "url": "https://uses.plantipedia.org/species/sedum-stonecrop",
+        "live": false,
+        "summary": "Cultural history, horticultural roles, documented traditional uses, and practical safety guidance for Sedum Stonecrop."
+      }
+    },
+    {
+      "id": "cultivation",
+      "heading": "Cultivation and care",
+      "paragraphs": [
+        "Hylotelephium spectabile is valued in cultivation, and numerous cultivars have been produced. The species and the cultivar 'Brilliant' have both gained the Royal Horticultural Society's Award of Garden Merit. It was introduced to France in the mid-1860s.",
+        "Easily grown in pots, it is widely used in decorative beds, rock gardens in particular, or in pots, especially in China where this plant is very widespread. Its flower is used by florists in the composition of bouquets. It is a full sun, drought tolerant, cold- tolerant honeycomb plant (down to −15 °C (5 °F) when fully established). This sedum multiplies by division in spring."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Grow",
+        "buttonLabel": "Full Cultivation & Care guide for Sedum Stonecrop",
+        "url": "https://grow.plantipedia.org/species/sedum-stonecrop",
+        "live": false,
+        "summary": "Detailed watering cadence, soil recipes, fertilizer schedules, pruning calendars, and propagation methods for Sedum Stonecrop."
+      }
+    }
+  ],
+  "relatedSlugs": [
+    "aeonium"
+  ]
+}

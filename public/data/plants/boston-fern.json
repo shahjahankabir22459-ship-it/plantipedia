@@ -1,0 +1,129 @@
+{
+  "schemaVersion": "2.0",
+  "slug": "boston-fern",
+  "legacyId": 465,
+  "status": "published",
+  "inMyGarden": false,
+  "updatedAt": "2027-01-01",
+  "names": {
+    "common": "Boston Fern",
+    "scientific": "Nephrolepis exaltata",
+    "synonyms": [
+      "sword fern"
+    ]
+  },
+  "classification": {
+    "Kingdom": "Plantae",
+    "Clade": "Ferns (Monilophytes)",
+    "Order": "Polypodiales",
+    "Family": "Nephrolepidaceae",
+    "Genus": "Nephrolepis",
+    "Species": "Nephrolepis exaltata"
+  },
+  "category": "Indoor Plant",
+  "groups": [
+    "indoor-climbers"
+  ],
+  "featured": false,
+  "summary": "Nephrolepis exaltata, known as the sword fern or Boston fern, is a species of fern in the family Nephrolepidaceae. It is native to the Americas.",
+  "theme": {
+    "accent": "#0f766e",
+    "surface": "#effaf8",
+    "ink": "#073c38"
+  },
+  "heroImage": "https://upload.wikimedia.org/wikipedia/commons/3/30/Boston_Fern_%282873392811%29.png",
+  "images": [
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/f/f7/Nephrolepis_exaltata_indoor0705c.jpg",
+      "alt": "Boston Fern (Nephrolepis exaltata) — Nephrolepis exaltata indoor0705c",
+      "caption": "Nephrolepis exaltata indoor0705c"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Helechos_de_Boston_%28Nephrolepis_exaltata%29.jpg/960px-Helechos_de_Boston_%28Nephrolepis_exaltata%29.jpg",
+      "alt": "Boston Fern (Nephrolepis exaltata) — Helechos de Boston (Nephrolepis exaltata)",
+      "caption": "Helechos de Boston (Nephrolepis exaltata)"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Nephrolepis_exaltata_%27Tiger%27_kz01.jpg/960px-Nephrolepis_exaltata_%27Tiger%27_kz01.jpg",
+      "alt": "Boston Fern (Nephrolepis exaltata) — Nephrolepis exaltata 'Tiger' kz01",
+      "caption": "Nephrolepis exaltata 'Tiger' kz01"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Nephrolepis_exaltata_at_the_campus_of_Ramakrishna_Mission_Shikshanamandira.jpg/960px-Nephrolepis_exaltata_at_the_campus_of_Ramakrishna_Mission_Shikshanamandira.jpg",
+      "alt": "Boston Fern (Nephrolepis exaltata) — Nephrolepis exaltata at the campus of Ramakrishna Mission Shikshanamandira",
+      "caption": "Nephrolepis exaltata at the campus of Ramakrishna Mission Shikshanamandira"
+    }
+  ],
+  "quickFacts": {
+    "Family": "Nephrolepidaceae",
+    "Plant type": "Ornamental foliage plant",
+    "Native range": "Americas",
+    "Genus": "Nephrolepis",
+    "Scientific name": "Nephrolepis exaltata",
+    "Known aliases": "sword fern"
+  },
+  "sections": [
+    {
+      "id": "introduction",
+      "heading": "Introduction",
+      "paragraphs": [
+        "Nephrolepis exaltata, known as the sword fern or Boston fern, is a species of fern in the family Nephrolepidaceae. It is native to the Americas. This evergreen plant can reach as high as 40–90 centimetres (16–35 in), and in extreme cases up to 1.5 metres (4 ft 11 in). It is also known as the Boston sword fern, wild Boston fern, Boston blue bell fern, tuber ladder fern, or fishbone fern."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "description",
+      "heading": "Botanical description",
+      "paragraphs": [
+        "The fronds of Nephrolepis exaltata are 50–250 centimetres (20–98 in) long and 6–15 centimetres (2.4–5.9 in) broad, with alternate pinnae (the small \"leaflets\" on either side of the midrib), each pinna being 2–8 centimetres (0.79–3.15 in) long. The pinnae are generally deltoid, as seen in the adjacent picture. The pinnate vein pattern is also visible on these highly compound leaves. The edges appear slightly serrate, linear to lanceolate and glandular. The rachis bears monochrome sprout soups.",
+        "The species has erect fronds, but Nephrolepis exaltata 'Bostoniensis' (Boston fern) and 'Teddy Junior' have gracefully arching fronds. This mutation was discovered in a shipment of N. exaltata to Boston from Philadelphia in 1894. Other proposals for the origin of the term Boston fern were documented by David Fairchild, who stated that the term came from Florida pioneer nurseryman John Soar, who sent the plants to his friend in Boston."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "classification",
+      "heading": "Scientific classification",
+      "paragraphs": [
+        "Boston Fern (Nephrolepis exaltata) belongs to the family Nephrolepidaceae in the order Polypodiales. Its scientific classification is listed below."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "habitat",
+      "heading": "Habitat and distribution",
+      "paragraphs": [
+        "The fern is common in humid forests and swamps, especially in northern South America, Mexico, Central America, Florida, the West Indies, Polynesia and Africa. N. exaltata thrives in moist, shady locations and is found frequently in swamps and floodplains. The plant can grow both terrestrially and as an epiphyte. It grows epiphytically on the Sabal palmetto.",
+        "A related species, Nephrolepis cordifolia (Tuberous sword fern), is frequently confused with this sword fern, and is a serious exotic invasive plant, forming dense monocultures.",
+        "Nephrolepis exaltata is classified as an invasive alien plant in South Africa. In some provinces it must be eradicated by law. In others, a permit is required to import, possess, grow, breed, move, sell, buy or accept one as a gift."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Atlas",
+        "buttonLabel": "Full Habitat & Distribution guide for Boston Fern",
+        "url": "https://atlas.plantipedia.org/species/boston-fern",
+        "live": false,
+        "summary": "Native range maps, climate suitability zones, soil ecology, and global distribution history for Boston Fern."
+      }
+    },
+    {
+      "id": "uses",
+      "heading": "Uses and importance",
+      "paragraphs": [
+        "Nephrolepis exaltata is a very popular house plant, often grown in hanging baskets or similar conditions. It is a perennial plant hardy in USDA plant hardiness zones 9–11. Although the fern may appear totally dead during periods of frost, it will re-emerge in the spring. In general, the Boston fern thrives in damp, but not soggy, soil that is rich in nutrients. Of the common cultivated ferns, the Boston fern is the most tolerant to drought."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Herbal & Uses",
+        "buttonLabel": "Full Uses & Ethnobotany article on Boston Fern",
+        "url": "https://uses.plantipedia.org/species/boston-fern",
+        "live": false,
+        "summary": "Cultural history, horticultural roles, documented traditional uses, and practical safety guidance for Boston Fern."
+      }
+    }
+  ],
+  "relatedSlugs": [
+    "zebra-plant",
+    "polka-dot-begonia",
+    "english-ivy"
+  ]
+}

@@ -1,0 +1,162 @@
+{
+  "schemaVersion": "2.0",
+  "slug": "cyclamen",
+  "legacyId": 145,
+  "status": "published",
+  "inMyGarden": false,
+  "updatedAt": "2027-01-01",
+  "names": {
+    "common": "Cyclamen",
+    "scientific": "Cyclamen persicum",
+    "synonyms": [
+      "Persian cyclamen",
+      "florist cyclamen"
+    ]
+  },
+  "classification": {
+    "Kingdom": "Plantae",
+    "Clade": "Eudicots",
+    "Order": "Ericales",
+    "Family": "Primulaceae",
+    "Genus": "Cyclamen",
+    "Species": "Cyclamen persicum"
+  },
+  "category": "Flowering Plant",
+  "groups": [
+    "flowering-plants",
+    "indoor-climbers"
+  ],
+  "featured": false,
+  "summary": "Cyclamen is a genus of 25 species of perennial flowering plants in the family Primulaceae. In English, it is known by the common name sowbread, or (particularly in horticulture), by the genus name as cyclamen.",
+  "theme": {
+    "accent": "#be123c",
+    "surface": "#fff1f3",
+    "ink": "#59081d"
+  },
+  "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/CyclamenPersicumMill20.jpg/960px-CyclamenPersicumMill20.jpg",
+  "images": [
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Cyclamen_flower%2C_December_2014.jpg/960px-Cyclamen_flower%2C_December_2014.jpg",
+      "alt": "Cyclamen (Cyclamen persicum) — Cyclamen flower, December 2014",
+      "caption": "Cyclamen flower, December 2014"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Wild_cyclamens.jpg/960px-Wild_cyclamens.jpg",
+      "alt": "Cyclamen (Cyclamen persicum) — Wild cyclamens",
+      "caption": "Wild cyclamens"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Cyclamen-Marth_04%2C_2007.JPG/960px-Cyclamen-Marth_04%2C_2007.JPG",
+      "alt": "Cyclamen (Cyclamen persicum) — Cyclamen-Marth 04, 2007",
+      "caption": "Cyclamen-Marth 04, 2007"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Cyclamen_%27Stirling%27.jpg/960px-Cyclamen_%27Stirling%27.jpg",
+      "alt": "Cyclamen (Cyclamen persicum) — Cyclamen 'Stirling'",
+      "caption": "Cyclamen 'Stirling'"
+    }
+  ],
+  "quickFacts": {
+    "Family": "Primulaceae",
+    "Plant type": "Flowering perennial or annual herb",
+    "Genus": "Cyclamen",
+    "Scientific name": "Cyclamen persicum",
+    "Known aliases": "Persian cyclamen, florist cyclamen"
+  },
+  "sections": [
+    {
+      "id": "introduction",
+      "heading": "Introduction",
+      "paragraphs": [
+        "Cyclamen is a genus of 25 species of perennial flowering plants in the family Primulaceae. In English, it is known by the common name sowbread, or (particularly in horticulture), by the genus name as cyclamen. The species are native to Europe and the Mediterranean Basin east to the Caucasus and Iran, with one species in Somalia. They grow from tubers and are valued for their flowers with upswept petals and variably patterned leaves."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "description",
+      "heading": "Botanical description",
+      "paragraphs": [
+        "Cyclamen have a tuber, from which the leaves, flowers and roots grow. In most species leaves come up in autumn, grow through the winter and then die in spring, then the plant aestivates, going dormant through the dry Mediterranean summer.",
+        "Leaves sprout from growing points or floral trunks on top of the tuber. Each leaf grows on its own stem. Leaf stems in early growth may be distinguished from flower stems by the direction their tips curl: tips of leaf stems curl upwards and those of flower stems curl downwards.",
+        "The shape of the leaves varies among the species and even among different specimens of the same species. Cyclamen hederifolium and Cyclamen repandum usually have leaves shaped like ivy, with angles and lobes, Cyclamen coum has nearly round leaves and Cyclamen persicum has heart-shaped leaves with a pointed tip. The leaf margin may be smooth, as in Cyclamen coum subsp. coum, or finely toothed, as in Cyclamen graecum.",
+        "The colour of the upper side of leaves is variable, even within a species. Most species have leaves variegated in several shades of green and silver, either in an irregular pattern of blotches or an arrowhead or Christmas-tree shape. In cultivation Cyclamen, especially species other than Cyclamen persicum, are selected as often for striking or unusual leaf patterns as for their flowers."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "classification",
+      "heading": "Scientific classification",
+      "paragraphs": [
+        "Cyclamen (Cyclamen persicum) belongs to the family Primulaceae in the order Ericales. Its scientific classification is listed below.",
+        "The genus Cyclamen was first described by Carl Linnaeus in Species Plantarum in 1753. It was traditionally classified in the family Primulaceae, was reclassified in the family Myrsinaceae in 2000 and finally, in 2009 with the introduction of the APG III system, was returned to the family Primulaceae, in the subfamily Myrsinoideae."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "habitat",
+      "heading": "Habitat and distribution",
+      "paragraphs": [
+        "Cyclamen diversity in the Mediterranean has been studied extensively to understand how the species remain distinct (Debussche et al., 2000, 2002, 2003) and how they have reacted to the dramatic climate changes in the region. Certain climate-change models suggest many species could become extinct in their current range within the next 50 years.",
+        "In many areas within the native range Cyclamen populations have been severely depleted by collection from the wild, often illegally, for the horticultural trade; some species are now endangered as a result. However in a few areas plant-conservation charities have educated local people to control the harvest carefully at a sustainable level, including sowing seed for future crops, both sustaining the wild populations and producing a reliable long-term income. Many Cyclamen are also propagated in nurseries without harm to the wild plants."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Atlas",
+        "buttonLabel": "Full Habitat & Distribution guide for Cyclamen",
+        "url": "https://atlas.plantipedia.org/species/cyclamen",
+        "live": false,
+        "summary": "Native range maps, climate suitability zones, soil ecology, and global distribution history for Cyclamen."
+      }
+    },
+    {
+      "id": "ecology",
+      "heading": "Ecology and reproduction",
+      "paragraphs": [
+        "Cyclamen species are eaten by the caterpillars of the gothic moth."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Origins",
+        "buttonLabel": "Explore Evolution & Ecology of Cyclamen",
+        "url": "https://shahjahankabir22459-ship-it.github.io/plantipedia-origin/",
+        "live": true,
+        "summary": "Pollination relationships, ecological niches, and the deep evolutionary story connecting Cyclamen to early plant lineages."
+      }
+    },
+    {
+      "id": "uses",
+      "heading": "Uses and importance",
+      "paragraphs": [
+        "Cyclamen are commonly grown for their flowers, both outdoors and indoors in pots. Several species, particularly Cyclamen hederifolium, are hardy and can be grown outdoors in mild climates such as northwest Europe and the Pacific Northwest of North America. Three species, C. coum, C. hederifolium, and C. repandum, are widely naturalised in southern Britain, with C. hederifolium the most widspread and also naturalised in Ireland.",
+        "The Cyclamen Society is the International Cultivar Registration Authority for Cyclamen excluding C. persicum, and currently recognises over 100 registered cultivars."
+      ],
+      "bullets": [
+        "Cyclamen flowers have a subtle scent that is reminiscent of both lily-of-the-valley and rose.",
+        "The Cyclamen note is used in perfumery to give clean, watercolour-like scent.",
+        "An example of a perfume with a leading Cyclamen note is Masaki Shiro by the Japanese brand Masaki Matsushima."
+      ],
+      "topicLink": {
+        "siteName": "Herbal & Uses",
+        "buttonLabel": "Full Uses & Ethnobotany article on Cyclamen",
+        "url": "https://uses.plantipedia.org/species/cyclamen",
+        "live": false,
+        "summary": "Cultural history, horticultural roles, documented traditional uses, and practical safety guidance for Cyclamen."
+      }
+    },
+    {
+      "id": "facts",
+      "heading": "Interesting facts",
+      "paragraphs": [],
+      "bullets": [
+        "Cyclamen is Medieval Latin, from earlier Latin cyclamīnos, from Ancient Greek κυκλάμινος, kyklā́mīnos (also kyklāmī́s), from κύκλος, kýklos \"circle\", from the coiled fruit stalks after flowering, or from the round tuber.",
+        "In the sixteenth century, women in their early stages of pregnancy avoided cyclamens in fear of a miscarriage because they were considered to strongly induce childbirth.",
+        "Cyclamens were used as love-charms, aphrodisiacs, and intoxicant and a small amount would be put in cakes or a cup of wine."
+      ]
+    }
+  ],
+  "relatedSlugs": [
+    "globe-amaranth",
+    "hellebore",
+    "ice-plant"
+  ]
+}

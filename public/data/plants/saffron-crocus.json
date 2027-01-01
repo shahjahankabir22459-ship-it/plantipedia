@@ -1,0 +1,145 @@
+{
+  "schemaVersion": "2.0",
+  "slug": "saffron-crocus",
+  "legacyId": 200,
+  "status": "published",
+  "inMyGarden": false,
+  "updatedAt": "2027-01-01",
+  "names": {
+    "common": "Saffron Crocus",
+    "scientific": "Crocus sativus",
+    "synonyms": [
+      "autumn crocus",
+      "zafran"
+    ]
+  },
+  "classification": {
+    "Kingdom": "Plantae",
+    "Clade": "Monocots",
+    "Order": "Asparagales",
+    "Family": "Iridaceae",
+    "Genus": "Crocus",
+    "Species": "Crocus sativus"
+  },
+  "category": "Flowering Plant",
+  "groups": [
+    "flowering-plants",
+    "herbs-shrubs"
+  ],
+  "featured": false,
+  "summary": "Crocus sativus, commonly known as saffron crocus or autumn crocus, is a species of flowering plant in the iris family Iridaceae.",
+  "theme": {
+    "accent": "#be123c",
+    "surface": "#fff1f3",
+    "ink": "#59081d"
+  },
+  "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/Pollen_of_Crocus_sativus.jpg/960px-Pollen_of_Crocus_sativus.jpg",
+  "images": [
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/Saffronfarm-860808.jpg/960px-Saffronfarm-860808.jpg",
+      "alt": "Saffron Crocus (Crocus sativus) — Saffronfarm-860808",
+      "caption": "Saffronfarm-860808"
+    },
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/5/5c/Crocus_sativus2.jpg",
+      "alt": "Saffron Crocus (Crocus sativus) — Crocus sativus2",
+      "caption": "Crocus sativus2"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Safran-Weinviertel_Niederreiter_2_Gramm_8285.jpg/960px-Safran-Weinviertel_Niederreiter_2_Gramm_8285.jpg",
+      "alt": "Saffron Crocus (Crocus sativus) — Safran-Weinviertel Niederreiter 2 Gramm 8285",
+      "caption": "Safran-Weinviertel Niederreiter 2 Gramm 8285"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Safr%C3%A0_de_perfil.jpg/960px-Safr%C3%A0_de_perfil.jpg",
+      "alt": "Saffron Crocus (Crocus sativus) — Safrà de perfil",
+      "caption": "Safrà de perfil"
+    }
+  ],
+  "quickFacts": {
+    "Family": "Iridaceae",
+    "Plant type": "Flowering perennial or annual herb",
+    "Genus": "Crocus",
+    "Scientific name": "Crocus sativus",
+    "Known aliases": "autumn crocus, zafran"
+  },
+  "sections": [
+    {
+      "id": "introduction",
+      "heading": "Introduction",
+      "paragraphs": [
+        "Crocus sativus, commonly known as saffron crocus or autumn crocus, is a species of flowering plant in the iris family Iridaceae. A cormous autumn-flowering cultivated perennial, unknown in the wild, it is best known for the culinary use of its floral stigmas, as the spice saffron. Human cultivation of saffron crocus and the trade and use of saffron have endured for more than 3,500 years and span different cultures, continents, and civilizations."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "description",
+      "heading": "Botanical description",
+      "paragraphs": [
+        "Crocus sativus is a perennial herb that grows about 10 to 30 cm high. It develops as an underground corm, which produces leaves, bracts, bracteole, and the flowering stalk. Leaves are simple, rosulate in arrangement with entire margins.",
+        "The corm plants generally bloom with purple flowers in the autumn. These flowers are sterile, each have six petals and three red or orange stigmas."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "classification",
+      "heading": "Scientific classification",
+      "paragraphs": [
+        "Saffron Crocus (Crocus sativus) belongs to the family Iridaceae in the order Asparagales. Its scientific classification is listed below."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "uses",
+      "heading": "Uses and importance",
+      "paragraphs": [
+        "The stigmas of the flower are used as the culinary spice saffron. It is also used for health purposes, especially in traditional Asian medicine - owing to biologically active chemical compounds (mainly alkaloids, anthocyanins, carotenoids, flavonoid, phenolic, saponins, and terpenoids) saffron causes among others mood-enhancing effect (including persons with major depressive disorder). Depending on the size of harvested stigmas, the flowers of between 50,000 and 75,000 individual plants are required to produce about 1 pound of saffron; each corm produces only one or two flowers, and each flower produces only three stigmas. Stigmas should be harvested mid-morning when the flowers are fully opened. Saffron crocus can be used as an ornamental."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Herbal & Uses",
+        "buttonLabel": "Full Uses & Ethnobotany article on Saffron Crocus",
+        "url": "https://uses.plantipedia.org/species/saffron-crocus",
+        "live": false,
+        "summary": "Cultural history, horticultural roles, documented traditional uses, and practical safety guidance for Saffron Crocus."
+      }
+    },
+    {
+      "id": "cultivation",
+      "heading": "Cultivation and care",
+      "paragraphs": [
+        "As a sterile triploid, C. sativus is unknown in the wild and relies upon manual vegetative multiplication for its continued propagation. Because all cultured individuals of this plant are clonal, there is minimal genetic diversity from the single domestication event, making it quite hard to find cultivars with new, potentially beneficial properties, let alone combine them by breeding. Cultivars of saffron are nevertheless produced by a number of means:",
+        "Clonal selection. Any plant with a desirable mutation is kept and further grown. This is the traditional approach."
+      ],
+      "bullets": [
+        "Mutagenesis can be used to cause a wide range of mutations to select from.",
+        "The traditional clonal process follows.",
+        "Breeding for desirable features is much easier in fertile plants.",
+        "Although the plant is not self-fertile, some wild relatives can be successfully cross-pollinated with saffron pollen in vitro and form seeds.",
+        "This creates fertile diploid plants containing genomic material from C. sativus, allowing new traits to be explored via further cross-pollination."
+      ],
+      "topicLink": {
+        "siteName": "Plantipedia Grow",
+        "buttonLabel": "Full Cultivation & Care guide for Saffron Crocus",
+        "url": "https://grow.plantipedia.org/species/saffron-crocus",
+        "live": false,
+        "summary": "Detailed watering cadence, soil recipes, fertilizer schedules, pruning calendars, and propagation methods for Saffron Crocus."
+      }
+    },
+    {
+      "id": "facts",
+      "heading": "Interesting facts",
+      "paragraphs": [],
+      "bullets": [
+        "The plant is commonly known as the saffron crocus.",
+        "The alternative name autumn crocus is also used for species in the Colchicum genus, which are not closely related but strongly resemble true crocuses.",
+        "The superficially similar species Colchicum autumnale is sometimes even referred to as meadow saffron.",
+        "However, true crocuses have three stamens and one style supporting three long stigmas, while colchicums have six stamens and three styles; and belong to a different family, Colchicaceae.",
+        "Colchicums are toxic, so it is crucial to distinguish them from the saffron crocus."
+      ]
+    }
+  ],
+  "relatedSlugs": [
+    "globe-amaranth"
+  ]
+}

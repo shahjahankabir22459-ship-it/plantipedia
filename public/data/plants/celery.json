@@ -1,0 +1,157 @@
+{
+  "schemaVersion": "2.0",
+  "slug": "celery",
+  "legacyId": 372,
+  "status": "published",
+  "inMyGarden": false,
+  "updatedAt": "2027-01-01",
+  "names": {
+    "common": "Celery",
+    "scientific": "Apium graveolens",
+    "synonyms": [
+      "garden celery"
+    ]
+  },
+  "classification": {
+    "Kingdom": "Plantae",
+    "Clade": "Eudicots",
+    "Order": "Apiales",
+    "Family": "Apiaceae",
+    "Genus": "Apium",
+    "Species": "Apium graveolens"
+  },
+  "category": "Vegetable Plant",
+  "groups": [
+    "herbs-shrubs"
+  ],
+  "featured": false,
+  "summary": "Celery (Apium graveolens Dulce Group or Apium graveolens var. dulce) is a cultivated plant belonging to the species Apium graveolens in the family Apiaceae that has been used as a vegetable since ancient times.",
+  "theme": {
+    "accent": "#15803d",
+    "surface": "#eef9f1",
+    "ink": "#0b3d1e"
+  },
+  "heroImage": "https://upload.wikimedia.org/wikipedia/commons/d/d5/Bleekselderij_groen_%28Apium_graveolens_var._dulce_green%29.jpg",
+  "images": [
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/8/84/Celery_%28apium%29.jpg",
+      "alt": "Celery (Apium graveolens) — Celery (apium)",
+      "caption": "Celery (apium)"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/Celery_1.jpg/960px-Celery_1.jpg",
+      "alt": "Celery (Apium graveolens) — Celery",
+      "caption": "Celery"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/Celery_Cells_%28400x%29.jpg/960px-Celery_Cells_%28400x%29.jpg",
+      "alt": "Celery (Apium graveolens) — Celery Cells (400x)",
+      "caption": "Celery Cells (400x)"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Celery_seed.jpg/960px-Celery_seed.jpg",
+      "alt": "Celery (Apium graveolens) — Celery seed",
+      "caption": "Celery seed"
+    }
+  ],
+  "quickFacts": {
+    "Family": "Apiaceae",
+    "Plant type": "Cultivated vegetable plant",
+    "Genus": "Apium",
+    "Scientific name": "Apium graveolens",
+    "Known aliases": "garden celery"
+  },
+  "sections": [
+    {
+      "id": "introduction",
+      "heading": "Introduction",
+      "paragraphs": [
+        "Celery (Apium graveolens Dulce Group or Apium graveolens var. dulce) is a cultivated plant belonging to the species Apium graveolens in the family Apiaceae that has been used as a vegetable since ancient times.",
+        "The original wild species has been selectively bred over centuries into three primary cultivar groups: stalk celery (Dulce Group), consumed for its fibrous edible stalks; leaf celery (Secalinum Group), grown for its aromatic leaves; and celeriac (Rapaceum Group), cultivated for its large, edible hypocotyl. Celery is characterized by its long, ribbed stalks, pinnate leaves, and small white flowers arranged in umbels.",
+        "Celery is commonly consumed raw in salads, cooked in soups and stews, or juiced. Celery seeds, which have a strong, aromatic flavor, are used as a spice or processed into celery salt. Celery is among a large group of foods that may provoke allergic reactions."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "description",
+      "heading": "Botanical description",
+      "paragraphs": [
+        "Celery leaves are pinnate to bipinnate with rhombic leaflets 3–6 centimetres (1–2+1⁄2 inches) long and 2–4 cm (1–1+1⁄2 in) broad. The flowers are creamy-white, 2–3 mm (3⁄32–1⁄8 in) in diameter, and are produced in dense compound umbels. The seeds are broad ovoid to globose, 1.5–2 mm (1⁄16–5⁄64 in) long and wide. Modern cultivars have been selected for either solid petioles, leaf stalks, or a large hypocotyl. A celery stalk readily separates into \"strings\" which are bundles of angular collenchyma cells exterior to the vascular bundles.",
+        "Celery leaves are frequently used in cooking to add a mild spicy flavour to foods, similar to, but milder than black pepper. Celery leaves are suitable dried and sprinkled on baked, fried or roasted fish or meats, or as part of a blend of fresh seasonings suitable for use in soups and stews. They may also be eaten raw, mixed into a salad or as a garnish.",
+        "In temperate countries, celery is also grown for its seeds. Actually very small fruit, these \"seeds\" yield a valuable essential oil that is used in the perfume industry. The oil contains the chemical compound apiole. Celery seeds can be used as flavouring or spice, either as whole seeds or ground.",
+        "Celery seeds are used to flavor Dr. Browns Cel-Ray soda, which was first produced in 1868 in New York."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "classification",
+      "heading": "Scientific classification",
+      "paragraphs": [
+        "Celery (Apium graveolens) belongs to the family Apiaceae in the order Apiales. Its scientific classification is listed below.",
+        "The species Apium graveolens was described by Carl Linnaeus in Volume One of his Species Plantarum in 1753. Cultivated celery has been called Apium graveolens var. dulce or Apium graveolens Dulce Group."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "uses",
+      "heading": "Uses and importance",
+      "paragraphs": [
+        "The main chemicals responsible for the aroma and taste of celery are butylphthalide and sedanolide.",
+        "Raw celery is 95% water, 3% carbohydrates, 0.7% protein, and contains negligible fat. A reference amount of 100 grams (3.5 oz) provides 14 calories of food energy and is a rich source of vitamin K, providing 24% of the Daily Value, with no other micronutrients in significant content."
+      ],
+      "bullets": [
+        "Celery is eaten around the world as a vegetable.",
+        "In North America and Europe the crisp petiole (leaf stalk) is used.",
+        "The leaves are strongly flavoured and are used less often, either as a flavouring in soups and stews or as a dried herb.",
+        "Celery, onions, and bell peppers are the \"holy trinity\" of Louisiana Creole and Cajun cuisine.",
+        "Celery, onions, and carrots make up the French mirepoix, often used as a base for sauces and soups."
+      ],
+      "topicLink": {
+        "siteName": "Herbal & Uses",
+        "buttonLabel": "Full Uses & Ethnobotany article on Celery",
+        "url": "https://uses.plantipedia.org/species/celery",
+        "live": false,
+        "summary": "Cultural history, horticultural roles, documented traditional uses, and practical safety guidance for Celery."
+      }
+    },
+    {
+      "id": "cultivation",
+      "heading": "Cultivation and care",
+      "paragraphs": [
+        "The plants are raised from seed, sown either in a hot bed or in the open garden according to the season of the year, and, after one or two thinnings and transplantings, they are, on attaining a height of 15–20 cm (6–8 in), planted out in deep trenches for convenience of blanching, which is effected by earthing up to exclude light from the stems. Development of self-blanching varieties of celery, which do not need to be earthed up, dominate both the commercial and amateur market.",
+        "Celery was first grown as a winter and early spring vegetable. It was considered a cleansing traditional medicine to counter the scurvy resulting from a winter diet based on salted meats without fresh produce. By the 19th century, the season for celery in England had been extended, to last from the beginning of September to late in April."
+      ],
+      "bullets": [
+        "In North America, commercial production of celery is dominated by the cultivar called 'Pascal' celery.",
+        "Gardeners can grow a range of cultivars, many of which differ from the wild species, mainly in having stouter leaf stems.",
+        "They are ranged under two classes, white and red.",
+        "The stalks grow in tight, straight, parallel bunches, and are typically marketed fresh that way.",
+        "They are sold without roots and only a small amount of green leaf remaining."
+      ],
+      "topicLink": {
+        "siteName": "Plantipedia Grow",
+        "buttonLabel": "Full Cultivation & Care guide for Celery",
+        "url": "https://grow.plantipedia.org/species/celery",
+        "live": false,
+        "summary": "Detailed watering cadence, soil recipes, fertilizer schedules, pruning calendars, and propagation methods for Celery."
+      }
+    },
+    {
+      "id": "facts",
+      "heading": "Interesting facts",
+      "paragraphs": [],
+      "bullets": [
+        "The earliest-attested form of the word is the Mycenaean Greek se-ri-no, written in Linear B syllabic script.",
+        "Daniel Zohary and Maria Hopf note that celery leaves and inflorescences were part of the garlands found in the tomb of pharaoh Tutankhamun (died 1323 BCE), and celery mericarps dated to the seventh century BCE were recovered in the Heraion of Samos.",
+        "They note that, because A. graveolens grows wild in these areas, it is difficult to determine whether the discovered remains represent wild or cultivated forms.",
+        "Only by classical antiquity is it thought that celery was cultivated.",
+        "M. Fragiska mentions an archeological find of celery dating to the 9th century BCE, at Kastanas; however, the literary evidence for ancient Greece is far more abundant."
+      ]
+    }
+  ],
+  "relatedSlugs": [
+    "vanilla-orchid",
+    "angelica",
+    "basil"
+  ]
+}

@@ -1,0 +1,147 @@
+{
+  "schemaVersion": "2.0",
+  "slug": "pomelo",
+  "legacyId": 266,
+  "status": "published",
+  "inMyGarden": false,
+  "updatedAt": "2027-01-01",
+  "names": {
+    "common": "Pomelo",
+    "scientific": "Citrus maxima",
+    "synonyms": [
+      "jambura",
+      "shaddock"
+    ]
+  },
+  "classification": {
+    "Kingdom": "Plantae",
+    "Clade": "Eudicots",
+    "Order": "Sapindales",
+    "Family": "Rutaceae",
+    "Genus": "Citrus",
+    "Species": "Citrus maxima"
+  },
+  "category": "Fruit Tree",
+  "groups": [
+    "fruit-plants",
+    "trees-palms"
+  ],
+  "featured": false,
+  "summary": "The pomelo ( POM-il-oh, PUM-; or pummelo, Citrus maxima), also known as a shaddock, is the largest citrus fruit. It is an ancestor of several cultivated citrus species, including the bitter orange and the grapefruit.",
+  "theme": {
+    "accent": "#c26b0c",
+    "surface": "#fef5e8",
+    "ink": "#5c2f05"
+  },
+  "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Chhat_Puja_with_Pomelo.jpg/960px-Chhat_Puja_with_Pomelo.jpg",
+  "images": [
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Citrus_grandis_-_Honey_White.jpg/960px-Citrus_grandis_-_Honey_White.jpg",
+      "alt": "Pomelo (Citrus maxima) — Citrus grandis - Honey White",
+      "caption": "Citrus grandis - Honey White"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Pomelo_flesh.jpg/960px-Pomelo_flesh.jpg",
+      "alt": "Pomelo (Citrus maxima) — Pomelo flesh",
+      "caption": "Pomelo flesh"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Pomelo_fruit.jpg/960px-Pomelo_fruit.jpg",
+      "alt": "Pomelo (Citrus maxima) — Pomelo fruit",
+      "caption": "Pomelo fruit"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/Pomelos_for_sale%2C_Tapah.jpg/960px-Pomelos_for_sale%2C_Tapah.jpg",
+      "alt": "Pomelo (Citrus maxima) — Pomelos for sale, Tapah",
+      "caption": "Pomelos for sale, Tapah"
+    }
+  ],
+  "quickFacts": {
+    "Family": "Rutaceae",
+    "Plant type": "Fruit-bearing tree",
+    "Native range": "Southeast Asia",
+    "Genus": "Citrus",
+    "Scientific name": "Citrus maxima",
+    "Known aliases": "jambura, shaddock"
+  },
+  "sections": [
+    {
+      "id": "introduction",
+      "heading": "Introduction",
+      "paragraphs": [
+        "The pomelo ( POM-il-oh, PUM-; or pummelo, Citrus maxima), also known as a shaddock, is the largest citrus fruit. It is an ancestor of several cultivated citrus species, including the bitter orange and the grapefruit. It is a natural, non-hybrid citrus fruit, native to Southeast Asia. Similar in taste to a sweet grapefruit, the pomelo is commonly eaten and used for festive occasions throughout Southeast and East Asia. As with the grapefruit, phytochemicals in the pomelo have the potential for drug interactions."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "description",
+      "heading": "Botanical description",
+      "paragraphs": [
+        "The pomelo tree can be 5–15 metres (16–50 feet) tall, with a trunk, often rather crooked, that is 10–30 centimetres (4–12 inches) thick, and low-hanging, irregular branches. The petioles (leaf stalks) are distinctly winged. The leaves are alternate, ovate or elliptic in shape, and 5–20 cm (2–8 in) long; they are leathery and dull green above, hairy beneath. The flowers, produced singly or in clusters, are fragrant and yellow-white.",
+        "The fruit is large, 10–30 cm (4–12 in) in diameter, round or somewhat pear-shaped. Its weight varies by cultivar from 0.26–1.95 kilograms (0.6–4.3 pounds). It has a thicker peel than a grapefruit, and is divided into 11 to 18 segments. The flesh is less acidic than that of the grapefruit.",
+        "The pomelo has at least sixty cultivars. The fruit generally contains a few, relatively large seeds, but some cultivars have numerous seeds. The characteristics of pomelo vary widely across South Asia.",
+        "The pomelo is native to Southeast Asia and all of Malaysia. The tree may have been introduced to China around 100 BCE, and is now heavily cultivated in Southern China. Seeds of the tree were first brought to the Americas in the late 1600s."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "classification",
+      "heading": "Scientific classification",
+      "paragraphs": [
+        "Pomelo (Citrus maxima) belongs to the family Rutaceae in the order Sapindales. Its scientific classification is listed below.",
+        "In his Herbarium Amboinense, published posthumously in 1741, Georg Eberhard Rumphius named it Limo decumanus."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "uses",
+      "heading": "Uses and importance",
+      "paragraphs": [
+        "Raw pomelo flesh is 89% water, 10% carbohydrates, 1% protein, and contains negligible fat. A 100-gram reference amount provides 159 kilojoules (38 kilocalories) of food energy, and is rich in vitamin C (68% of the Daily Value), with no other micronutrients in significant content (table).",
+        "The flesh and juice are edible, and the peel may be candied. It is eaten as a dessert, or used in salads. In the Philippines, a pink beverage is made from pomelo and pineapple juice."
+      ],
+      "bullets": [
+        "In East Asia, especially in Cantonese cuisine, braised pomelo pith is used to make dishes that are high in fibre and low in fat."
+      ],
+      "topicLink": {
+        "siteName": "Herbal & Uses",
+        "buttonLabel": "Full Uses & Ethnobotany article on Pomelo",
+        "url": "https://uses.plantipedia.org/species/pomelo",
+        "live": false,
+        "summary": "Cultural history, horticultural roles, documented traditional uses, and practical safety guidance for Pomelo."
+      }
+    },
+    {
+      "id": "cultivation",
+      "heading": "Cultivation and care",
+      "paragraphs": [
+        "The seeds of the pomelo are monoembryonic, producing seedlings with genes from both parents, so they do not breed true to type. However, they are usually fairly similar to the tree they grow from and therefore in Asia, pomelos are typically grown from seed. Seeds can be stored for 80 days at a temperature of 5 °C (41 °F) with moderate relative humidity. Pomelos can be propagated vegetatively by air-layering, by taking cuttings, by grafting, by shield budding, or by tissue culture."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Grow",
+        "buttonLabel": "Full Cultivation & Care guide for Pomelo",
+        "url": "https://grow.plantipedia.org/species/pomelo",
+        "live": false,
+        "summary": "Detailed watering cadence, soil recipes, fertilizer schedules, pruning calendars, and propagation methods for Pomelo."
+      }
+    },
+    {
+      "id": "facts",
+      "heading": "Interesting facts",
+      "paragraphs": [],
+      "bullets": [
+        "According to the Oxford English Dictionary, the etymology of the word \"pomelo\" is uncertain.",
+        "It may be derived from Dutch pompelmoes.",
+        "The Dutch name in turn has uncertain etymology, but is possibly derived from Dutch pompel (\"swollen\") or pompoen (\"pumpkin\"), combined with limoes (\"lemon, citrus fruit\"), influenced by Portuguese limões with the same meaning.",
+        "An alternative possibility is that the Dutch name derives from Portuguese pomos limões (\"citrus fruit\").",
+        "The specific name maxima is the feminine form of the Latin word meaning \"biggest\"."
+      ]
+    }
+  ],
+  "relatedSlugs": [
+    "kiwifruit",
+    "loquat",
+    "olive"
+  ]
+}

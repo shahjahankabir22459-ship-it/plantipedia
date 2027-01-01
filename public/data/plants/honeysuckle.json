@@ -1,0 +1,155 @@
+{
+  "schemaVersion": "2.0",
+  "slug": "honeysuckle",
+  "legacyId": 169,
+  "status": "published",
+  "inMyGarden": false,
+  "updatedAt": "2027-01-01",
+  "names": {
+    "common": "Honeysuckle",
+    "scientific": "Lonicera periclymenum",
+    "synonyms": [
+      "common honeysuckle",
+      "woodbine"
+    ]
+  },
+  "classification": {
+    "Kingdom": "Plantae",
+    "Clade": "Eudicots",
+    "Order": "Dipsacales",
+    "Family": "Caprifoliaceae",
+    "Genus": "Lonicera",
+    "Species": "Lonicera periclymenum"
+  },
+  "category": "Flowering Climber",
+  "groups": [
+    "flowering-plants",
+    "indoor-climbers"
+  ],
+  "featured": false,
+  "summary": "Honeysuckle is an arching shrub or twining vine in the genus Lonicera of the family Caprifoliaceae. The genus includes 158 species native to northern latitudes in North America, Eurasia, and North Africa.",
+  "theme": {
+    "accent": "#be123c",
+    "surface": "#fff1f3",
+    "ink": "#59081d"
+  },
+  "heroImage": "https://upload.wikimedia.org/wikipedia/commons/3/3b/European_honeysuckle_800.jpg",
+  "images": [
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Woodbine_on_Willow_-_Honeysuckle.JPG/960px-Woodbine_on_Willow_-_Honeysuckle.JPG",
+      "alt": "Honeysuckle (Lonicera periclymenum) — Woodbine on Willow - Honeysuckle",
+      "caption": "Woodbine on Willow - Honeysuckle"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Bloemknoppen_van_een_Kamperfoelie_%28Lonicera%29_26-07-2020_%28d.j.b.%29_01.jpg/960px-Bloemknoppen_van_een_Kamperfoelie_%28Lonicera%29_26-07-2020_%28d.j.b.%29_01.jpg",
+      "alt": "Honeysuckle (Lonicera periclymenum) — Bloemknoppen van een Kamperfoelie (Lonicera) 26-07-2020 (d.j.b.)",
+      "caption": "Bloemknoppen van een Kamperfoelie (Lonicera) 26-07-2020 (d.j.b.)"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Honeysuckle_.jpg/960px-Honeysuckle_.jpg",
+      "alt": "Honeysuckle (Lonicera periclymenum) — Honeysuckle",
+      "caption": "Honeysuckle"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Lonicera_ciliosa_13310.JPG/960px-Lonicera_ciliosa_13310.JPG",
+      "alt": "Honeysuckle (Lonicera periclymenum) — Lonicera ciliosa 13310",
+      "caption": "Lonicera ciliosa 13310"
+    }
+  ],
+  "quickFacts": {
+    "Family": "Caprifoliaceae",
+    "Plant type": "Flowering climbing vine",
+    "Native range": "Northern latitudes in North America, Eurasia",
+    "Genus": "Lonicera",
+    "Scientific name": "Lonicera periclymenum",
+    "Known aliases": "common honeysuckle, woodbine"
+  },
+  "sections": [
+    {
+      "id": "introduction",
+      "heading": "Introduction",
+      "paragraphs": [
+        "Honeysuckle is an arching shrub or twining vine in the genus Lonicera of the family Caprifoliaceae. The genus includes 158 species native to northern latitudes in North America, Eurasia, and North Africa.",
+        "Widely known species include Lonicera periclymenum (common honeysuckle or woodbine), Lonicera japonica (Japanese honeysuckle, white honeysuckle, jinyinhua in Chinese), Lonicera tragophylla (Chinese honeysuckle), and Lonicera sempervirens (coral honeysuckle, trumpet honeysuckle, or woodbine honeysuckle).",
+        "L. japonica is an aggressive generalist species. Introduced globally from Asia in the early 1800s, it has become an invasive species in parts of North America, Europe, South America, New Zealand, Australia, and Africa."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "description",
+      "heading": "Botanical description",
+      "paragraphs": [
+        "Most species of Lonicera are hardy twining climbers, with a minority of shrubby habit. Some species (including Lonicera hildebrandiana from the Himalayan foothills and L. etrusca from the Mediterranean) are tender and can be grown outside only in subtropical zones. The leaves are opposite, simple oval, 1–10 cm (0.39–3.94 in) long; most are deciduous but some are evergreen.",
+        "Many of the species have sweetly scented, bilaterally symmetrical flowers that produce a sweet, edible nectar, and most flowers are borne in clusters of two (leading to the common name of \"twinberry\" for certain North American species). Both shrubby and vining sorts have strongly fibrous stems which have been used for binding and textiles.",
+        "The fruit is a red, blue or black spherical or elongated berry containing several seeds; in most species the berries are mildly poisonous, but in a few (notably Lonicera caerulea) they are edible and grown for home use and commerce. Most honeysuckle berries are attractive to wildlife, which has led to species such as L. japonica and L. maackii spreading invasively outside of their home ranges. Many species of Lonicera are eaten by the larvae of some Lepidoptera species—see a list of Lepidoptera that feed on honeysuckles."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "classification",
+      "heading": "Scientific classification",
+      "paragraphs": [
+        "Honeysuckle (Lonicera periclymenum) belongs to the family Caprifoliaceae in the order Dipsacales. Its scientific classification is listed below."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "habitat",
+      "heading": "Habitat and distribution",
+      "paragraphs": [
+        "Several species of honeysuckle have become invasive when introduced outside their native range, particularly in North America, Europe, South America, Australia, and Africa. Invasive species include L. japonica, L. maackii, L. morrowii, L. tatarica, and the hybrid between the last two, L. × bella.",
+        "The spread of L. japonica in North America began in 1806, and it was widely cultivated by the 1860s, including in Canada and in Massachusetts. It was first discovered in the wild of Ontario forests in 1976, and became invasive by 2007. L. japonica was introduced in Australia between 1820 and 1840.",
+        "As of 2026, honeysuckles occur in Canada from Alberta eastward to Ontario, Quebec, and Atlantic Canada, and in some 25 American states."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Atlas",
+        "buttonLabel": "Full Habitat & Distribution guide for Honeysuckle",
+        "url": "https://atlas.plantipedia.org/species/honeysuckle",
+        "live": false,
+        "summary": "Native range maps, climate suitability zones, soil ecology, and global distribution history for Honeysuckle."
+      }
+    },
+    {
+      "id": "uses",
+      "heading": "Uses and importance",
+      "paragraphs": [
+        "Component analyses of berries from 27 different cultivars and 3 genotypes of edible honeysuckle (Lonicera caerulea var. kamtschatica) showed the presence of iridoids, anthocyanins, flavonols, flavanonols, flavones, flavan-3-ols, and phenolic acids. While sugars determine the level of sweetness in the berries, organic acids and polyphenols are responsible for the sour taste and tartness. Some 51 of the same compounds in berries are found in flowers, although the proportions of these compounds varied among cultivars studied."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Herbal & Uses",
+        "buttonLabel": "Full Uses & Ethnobotany article on Honeysuckle",
+        "url": "https://uses.plantipedia.org/species/honeysuckle",
+        "live": false,
+        "summary": "Cultural history, horticultural roles, documented traditional uses, and practical safety guidance for Honeysuckle."
+      }
+    },
+    {
+      "id": "cultivation",
+      "heading": "Cultivation and care",
+      "paragraphs": [
+        "Honeysuckle is valued as a garden plant, for its ability to cover unsightly walls and outbuildings, its profuse tubular flowers in early summer, and the intense fragrance of many varieties. The hardy climbing types need their roots in shade, and their flowering tops in sunlight or very light shade. Varieties need to be chosen with care, as they can become substantial. Cultivars of the dense, small-leaved L. nitida are used as low, narrow hedges.",
+        "The following hybrids have gained the Royal Horticultural Society's Award of Garden Merit:"
+      ],
+      "bullets": [
+        "Other cultivars are dealt with under their species names.",
+        "The honeysuckle species L. japonica is grown as a commercial crop for use in traditional Chinese medicine.",
+        "Honeysuckle is also used to scent Chinese teas in a process similar to Jasmine tea.",
+        "This was popularized in the Qing dynasty."
+      ],
+      "topicLink": {
+        "siteName": "Plantipedia Grow",
+        "buttonLabel": "Full Cultivation & Care guide for Honeysuckle",
+        "url": "https://grow.plantipedia.org/species/honeysuckle",
+        "live": false,
+        "summary": "Detailed watering cadence, soil recipes, fertilizer schedules, pruning calendars, and propagation methods for Honeysuckle."
+      }
+    }
+  ],
+  "relatedSlugs": [
+    "buttercup",
+    "flame-of-the-forest",
+    "jasmine"
+  ]
+}

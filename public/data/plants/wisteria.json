@@ -1,0 +1,165 @@
+{
+  "schemaVersion": "2.0",
+  "slug": "wisteria",
+  "legacyId": 215,
+  "status": "published",
+  "inMyGarden": false,
+  "updatedAt": "2027-01-01",
+  "names": {
+    "common": "Wisteria",
+    "scientific": "Wisteria sinensis",
+    "synonyms": [
+      "Chinese wisteria"
+    ]
+  },
+  "classification": {
+    "Kingdom": "Plantae",
+    "Clade": "Eudicots",
+    "Order": "Fabales",
+    "Family": "Fabaceae",
+    "Genus": "Wisteria",
+    "Species": "Wisteria sinensis"
+  },
+  "category": "Flowering Climber",
+  "groups": [
+    "flowering-plants",
+    "indoor-climbers"
+  ],
+  "featured": false,
+  "summary": "Wisteria is a genus of flowering plants in the legume family, Fabaceae (Leguminosae). The genus includes four species of woody twining vines that are native to China, Japan, and the Eastern United States (see Asa Gray disjunction).",
+  "theme": {
+    "accent": "#be123c",
+    "surface": "#fff1f3",
+    "ink": "#59081d"
+  },
+  "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Bl%C3%A5regn_-_Chinese_wisteria_-_%28Wisteria_sinensis%29_-_Ystad_-_2025.jpg/960px-Bl%C3%A5regn_-_Chinese_wisteria_-_%28Wisteria_sinensis%29_-_Ystad_-_2025.jpg",
+  "images": [
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Wisteria_sinensis_%28Sims%29_DC_seeds.jpg/960px-Wisteria_sinensis_%28Sims%29_DC_seeds.jpg",
+      "alt": "Wisteria (Wisteria sinensis) — Wisteria sinensis (Sims) DC seeds",
+      "caption": "Wisteria sinensis (Sims) DC seeds"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/Wisteria_sinensis_weed.jpg/960px-Wisteria_sinensis_weed.jpg",
+      "alt": "Wisteria (Wisteria sinensis) — Wisteria sinensis weed",
+      "caption": "Wisteria sinensis weed"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Wisteria_floribunda_MHNT.BOT.2008.1.38.jpg/960px-Wisteria_floribunda_MHNT.BOT.2008.1.38.jpg",
+      "alt": "Wisteria (Wisteria sinensis) — Wisteria floribunda MHNT.BOT.2008.1.38",
+      "caption": "Wisteria floribunda MHNT.BOT.2008.1.38"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Wisteria_frutescens_flower_closeup.jpg/960px-Wisteria_frutescens_flower_closeup.jpg",
+      "alt": "Wisteria (Wisteria sinensis) — Wisteria frutescens flower closeup",
+      "caption": "Wisteria frutescens flower closeup"
+    }
+  ],
+  "quickFacts": {
+    "Family": "Fabaceae",
+    "Plant type": "Flowering climbing vine",
+    "Native range": "China, Japan",
+    "Genus": "Wisteria",
+    "Scientific name": "Wisteria sinensis",
+    "Known aliases": "Chinese wisteria"
+  },
+  "sections": [
+    {
+      "id": "introduction",
+      "heading": "Introduction",
+      "paragraphs": [
+        "Wisteria is a genus of flowering plants in the legume family, Fabaceae (Leguminosae). The genus includes four species of woody twining vines that are native to China, Japan, and the Eastern United States (see Asa Gray disjunction). Some species are popular ornamental plants. They were introduced to Europe, the Indian subcontinent, and other countries around the world. The genus name is also used as the English name, and may then be spelt 'wistaria'."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "description",
+      "heading": "Botanical description",
+      "paragraphs": [
+        "Wisterias climb by twining their stems around any available support. W. floribunda (Japanese wisteria) twines clockwise when viewed from above, while W. sinensis (Chinese wisteria) twines counterclockwise. This is an aid in identifying the two most common species of wisteria. They can climb as high as 20 m (66 ft) above the ground and spread out 10 m (33 ft) laterally. The world's largest known wisteria is the Sierra Madre Wisteria in Sierra Madre, California, measuring more than 1 acre (0.40 ha) in size and weighing 250 tons. Planted in 1894, it is of the 'Chinese lavender' variety.",
+        "The leaves are alternate, 15 to 35 cm long, pinnate, with 9 to 19 leaflets.",
+        "The flowers have drooping racemes that vary in length from species to species. W. frutescens (American wisteria) has the shortest racemes, 5–7 centimetres (2.0–2.8 in). W. floribunda (Japanese wisteria) has the longest racemes, 90 centimetres (35 in) in some varieties and 120 centimetres (47 in) or 200 centimetres (79 in) in some cultivars. The flowers come in a variety of colors, including white, lilac, purple, and pink, and some W. brachybotrys (Silky wisteria) and W. floribunda cultivars have particularly remarkable colors. The flowers are fragrant, and especially cultivars of W. brachybotrys, W. floribunda, and W. sinensis are noted for their sweet and musky scents.",
+        "The seeds are produced in pods similar to those of Laburnum."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "classification",
+      "heading": "Scientific classification",
+      "paragraphs": [
+        "Wisteria (Wisteria sinensis) belongs to the family Fabaceae in the order Fabales. Its scientific classification is listed below.",
+        "The genus Wisteria was established by Thomas Nuttall in 1818. He based the genus on Wisteria frutescens, previously included in the genus Glycine. Nuttall stated that he named the genus in memory of the American physician and anatomist Caspar Wistar (1761–1818). Both men were living in Philadelphia at the time, where Wistar was a professor in the School of Medicine at the University of Pennsylvania. Questioned about the spelling later, Nuttall said it was for \"euphony\", but his biographer speculated that it may have something to do with Nuttall's friend Charles Jones Wister Sr., of Grumblethorpe, the grandson of the merchant John Wister."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "ecology",
+      "heading": "Ecology and reproduction",
+      "paragraphs": [
+        "Wisteria species are used as food by the larvae of some Lepidoptera species, including different kinds of moths."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Origins",
+        "buttonLabel": "Explore Evolution & Ecology of Wisteria",
+        "url": "https://shahjahankabir22459-ship-it.github.io/plantipedia-origin/",
+        "live": true,
+        "summary": "Pollination relationships, ecological niches, and the deep evolutionary story connecting Wisteria to early plant lineages."
+      }
+    },
+    {
+      "id": "uses",
+      "heading": "Uses and importance",
+      "paragraphs": [
+        "All parts of the plant contain a saponin called wisterin, which is toxic if ingested, and may cause dizziness, confusion, speech problems, nausea, vomiting, stomach pains, diarrhea, and collapse. There is debate over whether the concentration outside of the seeds is sufficient to cause poisoning. Some Japanese sources assure that parts of the W. floribunda can be eaten at certain stages if prepared properly and in moderate amounts: young shoots and leaves may be eaten after blanching or boiling before serving with rice or fried while seeds may be consumable if harvested between July to September when they are not bitter."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Herbal & Uses",
+        "buttonLabel": "Full Uses & Ethnobotany article on Wisteria",
+        "url": "https://uses.plantipedia.org/species/wisteria",
+        "live": false,
+        "summary": "Cultural history, horticultural roles, documented traditional uses, and practical safety guidance for Wisteria."
+      }
+    },
+    {
+      "id": "cultivation",
+      "heading": "Cultivation and care",
+      "paragraphs": [
+        "In North America, W. floribunda (Japanese wisteria) and W. sinensis (Chinese wisteria) are far more popular than other species for their abundance of flowers, clusters of large flowers, variety of flower colors, and fragrance. W. sinensis was brought to the United States for horticultural purposes in 1816, while W. floribunda was introduced around 1830. Because of their hardiness and tendency to escape cultivation, these non-native wisterias are considered invasive species in many parts of the U.S., especially the Southeast, due to their ability to overtake and choke out other native plant species.",
+        "W. floribunda (Japanese wisteria), which has the longest racemes of wisteria species, is decorative and has given rise to many cultivars that have won the prestigious Award of Garden Merit."
+      ],
+      "bullets": [
+        "Wisteria, especially W. sinensis (Chinese wisteria), is very hardy and fast-growing.",
+        "It can grow in fairly poor-quality soils, but prefers fertile, moist, well-drained soil.",
+        "It thrives in full sun and can be propagated via hardwood cutting, softwood cuttings, or seed.",
+        "However, specimens grown from seed can take decades to bloom; for this reason, gardeners usually grow plants that have been started from rooted cuttings or grafted cultivars known to flower well.",
+        "Another reason for failure to bloom can be excessive fertilizer (particularly nitrogen)."
+      ],
+      "topicLink": {
+        "siteName": "Plantipedia Grow",
+        "buttonLabel": "Full Cultivation & Care guide for Wisteria",
+        "url": "https://grow.plantipedia.org/species/wisteria",
+        "live": false,
+        "summary": "Detailed watering cadence, soil recipes, fertilizer schedules, pruning calendars, and propagation methods for Wisteria."
+      }
+    },
+    {
+      "id": "facts",
+      "heading": "Interesting facts",
+      "paragraphs": [],
+      "bullets": [
+        "Wisteria and their racemes have been widely used in Japan throughout the centuries and were a popular symbol in mon (family crests) and heraldry.",
+        "Wisteria is one of the five most commonly used motifs in the mon, and there are more than 150 types of wisteria mon.",
+        "Because of its longevity and fertility, wisteria was considered an auspicious plant and was favored as a mon, and was adopted and popularized by the Fujiwara clan as their mon.",
+        "Fujiwara (藤原) literally means \"wisteria field\".",
+        "Many other Japanese surnames contain the kanji for wisteria, such as Satō (佐藤), Itoh (伊藤), Saitō (斉藤)　and Fujii (藤井)."
+      ]
+    }
+  ],
+  "relatedSlugs": [
+    "butterfly-pea",
+    "cattleya-orchid",
+    "clover"
+  ]
+}

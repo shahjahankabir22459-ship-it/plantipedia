@@ -1,0 +1,128 @@
+{
+  "schemaVersion": "2.0",
+  "slug": "chamomile",
+  "legacyId": 373,
+  "status": "published",
+  "inMyGarden": false,
+  "updatedAt": "2027-01-01",
+  "names": {
+    "common": "Chamomile",
+    "scientific": "Matricaria chamomilla",
+    "synonyms": [
+      "German chamomile"
+    ]
+  },
+  "classification": {
+    "Kingdom": "Plantae",
+    "Clade": "Eudicots",
+    "Order": "Asterales",
+    "Family": "Asteraceae",
+    "Genus": "Matricaria",
+    "Species": "Matricaria chamomilla"
+  },
+  "category": "Medicinal Herb",
+  "groups": [
+    "herbs-shrubs",
+    "flowering-plants"
+  ],
+  "featured": false,
+  "summary": "Chamomile (American English) or camomile (British English; see spelling differences) is the common name for several daisy-like plants of the family Asteraceae.",
+  "theme": {
+    "accent": "#15803d",
+    "surface": "#eef9f1",
+    "ink": "#0b3d1e"
+  },
+  "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Camomille_sauvage_%28Matricaria_chamomilla%29%2C_coquelicots_%28Papaver_rhoeas%29_au_bord_d%27un_champ_d%27orge_%28Hordeum_vulgare%29.jpg/960px-Camomille_sauvage_%28Matricaria_chamomilla%29%2C_coquelicots_%28Papaver_rhoeas%29_au_bord_d%27un_champ_d%27orge_%28Hordeum_vulgare%29.jpg",
+  "images": [
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Loose_leaf_chamomile_tea.jpg/960px-Loose_leaf_chamomile_tea.jpg",
+      "alt": "Chamomile (Matricaria chamomilla) — Loose leaf chamomile tea",
+      "caption": "Loose leaf chamomile tea"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Matricaria_February_2008-1.jpg/960px-Matricaria_February_2008-1.jpg",
+      "alt": "Chamomile (Matricaria chamomilla) — Matricaria February 2008-1",
+      "caption": "Matricaria February 2008-1"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Kamomillasaunio_%28Matricaria_recutita%29.JPG/960px-Kamomillasaunio_%28Matricaria_recutita%29.JPG",
+      "alt": "Chamomile (Matricaria chamomilla) — Kamomillasaunio (Matricaria recutita)",
+      "caption": "Kamomillasaunio (Matricaria recutita)"
+    },
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/6/6a/GermanChamomileEssOil.png",
+      "alt": "Chamomile (Matricaria chamomilla) — German Chamomile Ess Oil",
+      "caption": "German Chamomile Ess Oil"
+    }
+  ],
+  "quickFacts": {
+    "Family": "Asteraceae",
+    "Plant type": "Medicinal herb",
+    "Genus": "Matricaria",
+    "Scientific name": "Matricaria chamomilla",
+    "Known aliases": "German chamomile"
+  },
+  "sections": [
+    {
+      "id": "introduction",
+      "heading": "Introduction",
+      "paragraphs": [
+        "Chamomile (American English) or camomile (British English; see spelling differences) is the common name for several daisy-like plants of the family Asteraceae. Two of the species, Matricaria chamomilla and Chamaemelum nobile, are commonly used to make herbal infusions for beverages. Chamomile is used as a flavoring in foods, beverages, and cosmetics, in herbal teas, in brewing beer, and as a ground cover or seating plant in gardens.",
+        "There is no clinical evidence supporting the effectiveness of consuming chamomile to treat any disease. Chamomile may interact adversely with various herbs and drugs, worsen pollen allergies, and is not recommended for people with hormone-sensitive conditions or when combined with anticoagulants. Because Roman chamomile may cause uterine contractions, it should not be used during pregnancy, and its safety during breastfeeding is unknown.",
+        "Chamomile is highly susceptible to numerous fungi, viruses, and insects, which collectively pose significant threats to its cultivation."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "description",
+      "heading": "Botanical description",
+      "paragraphs": [
+        "Nicholas Culpeper's 17th century The Complete Herbal has an illustration and several entries on chamomel."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "classification",
+      "heading": "Scientific classification",
+      "paragraphs": [
+        "Chamomile (Matricaria chamomilla) belongs to the family Asteraceae in the order Asterales. Its scientific classification is listed below."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "uses",
+      "heading": "Uses and importance",
+      "paragraphs": [
+        "Chamomile may be used as a flavoring agent in foods and beverages, mouthwash, soaps, and cosmetics. Chamomile tea is a herbal infusion made from dried flowers and hot water. The entry for chamomile at the National Center for Complementary and Integrative Health (NCCIH) lists two types of chamomile, namely German chamomile and Roman chamomile; these are Matricaria chamomilla and Chamaemelum nobile, respectively. Chamomile has historically been used as one of the flavoring ingredients in beer, and is sometimes used by modern brewers. Usually the whole plant is used, adding a bitter flavor component.",
+        "Chamomile, chiefly Chamaemelum nobile cultivars, is used to \"upholster\" chamomile seats, raised beds which are about half a meter tall, and designed for sitting."
+      ],
+      "bullets": [
+        "The main compounds in chamomile flowers are coumarins, flavonoids, and polyphenols, including apigenin, quercetin, patuletin, luteolin, and daphnin."
+      ],
+      "topicLink": {
+        "siteName": "Herbal & Uses",
+        "buttonLabel": "Full Uses & Ethnobotany article on Chamomile",
+        "url": "https://uses.plantipedia.org/species/chamomile",
+        "live": false,
+        "summary": "Cultural history, horticultural roles, documented traditional uses, and practical safety guidance for Chamomile."
+      }
+    },
+    {
+      "id": "facts",
+      "heading": "Interesting facts",
+      "paragraphs": [],
+      "bullets": [
+        "The word chamomile is derived via French and Latin, from the Greek χαμαίμηλον, khamaimēlon, 'earth apple', from χαμαί, khamai, 'on the ground', and μῆλον, mēlon, 'apple'.",
+        "First used in the 13th century, the spelling chamomile corresponds to the Latin chamomilla and the Greek chamaimelon.",
+        "The spelling camomile is a British derivation from the French.",
+        "The chamomile plant is known to be susceptible to many fungi, insects, and viruses.",
+        "Also, yellow virus (Chlorogenus callistephi var. californicus Holmes, Callistephus virus 1A) causes severe damage to this plant."
+      ]
+    }
+  ],
+  "relatedSlugs": [
+    "ashwagandha",
+    "bitter-gourd",
+    "carrot"
+  ]
+}

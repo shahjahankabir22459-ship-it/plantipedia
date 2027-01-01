@@ -1,0 +1,177 @@
+{
+  "schemaVersion": "2.0",
+  "slug": "potato",
+  "legacyId": 413,
+  "status": "published",
+  "inMyGarden": false,
+  "updatedAt": "2027-01-01",
+  "names": {
+    "common": "Potato",
+    "scientific": "Solanum tuberosum",
+    "synonyms": [
+      "alu",
+      "Irish potato"
+    ]
+  },
+  "classification": {
+    "Kingdom": "Plantae",
+    "Clade": "Eudicots",
+    "Order": "Solanales",
+    "Family": "Solanaceae",
+    "Genus": "Solanum",
+    "Species": "Solanum tuberosum"
+  },
+  "category": "Vegetable Plant",
+  "groups": [
+    "herbs-shrubs"
+  ],
+  "featured": false,
+  "summary": "The potato is a starchy tuberous vegetable native to the Americas that is consumed as a staple food in many parts of the world. Potatoes are underground stem tubers of the plant Solanum tuberosum, a perennial in the nightshade family Solanaceae.",
+  "theme": {
+    "accent": "#15803d",
+    "surface": "#eef9f1",
+    "ink": "#0b3d1e"
+  },
+  "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Aardappel_%27Dor%C3%A9%27_%28Solanum_tuberosum_%27Dor%C3%A9%27%29.jpg/960px-Aardappel_%27Dor%C3%A9%27_%28Solanum_tuberosum_%27Dor%C3%A9%27%29.jpg",
+  "images": [
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Jean-Fran%C3%A7ois_Millet_-_The_Potato_Harvest_-_Walters_37115.jpg/960px-Jean-Fran%C3%A7ois_Millet_-_The_Potato_Harvest_-_Walters_37115.jpg",
+      "alt": "Potato (Solanum tuberosum) — Jean-François Millet - The Potato Harvest - Walters 37115",
+      "caption": "Jean-François Millet - The Potato Harvest - Walters 37115"
+    },
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/8/82/Planting_Potatoes.jpg",
+      "alt": "Potato (Solanum tuberosum) — Planting Potatoes",
+      "caption": "Planting Potatoes"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Potato_bag_cultivation.JPG/960px-Potato_bag_cultivation.JPG",
+      "alt": "Potato (Solanum tuberosum) — Potato bag cultivation",
+      "caption": "Potato bag cultivation"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Potato_plants.jpg/960px-Potato_plants.jpg",
+      "alt": "Potato (Solanum tuberosum) — Potato plants",
+      "caption": "Potato plants"
+    }
+  ],
+  "quickFacts": {
+    "Family": "Solanaceae",
+    "Plant type": "Cultivated vegetable plant",
+    "Native range": "This region, Solanum bulbocastanum",
+    "Genus": "Solanum",
+    "Scientific name": "Solanum tuberosum",
+    "Known aliases": "alu, Irish potato"
+  },
+  "sections": [
+    {
+      "id": "introduction",
+      "heading": "Introduction",
+      "paragraphs": [
+        "The potato is a starchy tuberous vegetable native to the Americas that is consumed as a staple food in many parts of the world. Potatoes are underground stem tubers of the plant Solanum tuberosum, a perennial in the nightshade family Solanaceae.",
+        "Wild potato species can be found from the southern United States to southern Chile. Genetic studies show that the cultivated potato has a single origin, in the area of present-day southern Peru and extreme northwestern Bolivia. Potatoes were domesticated there about 7,000–10,000 years ago from a species in the S. brevicaule complex. Many varieties of the potato are cultivated in the Andes region of South America, where the species is indigenous.",
+        "The Spanish introduced potatoes to Europe in the second half of the 16th century from the Americas. They are a staple food in many parts of the world and an integral part of much of the world's food supply. Following centuries of selective breeding, there are now over 5,000 different varieties of potatoes. The potato remains an essential crop in Europe, especially Northern and Eastern Europe, where per capita production is still the highest in the world, while the most rapid expansion in production during the 21st century was in southern and eastern Asia, with China and India leading the world production as of 2023."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "description",
+      "heading": "Botanical description",
+      "paragraphs": [
+        "Potato plants are herbaceous perennials that grow up to one metre (three feet) high. The stems are hairy. The leaves have roughly four pairs of leaflets. The flowers range from white or pink to blue or purple; they are yellow at the centre, and are insect-pollinated.",
+        "The plant develops tubers to store nutrients. These are not roots but stems that form from thickened rhizomes at the tips of long thin stolons. On the surface of the tubers there are \"eyes,\" which act as sinks to protect the vegetative buds from which the stems originate. The \"eyes\" are arranged in helical form. In addition, the tubers have small holes that allow breathing, called lenticels. The lenticels are circular and their number varies depending on the size of the tuber and environmental conditions. Tubers form in response to decreasing day length, although this tendency has been minimized in commercial varieties.",
+        "After flowering, potato plants produce small green fruits that resemble green cherry tomatoes, each containing about 300 very small seeds.",
+        "Potatoes are generally grown from \"seed potatoes\"; that is to say, tubers specifically grown to be free from disease and to provide consistent and healthy plants. To be disease free, the areas where seed potatoes are grown are selected with care. In the US, this restricts production of seed potatoes to only 15 states out of all 50 states where potatoes are grown. These locations are selected for their cold, hard winters that kill pests and summers with long sunshine hours for optimum growth. In the UK, most seed potatoes originate in Scotland, in areas where westerly winds reduce aphid attacks and the spread of potato virus pathogens."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "classification",
+      "heading": "Scientific classification",
+      "paragraphs": [
+        "Potato (Solanum tuberosum) belongs to the family Solanaceae in the order Solanales. Its scientific classification is listed below.",
+        "Like the tomato, potatoes belong to the genus Solanum, which is a member of the nightshade family, the Solanaceae. That is a diverse family of flowering plants, often poisonous, that includes the mandrake (Mandragora), deadly nightshade (Atropa), and tobacco (Nicotiana), as shown in the outline phylogenetic tree (many branches omitted). The most commonly cultivated potato is S. tuberosum; there are several other species."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "habitat",
+      "heading": "Habitat and distribution",
+      "paragraphs": [
+        "Following the Spanish conquest of the Inca Empire, the Spanish introduced the potato to Europe in the second half of the 16th century as part of the Columbian exchange. The staple was subsequently conveyed by European mariners (possibly including the Russian-American Company) to territories and ports throughout the world, especially their colonies. European and colonial farmers were slow to adopt farming potatoes. After 1750, they became an important food staple and field crop and played a major role in the European 19th century population boom. According to conservative estimates, the introduction of the potato was responsible for a quarter of the growth in Old World population and urbanization between 1700 and 1900.",
+        "The International Potato Center, based in Lima, Peru, holds 4,870 types of potato germplasm, most of which are traditional landrace cultivars. In 2009, a draft sequence of the potato genome was made, containing 12 chromosomes and 860 million base pairs, making it a medium-sized plant genome.",
+        "It had been thought that most potato cultivars derived from a single origin in southern Peru and extreme Northwestern Bolivia, from a species in the S. brevicaule complex. DNA analysis however shows that more than 99% of all current varieties of potatoes are direct descendants of a subspecies that once grew in the lowlands of south-central Chile.",
+        "Most modern potatoes grown in North America arrived through European settlement and not independently from the South American sources. At least one wild potato species, Solanum fendleri, occurs in North America; it is used in breeding for resistance to a nematode species that attacks cultivated potatoes. A secondary center of genetic variability of the potato is Mexico, where important wild species used extensively in modern breeding are found, such as the hexaploid S. demissum, used as a source of resistance to the devastating late blight disease (Phytophthora infestans). Another relative native to this region, Solanum bulbocastanum, has been used to genetically engineer the potato to resist potato blight."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Atlas",
+        "buttonLabel": "Full Habitat & Distribution guide for Potato",
+        "url": "https://atlas.plantipedia.org/species/potato",
+        "live": false,
+        "summary": "Native range maps, climate suitability zones, soil ecology, and global distribution history for Potato."
+      }
+    },
+    {
+      "id": "uses",
+      "heading": "Uses and importance",
+      "paragraphs": [
+        "In 2024, world production of potatoes was 390 million tonnes, led by China with 24% of the total, and India as a major secondary producer (table). The total area of potatoes harvested in the world in 2024 was 17.1 million hectares (42 million acres).",
+        "In a reference amount of 100 grams (3.5 oz), a boiled potato with skin supplies 87 calories and is 77% water, 20% carbohydrates (including 2% dietary fiber in the skin and flesh), 2% protein, and contains negligible fat (table). The protein content is comparable to other starchy vegetable staples, as well as grains."
+      ],
+      "bullets": [
+        "Boiled potatoes are a moderate source (10–19% of the Daily Value, DV) of vitamin C (14% DV) and the B vitamins, vitamin B6 and pantothenic acid (table).",
+        "Other than a moderate source of potassium (13% DV), boiled potatoes do not supply significant amounts of dietary minerals (table).",
+        "The potato is rarely eaten raw because raw potato starch is poorly digested by humans.",
+        "Depending on the cultivar and preparation method, potatoes can have a high glycemic index (GI) and so are often excluded from the diets of individuals trying to follow a low-GI diet.",
+        "There is a lack of evidence on the effect of potato consumption on obesity and diabetes."
+      ],
+      "topicLink": {
+        "siteName": "Herbal & Uses",
+        "buttonLabel": "Full Uses & Ethnobotany article on Potato",
+        "url": "https://uses.plantipedia.org/species/potato",
+        "live": false,
+        "summary": "Cultural history, horticultural roles, documented traditional uses, and practical safety guidance for Potato."
+      }
+    },
+    {
+      "id": "cultivation",
+      "heading": "Cultivation and care",
+      "paragraphs": [
+        "Potato growth can be divided into five phases. During the first phase, sprouts emerge from the seed potatoes and root growth begins. During the second, photosynthesis begins as the plant develops leaves and branches above-ground and stolons develop from lower leaf axils on the below-ground stem. In the third phase the tips of the stolons swell, forming new tubers, and the shoots continue to grow, with flowers typically developing soon after. Tuber bulking occurs during the fourth phase, when the plant begins investing the majority of its resources in its newly formed tubers.",
+        "New tubers may start growing at the surface of the soil. Since exposure to light leads to an undesirable greening of the skins and the development of solanine as a protection from the sun's rays, growers cover surface tubers. Commercial growers cover them by piling additional soil around the base of the plant as it grows (called \"hilling\" up, or in British English \"earthing up\"). An alternative method, used by home gardeners and smaller-scale growers, involves covering the growing area with mulches such as straw or plastic sheets."
+      ],
+      "bullets": [
+        "At farm scale, potatoes require a well-drained neutral or mildly acidic soil (pH 6 or 7) such as a sandy loam.",
+        "The soil is prepared using deep tillage, for example with a chisel plow or ripper.",
+        "In areas where irrigation is needed, the field is leveled using a landplane so that water can be supplied evenly.",
+        "Manure can be added after initial irrigation; the soil is then broken up with a disc harrow.",
+        "The potatoes are planted using a potato planter machine in rows 80 centimetres (31 in) apart."
+      ],
+      "topicLink": {
+        "siteName": "Plantipedia Grow",
+        "buttonLabel": "Full Cultivation & Care guide for Potato",
+        "url": "https://grow.plantipedia.org/species/potato",
+        "live": false,
+        "summary": "Detailed watering cadence, soil recipes, fertilizer schedules, pruning calendars, and propagation methods for Potato."
+      }
+    },
+    {
+      "id": "facts",
+      "heading": "Interesting facts",
+      "paragraphs": [],
+      "bullets": [
+        "The English word \"potato\" comes from Spanish patata, in turn from Taíno batata, which means \"sweet potato\", not the plant now known as simply \"potato\".",
+        "The name \"spud\" for a potato is from the 15th century spudde, a short and stout knife or dagger, probably related to Danish spyd, \"spear\".",
+        "Through semantic change, the general sense of short and thick was transferred to the tuber from around 1840.",
+        "There are some 5,000 potato varieties worldwide, 3,000 of them in the Andes alone — mainly in Peru, Bolivia, Ecuador, Chile, and Colombia.",
+        "Over 100 cultivars might be found in a single valley, and a dozen or more might be maintained by a single agricultural household."
+      ]
+    }
+  ],
+  "relatedSlugs": [
+    "holy-basil",
+    "lemon-balm",
+    "mint"
+  ]
+}

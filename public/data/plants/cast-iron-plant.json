@@ -1,0 +1,134 @@
+{
+  "schemaVersion": "2.0",
+  "slug": "cast-iron-plant",
+  "legacyId": 468,
+  "status": "published",
+  "inMyGarden": false,
+  "updatedAt": "2027-01-01",
+  "names": {
+    "common": "Cast Iron Plant",
+    "scientific": "Aspidistra elatior",
+    "synonyms": [
+      "bar-room plant"
+    ]
+  },
+  "classification": {
+    "Kingdom": "Plantae",
+    "Clade": "Monocots",
+    "Order": "Asparagales",
+    "Family": "Asparagaceae",
+    "Genus": "Aspidistra",
+    "Species": "Aspidistra elatior"
+  },
+  "category": "Indoor Plant",
+  "groups": [
+    "indoor-climbers"
+  ],
+  "featured": false,
+  "summary": "Aspidistra elatior, the cast-iron-plant or bar-room plant, also known in Japanese as haran or baran (葉蘭) is a species of flowering plant in the family Asparagaceae, native to Japan and Taiwan.",
+  "theme": {
+    "accent": "#0f766e",
+    "surface": "#effaf8",
+    "ink": "#073c38"
+  },
+  "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Aspidistra_elatior1.jpg/960px-Aspidistra_elatior1.jpg",
+  "images": [
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Aspidistra_elatior_-_01.jpg/960px-Aspidistra_elatior_-_01.jpg",
+      "alt": "Cast Iron Plant (Aspidistra elatior) — Aspidistra elatior -",
+      "caption": "Aspidistra elatior -"
+    },
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/a/a9/Aspidistra_flower.jpg",
+      "alt": "Cast Iron Plant (Aspidistra elatior) — Aspidistra flower",
+      "caption": "Aspidistra flower"
+    }
+  ],
+  "quickFacts": {
+    "Family": "Asparagaceae",
+    "Plant type": "Ornamental foliage plant",
+    "Native range": "Southern Japan",
+    "Genus": "Aspidistra",
+    "Scientific name": "Aspidistra elatior",
+    "Known aliases": "bar-room plant"
+  },
+  "sections": [
+    {
+      "id": "introduction",
+      "heading": "Introduction",
+      "paragraphs": [
+        "Aspidistra elatior, the cast-iron-plant or bar-room plant, also known in Japanese as haran or baran (葉蘭) is a species of flowering plant in the family Asparagaceae, native to Japan and Taiwan. Tolerant of neglect, it is widely cultivated as a houseplant, but can also be grown outside in shade where temperatures remain above −15 °C (5 °F). It is used as training material for the seika form of ikebana."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "description",
+      "heading": "Botanical description",
+      "paragraphs": [
+        "Growing to 60 cm (24 in) tall and wide, it is an evergreen rhizomatous perennial, with glossy dark-green leaves 30–50 cm (12–20 in) long and fleshy 8-lobed cream flowers with maroon colouring on the inner surface borne in early summer."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "classification",
+      "heading": "Scientific classification",
+      "paragraphs": [
+        "Cast Iron Plant (Aspidistra elatior) belongs to the family Asparagaceae in the order Asparagales. Its scientific classification is listed below."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "habitat",
+      "heading": "Habitat and distribution",
+      "paragraphs": [
+        "Although sometimes thought to be of Chinese origin, the species is in fact native to southern Japan, including Kuroshima, Suwanosejima and the Uji Islands. It occurs in association with overstorey species such as Ardisia sieboldii and Castanopsis sieboldii."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Atlas",
+        "buttonLabel": "Full Habitat & Distribution guide for Cast Iron Plant",
+        "url": "https://atlas.plantipedia.org/species/cast-iron-plant",
+        "live": false,
+        "summary": "Native range maps, climate suitability zones, soil ecology, and global distribution history for Cast Iron Plant."
+      }
+    },
+    {
+      "id": "ecology",
+      "heading": "Ecology and reproduction",
+      "paragraphs": [
+        "According to a study published in 2018, A. elatior appears to be mainly pollinated by fungus gnats (Cordyla sixi and Bradysia spp.)."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Origins",
+        "buttonLabel": "Explore Evolution & Ecology of Cast Iron Plant",
+        "url": "https://shahjahankabir22459-ship-it.github.io/plantipedia-origin/",
+        "live": true,
+        "summary": "Pollination relationships, ecological niches, and the deep evolutionary story connecting Cast Iron Plant to early plant lineages."
+      }
+    },
+    {
+      "id": "cultivation",
+      "heading": "Cultivation and care",
+      "paragraphs": [
+        "A. elatior is well known in cultivation and has a reputation for withstanding neglect, giving rise to its common name of cast-iron plant. It is tolerant of low light, low humidity, temperature fluctuation and irregular watering. It is best situated in a position away from direct sun to avoid leaf bleaching. Good drainage is also required for optimal growth and to avoid root rot. Widely grown as a house plant, it can also be grown successfully outdoors in shade in temperate climates, where plants will generally cope with temperatures down to −15 °C (5 °F) but be killed by frosts of −15 to −20 °C (5 to −4 °F) or below.",
+        "The species is not seriously troubled by insects, but mites and scale may cause occasional problems. Its leaves and roots may be subject to browsing by hoofed mammals such as deer, as well as rodents and rabbits."
+      ],
+      "bullets": [
+        "This plant has gained the Royal Horticultural Society's Award of Garden Merit.",
+        "A number of cultivars are available, including:",
+        "'Asahi' (meaning \"morning sun\" in Japanese) – the leaves open chocolate brown, turning green from the base upwards"
+      ],
+      "topicLink": {
+        "siteName": "Plantipedia Grow",
+        "buttonLabel": "Full Cultivation & Care guide for Cast Iron Plant",
+        "url": "https://grow.plantipedia.org/species/cast-iron-plant",
+        "live": false,
+        "summary": "Detailed watering cadence, soil recipes, fertilizer schedules, pruning calendars, and propagation methods for Cast Iron Plant."
+      }
+    }
+  ],
+  "relatedSlugs": [
+    "asparagus-fern"
+  ]
+}

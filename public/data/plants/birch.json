@@ -1,0 +1,164 @@
+{
+  "schemaVersion": "2.0",
+  "slug": "birch",
+  "legacyId": 292,
+  "status": "published",
+  "inMyGarden": false,
+  "updatedAt": "2027-01-01",
+  "names": {
+    "common": "Birch",
+    "scientific": "Betula pendula",
+    "synonyms": [
+      "silver birch",
+      "European white birch"
+    ]
+  },
+  "classification": {
+    "Kingdom": "Plantae",
+    "Clade": "Eudicots",
+    "Order": "Fagales",
+    "Family": "Betulaceae",
+    "Genus": "Betula",
+    "Species": "Betula pendula"
+  },
+  "category": "Tree",
+  "groups": [
+    "trees-palms"
+  ],
+  "featured": false,
+  "summary": "A birch is a thin-leaved deciduous hardwood tree of the genus Betula, in the family Betulaceae, which also includes alders, hazels, and hornbeams. It is closely related to the beech-oak family Fagaceae.",
+  "theme": {
+    "accent": "#166534",
+    "surface": "#edf7f0",
+    "ink": "#0c3b1e"
+  },
+  "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Betula_pendula_Finland.jpg/960px-Betula_pendula_Finland.jpg",
+  "images": [
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Sawfly_larvae_on_silver_birch_140701_%28Tony_Holkham%29.JPG/960px-Sawfly_larvae_on_silver_birch_140701_%28Tony_Holkham%29.JPG",
+      "alt": "Birch (Betula pendula) — Sawfly larvae on silver birch 140701 (Tony Holkham)",
+      "caption": "Sawfly larvae on silver birch 140701 (Tony Holkham)"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Birch_Trees%2C_Ten_Mile_Estuary_State_Marine_Conservation_Area-L1004571.jpg/960px-Birch_Trees%2C_Ten_Mile_Estuary_State_Marine_Conservation_Area-L1004571.jpg",
+      "alt": "Birch (Betula pendula) — Birch Trees, Ten Mile Estuary State Marine Conservation Area-L1004571",
+      "caption": "Birch Trees, Ten Mile Estuary State Marine Conservation Area-L1004571"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Birch_bark_document_210.jpg/960px-Birch_bark_document_210.jpg",
+      "alt": "Birch (Betula pendula) — Birch bark document 210",
+      "caption": "Birch bark document 210"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Birch_tree_ishkoman.jpg/960px-Birch_tree_ishkoman.jpg",
+      "alt": "Birch (Betula pendula) — Birch tree ishkoman",
+      "caption": "Birch tree ishkoman"
+    }
+  ],
+  "quickFacts": {
+    "Family": "Betulaceae",
+    "Plant type": "Woody tree",
+    "Genus": "Betula",
+    "Scientific name": "Betula pendula",
+    "Known aliases": "silver birch, European white birch"
+  },
+  "sections": [
+    {
+      "id": "introduction",
+      "heading": "Introduction",
+      "paragraphs": [
+        "A birch is a thin-leaved deciduous hardwood tree of the genus Betula, in the family Betulaceae, which also includes alders, hazels, and hornbeams. It is closely related to the beech-oak family Fagaceae. The genus Betula contains 30 to 60 known taxa of which 11 are on the IUCN 2011 Red List of Threatened Species. They are typically short-lived pioneer species and are widespread in the Northern Hemisphere, particularly in northern areas of temperate climates and in boreal climates. Birch wood is used for a wide range of purposes."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "description",
+      "heading": "Botanical description",
+      "paragraphs": [
+        "Birch species are generally small to medium-sized trees or shrubs, mostly of northern temperate and boreal climates. The simple leaves are alternate, singly or doubly serrate, feather-veined, petiolate and stipulate. They often appear in pairs, but these pairs are really borne on spur-like, two-leaved, lateral branchlets. The fruit is a small samara, although the wings may be obscure in some species. They differ from the alders (Alnus, another genus in the family) in that the female catkins are not woody and disintegrate at maturity, falling apart to release the seeds, unlike the woody, cone-like female alder catkins.",
+        "The bark of all birches is characteristically marked with long, horizontal lenticels, and often separates into thin, papery plates, especially upon the paper birch. Distinctive colors give the common names gray, white, black, silver and yellow birch to different species.",
+        "The buds, forming early and full-grown by midsummer, are all lateral, without a terminal bud forming; the branch is prolonged by the upper lateral bud. The wood of all the species is close-grained with a satiny texture and capable of taking a fine polish; its fuel value is fair.",
+        "The flowers are monoecious, and open with or before the leaves. Once fully grown, these leaves are usually 3–6 millimetres (1⁄8–1⁄4 in) long on three-flowered clusters in the axils of the scales of drooping or erect catkins or aments. Staminate catkins are pendulous, clustered, or solitary in the axils of the last leaves of the branch of the year or near the ends of the short lateral branchlets of the year. They form in early autumn and remain rigid during the winter. The scales of the mature staminate catkins are broadly ovate, rounded, yellow or orange colour below the middle and dark chestnut brown at apex."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "classification",
+      "heading": "Scientific classification",
+      "paragraphs": [
+        "Birch (Betula pendula) belongs to the family Betulaceae in the order Fagales. Its scientific classification is listed below."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "ecology",
+      "heading": "Ecology and reproduction",
+      "paragraphs": [
+        "Birches often form even-aged stands on light, well-drained, particularly acidic soils. They are regarded as pioneer species, rapidly colonizing open ground especially in secondary successional sequences following a disturbance or fire. Birches are early tree species to become established in primary successions, and can become a threat to heathland if the seedlings and saplings are not suppressed by grazing or periodic burning. Birches are generally lowland species, but some species, such as Betula nana, have a montane distribution. In the British Isles, there is some difference between the environments of Betula pendula and Betula pubescens, and some hybridization, though both are \"opportunists in steady-state woodland systems\".",
+        "A large number of lepidopteran insects feed on birch foliage."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Origins",
+        "buttonLabel": "Explore Evolution & Ecology of Birch",
+        "url": "https://shahjahankabir22459-ship-it.github.io/plantipedia-origin/",
+        "live": true,
+        "summary": "Pollination relationships, ecological niches, and the deep evolutionary story connecting Birch to early plant lineages."
+      }
+    },
+    {
+      "id": "uses",
+      "heading": "Uses and importance",
+      "paragraphs": [
+        "Because of the hardness of birch, it is easier to shape it with power tools; it is quite difficult to work it with hand tools.",
+        "Birch wood is fine-grained and pale in colour, often with an attractive satin-like sheen. Ripple figuring may occur, increasing the value of the timber for veneer and furniture-making. The highly decorative Masur (or Karelian) birch, from Betula verrucosa var. carelica, has ripple textures combined with attractive dark streaks and lines."
+      ],
+      "bullets": [
+        "Birch plywood is made from laminations of birch veneer.",
+        "It is light but strong, and has many other good properties.",
+        "It is among the strongest and dimensionally most stable plywoods, although it is unsuitable for exterior use.",
+        "Birch plywood is used to make longboards (skateboard), giving it a strong yet flexible ride.",
+        "It is also used (often in very thin grades with many laminations) for making model aircraft."
+      ],
+      "topicLink": {
+        "siteName": "Herbal & Uses",
+        "buttonLabel": "Full Uses & Ethnobotany article on Birch",
+        "url": "https://uses.plantipedia.org/species/birch",
+        "live": false,
+        "summary": "Cultural history, horticultural roles, documented traditional uses, and practical safety guidance for Birch."
+      }
+    },
+    {
+      "id": "cultivation",
+      "heading": "Cultivation and care",
+      "paragraphs": [
+        "White-barked birches in particular are cultivated as ornamental trees, largely for their appearance in winter. The Himalayan birch, Betula utilis, especially the variety or subspecies jacquemontii, is among the most widely planted for this purpose. It has been cultivated since the 1870s, and many cultivars are available, including 'Doorenbos', 'Grayswood Ghost' and 'Silver Shadow'; 'Knightshayes' has a slightly weeping habit. Other species with ornamental white bark include Betula ermanii, Betula papyrifera, Betula pendula and Betula raddeana."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Grow",
+        "buttonLabel": "Full Cultivation & Care guide for Birch",
+        "url": "https://grow.plantipedia.org/species/birch",
+        "live": false,
+        "summary": "Detailed watering cadence, soil recipes, fertilizer schedules, pruning calendars, and propagation methods for Birch."
+      }
+    },
+    {
+      "id": "facts",
+      "heading": "Interesting facts",
+      "paragraphs": [],
+      "bullets": [
+        "This root is presumably derived from *bʰreh₁ǵ- 'to shine, whiten', in reference to the birch's white bark.",
+        "The Proto-Germanic rune berkanan is named after the birch.",
+        "The generic name Betula is from Latin, which is a diminutive borrowed from Gaulish betua (cf. Old Irish bethe, Welsh bedw).",
+        "Within Betulaceae, birches are most closely related to alder.",
+        "The oldest known birch fossils are those of Betula leopoldae from the Klondike Mountain Formation in the state of Washington, US, which date to the early Eocene (Ypresian) around 49 million years ago."
+      ]
+    }
+  ],
+  "relatedSlugs": [
+    "kauri",
+    "neem",
+    "poplar"
+  ]
+}

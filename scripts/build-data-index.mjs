@@ -212,10 +212,14 @@ function main() {
   fs.writeFileSync(path.join(PUBLIC_DATA, 'categories.json'), JSON.stringify(categories, null, 2) + '\n', 'utf8');
   fs.writeFileSync(path.join(PUBLIC_DATA, 'ecosystem.json'), JSON.stringify(ECOSYSTEM_WINGS, null, 2) + '\n', 'utf8');
 
-  // Regenerate embedded fallback snapshot from exact same data
+  // Regenerate compact embedded fallback snapshot (all index entries + featured full records;
+  // every plant JSON is served directly from public/data/plants/{slug}.json on demand).
+  const featuredSet = new Set(featuredSlugs);
   const plantsObj = {};
   for (const item of index) {
-    plantsObj[item.slug] = plantsBySlug.get(item.slug);
+    if (featuredSet.has(item.slug) || item.featured) {
+      plantsObj[item.slug] = plantsBySlug.get(item.slug);
+    }
   }
   fs.mkdirSync(path.dirname(EMBEDDED_OUT), { recursive: true });
   fs.writeFileSync(

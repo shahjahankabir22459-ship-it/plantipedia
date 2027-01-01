@@ -1,0 +1,174 @@
+{
+  "schemaVersion": "2.0",
+  "slug": "bachelor-button",
+  "legacyId": 118,
+  "status": "published",
+  "inMyGarden": false,
+  "updatedAt": "2027-01-01",
+  "names": {
+    "common": "Bachelor Button",
+    "scientific": "Centaurea cyanus",
+    "synonyms": [
+      "cornflower",
+      "bluebottle"
+    ]
+  },
+  "classification": {
+    "Kingdom": "Plantae",
+    "Clade": "Eudicots",
+    "Order": "Asterales",
+    "Family": "Asteraceae",
+    "Genus": "Centaurea",
+    "Species": "Centaurea cyanus"
+  },
+  "category": "Flowering Plant",
+  "groups": [
+    "flowering-plants"
+  ],
+  "featured": false,
+  "summary": "Centaurea cyanus, commonly known as cornflower or bachelor's button (among other names), is an annual flowering plant in the family Asteraceae native to Europe.",
+  "theme": {
+    "accent": "#be123c",
+    "surface": "#fff1f3",
+    "ink": "#59081d"
+  },
+  "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Centaurea_cyanus_3.jpg/960px-Centaurea_cyanus_3.jpg",
+  "images": [
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Centaurea_cyanus_flower_001.jpg/960px-Centaurea_cyanus_flower_001.jpg",
+      "alt": "Bachelor Button (Centaurea cyanus) — Centaurea cyanus flower 001",
+      "caption": "Centaurea cyanus flower 001"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Centaurea_cyanus_-_Keila.jpg/960px-Centaurea_cyanus_-_Keila.jpg",
+      "alt": "Bachelor Button (Centaurea cyanus) — Centaurea cyanus - Keila",
+      "caption": "Centaurea cyanus - Keila"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Apis_mellifera%2C_France.jpg/960px-Apis_mellifera%2C_France.jpg",
+      "alt": "Bachelor Button (Centaurea cyanus) — Apis mellifera, France",
+      "caption": "Apis mellifera, France"
+    },
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/8/86/Vincent_van_Gogh_-_Wheat_Field_with_Cornflowers.jpg",
+      "alt": "Bachelor Button (Centaurea cyanus) — Vincent van Gogh - Wheat Field with Cornflowers",
+      "caption": "Vincent van Gogh - Wheat Field with Cornflowers"
+    }
+  ],
+  "quickFacts": {
+    "Family": "Asteraceae",
+    "Plant type": "Flowering perennial or annual herb",
+    "Native range": "Temperate Europe",
+    "Genus": "Centaurea",
+    "Scientific name": "Centaurea cyanus",
+    "Known aliases": "cornflower, bluebottle"
+  },
+  "sections": [
+    {
+      "id": "introduction",
+      "heading": "Introduction",
+      "paragraphs": [
+        "Centaurea cyanus, commonly known as cornflower or bachelor's button (among other names), is an annual flowering plant in the family Asteraceae native to Europe. In the past, it often grew as a weed in cornfields (in the broad sense of \"corn\", referring to grains, such as wheat, barley, rye, or oats), hence its name.",
+        "C. cyanus is now endangered in its native habitat by agricultural intensification, particularly by over-use of herbicides. However, it is now also naturalized in many other parts of the world, including North America and parts of Australia."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "description",
+      "heading": "Botanical description",
+      "paragraphs": [
+        "Centaurea cyanus is an annual plant growing to 20–100 centimetres (8–39 in) tall, with grey-green branched stems. The leaves are lanceolate and 3–10 cm (1–4 in) long. The flowers are most commonly an intense blue colour and arranged in flowerheads (capitula) of 1.5–3 cm diameter, with a ring of a few large, spreading ray florets surrounding a central cluster of disc florets. The blue pigment is protocyanin, which in roses is red. Fruits are approx. 3.5 mm long with 2–3 mm-long pappus bristles. It flowers all summer.",
+        "Seeds are harvested either by hand or, in an agricultural setting, with a seed harvesting machine. On average there are 97,000 seeds in a pound of cornflower seeds.",
+        "Hand collecting can be time-consuming and yields are rather low.",
+        "A seed harvesting machine is more efficient than collecting the seeds by hand, but it is costly. The main principle of such a machine is that it brushes the ripe seeds off the plant and creates a cross flow fan action that generates sufficient air velocity to hold and gather the seeds into the seed bunker."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "classification",
+      "heading": "Scientific classification",
+      "paragraphs": [
+        "Bachelor Button (Centaurea cyanus) belongs to the family Asteraceae in the order Asterales. Its scientific classification is listed below.",
+        "Centaurea cyanus was given its scientific name in 1753 by Carl Linnaeus. It is classified in the genus Centaurea as part of the Asteraceae family. The species has no accepted subspecies, but has one among its 21 synonyms."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "habitat",
+      "heading": "Habitat and distribution",
+      "paragraphs": [
+        "Centaurea cyanus is native to temperate Europe, but is widely naturalized in many other parts of the world, including North America and parts of Australia through introduction as an ornamental plant in gardens and as a seed contaminant in crop seeds.",
+        "It has been present in Britain and Ireland as an archaeophyte (ancient introduction) since the Iron Age. In the United Kingdom, it has declined from 264 sites to just 3 sites in the last 50 years.",
+        "In reaction to this, the conservation charity Plantlife named it as one of 101 species it would actively work to bring 'back from the brink'.",
+        "In County Clare (VC H9), Ireland, C. cyanus is recorded in arable fields as very rare and almost extinct, while in northeast Ireland, it was abundant before the 1930s."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Atlas",
+        "buttonLabel": "Full Habitat & Distribution guide for Bachelor Button",
+        "url": "https://atlas.plantipedia.org/species/bachelor-button",
+        "live": false,
+        "summary": "Native range maps, climate suitability zones, soil ecology, and global distribution history for Bachelor Button."
+      }
+    },
+    {
+      "id": "uses",
+      "heading": "Uses and importance",
+      "paragraphs": [
+        "The flowers of Centaurea cyanus can be eaten raw, dried or cooked. Dried petals are used in foods, including in spices. Their main purpose is to add colour to food. There are cheeses or oils that contain raw petals. Petals can also be added to salads, drinks, and desserts for garnishing purposes in raw or dried form.",
+        "Dried petals are also used in teas and other beverages. Blue cornflower petals are sometimes one of the ingredients in Lady Grey tea."
+      ],
+      "bullets": [
+        "Centaurea cyanus contains a wide range of pharmacologically active compounds, such as flavonoids, anthocyanins and aromatic acids.",
+        "Especially the flower head finds application in herbal medicine, but leaves and seeds are also used for pharmacological purposes, albeit to a lesser extent.",
+        "In particular, extracts from the flower heads have anti-inflammatory properties used in the treatment of minor ocular inflammations.",
+        "Antioxidant properties are high due to ascorbic acid and phenolic compounds.",
+        "Furthermore, extracts of the flower head and vegetative parts of the plant were shown to have gastroprotective effects due to their content of quercetin, apigenin and caffeic acid derivates."
+      ],
+      "topicLink": {
+        "siteName": "Herbal & Uses",
+        "buttonLabel": "Full Uses & Ethnobotany article on Bachelor Button",
+        "url": "https://uses.plantipedia.org/species/bachelor-button",
+        "live": false,
+        "summary": "Cultural history, horticultural roles, documented traditional uses, and practical safety guidance for Bachelor Button."
+      }
+    },
+    {
+      "id": "cultivation",
+      "heading": "Cultivation and care",
+      "paragraphs": [
+        "Centaurea cyanus was found to produce volatiles attracting Microplitis mediator, which is a major parasitoid of the cabbage moth (Mamestra brassicae), which is the most important pest of cabbage (Brassica oleracea) in central Europe. Planting Centaurea cyanus in cabbage fields as a companion plant was thus suggested as an alternative to the widespread use of insecticides to control Mamestra brassicae. Field experiments showed that planting Centaurea cyanus in cabbage fields at a density of 1 plant / m2 can result in a significant increase in parasitation of Mamestra brassicae larvae, predation of Mamestra brassicae eggs (e.g. by carabid beetles or spiders) and ultimately cabbage yield.",
+        "Several cultivars of Centaurea cyanus with varying pastel colours, including pink and purple, have been selected for ornamental purposes. The species is also grown for the cut flower industry in Canada for use by florists. Doubled blue cultivars (such as 'Blue Boy' or 'Blue Diadem') are most commonly used for this purpose, but white, pink, lavender and black (actually a very dark maroon) cultivars are also used, albeit to a lesser extent."
+      ],
+      "bullets": [
+        "In general, Centaurea cyanus is not very susceptible to pests and plant diseases.",
+        "However, it may be affected by stem rot and stem rust if grown too tightly or by powdery mildew.",
+        "Furthermore, aphids and leafhoppers can cause relevant damage to Centaurea cyanus.",
+        "Deadheading will encourage the plant to produce more blooms.",
+        "Cornflowers are often used for ornamental purposes and by cutting them, up to their third leaves, they will produce more blooms and grow a bigger stem."
+      ],
+      "topicLink": {
+        "siteName": "Plantipedia Grow",
+        "buttonLabel": "Full Cultivation & Care guide for Bachelor Button",
+        "url": "https://grow.plantipedia.org/species/bachelor-button",
+        "live": false,
+        "summary": "Detailed watering cadence, soil recipes, fertilizer schedules, pruning calendars, and propagation methods for Bachelor Button."
+      }
+    },
+    {
+      "id": "facts",
+      "heading": "Interesting facts",
+      "paragraphs": [],
+      "bullets": [
+        "The genus name, Centaurea, is derived from the Greek κένταυρος (kéntaura) meaning \"centaur\".",
+        "The species name, cyanus, is Botanical Latin also taken from the Ancient Greek κύανος (kúanos) meaning \"dark blue\" as a reference to the color of the flowers.",
+        "The common name bachelor's button is an allusion to the shape of the flowers.",
+        "Originally the bachelor's buttons was applied to the double form of the common buttercup (Ranunculus acris), but it has been applied to various round flowers.",
+        "The name cornflower is often used for this species in particular, but is also used for other weedy species that grow among corn in the sense of any grain crop such as the common corncockle."
+      ]
+    }
+  ],
+  "relatedSlugs": [
+    "dahlia"
+  ]
+}

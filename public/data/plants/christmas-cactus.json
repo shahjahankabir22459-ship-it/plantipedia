@@ -1,0 +1,152 @@
+{
+  "schemaVersion": "2.0",
+  "slug": "christmas-cactus",
+  "legacyId": 440,
+  "status": "published",
+  "inMyGarden": false,
+  "updatedAt": "2027-01-01",
+  "names": {
+    "common": "Christmas Cactus",
+    "scientific": "Schlumbergera truncata",
+    "synonyms": [
+      "Thanksgiving cactus"
+    ]
+  },
+  "classification": {
+    "Kingdom": "Plantae",
+    "Clade": "Eudicots",
+    "Order": "Caryophyllales",
+    "Family": "Cactaceae",
+    "Genus": "Schlumbergera",
+    "Species": "Schlumbergera truncata"
+  },
+  "category": "Succulent Plant",
+  "groups": [
+    "succulents-cacti",
+    "flowering-plants"
+  ],
+  "featured": false,
+  "summary": "Schlumbergera is a small genus of cacti with six to nine species native to the coastal mountains of southeastern Brazil.",
+  "theme": {
+    "accent": "#b45309",
+    "surface": "#fdf4eb",
+    "ink": "#572804"
+  },
+  "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/-_Schlumbergera_trunctata_-.jpg/960px--_Schlumbergera_trunctata_-.jpg",
+  "images": [
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Lidcactus%2C_Schlumbergera_%C3%97buckleyi._14-12-2025._%28actm.%29_02.jpg/960px-Lidcactus%2C_Schlumbergera_%C3%97buckleyi._14-12-2025._%28actm.%29_02.jpg",
+      "alt": "Christmas Cactus (Schlumbergera truncata) — Lidcactus, Schlumbergera ×buckleyi. 14-12-2025. (actm.)",
+      "caption": "Lidcactus, Schlumbergera ×buckleyi. 14-12-2025. (actm.)"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Schlumbergera_06_ies_trimmed.jpg/960px-Schlumbergera_06_ies_trimmed.jpg",
+      "alt": "Christmas Cactus (Schlumbergera truncata) — Schlumbergera 06 ies trimmed",
+      "caption": "Schlumbergera 06 ies trimmed"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Schlumbergera_Buckleyi_Group.jpg/960px-Schlumbergera_Buckleyi_Group.jpg",
+      "alt": "Christmas Cactus (Schlumbergera truncata) — Schlumbergera Buckleyi Group",
+      "caption": "Schlumbergera Buckleyi Group"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Schlumbergera_truncata_Gold_Charm.jpg/960px-Schlumbergera_truncata_Gold_Charm.jpg",
+      "alt": "Christmas Cactus (Schlumbergera truncata) — Schlumbergera truncata Gold Charm",
+      "caption": "Schlumbergera truncata Gold Charm"
+    }
+  ],
+  "quickFacts": {
+    "Family": "Cactaceae",
+    "Plant type": "Succulent plant",
+    "Native range": "Coastal mountains of southeastern Brazil",
+    "Genus": "Schlumbergera",
+    "Scientific name": "Schlumbergera truncata",
+    "Known aliases": "Thanksgiving cactus"
+  },
+  "sections": [
+    {
+      "id": "introduction",
+      "heading": "Introduction",
+      "paragraphs": [
+        "Schlumbergera is a small genus of cacti with six to nine species native to the coastal mountains of southeastern Brazil. These plants grow on trees or rocks in habitats that are generally shady with high humidity, and can be quite different in appearance from their desert-dwelling cousins. Most species of Schlumbergera have stems which resemble leaf-like pads joined one to the other and flowers which appear from areoles at the joints and tips of the stems. Two species have cylindrical stems more similar to other cacti.",
+        "Common names for these cacti generally refer to their flowering season. In the Northern Hemisphere, they are called Christmas cactus, Thanksgiving cactus, crab cactus and holiday cactus. In Brazil, the genus is referred to as Flor de Maio (\"May flower\"), reflecting the period in which they flower in the Southern Hemisphere. Most of the popular houseplants are cultivars of Schlumbergera, rather than species, with flowers in white, pink, yellow, orange, red or purple. The Easter cactus or Whitsun cactus, placed in the genus Rhipsalidopsis, is also called a holiday cactus and has flowers in red, orange, pink and white.",
+        "The cultivars of the Christmas cactus fall into two main groups:"
+      ],
+      "bullets": []
+    },
+    {
+      "id": "description",
+      "heading": "Botanical description",
+      "paragraphs": [
+        "In the wild, Schlumbergera species grow either on trees (epiphytic) or on rocks (epilithic) and can form sizeable shrubs with woody bases; a height of up to 1.2 m (4 ft) has been reported for one species (S. opuntioides). They are leafless, the green stems acting as photosynthetic organs. The stems are composed of segments, which take one of two forms. In most species the segments are strongly flattened (cladodes), being made up of a central core with two (or more rarely three) \"wings\". Special structures characteristic of cacti, called \"areoles\", then occur at the ends of the segments of the stem.",
+        "The flowers either hang downwards and are almost regular (radially symmetrical or actinomorphic) or, as in most species, are held more or less horizontally with the higher side of the flower different from the lower side (radially asymmetrical or zygomorphic). In those species whose flowers are held up, their angle with the horizontal is relatively constant and is characteristic of the species. Each flower has 20–30 tepals. The outer tepals (those closer to the base of the flower) are short and unconnected, and spread out or curve backwards. The inner tepals (those towards the tip of the flower) are longer and in most species become progressively more fused together at the base to form a floral tube.",
+        "In most species, the many stamens are arranged in two series, with the inner stamens being fused at the base to form a short tubular structure and the outer stamens arising from along the floral tube. The style is usually dark red and has a stigma with 6–8 lobes; the style plus stigma is roughly the same length as a stamen. If the flower is fertilized, a fleshy fruit forms, either smooth or with ribs. The brown or black seeds are about 1 mm in diameter."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "classification",
+      "heading": "Scientific classification",
+      "paragraphs": [
+        "Christmas Cactus (Schlumbergera truncata) belongs to the family Cactaceae in the order Caryophyllales. Its scientific classification is listed below.",
+        "The genus is one of a small number belonging to a group of cacti classified as the tribe Rhipsalideae. Species of cacti belonging to this group are quite distinct in appearance and habit from most other cacti since they grow on trees or rocks as epiphytes or lithophytes. Although the species are easy to identify as members of the Rhipsalideae, for many years there was confusion as to how they should be divided into genera. This confusion extended to Schlumbergera, whose complicated taxonomic history has been detailed by McMillan and Horobin. The modern genus Schlumbergera was created by Charles Lemaire in 1858."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "habitat",
+      "heading": "Habitat and distribution",
+      "paragraphs": [
+        "Schlumbergera occurs only in the coastal mountains of south-east Brazil, in the states of São Paulo, Rio de Janeiro, Minas Gerais, and Espírito Santo. Its observed range extends from close to the Tropic of Capricorn northwards to 20°S. I.e. in the southernmost part of the tropics. Plants grow at altitudes from 700 metres (2,300 ft) in the case of S. truncata to 2,780 metres (9,120 ft) in the case of S. microsphaerica, either in the coastal moist forests or in rocky areas. The natural distribution of Schlumbergera species has become confused because European cultivars were deliberately introduced into some areas, including the Serra dos Órgãos National Park, by the Brazilian Agricultural Department, to compensate for over-collecting of wild plants.",
+        "Because of their height and proximity to the Atlantic Ocean, the coastal mountains produce high-altitude moist forests – warm moist air is forced upwards into higher, colder locations where it condenses. Schlumbergera species grow in habitats which are generally relatively cool, shaded and of high humidity. David Hunt describes collecting specimens in conditions of cloud, drizzle and overnight temperatures down to −4 °C (25 °F). Plants are epiphytic or lithophytic, growing on moss-covered tree branches or in rock crevices, often in small pockets of substrate formed from decayed leaves and other vegetation. S. microsphaerica is found at higher altitudes, above 2,200 metres (7,200 ft), in barren rocky habitats, and tolerates higher light levels.",
+        "The flowers of Schlumbergera have adaptations for pollination by hummingbirds: tubular flowers with abundant nectar, and colours towards the red end of the spectrum. Most species require cross-pollination to set seed. The exceptions are S. kautskyi and S. microsphaerica; as noted above, the latter is found at higher altitudes where hummingbirds may be absent or less common.",
+        "The fruits of Schlumbergera do not open spontaneously when ripe, and appear to be adapted for distribution by birds, which eat the seeds and pulp contained in the fruit. Birds have been observed removing seeds which had stuck to their beaks by rubbing them on tree branches, where the seeds might be able to germinate. Segments may also break off from the stems and take root, thus enabling plants to propagate vegetatively."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Atlas",
+        "buttonLabel": "Full Habitat & Distribution guide for Christmas Cactus",
+        "url": "https://atlas.plantipedia.org/species/christmas-cactus",
+        "live": false,
+        "summary": "Native range maps, climate suitability zones, soil ecology, and global distribution history for Christmas Cactus."
+      }
+    },
+    {
+      "id": "cultivation",
+      "heading": "Cultivation and care",
+      "paragraphs": [
+        "When grown as house plants, Schlumbergera cultivars are said to be relatively easy to care for. McMillan and Horobin describe in detail their cultivation in both commercial and domestic conditions. Their specific recommendations include:",
+        "Growing medium: Free-draining, humus-rich, somewhat acid growing media are used for commercial production, such as a mixture of peat or leafmould and an inert material such as grit, sharp sand or polystyrene beads. It is recommended that plants should be grown in relatively small pots; half-height pots are suitable."
+      ],
+      "bullets": [
+        "Watering: They are more tolerant of drought than many house plants, though not as drought tolerant as the desert cactus.",
+        "They can be damaged by both under- and over-watering.",
+        "Keeping the growing medium just moist throughout the year avoids either extreme.",
+        "Light: They can be damaged by exposure to more than small amounts of sunlight.",
+        "Members of the Buckleyi Group, such as the old-fashioned Christmas cactus with pendant flowers, are more tolerant of high light levels than members of the Truncata Group, such as most of the modern cultivars."
+      ],
+      "topicLink": {
+        "siteName": "Plantipedia Grow",
+        "buttonLabel": "Full Cultivation & Care guide for Christmas Cactus",
+        "url": "https://grow.plantipedia.org/species/christmas-cactus",
+        "live": false,
+        "summary": "Detailed watering cadence, soil recipes, fertilizer schedules, pruning calendars, and propagation methods for Christmas Cactus."
+      }
+    },
+    {
+      "id": "facts",
+      "heading": "Interesting facts",
+      "paragraphs": [],
+      "bullets": [
+        "Schlumbergera truncata was in cultivation in Europe by 1818, and S. russelliana was introduced in 1839.",
+        "The two species were deliberately crossed in England by W. Buckley, resulting in the hybrid now called S. × buckleyi, first recorded in 1852.",
+        "Many cultivars were selected seedlings of S. truncata, but at least three S. × buckleyi hybrids were available, of which one, now called S. 'Buckleyi', is thought to be the original Christmas cactus.",
+        "From around the 1950s onwards, breeding resumed in Europe, North America, Australia and New Zealand.",
+        "New plants were produced by crossing among the species and existing cultivars of S. truncata, S. russelliana and the hybrid S. × buckleyi."
+      ]
+    }
+  ],
+  "relatedSlugs": [
+    "aeonium"
+  ]
+}

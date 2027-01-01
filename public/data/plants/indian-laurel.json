@@ -1,0 +1,172 @@
+{
+  "schemaVersion": "2.0",
+  "slug": "indian-laurel",
+  "legacyId": 321,
+  "status": "published",
+  "inMyGarden": false,
+  "updatedAt": "2027-01-01",
+  "names": {
+    "common": "Indian Laurel",
+    "scientific": "Ficus microcarpa",
+    "synonyms": [
+      "Chinese banyan",
+      "curtain fig"
+    ]
+  },
+  "classification": {
+    "Kingdom": "Plantae",
+    "Clade": "Eudicots",
+    "Order": "Rosales",
+    "Family": "Moraceae",
+    "Genus": "Ficus",
+    "Species": "Ficus microcarpa"
+  },
+  "category": "Tree",
+  "groups": [
+    "trees-palms"
+  ],
+  "featured": false,
+  "summary": "Ficus microcarpa, also known as Chinese banyan, Hill's weeping fig, small-fruited fig, Malayan banyan, Indian laurel, or curtain fig, is a species of banyan tree in the family Moraceae.",
+  "theme": {
+    "accent": "#166534",
+    "surface": "#edf7f0",
+    "ink": "#0c3b1e"
+  },
+  "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/Ficus_microcarpa_%288150114011%29.jpg/960px-Ficus_microcarpa_%288150114011%29.jpg",
+  "images": [
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Ficus_microcarpa_-_La_Gomera_01.jpg/960px-Ficus_microcarpa_-_La_Gomera_01.jpg",
+      "alt": "Indian Laurel (Ficus microcarpa) — Ficus microcarpa - La Gomera",
+      "caption": "Ficus microcarpa - La Gomera"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/Ficus_microcarpa_kz3.jpg/960px-Ficus_microcarpa_kz3.jpg",
+      "alt": "Indian Laurel (Ficus microcarpa) — Ficus microcarpa kz3",
+      "caption": "Ficus microcarpa kz3"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Ficus_microcarpa_var._nitida_0zz.jpg/960px-Ficus_microcarpa_var._nitida_0zz.jpg",
+      "alt": "Indian Laurel (Ficus microcarpa) — Ficus microcarpa var. nitida 0zz",
+      "caption": "Ficus microcarpa var. nitida 0zz"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Ficus_microcarpa_var._nitida_2zz.jpg/960px-Ficus_microcarpa_var._nitida_2zz.jpg",
+      "alt": "Indian Laurel (Ficus microcarpa) — Ficus microcarpa var. nitida 2zz",
+      "caption": "Ficus microcarpa var. nitida 2zz"
+    }
+  ],
+  "quickFacts": {
+    "Family": "Moraceae",
+    "Plant type": "Woody tree",
+    "Native range": "Tropical Asia, southern China",
+    "Genus": "Ficus",
+    "Scientific name": "Ficus microcarpa",
+    "Known aliases": "Chinese banyan, curtain fig"
+  },
+  "sections": [
+    {
+      "id": "introduction",
+      "heading": "Introduction",
+      "paragraphs": [
+        "Ficus microcarpa, also known as Chinese banyan, Hill's weeping fig, small-fruited fig, Malayan banyan, Indian laurel, or curtain fig, is a species of banyan tree in the family Moraceae. Its native range is from India to China and Japan, through Southeast Asia and the western Pacific to the state of Queensland in Australia, and it has been introduced to parts of the Americas and the Mediterranean. It was first described in 1782, and is a culturally significant plant in a number of Asian countries."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "description",
+      "heading": "Botanical description",
+      "paragraphs": [
+        "Ficus microcarpa is a large tropical tree that grows to 25 m (82 ft) tall, occasionally to 35 m (115 ft), with innumerable aerial roots descending from the branches that have the capacity to develop into accessory trunks or \"prop roots\". It may initially be epiphytic, lithophytic or terrestrial. The leaves are narrowly to broadly elliptic, measuring up to 12 cm (4.7 in) long by 9 cm (3.5 in) wide. They are glabrous (without hairs) and have 5–9 pairs of main lateral veins either side of the midrib, which form distinct loops within the leaf margin."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "classification",
+      "heading": "Scientific classification",
+      "paragraphs": [
+        "Indian Laurel (Ficus microcarpa) belongs to the family Moraceae in the order Rosales. Its scientific classification is listed below.",
+        "Ficus microcarpa was described in 1782 by Carl Linnaeus the Younger. The species has a considerable number of synonyms. In 1965, E. J. H. Corner described seven varieties (and two forms of Ficus microcarpa var. microcarpa) which were regarded as synonyms under the name of Ficus microcarpa in the latest Flora Malesiana volume."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "habitat",
+      "heading": "Habitat and distribution",
+      "paragraphs": [
+        "Ficus microcarpa is native to tropical Asia, southern China, Taiwan, islands of the Western Pacific and Australia. A tropical and subtropical species, the tree requires a warm climate and a humid atmosphere. It can nevertheless withstand temperatures close to 0 °C. The species occurs mainly at low elevations, and its natural habitats include tropical rainforests, river edges, coasts, swamps and mangroves.",
+        "Ficus microcarpa was widely distributed as an ornamental plant and is one of the most common street trees in warm climates. It has been introduced to a number of countries in the Mediterranean, Central and South America, the Caribbean, and Hawaii, California and Florida in the US.",
+        "In urbanized areas, trees can grow in cracks, walls, buildings and other masonry elements. It seems that the species can tolerate urban pollutants in soil moisture, including sulfur dioxide, lead and cadmium, as well as salt.",
+        "The symbiotic pollinating fig wasp, Eupristina verticillata, was introduced along with F. microcarpa. Such an introduction, however, can be delayed: in Brazil - where specimens of the tree had been used in gardening since the nineteenth century, when it was introduced by the architect Auguste François Marie Glaziou into various public parks of Rio de Janeiro - the appearance of saplings began only during the 1970s. Such saplings are considered to be very aggressive, as they can grow in the walls of buildings, bridges, highways, and other concrete structures."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Atlas",
+        "buttonLabel": "Full Habitat & Distribution guide for Indian Laurel",
+        "url": "https://atlas.plantipedia.org/species/indian-laurel",
+        "live": false,
+        "summary": "Native range maps, climate suitability zones, soil ecology, and global distribution history for Indian Laurel."
+      }
+    },
+    {
+      "id": "ecology",
+      "heading": "Ecology and reproduction",
+      "paragraphs": [
+        "The pollinating fig wasp associated with Ficus microcarpa is Eupristina verticillata. In addition, 19 non-pollinating fig wasp species parasitize Ficus microcarpa figs.",
+        "These fig wasps are from different families, which include those of the Eurytomidae and Pteromalidae families.",
+        "In some parts of its introduced range, it is very attractive to avian wildlife: in São Paulo, Brazil, ten species of birds were listed as feeding on its fruits, especially Turdus rufiventris, Pitangus sulphuratus, Turdus leucomelas, Thraupis sayaca and Celeus flavescens. Its fruit and leaves are also sought after and eaten by the parrot Aratinga leucophthalmus. Although invasive, its hardiness makes it an important species for the attraction of avian wildlife in urban environments."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Origins",
+        "buttonLabel": "Explore Evolution & Ecology of Indian Laurel",
+        "url": "https://shahjahankabir22459-ship-it.github.io/plantipedia-origin/",
+        "live": true,
+        "summary": "Pollination relationships, ecological niches, and the deep evolutionary story connecting Indian Laurel to early plant lineages."
+      }
+    },
+    {
+      "id": "uses",
+      "heading": "Uses and importance",
+      "paragraphs": [
+        "The plant is also used in traditional medicine in India, Malaysia, China and Japan. In Japan, the bark, the aerial roots and dried leaves are traditionally used against pain and fever, while in China the plant is traditionally used among others against the flu, the malaria, bronchitis and rheumatism. The pharmacological properties of Ficus microcarpa include antioxidant activities, antibacterial, anticarcinogen and anti diabetic agents."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Herbal & Uses",
+        "buttonLabel": "Full Uses & Ethnobotany article on Indian Laurel",
+        "url": "https://uses.plantipedia.org/species/indian-laurel",
+        "live": false,
+        "summary": "Cultural history, horticultural roles, documented traditional uses, and practical safety guidance for Indian Laurel."
+      }
+    },
+    {
+      "id": "cultivation",
+      "heading": "Cultivation and care",
+      "paragraphs": [
+        "Ficus microcarpa is cultivated as an ornamental tree for planting in gardens, parks, and in containers as an indoor plant and bonsai specimen. In Southeast Asia, it is cultivated as a shade tree because of its dense foliage. Its ability to produce discards also makes it easy to drive in hedge or bush.",
+        "As a tropical and subtropical tree, it is suitable for temperatures above 20 °C all year long, which explains why it is generally sold as a houseplant. It can, however, withstand relatively low temperatures, suffering damage only below 0 °C. High humidity (70% - 100%) is preferable and seems to favor the development of aerial roots. The species can be propagated easily by cuttings, either in water or directly in a substrate of sand or potting soil."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Grow",
+        "buttonLabel": "Full Cultivation & Care guide for Indian Laurel",
+        "url": "https://grow.plantipedia.org/species/indian-laurel",
+        "live": false,
+        "summary": "Detailed watering cadence, soil recipes, fertilizer schedules, pruning calendars, and propagation methods for Indian Laurel."
+      }
+    },
+    {
+      "id": "facts",
+      "heading": "Interesting facts",
+      "paragraphs": [],
+      "bullets": [
+        "In Southeast Asia, F. microcarpa, among other species, is thought to be home to spirits, such as Pontianak (folklore).",
+        "In China, large fig trees can be associated with beneficial spirits and vital energy (\"Qi\").",
+        "In Singapore, some trees are associated with places of worship among Buddhists and Taoists."
+      ]
+    }
+  ],
+  "relatedSlugs": [
+    "bismarck-palm"
+  ]
+}

@@ -1,0 +1,179 @@
+{
+  "schemaVersion": "2.0",
+  "slug": "linden",
+  "legacyId": 326,
+  "status": "published",
+  "inMyGarden": false,
+  "updatedAt": "2027-01-01",
+  "names": {
+    "common": "Linden",
+    "scientific": "Tilia cordata",
+    "synonyms": [
+      "small-leaved lime",
+      "basswood"
+    ]
+  },
+  "classification": {
+    "Kingdom": "Plantae",
+    "Clade": "Eudicots",
+    "Order": "Malvales",
+    "Family": "Malvaceae",
+    "Genus": "Tilia",
+    "Species": "Tilia cordata"
+  },
+  "category": "Tree",
+  "groups": [
+    "trees-palms"
+  ],
+  "featured": false,
+  "summary": "Tilia cordata, the small-leaved lime or small-leaved linden, is an Eurasian species of tree in the family Malvaceae. Its other common names include little-leaf or littleleaf linden, or traditionally in Southeast England, pry or pry tree.",
+  "theme": {
+    "accent": "#166534",
+    "surface": "#edf7f0",
+    "ink": "#0c3b1e"
+  },
+  "heroImage": "https://upload.wikimedia.org/wikipedia/commons/5/52/Tilia-cordata2.JPG",
+  "images": [
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Bombus_hypnorum_-_Tilia_cordata_-_Keila.jpg/960px-Bombus_hypnorum_-_Tilia_cordata_-_Keila.jpg",
+      "alt": "Linden (Tilia cordata) — Bombus hypnorum - Tilia cordata - Keila",
+      "caption": "Bombus hypnorum - Tilia cordata - Keila"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Tilia_cordata%2C_Small-leaved_Lime%2C_Cowlairs%2C_Glasgow.jpg/960px-Tilia_cordata%2C_Small-leaved_Lime%2C_Cowlairs%2C_Glasgow.jpg",
+      "alt": "Linden (Tilia cordata) — Tilia cordata, Small-leaved Lime, Cowlairs, Glasgow",
+      "caption": "Tilia cordata, Small-leaved Lime, Cowlairs, Glasgow"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Tilia_cordata_MHNT.BOT.2004.0.780.jpg/960px-Tilia_cordata_MHNT.BOT.2004.0.780.jpg",
+      "alt": "Linden (Tilia cordata) — Tilia cordata MHNT.BOT.2004.0.780",
+      "caption": "Tilia cordata MHNT.BOT.2004.0.780"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Tilia_cordata_pollen.jpg/960px-Tilia_cordata_pollen.jpg",
+      "alt": "Linden (Tilia cordata) — Tilia cordata pollen",
+      "caption": "Tilia cordata pollen"
+    }
+  ],
+  "quickFacts": {
+    "Family": "Malvaceae",
+    "Plant type": "Woody tree",
+    "Genus": "Tilia",
+    "Scientific name": "Tilia cordata",
+    "Known aliases": "small-leaved lime, basswood"
+  },
+  "sections": [
+    {
+      "id": "introduction",
+      "heading": "Introduction",
+      "paragraphs": [
+        "Tilia cordata, the small-leaved lime or small-leaved linden, is an Eurasian species of tree in the family Malvaceae. Its other common names include little-leaf or littleleaf linden, or traditionally in Southeast England, pry or pry tree."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "description",
+      "heading": "Botanical description",
+      "paragraphs": [
+        "Tilia cordata is a deciduous tree growing to 30 metres (98 feet) tall and about 12 m (39 ft) wide, with a trunk up to 1 m (3 ft) diameter. The largest known trunk circumference was a specimen in Närke, Sweden, that measured 8.35 m (27.4 ft) circumference at chest height. Some lime trees in Germany are said to be over 1,000 years old. The bark is smooth and grayish when young, and firm with vertical ridges and horizontal fissures when older. The crown is rounded in a formal oval to pyramidal shape. Branching is upright and increases in density with age.",
+        "The leaves are alternately arranged, rounded to triangular-ovate (often heart-shaped), 3–8 centimetres (1+1⁄4–3+1⁄4 inches) long and broad, mostly hairless (unlike the related T. platyphyllos) except for small tufts of brown hair in the leaf vein axils. The buds are alternate, pointed egg-shaped, and have red scales. It has no terminal bud.",
+        "The small, yellow-green, hermaphrodite flowers are produced in clusters of 5 to 11 in early summer with a leafy yellow-green subtending bract, and have a rich, heavy scent; the trees are much visited by bees, the erect flowers of which being held above the bract. The flower arrangements of T. cordata are distinct from those of the common lime (Tilia × europaea), where the flowers are held beneath the bract. The fruit is a dry, nut-like drupe, up to 7 millimetres (1⁄4 in) long by 4 mm broad, containing one or two brown seeds (infertile fruits are globose), downy at first, becoming smooth at maturity, and (unlike T. platyphyllos, T. × europaea) not ribbed, but very thin and easily cracked open.",
+        "The white, finely grained wood is not a structurally strong material, but a classic choice for refined woodcarvings such as those by Grinling Gibbons for ornate altarpieces, and the Veit Stoss altarpiece in Kraków, southern Poland. Linden wood was the prime choice for the carvings in St. Paul's Cathedral, Windsor Castle, and Chatsworth House. It is also commonly used for lightweight projects such as carved spoons, light furniture, bee hives, and honeycomb frames."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "classification",
+      "heading": "Scientific classification",
+      "paragraphs": [
+        "Linden (Tilia cordata) belongs to the family Malvaceae in the order Malvales. Its scientific classification is listed below."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "habitat",
+      "heading": "Habitat and distribution",
+      "paragraphs": [
+        "The species' range extends from Britain and Scandinavia through mainland Europe to the Caucasus and West Asia. In the south of its range, it is restricted to high elevations."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Atlas",
+        "buttonLabel": "Full Habitat & Distribution guide for Linden",
+        "url": "https://atlas.plantipedia.org/species/linden",
+        "live": false,
+        "summary": "Native range maps, climate suitability zones, soil ecology, and global distribution history for Linden."
+      }
+    },
+    {
+      "id": "ecology",
+      "heading": "Ecology and reproduction",
+      "paragraphs": [
+        "Tilia cordata survives best in a soil pH range of 5.0 to 8.0 and does not do well in soils with high salinity. The tree favours loamy soil, but can also be found on sandy, infertile soils. It prefers moist, well-drained soil and is only moderately drought tolerant. The tree is hardy to USDA hardiness zones 3–7 and the dormant shoots can resist winter frost temperatures as low as −34 °C (−29 °F).",
+        "In Britain, T. cordata is considered an indicator of ancient woodland and is becoming increasingly rare. Owing to its rarity, a number of woods have been given site of special scientific interest status. Cocklode Wood, part of the Bardney Limewoods in Lincolnshire, is the best surviving spread of medieval small-leaved limes in England. A similar site is Shrawley Wood in Worcestershire.",
+        "Trees in northern England were found to have established when the climate was warmer and have adapted to the cooling climate. Paleobotanical analysis of tree pollen preserved in peat deposits demonstrates that T. cordata was present as a woodland tree in the southern Lake District c. 3100 BC. In spite of the late migration of T. cordata into the Lake District, pollen diagrams from many sites show rapid expansion, so that within a few centuries, it had become plentiful and even locally dominant in the southern valleys. Maximum values for Tilia from all pollen diagrams available for the north of England show a conspicuous concentration of high values in the southern Lake District."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Origins",
+        "buttonLabel": "Explore Evolution & Ecology of Linden",
+        "url": "https://shahjahankabir22459-ship-it.github.io/plantipedia-origin/",
+        "live": true,
+        "summary": "Pollination relationships, ecological niches, and the deep evolutionary story connecting Linden to early plant lineages."
+      }
+    },
+    {
+      "id": "uses",
+      "heading": "Uses and importance",
+      "paragraphs": [
+        "The young leaves can be eaten as a salad vegetable. Cattle often graze upon them.",
+        "In Central, Southern, and Western Europe, linden flowers are a traditional herbal remedy made into an herbal tea (tisane) called lime tea or linden tea in Britain, tilleul in France, and tila in Spain."
+      ],
+      "bullets": [
+        "A monofloral honey is produced by bees using the trees and is widely used all over Europe.",
+        "It is said to be nutritious and to have medicinal qualities.",
+        "The fibrous inner bark is used to make items ranging from baskets to rope and paper."
+      ],
+      "topicLink": {
+        "siteName": "Herbal & Uses",
+        "buttonLabel": "Full Uses & Ethnobotany article on Linden",
+        "url": "https://uses.plantipedia.org/species/linden",
+        "live": false,
+        "summary": "Cultural history, horticultural roles, documented traditional uses, and practical safety guidance for Linden."
+      }
+    },
+    {
+      "id": "cultivation",
+      "heading": "Cultivation and care",
+      "paragraphs": [
+        "The tree is fairly disease-resistant, though a common problem is leaf scorch where planted on dry soils, but leaf scorch is not a long-term problem, as the leaves are lost in the autumn. Pests include Japanese beetles, aphids (producing honeydew), lace bugs, linden jewel beetles, and various species of moths, such as Lymantria dispar dispar (gypsy moth). This moth is one of the top 100 invasive species in North America, introduced by Étienne Léopold Trouvelot, and citizens are encouraged to remove gypsy moth egg masses and cocoons from tree bark to help prevent the spread of this species.",
+        "Tilia cordata is widely grown as an ornamental tree. It was much planted to form avenues in 17th- and early 18th-century landscape planning. A famous example is Unter den Linden in Berlin. It is also widely cultivated in North America as a substitute for the native T. americana (American linden or basswood) which has a larger leaf, coarser in texture; there, it has been renamed \"little-leaf linden\". It is popular as a shade tree with its dense canopy, as an ornamental tree with its architectural shape, and as a street tree."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Grow",
+        "buttonLabel": "Full Cultivation & Care guide for Linden",
+        "url": "https://grow.plantipedia.org/species/linden",
+        "live": false,
+        "summary": "Detailed watering cadence, soil recipes, fertilizer schedules, pruning calendars, and propagation methods for Linden."
+      }
+    },
+    {
+      "id": "facts",
+      "heading": "Interesting facts",
+      "paragraphs": [],
+      "bullets": [
+        "'Corinthian' ('Corzam') – dense, uniform limb spacing creates a compact, pyramidal, formal shape; darker and smaller leaves; resistant to Japanese beetles.",
+        "'Greenspire' – the most common, a cross between the cultivar 'Euclid' and a selection from the Boston Parks, broadly used as a street tree, survives better under difficult conditions, overall a good looking, quick growing tree.",
+        "'June Bride' – significantly pyramidal habit, evenly spaced branches around a very straight central leader, glossier leaves, and 3 to 4 times as many flowers.",
+        "'Winter Orange' – rich red-orange-brown stems with reddish buds, can be cut back to grow long shoot extensions.",
+        "It has gained the Royal Horticultural Society's Award of Garden Merit."
+      ]
+    }
+  ],
+  "relatedSlugs": [
+    "oak",
+    "rain-tree",
+    "teak"
+  ]
+}

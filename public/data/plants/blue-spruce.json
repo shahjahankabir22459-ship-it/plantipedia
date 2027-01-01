@@ -1,0 +1,183 @@
+{
+  "schemaVersion": "2.0",
+  "slug": "blue-spruce",
+  "legacyId": 295,
+  "status": "published",
+  "inMyGarden": false,
+  "updatedAt": "2027-01-01",
+  "names": {
+    "common": "Blue Spruce",
+    "scientific": "Picea pungens",
+    "synonyms": [
+      "Colorado blue spruce"
+    ]
+  },
+  "classification": {
+    "Kingdom": "Plantae",
+    "Clade": "Gymnosperms",
+    "Order": "Pinales",
+    "Family": "Pinaceae",
+    "Genus": "Picea",
+    "Species": "Picea pungens"
+  },
+  "category": "Tree",
+  "groups": [
+    "trees-palms"
+  ],
+  "featured": false,
+  "summary": "The blue spruce (Picea pungens), also commonly known as Colorado spruce or Colorado blue spruce, is a species of spruce tree native to North America in Arizona, Colorado, Idaho, New Mexico, Utah and Wyoming.",
+  "theme": {
+    "accent": "#166534",
+    "surface": "#edf7f0",
+    "ink": "#0c3b1e"
+  },
+  "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/2015-05-18_13_01_32_Blue_Spruce_new_growth_along_Terrace_Boulevard_in_Ewing%2C_New_Jersey.jpg/960px-2015-05-18_13_01_32_Blue_Spruce_new_growth_along_Terrace_Boulevard_in_Ewing%2C_New_Jersey.jpg",
+  "images": [
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Picea_pungens_%27Glauca_globosa%27_in_Autumn.JPG/960px-Picea_pungens_%27Glauca_globosa%27_in_Autumn.JPG",
+      "alt": "Blue Spruce (Picea pungens) — Picea pungens 'Glauca globosa' in Autumn",
+      "caption": "Picea pungens 'Glauca globosa' in Autumn"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Picea_pungens_%27Koster%27_Lappen_nursery.jpg/960px-Picea_pungens_%27Koster%27_Lappen_nursery.jpg",
+      "alt": "Blue Spruce (Picea pungens) — Picea pungens 'Koster' Lappen nursery",
+      "caption": "Picea pungens 'Koster' Lappen nursery"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Picea_pungens_Globosa2.jpg/960px-Picea_pungens_Globosa2.jpg",
+      "alt": "Blue Spruce (Picea pungens) — Picea pungens Globosa2",
+      "caption": "Picea pungens Globosa2"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/Picea_pungens_foliage_Pecos_Wilderness.jpg/960px-Picea_pungens_foliage_Pecos_Wilderness.jpg",
+      "alt": "Blue Spruce (Picea pungens) — Picea pungens foliage Pecos Wilderness",
+      "caption": "Picea pungens foliage Pecos Wilderness"
+    }
+  ],
+  "quickFacts": {
+    "Family": "Pinaceae",
+    "Plant type": "Woody tree",
+    "Native range": "North America in Arizona, Colorado",
+    "Genus": "Picea",
+    "Scientific name": "Picea pungens",
+    "Known aliases": "Colorado blue spruce"
+  },
+  "sections": [
+    {
+      "id": "introduction",
+      "heading": "Introduction",
+      "paragraphs": [
+        "The blue spruce (Picea pungens), also commonly known as Colorado spruce or Colorado blue spruce, is a species of spruce tree native to North America in Arizona, Colorado, Idaho, New Mexico, Utah and Wyoming. It is noted for its often strongly glaucous blue-green needles, and has therefore been used as an ornamental tree in many places far beyond its native range."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "description",
+      "heading": "Botanical description",
+      "paragraphs": [
+        "In the wild, Picea pungens grows to as much as 50 meters (164 ft) in height, but more typically 30 m (98 ft) tall. When planted in parks and gardens it most often grows 9 to 18 m (30 to 60 ft) tall with a spread of 3 to 6 m (10 to 20 ft). It has scaly gray-brown bark with a slight amount of a cinnamon-red undertone on its trunk, not as rough as an Engelmann spruce. On older trees the trunk bark becomes deeply furrowed and scaly. The trunk diameter may reach as much as 1.5 m (4.9 ft). The root system is of the blue spruce is dense and compact, lacking a taproot.",
+        "Blue spruce is a conifer with a conical crown when young, but more open and irregular in shape as it becomes older. The stout branches grow out horizontally in well defined whorls, but lower branches droop downwards as trees age. Young twigs never hang downwards and are yellow-brown in color.",
+        "The narrow, needle-like, evergreen leaves are quite sharply pointed and may be dull green, blue, or pale white. The white or blue glaucous color is caused by surface waxes on the needles, is most visible on newly emerging foliage, and fades towards summer. In the wild stands of trees tend to have similar coloration. Each of the needles is four sided with stomata on every side, stiff, and 1.6–3 centimeters (3⁄4–1+1⁄4 in) long. The needles are attached radially to their shoots, but curve upward. The leaf buds are golden brown and cone shaped. The buds may be 6 to 12 millimeters (1⁄4 to 1⁄2 in) in size and the tip may either be blunt or pointed.",
+        "The pollen producing cones, more properly strobili, develop throughout the crown of blue spruce trees, but are more common in the upper half of the crown. Pollen cones are mainly yellow with a touch of red and average 1.5 cm (1⁄2 in) long. The seed cones begin growing in May or June and release their mature seeds in the autumn of the same year in which they start to grow. When young they are purple-brown in color. When fully mature they are light brown, longer than they are wide, circular in cross section with thin, papery scales and can be curved or straight."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "classification",
+      "heading": "Scientific classification",
+      "paragraphs": [
+        "Blue Spruce (Picea pungens) belongs to the family Pinaceae in the order Pinales. Its scientific classification is listed below.",
+        "Picea pungens was given its first valid scientific description by George Engelmann in 1879. He had previously named it Abies menziesii in 1862 and later as Picea menziesii in 1863, but both those names had already been used making them illegitimate names. The specimens of the tree used to describe it were collected by Charles Christopher Parry on Pikes Peak, also in 1862."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "habitat",
+      "heading": "Habitat and distribution",
+      "paragraphs": [
+        "Blue spruce generally exists on gentle uplands and sub irrigated slopes, in well-watered tributary drainage, extending down intermittent streams, and on lower northerly slopes.",
+        "Blue spruce is considered as a pioneer tree species in moist soil in Utah.",
+        "The native range of the blue spruce is largely in the Central and Southern Rocky Mountains and moist mountain valleys and canyons to the west. In New Mexico it only grows naturally in the higher mountain ranges of the state such as the Sandia–Manzano Mountains, Sangre de Cristo Mountains, Jemez Mountains, and San Juan Mountains, as well as on Sierra Blanca Peak to the south. In Arizona the range is even more limited, growing in just Coconino and Apache counties. In Apache County it is found in the White Mountains in central eastern Arizona and the Lukachukai Mountains in the northeastern corner of the state. In Coconino County they only grow on the Kaibab Plateau.",
+        "The blue spruce has only very rarely become naturalized outside of its native range and is not considered an invasive species. In North America has escaped from cultivation in the states of Minnesota, Maryland, Pennsylvania, New York, and Maine as well as in the Canadian provinces of Ontario and Nova Scotia, and it is considered naturalized in New York and New England. In Europe it has been found outside cultivation in many areas including Iceland, on Great Britain, in Norway, and Sweden. It is also known from France, Belgium, Germany, Switzerland, Italy, and Austria."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Atlas",
+        "buttonLabel": "Full Habitat & Distribution guide for Blue Spruce",
+        "url": "https://atlas.plantipedia.org/species/blue-spruce",
+        "live": false,
+        "summary": "Native range maps, climate suitability zones, soil ecology, and global distribution history for Blue Spruce."
+      }
+    },
+    {
+      "id": "ecology",
+      "heading": "Ecology and reproduction",
+      "paragraphs": [
+        "Blue Spruce occurs at high elevations, 1,830 to 2,740 meters (6,000 to 8,990 ft) in the forests of the South Central Rockies and 2,130 to 3,050 meters (6,990 to 10,010 ft) in the Southern Rocky Mountains. It grows in mesic montane conifer forests, often associating with Rocky Mountain Douglas-fir, ponderosa pine, or white fir. It has a riparian affinity, preferring moist soils such as those along streams or at the edges of wet meadows. The Douglas-fir or ponderosa pine only become associated with streams at lower, warmer elevations. It also may be found alongside the quaking aspen (Populus tremuloides) in the high mountain habitats of desert ranges in the Intermountain West.",
+        "Blue spruce usually grows in cool and humid climatic zones where the annual precipitation mainly occurs in the summer. Blue spruce is generally considered to grow best with abundant moisture. Nevertheless, this species can withstand drought better than any other spruce. It can withstand extremely low temperatures (-40 degrees C) as well. Furthermore, this species is more resistant to frost damage compared to other associated species."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Origins",
+        "buttonLabel": "Explore Evolution & Ecology of Blue Spruce",
+        "url": "https://shahjahankabir22459-ship-it.github.io/plantipedia-origin/",
+        "live": true,
+        "summary": "Pollination relationships, ecological niches, and the deep evolutionary story connecting Blue Spruce to early plant lineages."
+      }
+    },
+    {
+      "id": "uses",
+      "heading": "Uses and importance",
+      "paragraphs": [
+        "The phytochemistry of the blue spruce is relatively little studied. The ripe seeds have a 1.17% yield of essential oils while the cones produce only 0.38% when steam distilled for four hours. The main component, over 40%, of the essential oils is limonene with β-Pinene and α-Pinene the next most significant."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Herbal & Uses",
+        "buttonLabel": "Full Uses & Ethnobotany article on Blue Spruce",
+        "url": "https://uses.plantipedia.org/species/blue-spruce",
+        "live": false,
+        "summary": "Cultural history, horticultural roles, documented traditional uses, and practical safety guidance for Blue Spruce."
+      }
+    },
+    {
+      "id": "cultivation",
+      "heading": "Cultivation and care",
+      "paragraphs": [
+        "The blue spruce is attacked by two species of Adelges, an aphid-like insect that causes galls to form. Nymphs of the pineapple gall adelgid form galls at the base of twigs which resemble miniature pineapples and those of the Cooley's spruce gall adelgid cause cone-shaped galls at the tips of branches. The larva of the spruce budworm eat the buds and growing shoots while the spruce needle miner hollows out the needles and makes them coalesce in a webbed mass. An elongated white scale insect, the pine needle scale feeds on the needles causing fluffy white patches on the twigs and aphids also suck sap from the needles and may cause them to fall and possibly dieback.",
+        "The blue spruce is susceptible to several needle casting diseases which cause the needles to turn yellow, mottled or brown before they fall off. Various rust diseases also affect the tree causing yellowing of the needles as well as needle fall. Canker caused by Cytospora attacks one of the lower branches first and progressively makes its way higher up the tree. The first symptom is the needles turning reddish-brown and falling off. Meanwhile, patches of white resin appear on the bark and the branch eventually dies."
+      ],
+      "bullets": [
+        "In Britain and central Europe ornamental blue spruces are damaged by the spruce aphid (Elatobium abietinum), particularly after mild winters.",
+        "This species has become established in North America since 1915 and in the southwestern United States since 1976.",
+        "In the southwest it attacks wild populations of Engelmann spruce and the blue spruce, though with a somewhat lower severity.",
+        "Heavily infested trees will lose their needles or die for up to three years after being damaged.",
+        "It is also relatively intolerant of light pollution and when planted near street lights or other outdoor lighting its preparation for winter can be delayed and parts of the tree may be damaged."
+      ],
+      "topicLink": {
+        "siteName": "Plantipedia Grow",
+        "buttonLabel": "Full Cultivation & Care guide for Blue Spruce",
+        "url": "https://grow.plantipedia.org/species/blue-spruce",
+        "live": false,
+        "summary": "Detailed watering cadence, soil recipes, fertilizer schedules, pruning calendars, and propagation methods for Blue Spruce."
+      }
+    },
+    {
+      "id": "facts",
+      "heading": "Interesting facts",
+      "paragraphs": [],
+      "bullets": [
+        "Picea, the genus name, is thought to come from the Latin word pix meaning \"pitch\", a reference to the typical sticky resin in spruce bark.",
+        "The specific epithet pungens means \"sharply pointed\", referring to the leaves.",
+        "The most frequently used common name in English is blue spruce.",
+        "It was first used for other trees in 1817 and is still used for any spruce tree with a glaucous blue color to their needles, but most frequently meaning Picea pungens.",
+        "Though this is the most common name, in the wild only part of the population has the waxy blue-gray coating for which the tree is named."
+      ]
+    }
+  ],
+  "relatedSlugs": [
+    "teak",
+    "douglas-fir",
+    "peepal"
+  ]
+}

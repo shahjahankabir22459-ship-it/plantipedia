@@ -1,0 +1,154 @@
+{
+  "schemaVersion": "2.0",
+  "slug": "strawberry",
+  "legacyId": 277,
+  "status": "published",
+  "inMyGarden": false,
+  "updatedAt": "2027-01-01",
+  "names": {
+    "common": "Strawberry",
+    "scientific": "Fragaria × ananassa",
+    "synonyms": [
+      "garden strawberry"
+    ]
+  },
+  "classification": {
+    "Kingdom": "Plantae",
+    "Clade": "Eudicots",
+    "Order": "Rosales",
+    "Family": "Rosaceae",
+    "Genus": "Fragaria",
+    "Species": "Fragaria × ananassa"
+  },
+  "category": "Fruit Plant",
+  "groups": [
+    "fruit-plants"
+  ],
+  "featured": false,
+  "summary": "The garden strawberry (or simply strawberry; Fragaria × ananassa) is a widely grown hybrid plant cultivated worldwide for its fruit. The genus Fragaria, the strawberries, is in the rose family, Rosaceae.",
+  "theme": {
+    "accent": "#c26b0c",
+    "surface": "#fef5e8",
+    "ink": "#5c2f05"
+  },
+  "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Bosch%2C_Hieronymus_-_The_Garden_of_Earthly_Delights%2C_central_panel_-_Detai_Man_eating_a_strawberry%2C_Man_eating_a_cherry%2C_and_a_man_bending_over_a_fictional_fruit.jpg/960px-thumbnail.jpg",
+  "images": [
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/Flower_of_Fragaria_%C3%97_ananassa.JPG/960px-Flower_of_Fragaria_%C3%97_ananassa.JPG",
+      "alt": "Strawberry (Fragaria × ananassa) — Flower of Fragaria × ananassa",
+      "caption": "Flower of Fragaria × ananassa"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Fragaria_moschata_detail.JPG/960px-Fragaria_moschata_detail.JPG",
+      "alt": "Strawberry (Fragaria × ananassa) — Fragaria moschata detail",
+      "caption": "Fragaria moschata detail"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Fragaria_orientalis_42864136.jpg/960px-Fragaria_orientalis_42864136.jpg",
+      "alt": "Strawberry (Fragaria × ananassa) — Fragaria orientalis",
+      "caption": "Fragaria orientalis"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/Fragaria_vesca_-_metsmaasikas.jpg/960px-Fragaria_vesca_-_metsmaasikas.jpg",
+      "alt": "Strawberry (Fragaria × ananassa) — Fragaria vesca - metsmaasikas",
+      "caption": "Fragaria vesca - metsmaasikas"
+    }
+  ],
+  "quickFacts": {
+    "Family": "Rosaceae",
+    "Plant type": "Fruit-bearing plant",
+    "Genus": "Fragaria",
+    "Scientific name": "Fragaria × ananassa",
+    "Known aliases": "garden strawberry"
+  },
+  "sections": [
+    {
+      "id": "introduction",
+      "heading": "Introduction",
+      "paragraphs": [
+        "The garden strawberry (or simply strawberry; Fragaria × ananassa) is a widely grown hybrid plant cultivated worldwide for its fruit. The genus Fragaria, the strawberries, is in the rose family, Rosaceae. The fruit is appreciated for its aroma, bright red colour, juicy texture, and sweetness. It is eaten either fresh or in prepared foods such as jam, ice cream, and chocolates. Artificial strawberry flavourings and aromas are widely used in commercial products. Botanically, the strawberry is not a berry, but an aggregate accessory fruit. Each apparent 'seed' on the outside of the strawberry is actually an achene, a botanical fruit with a seed inside it.",
+        "The garden strawberry was first bred in Brittany, France, in the 1750s via a cross of F. virginiana from eastern North America and F. chiloensis, which was brought from Chile by Amédée-François Frézier in 1714. Cultivars of F. × ananassa have replaced the musk strawberry F. moschata in commercial production. In 2024, world production of strawberries exceeded ten million tons, led by China with 38% of the total.",
+        "Strawberries have appeared in literature and art from Roman times; Virgil wrote about the snake lurking beneath the strawberry, an image reinterpreted by later writers including Shakespeare. Strawberries appear in Italian, Flemish, and German paintings, including Hieronymus Bosch's The Garden of Earthly Delights. It has been understood to symbolise the ephemerality of earthly joys or the benefit that blessed souls get from religion, or to allegorise death and resurrection. By the late 20th century, its meaning had shifted: it symbolised female sexuality."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "description",
+      "heading": "Botanical description",
+      "paragraphs": [
+        "In culinary terms, a strawberry is an edible fruit. From a botanical point of view, it is not a berry but an aggregate accessory fruit, because the fleshy part is derived from the receptacle. Each apparent seed on the outside of the strawberry is actually an achene, a botanical fruit with a seed inside it."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "classification",
+      "heading": "Scientific classification",
+      "paragraphs": [
+        "Strawberry (Fragaria × ananassa) belongs to the family Rosaceae in the order Rosales. Its scientific classification is listed below.",
+        "In Europe, until the 17th century cultivated plants were obtained by transplanting strawberries from the forests; the plants were propagated asexually by pegging down the runners, allowing them to root, and then separating the new plants. F. virginiana, the Virginia strawberry, was brought to Europe from eastern North America; F. chiloensis, the Chilean strawberry, was brought from Chile by Amédée-François Frézier in 1714. At first introduction to Europe, the Chilean strawberry plants grew vigorously, but produced no fruit. French gardeners in Brittany in the 1750s noticed that the Chilean plants bore only female flowers. They planted the wild woodland strawberry F. vesca among the Chilean plants to provide pollen."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "uses",
+      "heading": "Uses and importance",
+      "paragraphs": [
+        "Raw strawberries are 91% water, 8% carbohydrates, 1% protein, and contain negligible fat (table). A reference amount of 100 grams (3.5 oz) supplies 33 kilocalories, is a rich source of vitamin C (65% of the Daily Value, DV), and a good source of manganese (17% DV), with no other micronutrients in significant content (table). Strawberries contain a modest amount of essential unsaturated fatty acids in the achene (seed) oil.",
+        "Garden strawberries contain diverse phytochemicals, including the dimeric ellagitannin agrimoniin, which is an isomer of sanguiin H-6. Other polyphenols present include flavonoids, such as anthocyanins, flavanols, flavonols and phenolic acids, such as hydroxybenzoic acid and hydroxycinnamic acid. Although achenes comprise only about 1% of the total fresh weight of a strawberry, they contribute 11% of all polyphenols in the whole fruit; achene phytochemicals include ellagic acid, ellagic acid glycosides, and ellagitannins."
+      ],
+      "bullets": [
+        "Pelargonidin-3-glucoside is the major anthocyanin pigment in strawberries, giving them their red colour, with cyanidin-3-glucoside in smaller amounts.",
+        "Strawberries also contain purple minor pigments, such as dimeric anthocyanins.",
+        "In 2024, world production of strawberries was 10.7 million tonnes, led by China with 38% of the total and the United States as a secondary producer (table).",
+        "Strawberries were eaten fresh with cream in the time of Thomas Wolsey in the court of King Henry VIII.",
+        "Strawberries can be frozen or made into jam or preserves, as well as dried and used in prepared foods, such as cereal bars."
+      ],
+      "topicLink": {
+        "siteName": "Herbal & Uses",
+        "buttonLabel": "Full Uses & Ethnobotany article on Strawberry",
+        "url": "https://uses.plantipedia.org/species/strawberry",
+        "live": false,
+        "summary": "Cultural history, horticultural roles, documented traditional uses, and practical safety guidance for Strawberry."
+      }
+    },
+    {
+      "id": "cultivation",
+      "heading": "Cultivation and care",
+      "paragraphs": [
+        "For commercial production, plants can be propagated from bare root plants or plugs. One method of cultivation uses annual plasticulture; another is a perennial system of matted rows or mounds which has been used in cold growing regions for many years. In some areas, greenhouses are used; in principle they can provide strawberries during the off season for field crops.",
+        "In the plasticulture system, raised beds are covered with plastic to prevent weed growth and erosion. Plants are planted through holes punched in this covering. Irrigation tubing can be run underneath if necessary."
+      ],
+      "bullets": [
+        "Another method uses a compost sock.",
+        "Plants grown in compost socks have been shown to produce significantly more flavonoids, anthocyanins, fructose, glucose, sucrose, malic acid, and citric acid than fruit produced in the black plastic mulch or matted row systems.",
+        "An earlier study by the United States Department of Agriculture confirms the value of compost.",
+        "Strawberries may be propagated by seed.",
+        "Strawberries can be grown indoors in pots."
+      ],
+      "topicLink": {
+        "siteName": "Plantipedia Grow",
+        "buttonLabel": "Full Cultivation & Care guide for Strawberry",
+        "url": "https://grow.plantipedia.org/species/strawberry",
+        "live": false,
+        "summary": "Detailed watering cadence, soil recipes, fertilizer schedules, pruning calendars, and propagation methods for Strawberry."
+      }
+    },
+    {
+      "id": "facts",
+      "heading": "Interesting facts",
+      "paragraphs": [],
+      "bullets": [
+        "Strawberries are often grouped according to their flowering habit.",
+        "Strawberries occur in three basic flowering habits: short-day, long-day, and day-neutral.",
+        "These describe the day-length sensitivity of the plant and the type of photoperiod that induces flower formation.",
+        "Day-neutral cultivars produce flowers regardless of the photoperiod.",
+        "Strawberry cultivars vary widely in attributes such as disease resistance, dessert and freezing quality, yield, and season of ripening."
+      ]
+    }
+  ],
+  "relatedSlugs": [
+    "pistachio",
+    "rambutan",
+    "soursop"
+  ]
+}

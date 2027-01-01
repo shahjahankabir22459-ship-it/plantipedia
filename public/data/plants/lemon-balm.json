@@ -1,0 +1,159 @@
+{
+  "schemaVersion": "2.0",
+  "slug": "lemon-balm",
+  "legacyId": 398,
+  "status": "published",
+  "inMyGarden": false,
+  "updatedAt": "2027-01-01",
+  "names": {
+    "common": "Lemon Balm",
+    "scientific": "Melissa officinalis",
+    "synonyms": [
+      "common balm",
+      "bee balm"
+    ]
+  },
+  "classification": {
+    "Kingdom": "Plantae",
+    "Clade": "Eudicots",
+    "Order": "Lamiales",
+    "Family": "Lamiaceae",
+    "Genus": "Melissa",
+    "Species": "Melissa officinalis"
+  },
+  "category": "Herb",
+  "groups": [
+    "herbs-shrubs"
+  ],
+  "featured": false,
+  "summary": "Lemon balm (Melissa officinalis) is a perennial herbaceous plant in the mint family. It grows to a maximum height of 1 m (3+1⁄2 ft).",
+  "theme": {
+    "accent": "#15803d",
+    "surface": "#eef9f1",
+    "ink": "#0b3d1e"
+  },
+  "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Bumblebee_on_Melissa_flower.jpg/960px-Bumblebee_on_Melissa_flower.jpg",
+  "images": [
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/Lemon_balm_plant.jpg/960px-Lemon_balm_plant.jpg",
+      "alt": "Lemon Balm (Melissa officinalis) — Lemon balm plant",
+      "caption": "Lemon balm plant"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Melissa_officinalis_%28lemon_balm%29.jpg/960px-Melissa_officinalis_%28lemon_balm%29.jpg",
+      "alt": "Lemon Balm (Melissa officinalis) — Melissa officinalis (lemon balm)",
+      "caption": "Melissa officinalis (lemon balm)"
+    },
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/9/9e/MelissaEssentialOil.png",
+      "alt": "Lemon Balm (Melissa officinalis) — Melissa Essential Oil",
+      "caption": "Melissa Essential Oil"
+    }
+  ],
+  "quickFacts": {
+    "Family": "Lamiaceae",
+    "Plant type": "Herbaceous plant",
+    "Native range": "South-central Europe, the Mediterranean Basin",
+    "Genus": "Melissa",
+    "Scientific name": "Melissa officinalis",
+    "Known aliases": "common balm, bee balm"
+  },
+  "sections": [
+    {
+      "id": "introduction",
+      "heading": "Introduction",
+      "paragraphs": [
+        "Lemon balm (Melissa officinalis) is a perennial herbaceous plant in the mint family. It grows to a maximum height of 1 m (3+1⁄2 ft). It has lemon-scented leaves, white or pale pink flowers, and contains chemical compounds such as geranial and neral. The genus name Melissa comes from the Ancient Greek word μέλισσα (mélissa, 'honey bee'), due to the plant's bee-attracting flowers. The epithet from Latin officinalis refers to its traditional use in apothecaries.",
+        "The species is native to south-central Europe, the Mediterranean, Central Asia, and Iran. It is naturalized worldwide. It grows easily from seed in rich, moist soil. It has been cultivated and used to attract honey bees since at least the 16th century. It is used as an ornamental plant, as a raw or cooked herb in various foods, and in teas, and aromatic essential oils."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "description",
+      "heading": "Botanical description",
+      "paragraphs": [
+        "Lemon balm (Melissa officinalis) is a perennial herbaceous plant in the mint family, Lamiaceae. The plants grow bushy and upright to a maximum height of 100 centimetres (39 inches). The heart-shaped leaves are 2–8 cm (3⁄4–3+1⁄4 in) long, and have a rough, veined surface. They are soft and hairy with scalloped edges, and have a mild lemon scent.",
+        "During summer, small white or pale pink flowers appear. The plants live for ten years; the crop plant is replaced after five years to allow the ground to rejuvenate."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "classification",
+      "heading": "Scientific classification",
+      "paragraphs": [
+        "Lemon Balm (Melissa officinalis) belongs to the family Lamiaceae in the order Lamiales. Its scientific classification is listed below."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "habitat",
+      "heading": "Habitat and distribution",
+      "paragraphs": [
+        "Melissa officinalis is native to south-central Europe, the Mediterranean Basin, Central Asia and Iran, but is now naturalized in the Americas and elsewhere around the world. It grows easily from seed or vegetatively, preferring rich, moist soil, in temperate zones."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Atlas",
+        "buttonLabel": "Full Habitat & Distribution guide for Lemon Balm",
+        "url": "https://atlas.plantipedia.org/species/lemon-balm",
+        "live": false,
+        "summary": "Native range maps, climate suitability zones, soil ecology, and global distribution history for Lemon Balm."
+      }
+    },
+    {
+      "id": "uses",
+      "heading": "Uses and importance",
+      "paragraphs": [
+        "Lemon balm contains eugenol, tannins, and terpenes.",
+        "Lemon balm is used as a flavouring in ice cream and herbal teas, often in combination with other herbs, such as spearmint. The leaves can be used in fish dishes and lemon balm pesto."
+      ],
+      "bullets": [
+        "Ireland is a major producer of lemon balm essential oil, which has a pale yellow colour and a lemon scent.",
+        "The essential oil is commonly co-distilled with lemon oil, citronella oil or other essential oils.",
+        "Yields are low; 0.014% for fresh leaves and 0.112% for dried leaves."
+      ],
+      "topicLink": {
+        "siteName": "Herbal & Uses",
+        "buttonLabel": "Full Uses & Ethnobotany article on Lemon Balm",
+        "url": "https://uses.plantipedia.org/species/lemon-balm",
+        "live": false,
+        "summary": "Cultural history, horticultural roles, documented traditional uses, and practical safety guidance for Lemon Balm."
+      }
+    },
+    {
+      "id": "cultivation",
+      "heading": "Cultivation and care",
+      "paragraphs": [
+        "Lemon balm seeds require light and a minimum temperature of 20 °C (68 °F) to germinate. The plant grows vigorously in clumps and spreads vegetatively, as well as by seed. In mild temperate zones, the plant stems die off at the start of winter, but shoot up again in spring.",
+        "As of 1992, Hungary, Egypt, and Italy are the major producing countries of lemon balm. Along with these countries, Ireland also cultivates a variety of cultivars for hand-harvested leaves and low-yield essential oils. The leaves are harvested by hand in June and August in the Northern Hemisphere on days when the weather is dry to prevent the crop from turning black if damp."
+      ],
+      "bullets": [
+        "M. officinalis 'Quedlinburger Niederliegende', a variety reportedly bred for higher essential oil content."
+      ],
+      "topicLink": {
+        "siteName": "Plantipedia Grow",
+        "buttonLabel": "Full Cultivation & Care guide for Lemon Balm",
+        "url": "https://grow.plantipedia.org/species/lemon-balm",
+        "live": false,
+        "summary": "Detailed watering cadence, soil recipes, fertilizer schedules, pruning calendars, and propagation methods for Lemon Balm."
+      }
+    },
+    {
+      "id": "facts",
+      "heading": "Interesting facts",
+      "paragraphs": [],
+      "bullets": [
+        "The white flowers attract bees, hence the genus Melissa (Greek for \"honey bee\").",
+        "It is not to be confused with bee balm (genus Monarda).",
+        "The second name, officinalis (Latin, 'of the shop'), originates from the use of the herb by apothecaries, who sold herbal remedies directly to their customers.",
+        "The use of lemon balm can be dated to over 2,000 years ago through the Greeks and the Romans.",
+        "It is mentioned by the Greek polymath Theophrastus in his Historia Plantarum, written in c.300 BC, as \"bee-leaf\" (μελισσόφυλλον)."
+      ]
+    }
+  ],
+  "relatedSlugs": [
+    "black-pepper",
+    "catnip",
+    "comfrey"
+  ]
+}

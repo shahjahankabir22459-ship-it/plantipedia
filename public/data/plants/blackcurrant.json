@@ -1,0 +1,172 @@
+{
+  "schemaVersion": "2.0",
+  "slug": "blackcurrant",
+  "legacyId": 226,
+  "status": "published",
+  "inMyGarden": false,
+  "updatedAt": "2027-01-01",
+  "names": {
+    "common": "Blackcurrant",
+    "scientific": "Ribes nigrum",
+    "synonyms": [
+      "cassis",
+      "black currant"
+    ]
+  },
+  "classification": {
+    "Kingdom": "Plantae",
+    "Clade": "Eudicots",
+    "Order": "Saxifragales",
+    "Family": "Grossulariaceae",
+    "Genus": "Ribes",
+    "Species": "Ribes nigrum"
+  },
+  "category": "Fruit Shrub",
+  "groups": [
+    "fruit-plants",
+    "herbs-shrubs"
+  ],
+  "featured": false,
+  "summary": "The blackcurrant (Ribes nigrum), black currant or cassis is a deciduous shrub in the family Grossulariaceae grown for its edible berries. It is native to temperate parts of central and northern Europe and northern Asia, where it prefers damp fertile soils.",
+  "theme": {
+    "accent": "#c26b0c",
+    "surface": "#fef5e8",
+    "ink": "#5c2f05"
+  },
+  "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Ribes_nigrum_a1.JPG/960px-Ribes_nigrum_a1.JPG",
+  "images": [
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/Ribes_nigrum_mustaherukka_kukka.jpg/960px-Ribes_nigrum_mustaherukka_kukka.jpg",
+      "alt": "Blackcurrant (Ribes nigrum) — Ribes nigrum mustaherukka kukka",
+      "caption": "Ribes nigrum mustaherukka kukka"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Blackcurrant_1.jpg/960px-Blackcurrant_1.jpg",
+      "alt": "Blackcurrant (Ribes nigrum) — Blackcurrant",
+      "caption": "Blackcurrant"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Ribena_blackcurrant_juice_drink.jpg/960px-Ribena_blackcurrant_juice_drink.jpg",
+      "alt": "Blackcurrant (Ribes nigrum) — Ribena blackcurrant juice drink",
+      "caption": "Ribena blackcurrant juice drink"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Ribes_nigrum_%27Vertti%27.jpg/960px-Ribes_nigrum_%27Vertti%27.jpg",
+      "alt": "Blackcurrant (Ribes nigrum) — Ribes nigrum 'Vertti'",
+      "caption": "Ribes nigrum 'Vertti'"
+    }
+  ],
+  "quickFacts": {
+    "Family": "Grossulariaceae",
+    "Plant type": "Fruit-bearing shrub",
+    "Native range": "Northern Europe and Asia",
+    "Genus": "Ribes",
+    "Scientific name": "Ribes nigrum",
+    "Known aliases": "cassis, black currant"
+  },
+  "sections": [
+    {
+      "id": "introduction",
+      "heading": "Introduction",
+      "paragraphs": [
+        "The blackcurrant (Ribes nigrum), black currant or cassis is a deciduous shrub in the family Grossulariaceae grown for its edible berries. It is native to temperate parts of central and northern Europe and northern Asia, where it prefers damp fertile soils. It is widely cultivated both commercially and domestically.",
+        "It is winter hardy, but cold weather at flowering time during the spring may reduce the size of the crop. Bunches of small, glossy black fruit develop along the stems in the summer and can be harvested by hand or by machine.",
+        "The raw fruit is particularly rich in vitamin C and polyphenols. Blackcurrants can be eaten raw but are usually cooked in various dishes. They are used to make jams, preserves, and syrups and are grown commercially for the juice market. The fruit is also used to make alcoholic beverages and dyes."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "description",
+      "heading": "Botanical description",
+      "paragraphs": [
+        "Ribes nigrum is a medium-sized shrub, growing to 1.5 by 1.5 metres (5 by 5 feet). The leaves are alternate, simple, 3 to 5 centimetres (1+1⁄4 to 2 inches) broad and long with five palmate lobes and a serrated margin. All parts of the plant are strongly aromatic. The flowers are produced in racemes known as \"strigs\" up to 8 cm (3 in) long containing 10–20 flowers, each about 8 millimetres (3⁄8 in) in diameter. Each flower has a hairy calyx with yellow glands, the five lobes of which are longer than the inconspicuous petals.",
+        "In midsummer the strigs of green fruit ripen to edible berries, very dark purple in colour, almost black, with glossy skins and calyxes at the apex (the calyxes being persistent), each containing many seeds. An established bush can produce about 4.5 kilograms (10 pounds) of fruit each year.",
+        "Plants from Northern Asia are sometimes distinguished as a separate variety, Ribes nigrum var. sibiricum, of which R. cyathiforme is considered a synonym."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "classification",
+      "heading": "Scientific classification",
+      "paragraphs": [
+        "Blackcurrant (Ribes nigrum) belongs to the family Grossulariaceae in the order Saxifragales. Its scientific classification is listed below."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "habitat",
+      "heading": "Habitat and distribution",
+      "paragraphs": [
+        "The blackcurrant is native to northern Europe and Asia."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Atlas",
+        "buttonLabel": "Full Habitat & Distribution guide for Blackcurrant",
+        "url": "https://atlas.plantipedia.org/species/blackcurrant",
+        "live": false,
+        "summary": "Native range maps, climate suitability zones, soil ecology, and global distribution history for Blackcurrant."
+      }
+    },
+    {
+      "id": "uses",
+      "heading": "Uses and importance",
+      "paragraphs": [
+        "Polyphenol phytochemicals present in the fruit, seeds, and leaves are being investigated for their potential biological activities. Major anthocyanins in blackcurrant pomace – delphinidin-3-O-glucoside, delphinidin-3-O-rutinoside, cyanidin-3-O-glucoside, and cyanidin-3-O-rutinoside, which are retained in the juice concentrate – are among other polyphenols.",
+        "Raw blackcurrants are 82% water, 15% carbohydrates, 1% protein and 0.4% fat (table). Per 100 g serving providing 63 kilocalories, the raw fruit has high vitamin C content (218% of the Daily Value, DV) and moderate levels of iron and manganese (12% DV each). Other nutrients are present in negligible amounts (less than 10% DV, table)."
+      ],
+      "bullets": [
+        "Blackcurrant seed oil is rich in vitamin E and unsaturated fatty acids, including alpha-linolenic acid and gamma-linolenic acid.",
+        "The fruit of blackcurrants when eaten raw has a strong, tart flavour.",
+        "It can be made into jams and jellies which set readily because of the fruit's high content of pectin and acid.",
+        "For culinary use, the fruit is usually cooked with sugar to produce a purée, which can then be passed through muslin to separate the juice.",
+        "The purée can be used to make blackcurrant preserves and be included in cheesecakes, yogurt, ice cream, desserts, sorbets, and many other sweet dishes."
+      ],
+      "topicLink": {
+        "siteName": "Herbal & Uses",
+        "buttonLabel": "Full Uses & Ethnobotany article on Blackcurrant",
+        "url": "https://uses.plantipedia.org/species/blackcurrant",
+        "live": false,
+        "summary": "Cultural history, horticultural roles, documented traditional uses, and practical safety guidance for Blackcurrant."
+      }
+    },
+    {
+      "id": "cultivation",
+      "heading": "Cultivation and care",
+      "paragraphs": [
+        "Cultivation in Europe is thought to have started around the last decades of the 17th century.",
+        "Blackcurrants can grow well on sandy or heavy loams, or forest soils, as long as their nutrient requirements are met. They prefer damp, fertile but not waterlogged ground and are intolerant of drought. Although the bushes are winter hardy, frosts during the flowering period may adversely affect the yield and cold winds may restrict the number of flying insects visiting and pollinating the flowers. A soil pH of about 6 is ideal for blackcurrants and the ground can be limed if the soil is too acidic. Planting is usually done in the autumn or winter to allow the plants to become established before growth starts in the spring, but container-grown stock can be planted at any time of year."
+      ],
+      "bullets": [
+        "Two-year-old bushes are usually planted but strong one-year-old stock can also be used.",
+        "Planting certified stock avoids the risk of introducing viruses.",
+        "On a garden scale the plants can be set at intervals of 1.5 to 1.8 m (5 to 6 ft) or they can be set in rows with planting intervals of 1.2 m (4 ft) and row separations of 2.5 m (8 ft) or more.",
+        "In the UK, young bushes are generally planted deeper than their initial growing level to encourage new stems to grow from the base.",
+        "Blackcurrant fruit is borne primarily on one-year-old shoots."
+      ],
+      "topicLink": {
+        "siteName": "Plantipedia Grow",
+        "buttonLabel": "Full Cultivation & Care guide for Blackcurrant",
+        "url": "https://grow.plantipedia.org/species/blackcurrant",
+        "live": false,
+        "summary": "Detailed watering cadence, soil recipes, fertilizer schedules, pruning calendars, and propagation methods for Blackcurrant."
+      }
+    },
+    {
+      "id": "facts",
+      "heading": "Interesting facts",
+      "paragraphs": [],
+      "bullets": [
+        "There are many cultivars of blackcurrant.",
+        "'Baldwin' was the mainstay of the industry for many years but it has now largely been superseded by more productive and disease-resistant varieties.",
+        "During the 20th century in Europe, much hybridisation work has been carried out in order to reduce the plant's susceptibility to disease and frost and also to increase yields.",
+        "This effort centered mainly in Scotland, Poland, and New Zealand.",
+        "In Britain the Scottish Crop Research Institute was tasked with developing new varieties suitable for growing in the north of the country."
+      ]
+    }
+  ],
+  "relatedSlugs": [
+    "mangosteen",
+    "cranberry"
+  ]
+}

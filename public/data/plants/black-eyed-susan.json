@@ -1,0 +1,170 @@
+{
+  "schemaVersion": "2.0",
+  "slug": "black-eyed-susan",
+  "legacyId": 123,
+  "status": "published",
+  "inMyGarden": false,
+  "updatedAt": "2027-01-01",
+  "names": {
+    "common": "Black-Eyed Susan",
+    "scientific": "Rudbeckia hirta",
+    "synonyms": [
+      "brown-eyed Susan",
+      "gloriosa daisy"
+    ]
+  },
+  "classification": {
+    "Kingdom": "Plantae",
+    "Clade": "Eudicots",
+    "Order": "Asterales",
+    "Family": "Asteraceae",
+    "Genus": "Rudbeckia",
+    "Species": "Rudbeckia hirta"
+  },
+  "category": "Flowering Plant",
+  "groups": [
+    "flowering-plants"
+  ],
+  "featured": false,
+  "summary": "Rudbeckia hirta, commonly called black-eyed Susan and yellow coneflower, is a North American flowering plant in the family Asteraceae. It grows to 1 metre (3+1⁄2 ft) tall with daisy-like yellow flower heads.",
+  "theme": {
+    "accent": "#be123c",
+    "surface": "#fff1f3",
+    "ink": "#59081d"
+  },
+  "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Rudbeckia_hirta_Indian_Summer.JPG/960px-Rudbeckia_hirta_Indian_Summer.JPG",
+  "images": [
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Rudbeckia_hirta_kz03.jpg/960px-Rudbeckia_hirta_kz03.jpg",
+      "alt": "Black-Eyed Susan (Rudbeckia hirta) — Rudbeckia hirta kz03",
+      "caption": "Rudbeckia hirta kz03"
+    },
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/8/8c/Rudbeckiahirta1web.jpg",
+      "alt": "Black-Eyed Susan (Rudbeckia hirta) — Rudbeckiahirta1web",
+      "caption": "Rudbeckiahirta1web"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Black_eyed_susan_dyke_road_%2820013843578%29.jpg/960px-Black_eyed_susan_dyke_road_%2820013843578%29.jpg",
+      "alt": "Black-Eyed Susan (Rudbeckia hirta) — Black eyed susan dyke road",
+      "caption": "Black eyed susan dyke road"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Nahaufnahme_einer_Bl%C3%BCte_einer_Schwarz%C3%A4ugigen_Rudbeckie.jpg/960px-Nahaufnahme_einer_Bl%C3%BCte_einer_Schwarz%C3%A4ugigen_Rudbeckie.jpg",
+      "alt": "Black-Eyed Susan (Rudbeckia hirta) — Nahaufnahme einer Blüte einer Schwarzäugigen Rudbeckie",
+      "caption": "Nahaufnahme einer Blüte einer Schwarzäugigen Rudbeckie"
+    }
+  ],
+  "quickFacts": {
+    "Family": "Asteraceae",
+    "Plant type": "Flowering perennial or annual herb",
+    "Native range": "Eastern and central North America",
+    "Genus": "Rudbeckia",
+    "Scientific name": "Rudbeckia hirta",
+    "Known aliases": "brown-eyed Susan, gloriosa daisy"
+  },
+  "sections": [
+    {
+      "id": "introduction",
+      "heading": "Introduction",
+      "paragraphs": [
+        "Rudbeckia hirta, commonly called black-eyed Susan and yellow coneflower, is a North American flowering plant in the family Asteraceae. It grows to 1 metre (3+1⁄2 ft) tall with daisy-like yellow flower heads. There are numerous cultivars. It was used medicinally by Native Americans and is the state flower of Maryland."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "description",
+      "heading": "Botanical description",
+      "paragraphs": [
+        "Rudbeckia hirta is an upright annual (sometimes biennial or perennial) growing 30–100 cm (12–39 in) tall by 30–45 cm (12–18 in) wide. It has alternate, mostly basal leaves 10–18 cm long, covered by coarse hair, with stout branching stems and daisy-like, composite flower heads appearing in late summer and early autumn. In the species, the flowers are up to 10 cm (4 in) in diameter, with yellow ray florets circling conspicuous brown or black, dome-shaped cone of many small disc florets. However, extensive breeding has produced a range of sizes and colours, including oranges, reds and browns."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "classification",
+      "heading": "Scientific classification",
+      "paragraphs": [
+        "Black-Eyed Susan (Rudbeckia hirta) belongs to the family Asteraceae in the order Asterales. Its scientific classification is listed below."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "habitat",
+      "heading": "Habitat and distribution",
+      "paragraphs": [
+        "It is native to eastern and central North America, and is naturalized in the west, being found in all 10 Canadian Provinces and all 48 states of the contiguous United States. It is also naturalized in China."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Atlas",
+        "buttonLabel": "Full Habitat & Distribution guide for Black-Eyed Susan",
+        "url": "https://atlas.plantipedia.org/species/black-eyed-susan",
+        "live": false,
+        "summary": "Native range maps, climate suitability zones, soil ecology, and global distribution history for Black-Eyed Susan."
+      }
+    },
+    {
+      "id": "ecology",
+      "heading": "Ecology and reproduction",
+      "paragraphs": [
+        "Butterflies are attracted to Rudbeckia hirta. It is a larval host to the bordered patch, gorgone checkerspot, and silvery checkerspot species.",
+        "Dragonflies, voracious eaters of mosquitoes, are attracted by the tiny pollinators of these flowers.",
+        "Rudbeckia hirta is insect pollinated and is recorded to have been visited in northern Florida by Halictus poeyi/ligatus and Megachile petulans."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Origins",
+        "buttonLabel": "Explore Evolution & Ecology of Black-Eyed Susan",
+        "url": "https://shahjahankabir22459-ship-it.github.io/plantipedia-origin/",
+        "live": true,
+        "summary": "Pollination relationships, ecological niches, and the deep evolutionary story connecting Black-Eyed Susan to early plant lineages."
+      }
+    },
+    {
+      "id": "uses",
+      "heading": "Uses and importance",
+      "paragraphs": [
+        "The plant is thought to be a Native American medicine for various ailments. The roots, though not the seedheads, can be used much like the related Echinacea purpurea with unsubstantiated claims to boost immunity and fight colds, flu and infections. The Ojibwa people used it as a poultice for snake bites and to make an infusion for treating colds and worms in children."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Herbal & Uses",
+        "buttonLabel": "Full Uses & Ethnobotany article on Black-Eyed Susan",
+        "url": "https://uses.plantipedia.org/species/black-eyed-susan",
+        "live": false,
+        "summary": "Cultural history, horticultural roles, documented traditional uses, and practical safety guidance for Black-Eyed Susan."
+      }
+    },
+    {
+      "id": "cultivation",
+      "heading": "Cultivation and care",
+      "paragraphs": [
+        "Rudbeckia hirta is widely cultivated in parks and gardens, for summer bedding schemes, borders, containers, wildflower gardens, prairie-style plantings and cut flowers. Numerous cultivars have been developed, of which 'Indian Summer' and 'Toto' have gained the Royal Horticultural Society's Award of Garden Merit. Other popular cultivars include 'Double Gold' and 'Marmalade'.",
+        "Gloriosa daisies are tetraploid cultivars having much larger flower heads than the wild species, often doubled or with contrasting markings on the ray florets. They were first bred by Alfred Blakeslee of Smith College by applying colchicine to R. hirta seeds; Blakeslee's stock was further developed by W. Atlee Burpee and introduced to commerce at the 1957 Philadelphia Flower Show. Gloriosa daisies are generally treated as annuals or short-lived perennials and are typically grown from seed, though there are some named cultivars."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Grow",
+        "buttonLabel": "Full Cultivation & Care guide for Black-Eyed Susan",
+        "url": "https://grow.plantipedia.org/species/black-eyed-susan",
+        "live": false,
+        "summary": "Detailed watering cadence, soil recipes, fertilizer schedules, pruning calendars, and propagation methods for Black-Eyed Susan."
+      }
+    },
+    {
+      "id": "facts",
+      "heading": "Interesting facts",
+      "paragraphs": [],
+      "bullets": [
+        "Rudbeckia hirta var. angustifolia – southeastern + south-central United States (South Carolina to Texas)",
+        "Rudbeckia hirta var. hirta – Eastern United States (Maine to Alabama).",
+        "Rudbeckia hirta var. pulcherrima – Widespread in most of North America (Newfoundland to British Columbia, south to Alabama and New Mexico; naturalized Washington to California).",
+        "The specific epithet hirta is Latin for \"hairy\", and refers to the trichomes occurring on leaves and stems.",
+        "Other common names for this plant include: brown-eyed Susan, brown betty, gloriosa daisy, golden Jerusalem, English bull's eye, poor-land daisy, yellow daisy, and yellow ox-eye daisy."
+      ]
+    }
+  ],
+  "relatedSlugs": [
+    "impatiens"
+  ]
+}

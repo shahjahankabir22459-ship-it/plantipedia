@@ -1,0 +1,177 @@
+{
+  "schemaVersion": "2.0",
+  "slug": "snowdrop",
+  "legacyId": 203,
+  "status": "published",
+  "inMyGarden": false,
+  "updatedAt": "2027-01-01",
+  "names": {
+    "common": "Snowdrop",
+    "scientific": "Galanthus nivalis",
+    "synonyms": [
+      "common snowdrop"
+    ]
+  },
+  "classification": {
+    "Kingdom": "Plantae",
+    "Clade": "Monocots",
+    "Order": "Asparagales",
+    "Family": "Amaryllidaceae",
+    "Genus": "Galanthus",
+    "Species": "Galanthus nivalis"
+  },
+  "category": "Flowering Plant",
+  "groups": [
+    "flowering-plants"
+  ],
+  "featured": false,
+  "summary": "Galanthus (from Ancient Greek γάλα, (gála, \"milk\") + ἄνθος (ánthos, \"flower\")), or snowdrop, is a small genus of approximately 20 species of bulbous perennial herbaceous plants in the family Amaryllidaceae.",
+  "theme": {
+    "accent": "#be123c",
+    "surface": "#fff1f3",
+    "ink": "#59081d"
+  },
+  "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Galanthus_Nivalis%2C_sneeuwklokje._12-02-2024._%28d.j.b.%29.jpg/960px-Galanthus_Nivalis%2C_sneeuwklokje._12-02-2024._%28d.j.b.%29.jpg",
+  "images": [
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Galanthus_nivalis.jpg/960px-Galanthus_nivalis.jpg",
+      "alt": "Snowdrop (Galanthus nivalis) — Galanthus nivalis",
+      "caption": "Galanthus nivalis"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Galanthus_nivalis_close-up_aka.jpg/960px-Galanthus_nivalis_close-up_aka.jpg",
+      "alt": "Snowdrop (Galanthus nivalis) — Galanthus nivalis close-up aka",
+      "caption": "Galanthus nivalis close-up aka"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Snowdrop-Wissahickon-march.jpg/960px-Snowdrop-Wissahickon-march.jpg",
+      "alt": "Snowdrop (Galanthus nivalis) — Snowdrop-Wissahickon-march",
+      "caption": "Snowdrop-Wissahickon-march"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Snowdrop_%27Viridi-Apice%27.jpg/960px-Snowdrop_%27Viridi-Apice%27.jpg",
+      "alt": "Snowdrop (Galanthus nivalis) — Snowdrop 'Viridi-Apice'",
+      "caption": "Snowdrop 'Viridi-Apice'"
+    }
+  ],
+  "quickFacts": {
+    "Family": "Amaryllidaceae",
+    "Plant type": "Flowering perennial or annual herb",
+    "Genus": "Galanthus",
+    "Scientific name": "Galanthus nivalis",
+    "Known aliases": "common snowdrop"
+  },
+  "sections": [
+    {
+      "id": "introduction",
+      "heading": "Introduction",
+      "paragraphs": [
+        "Galanthus (from Ancient Greek γάλα, (gála, \"milk\") + ἄνθος (ánthos, \"flower\")), or snowdrop, is a small genus of approximately 20 species of bulbous perennial herbaceous plants in the family Amaryllidaceae. The plants have two linear leaves and a single small white drooping bell-shaped flower with six petal-like (petaloid) tepals in two circles (whorls). The smaller inner petals have green markings.",
+        "Snowdrops have been known since the earliest times under various names, but were named Galanthus in 1753. As the number of recognised species increased, various attempts were made to divide the species into subgroups, usually on the basis of the pattern of the emerging leaves (vernation). In the era of molecular phylogenetics this characteristic has been shown to be unreliable and now seven molecularly defined clades are recognised that correspond to the biogeographical distribution of species. New species continue to be discovered.",
+        "Most species flower in winter, before the vernal equinox (20 or 21 March in the Northern Hemisphere), but some flower in early spring and late autumn. Sometimes snowdrops are confused with the two related genera within the tribe Galantheae, snowflakes Leucojum and Acis."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "description",
+      "heading": "Botanical description",
+      "paragraphs": [
+        "Snowdrops have been known since the earliest times under various names, but were named Galanthus in 1753. As the number of recognised species increased, various attempts were made to divide the species into subgroups, usually on the basis of the pattern of the emerging leaves (vernation). In the era of molecular phylogenetics this characteristic has been shown to be unreliable and now seven molecularly defined clades are recognised that correspond to the biogeographical distribution of species. New species continue to be discovered."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "classification",
+      "heading": "Scientific classification",
+      "paragraphs": [
+        "Snowdrop (Galanthus nivalis) belongs to the family Amaryllidaceae in the order Asparagales. Its scientific classification is listed below.",
+        "Galanthus is one of three closely related genera making up the tribe Galantheae within subfamily Amaryllidoideae (family Amaryllidaceae). Sometimes snowdrops are confused with the other two genera, Leucojum and Acis (both called snowflakes). Leucojum species are much larger and flower in spring (or early summer, depending on the species), with all six tepals in the flower being the same size, although some \"poculiform\" (goblet- or cup-shaped) Galanthus species may have inner segments similar in shape and length to the outer ones. Galantheae are likely to have arisen in the Caucusus."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "habitat",
+      "heading": "Habitat and distribution",
+      "paragraphs": [
+        "The genus Galanthus is native to Europe and the Middle East, from the Spanish and French Pyrenees in the west through to the Caucasus and Iran in the east, and south to Sicily, the Peloponnese, the Aegean, Turkey, Lebanon, and Syria. The northern limit is uncertain because G. nivalis has been widely introduced and cultivated throughout Europe. G. nivalis and some other species valued as ornamentals have become widely naturalised in Europe, North America, and other regions. In the Udmurt republic of Russia, Galanthus are found even above the 56th parallel.",
+        "Galanthus nivalis is the best-known and most widespread representative of the genus Galanthus. It is native to a large area of Europe, stretching from the Pyrenees in the west, through France and Germany to Poland in the north, Italy, northern Greece, Bulgaria, Romania, Ukraine, and European Turkey. It has been introduced and is widely naturalised elsewhere. Although it is often thought of as a British native wild flower, or to have been brought to the British Isles by the Romans, it most likely was introduced around the early sixteenth century, and is currently not a protected species in the UK. It was first recorded as naturalised in the UK in Worcestershire and Gloucestershire in 1770.",
+        "Most Galanthus species grow best in woodland, in acid or alkaline soil, although some are grassland or mountain species.",
+        "Some snowdrop species are threatened in their wild habitats, due to habitat destruction, illegal collecting, and climate change. In most countries collecting bulbs from the wild is now illegal. Under CITES regulations, international trade in any quantity of Galanthus, whether bulbs, live plants, or even dead ones, is illegal without a CITES permit. This applies to hybrids and named cultivars, as well as species. CITES lists all species, but allows a limited trade in wild-collected bulbs of just three species (G. nivalis, G. elwesii, and G. woronowii) from Turkey and Georgia."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Atlas",
+        "buttonLabel": "Full Habitat & Distribution guide for Snowdrop",
+        "url": "https://atlas.plantipedia.org/species/snowdrop",
+        "live": false,
+        "summary": "Native range maps, climate suitability zones, soil ecology, and global distribution history for Snowdrop."
+      }
+    },
+    {
+      "id": "ecology",
+      "heading": "Ecology and reproduction",
+      "paragraphs": [
+        "At the top of the scape is a pair of bract-like spathes (valves) usually fused down one side and joined by a papery membrane, appearing monophyllous (single). From between the spathes emerges a solitary (rarely two), pendulous, nodding, bell-shaped white flower, held on a slender pedicel. The flower bears six free perianth segments (tepals) rather than true petals, arranged in two whorls of three, the outer whorl being larger and more convex than the inner whorl. The outer tepals are acute to more or less obtuse, spathulate or oblanceolate to narrowly obovate or linear, shortly clawed, and erect spreading.",
+        "The six stamens are inserted at the base of the perianth, and are very short (shorter than the inner perianth segments), the anthers basifixed (attached at their bases) with filaments much shorter than the anthers; they dehisce (open) by terminal pores or short slits.",
+        "The inferior ovary is three-celled. The style is slender and longer than the anthers; the stigma is minutely capitate. The ovary ripens into a three-celled capsule fruit. This fruit is fleshy, ellipsoid or almost spherical, opening by three flaps, with seeds that are light brown to white and oblong with a small appendage or tail (elaiosome) containing substances attractive to ants, which distribute the seeds."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Origins",
+        "buttonLabel": "Explore Evolution & Ecology of Snowdrop",
+        "url": "https://shahjahankabir22459-ship-it.github.io/plantipedia-origin/",
+        "live": true,
+        "summary": "Pollination relationships, ecological niches, and the deep evolutionary story connecting Snowdrop to early plant lineages."
+      }
+    },
+    {
+      "id": "uses",
+      "heading": "Uses and importance",
+      "paragraphs": [
+        "Snowdrops contain an active lectin or agglutinin named GNA for Galanthus nivalis agglutinin.",
+        "In 1983, Andreas Plaitakis and Roger Duvoisin suggested that the mysterious magical herb, moly, that appears in Homer's Odyssey is the snowdrop. One of the active principles present in the snowdrop is the alkaloid galantamine, which, as an acetylcholinesterase inhibitor, could have acted as an antidote to Circe's poisons. Further supporting this notion are notes made during the fourth century BC by the Greek scholar Theophrastus who wrote in Historia plantarum that moly was \"used as an antidote against poisons\" although which specific poisons it was effective against remains unclear."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Herbal & Uses",
+        "buttonLabel": "Full Uses & Ethnobotany article on Snowdrop",
+        "url": "https://uses.plantipedia.org/species/snowdrop",
+        "live": false,
+        "summary": "Cultural history, horticultural roles, documented traditional uses, and practical safety guidance for Snowdrop."
+      }
+    },
+    {
+      "id": "cultivation",
+      "heading": "Cultivation and care",
+      "paragraphs": [
+        "Galanthus species and cultivars are extremely popular as symbols of spring and are traded more than any other wild-source ornamental bulb genus. Millions of bulbs are exported annually from Turkey and Georgia. For instance export quotas for 2016 for G. elwesii were 7 million for Turkey. Quotas for G. worononowii were 5 million for Turkey and 15 million for Georgia. These figures include both wild-taken and artificially propagated bulbs.",
+        "Propagation is by offset bulbs, either by careful division of clumps in full growth (\"in the green\"), or removed when the plants are dormant, immediately after the leaves have withered; or by seeds sown either when ripe, or in spring. Professional growers and keen amateurs also use such methods as \"twin-scaling\" to increase the stock of choice cultivars quickly."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Grow",
+        "buttonLabel": "Full Cultivation & Care guide for Snowdrop",
+        "url": "https://grow.plantipedia.org/species/snowdrop",
+        "live": false,
+        "summary": "Detailed watering cadence, soil recipes, fertilizer schedules, pruning calendars, and propagation methods for Snowdrop."
+      }
+    },
+    {
+      "id": "facts",
+      "heading": "Interesting facts",
+      "paragraphs": [],
+      "bullets": [
+        "Galanthus is derived from the Greek γάλα (gala), meaning \"milk\" and ἄνθος (anthos) meaning \"flower\", alluding to the colour of the flowers.",
+        "The epithet nivalis is derived from the Latin, meaning \"of the snow\".",
+        "The word \"Snowdrop\" may be derived from the German Schneetropfen (snow-drop), the tear drop shaped pearl earrings popular in the sixteenth and seventeenth centuries.",
+        "Other, earlier, common names include Candlemas bells, fair maids of February, and white ladies (see Symbolism).",
+        "Numerous single- and double-flowered cultivars of Galanthus nivalis are known, and also of several other Galanthus species, particularly G. plicatus and G. elwesii."
+      ]
+    }
+  ],
+  "relatedSlugs": [
+    "nasturtium",
+    "passion-flower",
+    "plumeria"
+  ]
+}

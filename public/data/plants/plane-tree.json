@@ -1,0 +1,145 @@
+{
+  "schemaVersion": "2.0",
+  "slug": "plane-tree",
+  "legacyId": 336,
+  "status": "published",
+  "inMyGarden": false,
+  "updatedAt": "2027-01-01",
+  "names": {
+    "common": "Plane Tree",
+    "scientific": "Platanus × acerifolia",
+    "synonyms": [
+      "London plane"
+    ]
+  },
+  "classification": {
+    "Kingdom": "Plantae",
+    "Clade": "Eudicots",
+    "Order": "Proteales",
+    "Family": "Platanaceae",
+    "Genus": "Platanus",
+    "Species": "Platanus × acerifolia"
+  },
+  "category": "Tree",
+  "groups": [
+    "trees-palms"
+  ],
+  "featured": false,
+  "summary": "Platanus is a genus consisting of a small number of tree species. They are the sole living members of the family Platanaceae.",
+  "theme": {
+    "accent": "#166534",
+    "surface": "#edf7f0",
+    "ink": "#0c3b1e"
+  },
+  "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/London_Plane%2C_Top%C4%8Dider_Park%2C_Belgrade.JPG/960px-London_Plane%2C_Top%C4%8Dider_Park%2C_Belgrade.JPG",
+  "images": [
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/London_plane_summer.jpg/960px-London_plane_summer.jpg",
+      "alt": "Plane Tree (Platanus × acerifolia) — London plane summer",
+      "caption": "London plane summer"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Platanus_x_hispanica_MHNT.BOT.2007.40.35.jpg/960px-Platanus_x_hispanica_MHNT.BOT.2007.40.35.jpg",
+      "alt": "Plane Tree (Platanus × acerifolia) — Platanus x hispanica MHNT.BOT.2007.40.35",
+      "caption": "Platanus x hispanica MHNT.BOT.2007.40.35"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Platanus_%C3%97_acerifolia_Foliage.jpg/960px-Platanus_%C3%97_acerifolia_Foliage.jpg",
+      "alt": "Plane Tree (Platanus × acerifolia) — Platanus × acerifolia Foliage",
+      "caption": "Platanus × acerifolia Foliage"
+    },
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/b/b2/Platanus_dissecta_USNM_P38122_img3.jpg",
+      "alt": "Plane Tree (Platanus × acerifolia) — Platanus dissecta USNM P38122",
+      "caption": "Platanus dissecta USNM P38122"
+    }
+  ],
+  "quickFacts": {
+    "Family": "Platanaceae",
+    "Plant type": "Woody tree",
+    "Genus": "Platanus",
+    "Scientific name": "Platanus × acerifolia",
+    "Known aliases": "London plane"
+  },
+  "sections": [
+    {
+      "id": "introduction",
+      "heading": "Introduction",
+      "paragraphs": [
+        "Platanus is a genus consisting of a small number of tree species. They are the sole living members of the family Platanaceae.",
+        "All mature members of Platanus are tall, reaching 30–50 m (98–164 ft) in height. The type species of the genus is the Oriental plane Platanus orientalis. All except for P. kerrii are deciduous, and most are found in riparian or other wetland habitats in the wild, though proving drought-tolerant in cultivation. The hybrid London plane (Platanus × hispanica) has proved particularly tolerant of urban conditions, and has been widely planted in London and elsewhere across the temperate world."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "description",
+      "heading": "Botanical description",
+      "paragraphs": [
+        "All mature members of Platanus are tall, reaching 30–50 m (98–164 ft) in height. The type species of the genus is the Oriental plane Platanus orientalis. All except for P. kerrii are deciduous, and most are found in riparian or other wetland habitats in the wild, though proving drought-tolerant in cultivation. The hybrid London plane (Platanus × hispanica) has proved particularly tolerant of urban conditions, and has been widely planted in London and elsewhere across the temperate world."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "classification",
+      "heading": "Scientific classification",
+      "paragraphs": [
+        "Plane Tree (Platanus × acerifolia) belongs to the family Platanaceae in the order Proteales. Its scientific classification is listed below.",
+        "There are two subgenera, subgenus Castaneophyllum containing the anomalous P. kerrii, and subgenus Platanus, with all the others; recent studies in Mexico have increased the number of accepted species in this subgenus. Within subgenus Platanus, evidence from both chloroplast and nuclear gene sequences suggests that the P. racemosa species complex in Western North America (including P. racemosa, P. gentryi, P. wrightii) is more closely related to the Eurasian P. orientalis than it is to the other North American species (P. mexicana sensu lato, including up to four species: P. chiapaensis, P. lindeniana, P. [×] mexicana sensu stricto, P. oaxacana; P. occidentalis s.l. with two [sub]species: P. occidentalis, P. palmeri; P. rzedowskii)."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "uses",
+      "heading": "Uses and importance",
+      "paragraphs": [
+        "The principal use of these trees is as ornamental trees, especially in urban areas and by roadsides. The London plane is particularly popular for this purpose. The American plane is cultivated sometimes for timber and investigations have been made into its use as a biomass crop. The oriental plane is widely used as an ornamental tree, and also has a number of minor medicinal uses."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Herbal & Uses",
+        "buttonLabel": "Full Uses & Ethnobotany article on Plane Tree",
+        "url": "https://uses.plantipedia.org/species/plane-tree",
+        "live": false,
+        "summary": "Cultural history, horticultural roles, documented traditional uses, and practical safety guidance for Plane Tree."
+      }
+    },
+    {
+      "id": "cultivation",
+      "heading": "Cultivation and care",
+      "paragraphs": [
+        "Planes are susceptible to plane anthracnose (Apiognomonia veneta), a fungal disease that can defoliate the trees in some years. The most severe infections are associated with cold, wet spring weather. P. occidentalis and the other American species are the most susceptible, with P. orientalis the most resistant. The hybrid London plane is intermediate in resistance.",
+        "Ceratocystis platani, a wilt disease, has become a significant problem in recent years in much of Europe. The North American species are mostly resistant to the disease, with which they probably coevolved, while the Old World species are highly sensitive."
+      ],
+      "bullets": [
+        "Other diseases such as powdery mildew occur frequently, but are of lesser importance.",
+        "Platanus species are used as food plants by the larvae of some Lepidoptera species including Phyllonorycter platani and Setaceous Hebrew Character.",
+        "In the 21st century a disease, commonly known as Massaria disease, has attacked plane trees across Europe.",
+        "It is caused by the fungus Splanchnonema platani, and causes large lesions on the upper sides of branches."
+      ],
+      "topicLink": {
+        "siteName": "Plantipedia Grow",
+        "buttonLabel": "Full Cultivation & Care guide for Plane Tree",
+        "url": "https://grow.plantipedia.org/species/plane-tree",
+        "live": false,
+        "summary": "Detailed watering cadence, soil recipes, fertilizer schedules, pruning calendars, and propagation methods for Plane Tree."
+      }
+    },
+    {
+      "id": "facts",
+      "heading": "Interesting facts",
+      "paragraphs": [],
+      "bullets": [
+        "They are often known in English as planes or plane trees.",
+        "Formerly, they were sometimes called plantain tree (not to be confused with other, unrelated, species with the name).",
+        "Some North American species are called sycamores (especially Platanus occidentalis), although the term is also used for several unrelated species of trees.",
+        "The term plane derives from the Old French plane, attested from c. 14th century, which in turn derives from Latin platanus, borrowed from the Greek plátanos (πλάτανος).",
+        "The Greek name may be related to the root platýs (πλατύς 'broad'), referring to the tree’s broad leaves or flat bark, itself from Proto-Indo-European plat- (“broad, flat”)."
+      ]
+    }
+  ],
+  "relatedSlugs": [
+    "majesty-palm",
+    "palmyra-palm",
+    "sal-tree"
+  ]
+}

@@ -1,0 +1,150 @@
+{
+  "schemaVersion": "2.0",
+  "slug": "dawn-redwood",
+  "legacyId": 305,
+  "status": "published",
+  "inMyGarden": false,
+  "updatedAt": "2027-01-01",
+  "names": {
+    "common": "Dawn Redwood",
+    "scientific": "Metasequoia glyptostroboides",
+    "synonyms": [
+      "water fir"
+    ]
+  },
+  "classification": {
+    "Kingdom": "Plantae",
+    "Clade": "Gymnosperms",
+    "Order": "Pinales",
+    "Family": "Cupressaceae",
+    "Genus": "Metasequoia",
+    "Species": "Metasequoia glyptostroboides"
+  },
+  "category": "Tree",
+  "groups": [
+    "trees-palms"
+  ],
+  "featured": false,
+  "summary": "Metasequoia glyptostroboides, the dawn redwood, is a fast-growing, endangered deciduous conifer. It is the sole living species of the genus Metasequoia, one of three genera in the subfamily Sequoioideae of the family Cupressaceae.",
+  "theme": {
+    "accent": "#166534",
+    "surface": "#edf7f0",
+    "ink": "#0c3b1e"
+  },
+  "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Dawn_redwood.jpg/960px-Dawn_redwood.jpg",
+  "images": [
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Metasequoia_%28cones%29.jpg/960px-Metasequoia_%28cones%29.jpg",
+      "alt": "Dawn Redwood (Metasequoia glyptostroboides) — Metasequoia (cones)",
+      "caption": "Metasequoia (cones)"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Metasequoia_%28male_flowers%29.jpg/960px-Metasequoia_%28male_flowers%29.jpg",
+      "alt": "Dawn Redwood (Metasequoia glyptostroboides) — Metasequoia (male flowers)",
+      "caption": "Metasequoia (male flowers)"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/Metasequoia_glyptostroboides_%28MBG%2C_2011%29.jpg/960px-Metasequoia_glyptostroboides_%28MBG%2C_2011%29.jpg",
+      "alt": "Dawn Redwood (Metasequoia glyptostroboides) — Metasequoia glyptostroboides (MBG, 2011)",
+      "caption": "Metasequoia glyptostroboides (MBG, 2011)"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Metasequoia_glyptostroboides_Oakland.JPG/960px-Metasequoia_glyptostroboides_Oakland.JPG",
+      "alt": "Dawn Redwood (Metasequoia glyptostroboides) — Metasequoia glyptostroboides Oakland",
+      "caption": "Metasequoia glyptostroboides Oakland"
+    }
+  ],
+  "quickFacts": {
+    "Family": "Cupressaceae",
+    "Plant type": "Woody tree",
+    "Genus": "Metasequoia",
+    "Scientific name": "Metasequoia glyptostroboides",
+    "Known aliases": "water fir"
+  },
+  "sections": [
+    {
+      "id": "introduction",
+      "heading": "Introduction",
+      "paragraphs": [
+        "Metasequoia glyptostroboides, the dawn redwood, is a fast-growing, endangered deciduous conifer. It is the sole living species of the genus Metasequoia, one of three genera in the subfamily Sequoioideae of the family Cupressaceae. It now survives in the wild only in wet lower slopes and montane river and stream valleys in the border region of Hubei and Hunan provinces and Chongqing municipality in south-central China, notably in Lichuan county in Hubei. Although the shortest of the redwoods, it can grow to 167 ft (51 m) in height.",
+        "In 1941, the genus Metasequoia was reported by paleobotanist Shigeru Miki as a widely distributed extinct genus based on fossils, before attracting considerable attention a few years later when small populations were found alive in central China. It is a well-known example of a living fossil species. Modern dawn redwood appears identical to its late Cretaceous ancestors. The tree faces considerable risks of extinction in its wild range due to deforestation; however, it has been planted extensively in arboreta worldwide, where it has proved a popular and fast-growing ornamental plant. If the species had not been discovered when it was, it might have become extinct before being investigated."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "description",
+      "heading": "Botanical description",
+      "paragraphs": [
+        "Metasequoia glyptostroboides leaves are opposite, 1–3 cm (0.39–1.18 in) long, and bright fresh green, turning a foxy reddish brown in autumn. The pollen cones are 5–6 mm (0.20–0.24 in) long, produced on long spikes in early spring; they are produced only on trees growing in regions with hot summers. The cones are globose to ovoid, 1.5–2.5 cm (0.59–0.98 in) in diameter with 16–28 scales arranged in opposite pairs in four rows, each pair at right angles to the adjacent pair; they mature in about 8–9 months after pollination.",
+        "While the bark and foliage are similar to another closely related genus of redwoods, Sequoia, M. glyptostroboides differs from the coast redwood in that it is deciduous, like Taxodium distichum (bald cypress). Similar to T. distichum, older trees may form wide buttresses on the lower trunk. M. glyptostroboides is a fast-growing tree, exceeding 35 m (115 ft) in height and 1 m (3.3 ft) in trunk diameter by the age of 50, in cultivation (with the potential to grow to even greater dimensions). The trunk forms a distinctive \"armpit\" under each branch. The bark is vertically fissured and tends to exfoliate in ribbon-like strips.",
+        "The largest dawn redwood recorded was an isolated specimen in China about 50 meters (160 feet) tall and 2.2 meters (7.2 feet) wide. This tree was killed by a lightning strike in 1951. Several dawn redwoods of this height still live in the eastern part of Metasequoia Valley, where the tree was discovered. The tree's true potential size is much larger, as logs up to 8 meters (26 feet) wide at the base have been discovered in rice paddies.",
+        "The thickest and tallest dawn redwoods listed by Monumental Trees are both at Longwood Gardens, outside Kennett Square, Pennsylvania, United States. The widest has a girth at breast height of 5.79 m (19.0 ft), average diameter 1.84 m (6.0 ft), and is 30.18 m (99.0 ft) tall. The tallest is 41.15 m (135.0 ft) tall, and has a girth at breast height of 3.35 m (11.0 ft), average diameter 1.07 m (3.5 ft). Both trees were planted in 1948 and measured in 2018."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "classification",
+      "heading": "Scientific classification",
+      "paragraphs": [
+        "Dawn Redwood (Metasequoia glyptostroboides) belongs to the family Cupressaceae in the order Pinales. Its scientific classification is listed below."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "habitat",
+      "heading": "Habitat and distribution",
+      "paragraphs": [
+        "Studies carried out between 2007 and 2009 counted 5,371 trees primarily in Lichuan, Hubei, with much smaller groups in Shizhu, Chongqing and Longshan, Hunan.",
+        "The floodplain of Metasequoia Valley in Hubei had already been turned to rice paddies by the time of the tree's discovery, but was once probably a more extensive dawn redwood forest. Such a forest would have been similar to bald cypress forests in the United States, with many similar species growing in association. Nearly 3,000 trunks were found in the floor of the valley, ranging from 2 to 8 meters (6.6 to 26.2 feet) wide at the base. Additionally, houses made of Metasequoia wood 200–300 years old still exist and probably date back to the original settlement of the valley.",
+        "Since its discovery, the dawn redwood has become something of a national point of pride, and it is protected under Chinese law and also planted widely. However, it is still listed as endangered in the wild. Cutting of trees or branches is illegal, but the demand for seedlings drives cone collection to the point that natural reproduction is no longer occurring in the dawn redwood forest. In addition, the landscape has been highly modified by human use, and a 1980 expedition found that the habitat has significantly degraded since the tree's discovery. Most of the other vegetation has been cut, and most of the area is no longer suitable ground for seedlings.",
+        "A survey in the 2000s counted and measured all wild dawn redwoods. The remaining healthy trees range from 25 cm (9.8 in) to 1.65 m (5.4 ft) wide at breast height, 12–51 m (39–167 ft) in height, and estimated 41–265 years in age. The average size was 27 m (89 ft) tall and 0.45–0.9 m (1.5–3.0 ft) wide at breast height, with an estimated age of about 95 years. (The type tree, 2.48 m (8.1 ft) at breast height, was in poor health and therefore excluded from the study) No seedlings were found, and if they ever do appear it is legal to remove and transplant them. The species will continue to live in yards, parks and on roadsides all over China, but the M. glyptostroboides forest ecosystem could disappear when its mature trees die."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Atlas",
+        "buttonLabel": "Full Habitat & Distribution guide for Dawn Redwood",
+        "url": "https://atlas.plantipedia.org/species/dawn-redwood",
+        "live": false,
+        "summary": "Native range maps, climate suitability zones, soil ecology, and global distribution history for Dawn Redwood."
+      }
+    },
+    {
+      "id": "cultivation",
+      "heading": "Cultivation and care",
+      "paragraphs": [
+        "Since the tree's rediscovery, the dawn redwood has become a popular ornamental tree in parks and gardens worldwide.",
+        "Dawn redwood seed arrived at the Arnold Arboretum on January 5, 1948, and was shipped to arboreta around the world soon after. By 1951, the species had entered the commercial horticultural trade in the United States, and following media excitement about the new discovery, including in the San Francisco Chronicle of March 25, 1948, sales soon took off."
+      ],
+      "bullets": [
+        "Dawn redwood has proved an easy tree to grow in temperate regions, and is now widely planted as an ornamental tree.",
+        "Planted trees have already reached at least up to 1.84 meters (6.0 feet) in diameter at breast height and 41.15 meters (135.0 feet) tall, despite being in cultivation for only 70 years.",
+        "This rapid rate of growth has led to consideration for using the tree in forestry plantations.",
+        "It has been discovered that M. glyptostroboides will thrive in standing water, much like bald cypress, and if left branched to the ground in full sun, will develop the large, contorted boles that have made bald cypress famous.",
+        "Limbing or pruning at an early age will prohibit this formation later on."
+      ],
+      "topicLink": {
+        "siteName": "Plantipedia Grow",
+        "buttonLabel": "Full Cultivation & Care guide for Dawn Redwood",
+        "url": "https://grow.plantipedia.org/species/dawn-redwood",
+        "live": false,
+        "summary": "Detailed watering cadence, soil recipes, fertilizer schedules, pruning calendars, and propagation methods for Dawn Redwood."
+      }
+    },
+    {
+      "id": "facts",
+      "heading": "Interesting facts",
+      "paragraphs": [],
+      "bullets": [
+        "Although it was commonly known from the fossil record from across the northern hemisphere, the dawn redwood was considered extinct until the mid-twentieth century.",
+        "When the genus Metasequoia was first described in 1941, it was from Mesozoic Era fossils, none of which were less than 150 million years old.",
+        "While studying fossil samples of the family Cupressaceae, Dr. Shigeru Miki from Kyoto University identified a divergent leaf form.",
+        "He realized he had discovered a new genus, which he named Metasequoia, meaning \"like a sequoia\".",
+        "In the same year, Kan Duo (Toh Kan, 1903–1961), professor of Forest Management, National Central University, Chongqing, (formerly Chungking) observed an enormous living specimen while performing a survey in Sichuan and Hubei provinces."
+      ]
+    }
+  ],
+  "relatedSlugs": [
+    "traveler-palm",
+    "juniper"
+  ]
+}

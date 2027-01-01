@@ -1,0 +1,113 @@
+{
+  "schemaVersion": "2.0",
+  "slug": "dragon-tree",
+  "legacyId": 308,
+  "status": "published",
+  "inMyGarden": false,
+  "updatedAt": "2027-01-01",
+  "names": {
+    "common": "Dragon Tree",
+    "scientific": "Dracaena draco",
+    "synonyms": [
+      "Canary Islands dragon tree"
+    ]
+  },
+  "classification": {
+    "Kingdom": "Plantae",
+    "Clade": "Monocots",
+    "Order": "Asparagales",
+    "Family": "Asparagaceae",
+    "Genus": "Dracaena",
+    "Species": "Dracaena draco"
+  },
+  "category": "Tree",
+  "groups": [
+    "trees-palms",
+    "succulents-cacti"
+  ],
+  "featured": false,
+  "summary": "Dracaena is a genus of about 200–220 species of trees and woody shrubs. The formerly accepted genera Pleomele and Sansevieria are now included in Dracaena.",
+  "theme": {
+    "accent": "#166534",
+    "surface": "#edf7f0",
+    "ink": "#0c3b1e"
+  },
+  "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Dracaena_draco_1.jpg/960px-Dracaena_draco_1.jpg",
+  "images": [
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Dragon_Tree_in_the_Will_Rogers_Memorial_Park_in_Beverly_Hills%2C_California.JPG/960px-Dragon_Tree_in_the_Will_Rogers_Memorial_Park_in_Beverly_Hills%2C_California.JPG",
+      "alt": "Dragon Tree (Dracaena draco) — Dragon Tree in the Will Rogers Memorial Park in Beverly Hills, California",
+      "caption": "Dragon Tree in the Will Rogers Memorial Park in Beverly Hills, California"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Dracaena_draco_%28L.%29_L.jpg/960px-Dracaena_draco_%28L.%29_L.jpg",
+      "alt": "Dragon Tree (Dracaena draco) — Dracaena draco (L.)",
+      "caption": "Dracaena draco (L.)"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Dracaena_ellenbeckiana_-_Jard%C3%ADn_Bot%C3%A1nico_Canario_Viera_y_Clavijo_-_Gran_Canaria.jpg/960px-Dracaena_ellenbeckiana_-_Jard%C3%ADn_Bot%C3%A1nico_Canario_Viera_y_Clavijo_-_Gran_Canaria.jpg",
+      "alt": "Dragon Tree (Dracaena draco) — Dracaena ellenbeckiana - Jardín Botánico Canario Viera y Clavijo - Gran Can…",
+      "caption": "Dracaena ellenbeckiana - Jardín Botánico Canario Viera y Clavijo - Gran Can…"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Dracaena_reflexa.JPG/960px-Dracaena_reflexa.JPG",
+      "alt": "Dragon Tree (Dracaena draco) — Dracaena reflexa",
+      "caption": "Dracaena reflexa"
+    }
+  ],
+  "quickFacts": {
+    "Family": "Asparagaceae",
+    "Plant type": "Woody tree",
+    "Native range": "Africa (",
+    "Genus": "Dracaena",
+    "Scientific name": "Dracaena draco",
+    "Known aliases": "Canary Islands dragon tree"
+  },
+  "sections": [
+    {
+      "id": "introduction",
+      "heading": "Introduction",
+      "paragraphs": [
+        "Dracaena is a genus of about 200–220 species of trees and woody shrubs. The formerly accepted genera Pleomele and Sansevieria are now included in Dracaena. In the APG IV classification system, it is placed in the family Asparagaceae, subfamily Convallarioideae (formerly the family Ruscaceae). It has also formerly been separated (sometimes with Cordyline) into the family Dracaenaceae or kept in the Agavaceae (now Agavoideae).",
+        "The name dracaena is derived from the Latinised form of the Ancient Greek δράκαινα – drakaina, \"female dragon\".",
+        "The Plants of the World Online database accepts 214 species as of September 2025. The majority of the species are native to Africa (including the Canary Islands and Socotra), southern Asia, and northern Australia, but also seven species in Hawai'i, and two in tropical Central America."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "description",
+      "heading": "Botanical description",
+      "paragraphs": [
+        "Dracaena species can have two growth types: arborescent (tree- or shrub-like) dracaenas (e.g. Dracaena cinnabari, Dracaena draco, Dracaena fragrans), which have stout above-ground stems to around 20 metres tall that branch from nodes after flowering, or if the growth tip is severed; and rhizomatous dracaenas (e.g. Dracaena trifasciata, Dracaena angolensis), which have underground rhizomes and leaves on the surface, ranging from straplike to cylindrical.",
+        "The arborescent species of Dracaena have a secondary thickening meristem in their trunks, termed Dracaenoid thickening by some authors, which is quite different from the thickening meristem found in dicotyledonous plants. This characteristic is shared with some members of the Agavoideae, Lomandroideae, and Xanthorrhoeoideae among other members of the Asparagales.",
+        "Many species of Dracaena are kept as houseplants due to tolerance of low light and sparse watering."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "classification",
+      "heading": "Scientific classification",
+      "paragraphs": [
+        "Dragon Tree (Dracaena draco) belongs to the family Asparagaceae in the order Asparagales. Its scientific classification is listed below."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "facts",
+      "heading": "Interesting facts",
+      "paragraphs": [],
+      "bullets": [
+        "Some shrubby species, such as D. fragrans, D. surculosa, D. marginata, and D. sanderiana, are popular as houseplants.",
+        "Many of these are toxic to pets, though not humans, according to the ASPCA among others.",
+        "Rooted stem cuttings of D. sanderiana are sold as \"lucky bamboo\", although only superficially resembling true bamboos.",
+        "Dracaena houseplants like humidity and moderate watering.",
+        "They can tolerate periods of drought but the tips of the leaves may turn brown."
+      ]
+    }
+  ],
+  "relatedSlugs": [
+    "sandalwood",
+    "cork-oak",
+    "oak"
+  ]
+}

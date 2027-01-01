@@ -1,0 +1,108 @@
+{
+  "schemaVersion": "2.0",
+  "slug": "star-of-bethlehem",
+  "legacyId": 205,
+  "status": "published",
+  "inMyGarden": false,
+  "updatedAt": "2027-01-01",
+  "names": {
+    "common": "Star of Bethlehem",
+    "scientific": "Ornithogalum umbellatum",
+    "synonyms": [
+      "nap-at-noon",
+      "grass lily"
+    ]
+  },
+  "classification": {
+    "Kingdom": "Plantae",
+    "Clade": "Monocots",
+    "Order": "Asparagales",
+    "Family": "Asparagaceae",
+    "Genus": "Ornithogalum",
+    "Species": "Ornithogalum umbellatum"
+  },
+  "category": "Flowering Plant",
+  "groups": [
+    "flowering-plants"
+  ],
+  "featured": false,
+  "summary": "The Star of Bethlehem, or Christmas Star, appears in the nativity of Jesus as accounted in the Gospel of Matthew chapter 2, where \"wise men from the East\" (Magi) are inspired by the star to travel to Jerusalem.",
+  "theme": {
+    "accent": "#be123c",
+    "surface": "#fff1f3",
+    "ink": "#59081d"
+  },
+  "heroImage": "https://upload.wikimedia.org/wikipedia/commons/d/da/Ornithogalum_umbellatum1.jpg",
+  "images": [
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Ornithogalum_umbellatum_%28Dame_de_onze_heures%29_01.JPG/960px-Ornithogalum_umbellatum_%28Dame_de_onze_heures%29_01.JPG",
+      "alt": "Star of Bethlehem (Ornithogalum umbellatum) — Ornithogalum umbellatum (Dame de onze heures)",
+      "caption": "Ornithogalum umbellatum (Dame de onze heures)"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Ornithogalum_umbellatum_003.JPG/960px-Ornithogalum_umbellatum_003.JPG",
+      "alt": "Star of Bethlehem (Ornithogalum umbellatum) — Ornithogalum umbellatum 003",
+      "caption": "Ornithogalum umbellatum 003"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Ornithogalum_umbellatum_12.JPG/960px-Ornithogalum_umbellatum_12.JPG",
+      "alt": "Star of Bethlehem (Ornithogalum umbellatum) — Ornithogalum umbellatum",
+      "caption": "Ornithogalum umbellatum"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Ornithogalum_umbellatum_bulb.jpg/960px-Ornithogalum_umbellatum_bulb.jpg",
+      "alt": "Star of Bethlehem (Ornithogalum umbellatum) — Ornithogalum umbellatum bulb",
+      "caption": "Ornithogalum umbellatum bulb"
+    }
+  ],
+  "quickFacts": {
+    "Family": "Asparagaceae",
+    "Plant type": "Flowering perennial or annual herb",
+    "Genus": "Ornithogalum",
+    "Scientific name": "Ornithogalum umbellatum",
+    "Known aliases": "nap-at-noon, grass lily"
+  },
+  "sections": [
+    {
+      "id": "introduction",
+      "heading": "Introduction",
+      "paragraphs": [
+        "The Star of Bethlehem, or Christmas Star, appears in the nativity of Jesus as accounted in the Gospel of Matthew chapter 2, where \"wise men from the East\" (Magi) are inspired by the star to travel to Jerusalem.",
+        "There, they meet King Herod of Judea, and ask him:",
+        "Where is He who has been born King of the Jews? For we have seen His star in the East and have come to worship Him."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "description",
+      "heading": "Botanical description",
+      "paragraphs": [
+        "There, they meet King Herod of Judea, and ask him:"
+      ],
+      "bullets": []
+    },
+    {
+      "id": "classification",
+      "heading": "Scientific classification",
+      "paragraphs": [
+        "Star of Bethlehem (Ornithogalum umbellatum) belongs to the family Asparagaceae in the order Asparagales. Its scientific classification is listed below."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "facts",
+      "heading": "Interesting facts",
+      "paragraphs": [],
+      "bullets": [
+        "If the story of the Star of Bethlehem described an actual event, it might identify the year Jesus was born.",
+        "The Gospel of Matthew describes the birth of Jesus as taking place when Herod was king.",
+        "According to Josephus, Herod died after a lunar eclipse and before a Passover Feast.",
+        "Some scholars suggested dates in 5 BC, because it allows seven months for the events Josephus documented between the lunar eclipse and the Passover rather than the 29 days allowed by lunar eclipse in 4 BC.",
+        "Others suggest it was an eclipse in 1 BC."
+      ]
+    }
+  ],
+  "relatedSlugs": [
+    "periwinkle"
+  ]
+}

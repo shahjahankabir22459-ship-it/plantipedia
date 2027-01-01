@@ -1,0 +1,170 @@
+{
+  "schemaVersion": "2.0",
+  "slug": "oil-palm",
+  "legacyId": 334,
+  "status": "published",
+  "inMyGarden": false,
+  "updatedAt": "2027-01-01",
+  "names": {
+    "common": "Oil Palm",
+    "scientific": "Elaeis guineensis",
+    "synonyms": [
+      "African oil palm"
+    ]
+  },
+  "classification": {
+    "Kingdom": "Plantae",
+    "Clade": "Monocots",
+    "Order": "Arecales",
+    "Family": "Arecaceae",
+    "Genus": "Elaeis",
+    "Species": "Elaeis guineensis"
+  },
+  "category": "Palm",
+  "groups": [
+    "trees-palms"
+  ],
+  "featured": false,
+  "summary": "Elaeis guineensis is a species of palm commonly called oil palm but also sometimes African oil palm or macaw-fat. The first Western person to describe it and bring back seeds was the French naturalist Michel Adanson.",
+  "theme": {
+    "accent": "#166534",
+    "surface": "#edf7f0",
+    "ink": "#0c3b1e"
+  },
+  "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Elaeis_guineensis_fruits_on_tree.jpg/960px-Elaeis_guineensis_fruits_on_tree.jpg",
+  "images": [
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Elaeis_guineensis_idolatrica_MHNT.BOT.2024.31.23.jpg/960px-Elaeis_guineensis_idolatrica_MHNT.BOT.2024.31.23.jpg",
+      "alt": "Oil Palm (Elaeis guineensis) — Elaeis guineensis idolatrica MHNT.BOT.2024.31.23",
+      "caption": "Elaeis guineensis idolatrica MHNT.BOT.2024.31.23"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Elaeis_guineensis_-_Fruit_and_Spice_Park_-_Homestead%2C_Florida_-_DSC09011.jpg/960px-Elaeis_guineensis_-_Fruit_and_Spice_Park_-_Homestead%2C_Florida_-_DSC09011.jpg",
+      "alt": "Oil Palm (Elaeis guineensis) — Elaeis guineensis - Fruit and Spice Park - Homestead, Florida -",
+      "caption": "Elaeis guineensis - Fruit and Spice Park - Homestead, Florida -"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Fruit_oil_palm.JPG/960px-Fruit_oil_palm.JPG",
+      "alt": "Oil Palm (Elaeis guineensis) — Fruit oil palm",
+      "caption": "Fruit oil palm"
+    },
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/2/20/Liberia_oil_palm.jpg",
+      "alt": "Oil Palm (Elaeis guineensis) — Liberia oil palm",
+      "caption": "Liberia oil palm"
+    }
+  ],
+  "quickFacts": {
+    "Family": "Arecaceae",
+    "Plant type": "Palm tree",
+    "Genus": "Elaeis",
+    "Scientific name": "Elaeis guineensis",
+    "Known aliases": "African oil palm"
+  },
+  "sections": [
+    {
+      "id": "introduction",
+      "heading": "Introduction",
+      "paragraphs": [
+        "Elaeis guineensis is a species of palm commonly called oil palm but also sometimes African oil palm or macaw-fat. The first Western person to describe it and bring back seeds was the French naturalist Michel Adanson.",
+        "It is native to west and southwest Africa, specifically the area between Angola and The Gambia; the species name, guineensis, refers to the name for the area called Guinea, and not the modern country Guinea now bearing that name. The species is also now naturalised in Madagascar, Sri Lanka, Malaysia, Indonesia, Central America, Cambodia, the West Indies, and several islands in the Indian and Pacific Oceans. The closely related American oil palm E. oleifera and a more distantly related palm, Attalea maripa, are also used to produce palm oil.",
+        "E. guineensis was domesticated in West Africa along the south-facing Atlantic coast. There is insufficient documentation and as of 2019 insufficient research to make any guesses as to when this occurred. Human use of oil palms may date as far back as 5,000 years in Egypt; in the late 1800s, archaeologists discovered palm oil in a tomb at Abydos, Egypt, dating back to 3000 BCE (but this information needs further investigation, due to recent reviews. The oil found in Abydos may be just date oil or even animal fats)."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "description",
+      "heading": "Botanical description",
+      "paragraphs": [
+        "E. guineensis is monocotyledonous. Mature palms are single-stemmed and grow to 20 meters (66 ft) tall. The leaves are pinnate and reach 3–5 m (10–16+1⁄2 ft) long. A young palm produces about 30 leaves a year. Established palms over 10 years produce about 20 leaves a year. The flowers are produced in dense clusters; each individual flower is small, with three sepals and three petals.",
+        "The palm fruit takes 5–6 months to develop from pollination to maturity. It is reddish, about the size of a large plum, and grows in large bunches. Each fruit is made up of an oily, fleshy outer layer (the pericarp), with a single seed (the palm kernel), also rich in oil. When ripe, each bunch of fruit weighs between 5 and 30 kg (11 and 66 lb) depending on the age of the palm tree.",
+        "Little leaf syndrome has not been fully explained, but has often been confused with boron deficiency. The growing point is damaged, sometimes by Oryctes beetles. Small, distorted leaves resembling those due to a boron deficiency emerge. This is often followed by secondary pathogenic infections in the spear that can lead to spear rot and palm death."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "classification",
+      "heading": "Scientific classification",
+      "paragraphs": [
+        "Oil Palm (Elaeis guineensis) belongs to the family Arecaceae in the order Arecales. Its scientific classification is listed below."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "ecology",
+      "heading": "Ecology and reproduction",
+      "paragraphs": [
+        "E. guineensis is almost entirely pollinated by insects and not by wind. Elaeidobius kamerunicus is the most specially adapted pollination partner in Africa. It has been deliberately introduced into southeast Asia in 1981 and the results have been dramatic – Cik Mohd Rizuan et al., 2013 find good results in Felda Sahabat in Sabah. Contrary to earlier speculation, the introduced population was not too inbred, and inbreeding depression was not the cause of some incidences of lessened fruit set in SEA. Other causes have been proposed. E. kamerunicus and the pollination it provides can be negatively affected by nematodes."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Origins",
+        "buttonLabel": "Explore Evolution & Ecology of Oil Palm",
+        "url": "https://shahjahankabir22459-ship-it.github.io/plantipedia-origin/",
+        "live": true,
+        "summary": "Pollination relationships, ecological niches, and the deep evolutionary story connecting Oil Palm to early plant lineages."
+      }
+    },
+    {
+      "id": "uses",
+      "heading": "Uses and importance",
+      "paragraphs": [
+        "Oil is extracted from both the pulp of the fruit (palm oil, an edible oil) and the kernel (palm kernel oil, used in foods and for soap manufacture). For every 100 kg of fruit bunches, typically 22 kg of palm oil and 1.6 kg of palm kernel oil can be extracted.",
+        "The high oil yield of oil palms (as high as 7,250 liters per hectare per year) has made it a common cooking ingredient in Southeast Asia and the tropical belt of Africa. Its increasing use in the commercial food industry in other parts of the world is buoyed by its cheaper pricing, the high oxidative stability of the refined product, and high levels of natural antioxidants."
+      ],
+      "bullets": [
+        "The oil palm originated in West Africa, but has since been planted successfully in tropical regions within 20 degrees of the equator.",
+        "In the Republic of the Congo, or Congo Brazzaville, precisely in the Northern part, not far from Ouesso, local people produce this oil by hand.",
+        "They harvest the fruit, boil it to let the water evaporate, then press what is left to collect the reddish-orange-colored oil.",
+        "In 1995, Malaysia was the world's largest producer, with a 51% of world share, but since 2007, Indonesia has been the world's largest producer, supplying approximately 50% of world palm oil volume.",
+        "Worldwide palm oil production for season 2011/2012 was 50.3 million metric tons (55.4 million short tons), increasing to 52.3 million metric tons (57.7 million short tons) for 2012/13."
+      ],
+      "topicLink": {
+        "siteName": "Herbal & Uses",
+        "buttonLabel": "Full Uses & Ethnobotany article on Oil Palm",
+        "url": "https://uses.plantipedia.org/species/oil-palm",
+        "live": false,
+        "summary": "Cultural history, horticultural roles, documented traditional uses, and practical safety guidance for Oil Palm."
+      }
+    },
+    {
+      "id": "cultivation",
+      "heading": "Cultivation and care",
+      "paragraphs": [
+        "For each hectare of oil palm, which is harvested year-round, the annual production averages 20 tonnes of fruit yielding 4,000 kg of palm oil and 750 kg of seed kernels yielding 500 kg of high-quality palm kernel oil, as well as 600 kg of kernel meal. Kernel meal is processed for use as livestock feed.",
+        "All modern, commercial planting material consists of tenera palms or DxP hybrids, which are obtained by crossing thickshelled dura with shell-less pisifera. Although common commercial germinated seed is as thick-shelled as the dura mother palm, the resulting palm will produce thin-shelled tenera fruit. An alternative to germinated seed, once constraints to mass production are overcome, are tissue-cultured or \"clonal\" palms, which provide true copies of high-yielding DxP palms."
+      ],
+      "bullets": [
+        "In 2013, the gene responsible for controlling shell thickness was discovered, making it possible to verify tenera (DxP) status while palms are still in the nursery.",
+        "The DEFICIENS gene regulates floral architecture.",
+        "One of its epialleles, Bad Karma, reduces yield.",
+        "Worldwide the two most impactful diseases are Ganoderma orbiforme (syn. Ganoderma boninense, basal stem rot, BSR, reviewed by Chong et al., 2017) and Phytophthora palmivora (bud rot, reviewed by Torres et al. 2016).",
+        "The earliest stages of data gathering and investigation have been performed for disease resistance breeding however propagation material is not available and full breeding programs are not ongoing as of 2015."
+      ],
+      "topicLink": {
+        "siteName": "Plantipedia Grow",
+        "buttonLabel": "Full Cultivation & Care guide for Oil Palm",
+        "url": "https://grow.plantipedia.org/species/oil-palm",
+        "live": false,
+        "summary": "Detailed watering cadence, soil recipes, fertilizer schedules, pruning calendars, and propagation methods for Oil Palm."
+      }
+    },
+    {
+      "id": "facts",
+      "heading": "Interesting facts",
+      "paragraphs": [],
+      "bullets": [
+        "Oil palms were introduced to Java by the Dutch in 1848, and to Malaysia (then the British colony of Malaya) in 1910 by Scotsman William Sime and English banker Henry Darby.",
+        "The species of palm tree Elaeis guineensis was taken to Malaysia from Eastern Nigeria in 1961.",
+        "As noted it originally grew in West Africa.",
+        "The southern coast of Nigeria was originally called the Palm oil coast by the first Europeans who arrived there and traded in the commodity.",
+        "This area was later renamed the Bight of Biafra."
+      ]
+    }
+  ],
+  "relatedSlugs": [
+    "bald-cypress",
+    "black-walnut",
+    "chestnut"
+  ]
+}

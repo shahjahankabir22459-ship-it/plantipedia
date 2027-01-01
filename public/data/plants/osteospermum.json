@@ -1,0 +1,144 @@
+{
+  "schemaVersion": "2.0",
+  "slug": "osteospermum",
+  "legacyId": 190,
+  "status": "published",
+  "inMyGarden": false,
+  "updatedAt": "2027-01-01",
+  "names": {
+    "common": "Osteospermum",
+    "scientific": "Dimorphotheca ecklonis",
+    "synonyms": [
+      "African daisy",
+      "Cape daisy"
+    ]
+  },
+  "classification": {
+    "Kingdom": "Plantae",
+    "Clade": "Eudicots",
+    "Order": "Asterales",
+    "Family": "Asteraceae",
+    "Genus": "Dimorphotheca",
+    "Species": "Dimorphotheca ecklonis"
+  },
+  "category": "Flowering Plant",
+  "groups": [
+    "flowering-plants"
+  ],
+  "featured": false,
+  "summary": "Osteospermum, is a genus of flowering plants belonging to the Calenduleae, one of the smaller tribes of the sunflower/daisy family Asteraceae. They are known as the daisybushes or African daisies.",
+  "theme": {
+    "accent": "#be123c",
+    "surface": "#fff1f3",
+    "ink": "#59081d"
+  },
+  "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/African_daisy_%28Osteospermum_sp._%27Pink_Whirls%27%29.jpg/960px-African_daisy_%28Osteospermum_sp._%27Pink_Whirls%27%29.jpg",
+  "images": [
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/5/54/Osteospermum.Pink_Whirls04.jpg",
+      "alt": "Osteospermum (Dimorphotheca ecklonis) — Osteospermum.Pink Whirls04",
+      "caption": "Osteospermum.Pink Whirls04"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/Osteospermum_Flower_Power_Spider_Purple_2134px.jpg/960px-Osteospermum_Flower_Power_Spider_Purple_2134px.jpg",
+      "alt": "Osteospermum (Dimorphotheca ecklonis) — Osteospermum Flower Power Spider Purple 2134px",
+      "caption": "Osteospermum Flower Power Spider Purple 2134px"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Osteospermum_flower.jpg/960px-Osteospermum_flower.jpg",
+      "alt": "Osteospermum (Dimorphotheca ecklonis) — Osteospermum flower",
+      "caption": "Osteospermum flower"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Osteospermum_spinosum_var._spinosum_1DS-II_1-9738.jpg/960px-Osteospermum_spinosum_var._spinosum_1DS-II_1-9738.jpg",
+      "alt": "Osteospermum (Dimorphotheca ecklonis) — Osteospermum spinosum var. spinosum 1DS-II 1-9738",
+      "caption": "Osteospermum spinosum var. spinosum 1DS-II 1-9738"
+    }
+  ],
+  "quickFacts": {
+    "Family": "Asteraceae",
+    "Plant type": "Flowering perennial or annual herb",
+    "Native range": "Southern and eastern Africa and the Arabian peninsula",
+    "Genus": "Dimorphotheca",
+    "Scientific name": "Dimorphotheca ecklonis",
+    "Known aliases": "African daisy, Cape daisy"
+  },
+  "sections": [
+    {
+      "id": "introduction",
+      "heading": "Introduction",
+      "paragraphs": [
+        "Osteospermum, is a genus of flowering plants belonging to the Calenduleae, one of the smaller tribes of the sunflower/daisy family Asteraceae. They are known as the daisybushes or African daisies. Its species have been given several common names, including African daisy, South African daisy, Cape daisy and blue-eyed daisy. The name Cape daisy is also applied to Dimorphotheca pluvialis.",
+        "In horticulture, several widely cultivated species continue to be sold, grown and referred to as Osteospermum, however some of these species have been scientifically reclassified as being members of the genus Dimorphotheca, including Dimorphotheca barberae (synonym Osteospermum barberae); Dimorphotheca ecklonis (synonym Osteospermum ecklonis), Dimorphotheca fruticosa (synonym Osteospermum fruticosum); and Dimorphotheca jucunda (synonym Osteospermum jucundum)."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "description",
+      "heading": "Botanical description",
+      "paragraphs": [
+        "Their alternate (rarely opposite) leaves are green, but some variegated forms exist. The leaf form is lanceolate. The leaf margin is entire, but hardy types are toothed.",
+        "The daisy-like composite flower consists of disc florets and ray florets, growing singly at the end of branches or sometimes in inflorescences of terminal corymbose cymes. The disc florets are pseudo-bisexual and come in several colors such as blue, yellow and purple. The hardy types usually show a dark blue center in the disc until the yellow pollen is shed. The ray florets are female and are found in diverse colors such as white, cream, pink, purple, mauve, and yellow. Some cultivars have \"spooned\" petals such as \"Pink Whirls\". Many species flower a second time late summer, stimulated by the cooler night temperatures. Hardy types show profuse flowering in the spring, but they do not get a second flush of flowers."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "classification",
+      "heading": "Scientific classification",
+      "paragraphs": [
+        "Osteospermum (Dimorphotheca ecklonis) belongs to the family Asteraceae in the order Asterales. Its scientific classification is listed below.",
+        "The genus Osteospermum was named by Carl Linnaeus in 1753. The genus name is derived from Ancient Greek ὀστέον (ostéon), meaning \"bone\", and σπέρμα (spérma), meaning \"seed\". Plants of the World Online and the South African National Biodiversity Institute accept a broad definition of the genus, which is a sister taxon to Dimorphotheca. Other authorities treat its generic synonyms (Chrysanthemoides, Oligocarpus, etc.) as separate genera."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "habitat",
+      "heading": "Habitat and distribution",
+      "paragraphs": [
+        "There are about 70 species native to southern and eastern Africa and the Arabian peninsula."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Atlas",
+        "buttonLabel": "Full Habitat & Distribution guide for Osteospermum",
+        "url": "https://atlas.plantipedia.org/species/osteospermum",
+        "live": false,
+        "summary": "Native range maps, climate suitability zones, soil ecology, and global distribution history for Osteospermum."
+      }
+    },
+    {
+      "id": "cultivation",
+      "heading": "Cultivation and care",
+      "paragraphs": [
+        "Osteospermum are popular in cultivation, where they are frequently used in summer bedding schemes in parks and gardens. Numerous hybrids and cultivars have been grown with a wide range of tropical colors. Yellow cultivars tend to have a yellow center (sometimes off-white).",
+        "Plants prefer a warm and sunny position and rich soil, although they tolerate poor soil, salt or drought well. Modern cultivars flower continuously when watered and fertilised well, and dead-heading is not necessary, because they do not set seed easily."
+      ],
+      "bullets": [
+        "If planted in a container, soil should be prevented from drying out completely.",
+        "If they do, the plants will go into \"sleep mode\" and survive the period of drought, but they will abort their flower buds and not easily come back into flower.",
+        "Moreover, roots are relatively susceptible to rotting if watered too profusely after the dry period."
+      ],
+      "topicLink": {
+        "siteName": "Plantipedia Grow",
+        "buttonLabel": "Full Cultivation & Care guide for Osteospermum",
+        "url": "https://grow.plantipedia.org/species/osteospermum",
+        "live": false,
+        "summary": "Detailed watering cadence, soil recipes, fertilizer schedules, pruning calendars, and propagation methods for Osteospermum."
+      }
+    },
+    {
+      "id": "facts",
+      "heading": "Interesting facts",
+      "paragraphs": [],
+      "bullets": [
+        "Most widely sold cultivars are grown as annuals, are mainly hybrids of O. jucundum, O. ecklonis and O. grandiflorum and can be hardy to -2 °C (30 °F).",
+        "If hardy, they can be grown as perennials or as shrubs.",
+        "Cultivars (those marked agm have gained the Royal Horticultural Society's Award of Garden Merit):"
+      ]
+    }
+  ],
+  "relatedSlugs": [
+    "magnolia",
+    "ranunculus"
+  ]
+}

@@ -1,0 +1,145 @@
+{
+  "schemaVersion": "2.0",
+  "slug": "calla-lily",
+  "legacyId": 130,
+  "status": "published",
+  "inMyGarden": false,
+  "updatedAt": "2027-01-01",
+  "names": {
+    "common": "Calla Lily",
+    "scientific": "Zantedeschia aethiopica",
+    "synonyms": [
+      "arum lily",
+      "lily of the Nile"
+    ]
+  },
+  "classification": {
+    "Kingdom": "Plantae",
+    "Clade": "Monocots",
+    "Order": "Alismatales",
+    "Family": "Araceae",
+    "Genus": "Zantedeschia",
+    "Species": "Zantedeschia aethiopica"
+  },
+  "category": "Flowering Plant",
+  "groups": [
+    "flowering-plants"
+  ],
+  "featured": false,
+  "summary": "Zantedeschia aethiopica, commonly known as calla lily, arum lily, and death lily, is a species of flowering plant in the family Araceae, native to southern Africa in Lesotho, South Africa, and Eswatini.",
+  "theme": {
+    "accent": "#be123c",
+    "surface": "#fff1f3",
+    "ink": "#59081d"
+  },
+  "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Aronskelk_%28Zantedeschia_aethiopica%29_02.JPG/960px-Aronskelk_%28Zantedeschia_aethiopica%29_02.JPG",
+  "images": [
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Zantedeschia_aethiopica_%28arum%29.JPG/960px-Zantedeschia_aethiopica_%28arum%29.JPG",
+      "alt": "Calla Lily (Zantedeschia aethiopica) — Zantedeschia aethiopica (arum)",
+      "caption": "Zantedeschia aethiopica (arum)"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Zantedeschia_aethiopica_-1.jpg/960px-Zantedeschia_aethiopica_-1.jpg",
+      "alt": "Calla Lily (Zantedeschia aethiopica) — Zantedeschia aethiopica -1",
+      "caption": "Zantedeschia aethiopica -1"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Jarro-2.jpg/960px-Jarro-2.jpg",
+      "alt": "Calla Lily (Zantedeschia aethiopica) — Jarro-2",
+      "caption": "Jarro-2"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Giant_White_Arum_Lily_%286%29.jpg/960px-Giant_White_Arum_Lily_%286%29.jpg",
+      "alt": "Calla Lily (Zantedeschia aethiopica) — Giant White Arum Lily",
+      "caption": "Giant White Arum Lily"
+    }
+  ],
+  "quickFacts": {
+    "Family": "Araceae",
+    "Plant type": "Flowering perennial or annual herb",
+    "Native range": "Southern Africa, specifically Lesotho",
+    "Genus": "Zantedeschia",
+    "Scientific name": "Zantedeschia aethiopica",
+    "Known aliases": "arum lily, lily of the Nile"
+  },
+  "sections": [
+    {
+      "id": "introduction",
+      "heading": "Introduction",
+      "paragraphs": [
+        "Zantedeschia aethiopica, commonly known as calla lily, arum lily, and death lily, is a species of flowering plant in the family Araceae, native to southern Africa in Lesotho, South Africa, and Eswatini."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "description",
+      "heading": "Botanical description",
+      "paragraphs": [
+        "Zantedeschia aethiopica is a rhizomatous herbaceous perennial plant, evergreen where rainfall and temperatures are adequate, deciduous where there is a dry season. Its preferred habitat is in or on the banks of streams and ponds. It grows to 0.6–1 m (2.0–3.3 ft) tall, with large clumps of broad, arrow shaped dark green leaves up to 45 cm (18 in) long. The inflorescences are large and are produced in spring, summer and autumn, with a pure white spathe up to 25 cm (9.8 in) and a yellow spadix up to 9 cm (3+1⁄2 in) long. The spadix produces a faint, sweet fragrance.",
+        "Zantedeschia aethiopica contains calcium oxalate, and ingestion of the raw plant may cause a severe burning sensation and swelling of lips, tongue, and throat; stomach pain and diarrhea may occur."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "classification",
+      "heading": "Scientific classification",
+      "paragraphs": [
+        "Calla Lily (Zantedeschia aethiopica) belongs to the family Araceae in the order Alismatales. Its scientific classification is listed below."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "habitat",
+      "heading": "Habitat and distribution",
+      "paragraphs": [
+        "Z. aethiopica is native to southern Africa, specifically Lesotho, Mozambique, South Africa, and Eswatini. It has naturalised in Kenya, Madeira, Azores, Malawi, New Zealand, Tanzania, Zambia, coastal California, in western Europe from the Iberian Peninsula to Ireland, the high altitude mountainous areas of Luzon in the Philippines, and Australia, particularly in Western Australia where it has been classified as a toxic weed and pest. The majority of invasive populations are located in coastal prairies and wetlands near human settlements. It is also a highly invasive species in riparian zones and pastureland of Western Australia and New Zealand.",
+        "The reproduction of Z. aethiopica involves seeds dispersal by birds and vegetative propagation through rhizomes that can spread when soil or garden cuttings are moved."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Atlas",
+        "buttonLabel": "Full Habitat & Distribution guide for Calla Lily",
+        "url": "https://atlas.plantipedia.org/species/calla-lily",
+        "live": false,
+        "summary": "Native range maps, climate suitability zones, soil ecology, and global distribution history for Calla Lily."
+      }
+    },
+    {
+      "id": "uses",
+      "heading": "Uses and importance",
+      "paragraphs": [
+        "A number of cultivars have been selected as ornamental plants:",
+        "'Crowborough' is a more cold tolerant cultivar growing to 90 cm (35 in) tall, suited to cool climates, such as Ireland or Britain and the north-western United States."
+      ],
+      "bullets": [
+        "'Green Goddess' has green stripes on the spathes which allow the flowers to last much longer than the original white form.",
+        "'Green Goddess' also has a more opened and wider spathe and has the tendency to develop curvy fringes at the edge of the spathe than the original white form.",
+        "The first generation hybrid of 'Green Goddess' and the original white form have a light green underside on the spathe, allowing the flower to last longer than the original white form, but no green stripes on the top side.",
+        "The New Zealand National Pest Plant Accord proscribes the cultivation, sale, and distribution of 'Green Goddess'.",
+        "'Pink Mist' has a pinkish base to the spathe and pink spadix."
+      ],
+      "topicLink": {
+        "siteName": "Herbal & Uses",
+        "buttonLabel": "Full Uses & Ethnobotany article on Calla Lily",
+        "url": "https://uses.plantipedia.org/species/calla-lily",
+        "live": false,
+        "summary": "Cultural history, horticultural roles, documented traditional uses, and practical safety guidance for Calla Lily."
+      }
+    },
+    {
+      "id": "facts",
+      "heading": "Interesting facts",
+      "paragraphs": [],
+      "bullets": [
+        "Until 2011, Zantedeschia aethiopica was the national flower of the island nation of Saint Helena, where it grows widely, but is considered an invasive plant.",
+        "Further, it is an important symbol of Irish republicanism and nationalism since 1926, because it is used to commemorate the dead of Easter 1916 and onward."
+      ]
+    }
+  ],
+  "relatedSlugs": [
+    "nicotiana",
+    "peony",
+    "poinsettia"
+  ]
+}

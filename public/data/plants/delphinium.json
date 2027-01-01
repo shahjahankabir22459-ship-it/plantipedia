@@ -1,0 +1,173 @@
+{
+  "schemaVersion": "2.0",
+  "slug": "delphinium",
+  "legacyId": 147,
+  "status": "published",
+  "inMyGarden": false,
+  "updatedAt": "2027-01-01",
+  "names": {
+    "common": "Delphinium",
+    "scientific": "Delphinium elatum",
+    "synonyms": [
+      "alpine delphinium",
+      "larkspur"
+    ]
+  },
+  "classification": {
+    "Kingdom": "Plantae",
+    "Clade": "Eudicots",
+    "Order": "Ranunculales",
+    "Family": "Ranunculaceae",
+    "Genus": "Delphinium",
+    "Species": "Delphinium elatum"
+  },
+  "category": "Flowering Plant",
+  "groups": [
+    "flowering-plants"
+  ],
+  "featured": false,
+  "summary": "Delphinium is a genus of about 300 species of annual and perennial flowering plants in the family Ranunculaceae, native throughout the Northern Hemisphere and also on the high mountains of tropical Africa. The genus was erected by Carl Linnaeus.",
+  "theme": {
+    "accent": "#be123c",
+    "surface": "#fff1f3",
+    "ink": "#59081d"
+  },
+  "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Delphinium_nuttallianum_4361f.JPG/960px-Delphinium_nuttallianum_4361f.JPG",
+  "images": [
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Delphinium_elatum_-_panoramio.jpg/960px-Delphinium_elatum_-_panoramio.jpg",
+      "alt": "Delphinium (Delphinium elatum) — Delphinium elatum - panoramio",
+      "caption": "Delphinium elatum - panoramio"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Delphinium.jpg/960px-Delphinium.jpg",
+      "alt": "Delphinium (Delphinium elatum) — Delphinium",
+      "caption": "Delphinium"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Heart_of_gold.JPG/960px-Heart_of_gold.JPG",
+      "alt": "Delphinium (Delphinium elatum) — Heart of gold",
+      "caption": "Heart of gold"
+    },
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/1/1e/Larkspur_in_Utah.jpg",
+      "alt": "Delphinium (Delphinium elatum) — Larkspur in Utah",
+      "caption": "Larkspur in Utah"
+    }
+  ],
+  "quickFacts": {
+    "Family": "Ranunculaceae",
+    "Plant type": "Flowering perennial or annual herb",
+    "Genus": "Delphinium",
+    "Scientific name": "Delphinium elatum",
+    "Known aliases": "alpine delphinium, larkspur"
+  },
+  "sections": [
+    {
+      "id": "introduction",
+      "heading": "Introduction",
+      "paragraphs": [
+        "Delphinium is a genus of about 300 species of annual and perennial flowering plants in the family Ranunculaceae, native throughout the Northern Hemisphere and also on the high mountains of tropical Africa. The genus was erected by Carl Linnaeus.",
+        "All members of the genus Delphinium are toxic to humans and livestock. The common name larkspur is shared between perennial Delphinium species and annual species of the genus Consolida. Molecular data show that Consolida, as well as another segregate genus, Aconitella, are both embedded in Delphinium.",
+        "The genus name Delphinium derives from the Ancient Greek word δελφίνιον (delphínion) which means \"dolphin\", a name used in De Materia Medica for some kind of larkspur. Pedanius Dioscorides said the plant got its name because of its dolphin-shaped flowers."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "description",
+      "heading": "Botanical description",
+      "paragraphs": [
+        "The leaves are deeply lobed with three to seven toothed, pointed lobes in a palmate shape. The main flowering stem is erect, and varies greatly in size between the species, from 10 centimetres in some alpine species, up to 2 m tall in the larger meadowland species.",
+        "In June and July (Northern Hemisphere), the plant is topped with a raceme of many flowers, varying in colour from purple and blue, to red, yellow, or white. The flowers are bilaterally symmetrical and have many stamens. In most species, each flower consists of five petal-like sepals which grow together to form a hollow pocket with a spur at the end, which gives the plant its name, usually more or less dark blue. Within the sepals are four true petals, small, inconspicuous, and commonly coloured similarly to the sepals. The uppermost sepal is spurred, and encloses the nectar-secreting spurs of the two upper petals.",
+        "The seeds are small and often shiny black. The plants flower from late spring to late summer, and are pollinated by butterflies and bumble bees. Despite the toxicity, Delphinium species are used as food plants by the larvae of some Lepidoptera species, including the dot moth and small angle shades."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "classification",
+      "heading": "Scientific classification",
+      "paragraphs": [
+        "Delphinium (Delphinium elatum) belongs to the family Ranunculaceae in the order Ranunculales. Its scientific classification is listed below."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "habitat",
+      "heading": "Habitat and distribution",
+      "paragraphs": [
+        "Species with short stems and few flowers such as Delphinium nuttallianum and Delphinium bicolor appear in habitats like prairies and the sagebrush steppe. Tall and robust species with many flowers, such as Delphinium occidentale, appear more often in forests."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Atlas",
+        "buttonLabel": "Full Habitat & Distribution guide for Delphinium",
+        "url": "https://atlas.plantipedia.org/species/delphinium",
+        "live": false,
+        "summary": "Native range maps, climate suitability zones, soil ecology, and global distribution history for Delphinium."
+      }
+    },
+    {
+      "id": "ecology",
+      "heading": "Ecology and reproduction",
+      "paragraphs": [
+        "Delphiniums can attract butterflies and other pollinators."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Origins",
+        "buttonLabel": "Explore Evolution & Ecology of Delphinium",
+        "url": "https://shahjahankabir22459-ship-it.github.io/plantipedia-origin/",
+        "live": true,
+        "summary": "Pollination relationships, ecological niches, and the deep evolutionary story connecting Delphinium to early plant lineages."
+      }
+    },
+    {
+      "id": "uses",
+      "heading": "Uses and importance",
+      "paragraphs": [
+        "The following delphinium cultivars have received the Award of Garden Merit from the British Royal Horticultural Society:",
+        "All parts of these plants are considered toxic to humans, especially the younger parts, causing severe digestive discomfort if ingested, and skin irritation. Larkspur, especially tall larkspur, is a significant cause of cattle poisoning on rangelands in the western United States. Larkspur is more common in high-elevation areas, and many ranchers delay moving cattle onto such ranges until late summer when the toxicity of the plants is reduced."
+      ],
+      "bullets": [
+        "Death is through cardiotoxic and neuromuscular blocking effects, and can occur within a few hours of ingestion.",
+        "All parts of the plant contain various diterpenoid alkaloids, typified by methyllycaconitine, and are very poisonous.",
+        "The juice of the flowers, particularly D. consolida, mixed with alum, gives a blue ink.",
+        "All plant parts are poisonous in large doses, especially the seeds, that contain up to 1.4% of alkaloids."
+      ],
+      "topicLink": {
+        "siteName": "Herbal & Uses",
+        "buttonLabel": "Full Uses & Ethnobotany article on Delphinium",
+        "url": "https://uses.plantipedia.org/species/delphinium",
+        "live": false,
+        "summary": "Cultural history, horticultural roles, documented traditional uses, and practical safety guidance for Delphinium."
+      }
+    },
+    {
+      "id": "cultivation",
+      "heading": "Cultivation and care",
+      "paragraphs": [
+        "Various delphiniums are cultivated as ornamental plants, for traditional and native plant gardens. The numerous hybrids and cultivars are primarily used as garden plants, providing height at the back of the summer border, in association with roses, lilies, and geraniums.",
+        "Most delphinium hybrids and cultivars are derived from D. elatum. Hybridisation was developed in the 19th century, led by Victor Lemoine in France. Other hybrid crosses have included D. bruninianum, D. cardinale, D. cheilanthum, and D. formosum."
+      ],
+      "bullets": [
+        "Numerous cultivars have been selected as garden plants, and for cut flowers and floristry.",
+        "They are available in shades of white, pink, purple, and blue.",
+        "The blooming plant is also used in displays and specialist competitions at flower and garden shows, such as the Chelsea Flower Show.",
+        "The 'Pacific Giant' hybrids are a group with individual single-colour cultivar names, developed by Reinelt in the United States.",
+        "They typically grow to 1.2–1.8 m (4–6 ft) tall on long stems, by 60–90 cm (2–3 ft) wide."
+      ],
+      "topicLink": {
+        "siteName": "Plantipedia Grow",
+        "buttonLabel": "Full Cultivation & Care guide for Delphinium",
+        "url": "https://grow.plantipedia.org/species/delphinium",
+        "live": false,
+        "summary": "Detailed watering cadence, soil recipes, fertilizer schedules, pruning calendars, and propagation methods for Delphinium."
+      }
+    }
+  ],
+  "relatedSlugs": [
+    "ashoka-tree",
+    "begonia",
+    "bottlebrush"
+  ]
+}

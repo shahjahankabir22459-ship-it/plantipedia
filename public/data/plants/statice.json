@@ -1,0 +1,112 @@
+{
+  "schemaVersion": "2.0",
+  "slug": "statice",
+  "legacyId": 206,
+  "status": "published",
+  "inMyGarden": false,
+  "updatedAt": "2027-01-01",
+  "names": {
+    "common": "Statice",
+    "scientific": "Limonium sinuatum",
+    "synonyms": [
+      "wavyleaf sea lavender"
+    ]
+  },
+  "classification": {
+    "Kingdom": "Plantae",
+    "Clade": "Eudicots",
+    "Order": "Caryophyllales",
+    "Family": "Plumbaginaceae",
+    "Genus": "Limonium",
+    "Species": "Limonium sinuatum"
+  },
+  "category": "Flowering Plant",
+  "groups": [
+    "flowering-plants"
+  ],
+  "featured": false,
+  "summary": "Limonium is a genus of about 600 flowering plant species. Members are also known as sea-lavender, statice, caspia or marsh-rosemary.",
+  "theme": {
+    "accent": "#be123c",
+    "surface": "#fff1f3",
+    "ink": "#59081d"
+  },
+  "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Limonium_sinatum_%27Midnight_Blue%27_%28Plumbagnaceae%29_flower.JPG/960px-Limonium_sinatum_%27Midnight_Blue%27_%28Plumbagnaceae%29_flower.JPG",
+  "images": [
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/a/af/Limonium_sinuatum_01_ies.jpg",
+      "alt": "Statice (Limonium sinuatum) — Limonium sinuatum 01 ies",
+      "caption": "Limonium sinuatum 01 ies"
+    },
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/4/41/Limonium_sinuatum_04_ies.jpg",
+      "alt": "Statice (Limonium sinuatum) — Limonium sinuatum 04 ies",
+      "caption": "Limonium sinuatum 04 ies"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Yellow_Statice_flowers%2C_close_up_from_side.JPG/960px-Yellow_Statice_flowers%2C_close_up_from_side.JPG",
+      "alt": "Statice (Limonium sinuatum) — Yellow Statice flowers, close up from side",
+      "caption": "Yellow Statice flowers, close up from side"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Yellow_Statice_flowers%2C_close_up_from_top.JPG/960px-Yellow_Statice_flowers%2C_close_up_from_top.JPG",
+      "alt": "Statice (Limonium sinuatum) — Yellow Statice flowers, close up from top",
+      "caption": "Yellow Statice flowers, close up from top"
+    }
+  ],
+  "quickFacts": {
+    "Family": "Plumbaginaceae",
+    "Plant type": "Flowering perennial or annual herb",
+    "Genus": "Limonium",
+    "Scientific name": "Limonium sinuatum",
+    "Known aliases": "wavyleaf sea lavender"
+  },
+  "sections": [
+    {
+      "id": "introduction",
+      "heading": "Introduction",
+      "paragraphs": [
+        "Limonium is a genus of about 600 flowering plant species. Members are also known as sea-lavender, statice, caspia or marsh-rosemary. Despite their common names, species are not related to the lavenders or to rosemary. They are instead in Plumbaginaceae, the plumbago or leadwort family.",
+        "The generic name is from the Latin līmōnion, used by Pliny for a wild plant and is ultimately derived from the Ancient Greek leimon (λειμών, 'meadow')."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "description",
+      "heading": "Botanical description",
+      "paragraphs": [
+        "Sea-lavenders normally grow as herbaceous perennial plants, growing 10–70 cm tall from a rhizome; a few (mainly from the Canary Islands) are woody shrubs up to 2 metres tall. Many species flourish in saline soils, and are therefore common near coasts and in salt marshes, and also on saline, gypsum and alkaline soils in continental interiors.",
+        "The leaves are simple, entire to lobed, and from 1–30 cm long and 0.5–10 cm broad; most of the leaves are produced in a dense basal rosette, with the flowering stems bearing only small brown scale-leaves (bracts). The flowers are produced on a branched panicle or corymb, the individual flowers are small (4–10 mm long) with a five-lobed calyx and corolla, and five stamens; the flower colour is pink or violet to purple in most species, white or yellow in a few. Many of the species are apomictic. The fruit is a small capsule containing a single seed, partly enclosed by the persistent calyx."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "classification",
+      "heading": "Scientific classification",
+      "paragraphs": [
+        "Statice (Limonium sinuatum) belongs to the family Plumbaginaceae in the order Caryophyllales. Its scientific classification is listed below."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "habitat",
+      "heading": "Habitat and distribution",
+      "paragraphs": [
+        "The genus has a subcosmopolitan distribution in Europe, Asia, Africa, North America and Australia. By far the greatest diversity (over 100 species) is in the area stretching from the Canary Islands east through the Mediterranean region to central Asia; for comparison, North America only has three native Limonium species."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Atlas",
+        "buttonLabel": "Full Habitat & Distribution guide for Statice",
+        "url": "https://atlas.plantipedia.org/species/statice",
+        "live": false,
+        "summary": "Native range maps, climate suitability zones, soil ecology, and global distribution history for Statice."
+      }
+    }
+  ],
+  "relatedSlugs": [
+    "daisy",
+    "flamingo-flower",
+    "gardenia"
+  ]
+}

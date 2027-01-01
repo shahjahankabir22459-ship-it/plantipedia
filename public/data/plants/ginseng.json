@@ -1,0 +1,150 @@
+{
+  "schemaVersion": "2.0",
+  "slug": "ginseng",
+  "legacyId": 389,
+  "status": "published",
+  "inMyGarden": false,
+  "updatedAt": "2027-01-01",
+  "names": {
+    "common": "Ginseng",
+    "scientific": "Panax ginseng",
+    "synonyms": [
+      "Asian ginseng",
+      "Korean ginseng"
+    ]
+  },
+  "classification": {
+    "Kingdom": "Plantae",
+    "Clade": "Eudicots",
+    "Order": "Apiales",
+    "Family": "Araliaceae",
+    "Genus": "Panax",
+    "Species": "Panax ginseng"
+  },
+  "category": "Medicinal Herb",
+  "groups": [
+    "herbs-shrubs"
+  ],
+  "featured": false,
+  "summary": "Ginseng is the root of plants in the genus Panax, such as South China ginseng (P. notoginseng), Korean ginseng (P. ginseng), and American ginseng (P. quinquefolius), characterized by the presence of ginsenosides and gintonin.",
+  "theme": {
+    "accent": "#15803d",
+    "surface": "#eef9f1",
+    "ink": "#0b3d1e"
+  },
+  "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Ginsengpflanze.jpg/960px-Ginsengpflanze.jpg",
+  "images": [
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Insam_%28ginseng%29.jpg/960px-Insam_%28ginseng%29.jpg",
+      "alt": "Ginseng (Panax ginseng) — Insam (ginseng)",
+      "caption": "Insam (ginseng)"
+    },
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/4/48/Korean_red_ginseng.jpg",
+      "alt": "Ginseng (Panax ginseng) — Korean red ginseng",
+      "caption": "Korean red ginseng"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Wild_ginseng.jpg/960px-Wild_ginseng.jpg",
+      "alt": "Ginseng (Panax ginseng) — Wild ginseng",
+      "caption": "Wild ginseng"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Insamju_%28ginseng_liquor%29.jpg/960px-Insamju_%28ginseng_liquor%29.jpg",
+      "alt": "Ginseng (Panax ginseng) — Insamju (ginseng liquor)",
+      "caption": "Insamju (ginseng liquor)"
+    }
+  ],
+  "quickFacts": {
+    "Family": "Araliaceae",
+    "Plant type": "Medicinal herb",
+    "Genus": "Panax",
+    "Scientific name": "Panax ginseng",
+    "Known aliases": "Asian ginseng, Korean ginseng"
+  },
+  "sections": [
+    {
+      "id": "introduction",
+      "heading": "Introduction",
+      "paragraphs": [
+        "Ginseng is the root of plants in the genus Panax, such as South China ginseng (P. notoginseng), Korean ginseng (P. ginseng), and American ginseng (P. quinquefolius), characterized by the presence of ginsenosides and gintonin.",
+        "Ginseng has been used in the traditional medicine of Korea and China for centuries, although there is no clinical evidence that it has any therapeutic effects. There is no substantial evidence that ginseng is effective for treating any medical condition and it has not been approved by the US Food and Drug Administration (FDA) to treat or prevent a disease or to provide a health benefit. Although ginseng is sold as a dietary supplement, inconsistent manufacturing practices for supplements have led to analyses of some ginseng products contaminated with unrelated filler compounds, and its excessive use may have adverse effects or untoward interactions with prescription drugs."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "description",
+      "heading": "Botanical description",
+      "paragraphs": [
+        "Ginseng has been used in the traditional medicine of Korea and China for centuries, although there is no clinical evidence that it has any therapeutic effects. There is no substantial evidence that ginseng is effective for treating any medical condition and it has not been approved by the US Food and Drug Administration (FDA) to treat or prevent a disease or to provide a health benefit. Although ginseng is sold as a dietary supplement, inconsistent manufacturing practices for supplements have led to analyses of some ginseng products contaminated with unrelated filler compounds, and its excessive use may have adverse effects or untoward interactions with prescription drugs."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "classification",
+      "heading": "Scientific classification",
+      "paragraphs": [
+        "Ginseng (Panax ginseng) belongs to the family Araliaceae in the order Apiales. Its scientific classification is listed below."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "uses",
+      "heading": "Uses and importance",
+      "paragraphs": [
+        "Commercial ginseng is sold in over 35 countries, with China as the largest consumer. In 2013, global sales of ginseng exceeded $2 billion, of which half was produced by South Korea. In the early 21st century, 99% of the world's 80,000 tons of ginseng was produced in just four countries: China (44,749 tons), South Korea (27,480 tons), Canada (6,486 tons), and the United States (1,054 tons). All ginseng produced in South Korea is Korean ginseng (P. ginseng), while ginseng produced in China includes P. ginseng, South China ginseng (P. notoginseng), and the recently introduced American ginseng (P. quinquefolius). Ginseng produced in Canada and the United States is mostly P. quinquefolius.",
+        "As of 2020, global P. ginseng and P. quinquefolius production each sum to an approximate 7,000 tons on a dry-weight basis. On a dry-weight basis, 70% of P. ginseng and 30% of P. quinquefolius is produced in China; 60% of P. quinquefolius is produced in Canada; and 10% of P. quinquefolius is produced in the US. P. ginseng is also cultivated in Japan."
+      ],
+      "bullets": [
+        "The root is most often available in dried form, either whole or sliced.",
+        "In Korean cuisine, ginseng is used in various banchan (side dishes) and guk (soups), as well as tea and alcoholic beverages.",
+        "Ginseng-infused tea and liquor, known as insam-cha (lit. 'ginseng tea') and insam-ju ('ginseng liquor') is consumed.",
+        "Ginseng leaves are also used to prepare foods and beverages.",
+        "Leaves are used to prepare Asian soups, steamed with chicken or combined with ginger, dates, and pork, or are eaten fresh."
+      ],
+      "topicLink": {
+        "siteName": "Herbal & Uses",
+        "buttonLabel": "Full Uses & Ethnobotany article on Ginseng",
+        "url": "https://uses.plantipedia.org/species/ginseng",
+        "live": false,
+        "summary": "Cultural history, horticultural roles, documented traditional uses, and practical safety guidance for Ginseng."
+      }
+    },
+    {
+      "id": "cultivation",
+      "heading": "Cultivation and care",
+      "paragraphs": [
+        "Cultivated ginseng (Korean: 인삼; Hanja: 人蔘; RR: insam; lit. 'human ginseng') is less expensive than the rarely available wild ginseng.",
+        "Cultivated ginseng (Korean: 장뇌삼; Hanja: 長腦蔘; RR: jangnoesam) is planted on mountains by humans and is allowed to grow like wild ginseng."
+      ],
+      "bullets": [
+        "True ginseng plants belong only to the genus Panax.",
+        "Several other plants are sometimes referred to as ginseng, but they are from a different genus or even family.",
+        "Siberian ginseng is in the same family, but not genus, as true ginseng.",
+        "The active compounds in Siberian ginseng are eleutherosides, not ginsenosides.",
+        "Instead of a fleshy root, Siberian ginseng has a woody root."
+      ],
+      "topicLink": {
+        "siteName": "Plantipedia Grow",
+        "buttonLabel": "Full Cultivation & Care guide for Ginseng",
+        "url": "https://grow.plantipedia.org/species/ginseng",
+        "live": false,
+        "summary": "Detailed watering cadence, soil recipes, fertilizer schedules, pruning calendars, and propagation methods for Ginseng."
+      }
+    },
+    {
+      "id": "facts",
+      "heading": "Interesting facts",
+      "paragraphs": [],
+      "bullets": [
+        "The English word \"ginseng\" comes from the Teochew Chinese jîn-sim (人蔘; where this transliteration is in Pe̍h-ōe-jī).",
+        "The first character 人 means \"person\" and the second character 蔘 means \"plant root\" in a forked shape."
+      ]
+    }
+  ],
+  "relatedSlugs": [
+    "bamboo",
+    "borage",
+    "celery"
+  ]
+}

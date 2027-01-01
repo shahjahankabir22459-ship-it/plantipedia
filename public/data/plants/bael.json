@@ -1,0 +1,152 @@
+{
+  "schemaVersion": "2.0",
+  "slug": "bael",
+  "legacyId": 222,
+  "status": "published",
+  "inMyGarden": false,
+  "updatedAt": "2027-01-01",
+  "names": {
+    "common": "Bael",
+    "scientific": "Aegle marmelos",
+    "synonyms": [
+      "wood apple",
+      "bel",
+      "Bengal quince"
+    ]
+  },
+  "classification": {
+    "Kingdom": "Plantae",
+    "Clade": "Eudicots",
+    "Order": "Sapindales",
+    "Family": "Rutaceae",
+    "Genus": "Aegle",
+    "Species": "Aegle marmelos"
+  },
+  "category": "Fruit Tree",
+  "groups": [
+    "fruit-plants",
+    "trees-palms"
+  ],
+  "featured": false,
+  "summary": "Aegle marmelos, commonly known as bael (a.k.a. bel, beli, or bhel), also Bengal quince, golden apple, Japanese bitter orange, stone apple or wood apple, is a species of tree native to the Indian subcontinent and Southeast Asia.",
+  "theme": {
+    "accent": "#c26b0c",
+    "surface": "#fef5e8",
+    "ink": "#5c2f05"
+  },
+  "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Aegle_marmelos_bhel_goldenApple_JapaneseBbitterOrange_stoneApple_WoodApple_03.jpg/960px-Aegle_marmelos_bhel_goldenApple_JapaneseBbitterOrange_stoneApple_WoodApple_03.jpg",
+  "images": [
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Bael15_Mounts_Asit.jpg/960px-Bael15_Mounts_Asit.jpg",
+      "alt": "Bael (Aegle marmelos) — Bael15 Mounts Asit",
+      "caption": "Bael15 Mounts Asit"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/Bael_%28Aegle_marmelos%29_leaf.jpg/960px-Bael_%28Aegle_marmelos%29_leaf.jpg",
+      "alt": "Bael (Aegle marmelos) — Bael (Aegle marmelos) leaf",
+      "caption": "Bael (Aegle marmelos) leaf"
+    },
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/b/b2/Bael_%28Aegle_marmelos%29_tree_at_Narendrapur_W_IMG_4116.jpg",
+      "alt": "Bael (Aegle marmelos) — Bael (Aegle marmelos) tree at Narendrapur W",
+      "caption": "Bael (Aegle marmelos) tree at Narendrapur W"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Bael_fruit_%28Aegle_marmelos%29_seeds.jpg/960px-Bael_fruit_%28Aegle_marmelos%29_seeds.jpg",
+      "alt": "Bael (Aegle marmelos) — Bael fruit (Aegle marmelos) seeds",
+      "caption": "Bael fruit (Aegle marmelos) seeds"
+    }
+  ],
+  "quickFacts": {
+    "Family": "Rutaceae",
+    "Plant type": "Fruit-bearing tree",
+    "Native range": "Indian subcontinent and Southeast Asia",
+    "Genus": "Aegle",
+    "Scientific name": "Aegle marmelos",
+    "Known aliases": "wood apple, bel, Bengal quince"
+  },
+  "sections": [
+    {
+      "id": "introduction",
+      "heading": "Introduction",
+      "paragraphs": [
+        "Aegle marmelos, commonly known as bael (a.k.a. bel, beli, or bhel), also Bengal quince, golden apple, Japanese bitter orange, stone apple or wood apple, is a species of tree native to the Indian subcontinent and Southeast Asia. It is present in India, Pakistan, Bangladesh, Sri Lanka, and Nepal as a naturalized species. The tree is considered to be sacred by Hindus and Buddhists. Bael is the only member of the monotypic genus Aegle."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "description",
+      "heading": "Botanical description",
+      "paragraphs": [
+        "Aegle marmelos is a deciduous shrub or small to medium-sized tree, up to 13 metres (43 feet) tall with slender drooping branches and rather open, irregular crown.",
+        "The bark is pale brown or grayish, smooth or finely fissured and flaking, armed with long straight spines, 1.2–2.5 centimetres (1⁄2–1 inch) singly or in pairs, often with slimy sap oozing out from cut parts. The gum is also described as a clear, gummy sap, resembling gum arabic, which exudes from wounded branches and hangs down in long strands, becoming gradually solid. It is sweet at first taste and then irritating to the throat.",
+        "The leaf is trifoliate, alternate, each leaflet 5–14 cm (2–5+1⁄2 in) x 2–6 cm (3⁄4–2+1⁄4 in), ovate with tapering or pointed tip and rounded base, untoothed or with shallow rounded teeth. Young leaves are pale green or pinkish, finely hairy while mature leaves are dark green and completely smooth. Each leaf has 4–12 pairs of side veins which are joined at the margin.",
+        "The flowers are 1.5 to 2 cm, pale green or yellowish, sweetly scented, bisexual, in short drooping unbranched clusters at the end of twigs and leaf axils. They usually appear with young leaves. The calyx is flat with 4(5) small teeth. The four or five petals of 6–8 millimetres (1⁄4–3⁄8 in) overlap in the bud. Many stamens have short filaments and pale brown, short style anthers. The ovary is bright green with an inconspicuous disc."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "classification",
+      "heading": "Scientific classification",
+      "paragraphs": [
+        "Bael (Aegle marmelos) belongs to the family Rutaceae in the order Sapindales. Its scientific classification is listed below."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "habitat",
+      "heading": "Habitat and distribution",
+      "paragraphs": [
+        "Aegle marmelos is native across the Indian subcontinent and Southeast Asia, and is cultivated throughout Sri Lanka, Tamilnadu, Thailand, and Malesia. Studies indicate the origin of the bael fruit in India, in the Eastern Ghats and in the central to northern parts of the country. In this country, states where the bael fruit is grown include Uttar Pradesh, states in Eastern India (Bihar, West Bengal, Madhya Pradesh, Jharkhand, and Orissa), as well as in the Himalayan foothills, the Deccan plateau and the Indo-Gangetic plains.",
+        "It occurs in dry, open forests on hills and plains at altitudes from 0–1,200 m (0–3,937 ft) with mean annual rainfall of 570–2,000 mm (22–79 in). It has a reputation in India for being able to grow in places that other trees cannot. It copes with a wide range of soil conditions (pH range 5–10), is tolerant of waterlogging and has an unusually wide temperature tolerance from −7–48 °C (19–118 °F). It requires a pronounced dry season to give fruit."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Atlas",
+        "buttonLabel": "Full Habitat & Distribution guide for Bael",
+        "url": "https://atlas.plantipedia.org/species/bael",
+        "live": false,
+        "summary": "Native range maps, climate suitability zones, soil ecology, and global distribution history for Bael."
+      }
+    },
+    {
+      "id": "uses",
+      "heading": "Uses and importance",
+      "paragraphs": [
+        "The bael tree contains furocoumarins, including xanthotoxol and the methyl ester of alloimperatorin, as well as flavonoids, rutin and marmesin; a number of essential oils; and, among its alkaloids, á-fargarine(=allocryptopine), O-isopentenylhalfordinol, O-methylhafordinol. Aegeline (N-[2-hydroxy-2(4-methoxyphenyl) ethyl]-3-phenyl-2-propenamide) is a constituent that can be extracted from bael leaves. Aeglemarmelosine has been isolated as an orange viscous oil.",
+        "Aegeline is a known constituent of the bael leaf and consumed as a dietary supplement with the intent to produce weight loss. In 2013, the U.S. Food and Drug Administration (FDA), Centers for Disease Control and Prevention (CDC), the Department of Defense Armed Forces Health Surveillance Center, and Hawaii state and local health officials identified an outbreak of 97 persons with acute non-viral hepatitis that first emerged in Hawaii. Seventy-two of these persons had reported using the dietary supplement OxyElite Pro, containing aegeline, which was manufactured by the Dallas-based company USPlabs."
+      ],
+      "bullets": [
+        "All of these patients had been using the reformulated OxyElite Pro, which they had purchased from different sources, and which had different lot numbers and expiration dates, at doses within the manufacturer's recommendation.",
+        "Three of these patients developed fulminant liver failure, two underwent urgent liver transplantation, and one died.",
+        "The number of such cases ultimately rose to 44 in Hawaii.",
+        "Rich in vitamin C, the fruits can be eaten either fresh from trees or after being dried and produced into candy, toffee, pulp powder or nectar.",
+        "If fresh, the juice is strained and sweetened to make a drink similar to lemonade."
+      ],
+      "topicLink": {
+        "siteName": "Herbal & Uses",
+        "buttonLabel": "Full Uses & Ethnobotany article on Bael",
+        "url": "https://uses.plantipedia.org/species/bael",
+        "live": false,
+        "summary": "Cultural history, horticultural roles, documented traditional uses, and practical safety guidance for Bael."
+      }
+    },
+    {
+      "id": "facts",
+      "heading": "Interesting facts",
+      "paragraphs": [],
+      "bullets": [
+        "The fruit has various common names, such as bael fruit, Indian bael, golden apple, elephant apple, Indian quince, and stone apple.",
+        "Bael is considered to be one of the sacred trees of Hindus, (known in Sanskrit as बिल्व bilva), and thus they are used in Hindu rites.",
+        "Earliest evidence of the religious importance of bael appears in the Sri Sukta of the Rigveda, which reveres this plant as the residence of goddess Lakshmi, the deity of wealth and prosperity.",
+        "Bael trees are also considered an incarnation of the goddess Sati.",
+        "Bael trees can be usually seen near Hindu temples and home gardens."
+      ]
+    }
+  ],
+  "relatedSlugs": [
+    "persimmon",
+    "prickly-pear",
+    "santol"
+  ]
+}

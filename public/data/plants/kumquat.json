@@ -1,0 +1,146 @@
+{
+  "schemaVersion": "2.0",
+  "slug": "kumquat",
+  "legacyId": 248,
+  "status": "published",
+  "inMyGarden": false,
+  "updatedAt": "2027-01-01",
+  "names": {
+    "common": "Kumquat",
+    "scientific": "Citrus japonica",
+    "synonyms": [
+      "cumquat",
+      "golden orange"
+    ]
+  },
+  "classification": {
+    "Kingdom": "Plantae",
+    "Clade": "Eudicots",
+    "Order": "Sapindales",
+    "Family": "Rutaceae",
+    "Genus": "Citrus",
+    "Species": "Citrus japonica"
+  },
+  "category": "Fruit Shrub",
+  "groups": [
+    "fruit-plants",
+    "trees-palms"
+  ],
+  "featured": false,
+  "summary": "Kumquats ( KUM-kwot), sometimes spelled cumquat, are a group of small, angiosperm, fruit-bearing trees in the family Rutaceae.",
+  "theme": {
+    "accent": "#c26b0c",
+    "surface": "#fef5e8",
+    "ink": "#5c2f05"
+  },
+  "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Citrus_japonica.jpg/960px-Citrus_japonica.jpg",
+  "images": [
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/7/70/Citrus_japonica1.jpg",
+      "alt": "Kumquat (Citrus japonica) — Citrus japonica1",
+      "caption": "Citrus japonica1"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Citrus_japonica3.jpg/960px-Citrus_japonica3.jpg",
+      "alt": "Kumquat (Citrus japonica) — Citrus japonica3",
+      "caption": "Citrus japonica3"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Fortunella_%28kumquat%29_9_fiore%2Bfrutto.JPG/960px-Fortunella_%28kumquat%29_9_fiore%2Bfrutto.JPG",
+      "alt": "Kumquat (Citrus japonica) — Fortunella (kumquat) 9 fiore+frutto",
+      "caption": "Fortunella (kumquat) 9 fiore+frutto"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Kumquat-0245.jpg/960px-Kumquat-0245.jpg",
+      "alt": "Kumquat (Citrus japonica) — Kumquat-0245",
+      "caption": "Kumquat-0245"
+    }
+  ],
+  "quickFacts": {
+    "Family": "Rutaceae",
+    "Plant type": "Fruit-bearing shrub",
+    "Native range": "Southern China but have been cultivated for centuries in Japan an",
+    "Genus": "Citrus",
+    "Scientific name": "Citrus japonica",
+    "Known aliases": "cumquat, golden orange"
+  },
+  "sections": [
+    {
+      "id": "introduction",
+      "heading": "Introduction",
+      "paragraphs": [
+        "Kumquats ( KUM-kwot), sometimes spelled cumquat, are a group of small, angiosperm, fruit-bearing trees in the family Rutaceae. The edible fruit closely resembles the orange (Citrus x sinensis) in color, texture, and anatomy, but is much smaller, being approximately the size of a large olive. They are native to southern China but have been cultivated for centuries in Japan and Southeast Asia. The kumquat is a fairly cold-hardy citrus.",
+        "The taxonomy of kumquats is disputed. They were once classified as forming the historical genus Fortunella or placed within Citrus, sensu lato. Different classifications have assigned them ranging from a single species, Citrus japonica, to numerous species representing each cultivar. Recent genomic analysis defines three pure species, Citrus hindsii, C. margarita and C. crassifolia, with C. × japonica being a hybrid of the last two."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "description",
+      "heading": "Botanical description",
+      "paragraphs": [
+        "Kumquat plants have thornless branches and extremely glossy leaves. They bear dainty white flowers that occur in clusters or individually inside the leaf axils. The plants can reach a height from 2.5 to 4.5 meters (8 to 15 feet), with dense branches, sometimes bearing small thorns. They bear yellowish-orange fruits that are oval or round in shape. The fruits can be 2.5–5 centimeters (1–2 inches) in diameter and have a sweet, pulpy skin and slightly acidic inner pulp. The fruit is often eaten whole by humans and has a taste that is sweet and somewhat sour. Kumquat trees are self-pollinating."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "classification",
+      "heading": "Scientific classification",
+      "paragraphs": [
+        "Kumquat (Citrus japonica) belongs to the family Rutaceae in the order Sapindales. Its scientific classification is listed below.",
+        "The kumquat plant is native to Southern China. The first historical reference to kumquats appears in literature of China from at least the 12th century. They have been cultivated for centuries in other parts of East Asia, South Asia, and Southeast Asia. They were introduced into Europe in 1846 by Robert Fortune, collector for the London Horticultural Society, and have spread across the world."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "uses",
+      "heading": "Uses and importance",
+      "paragraphs": [
+        "A raw kumquat is 81% water, 16% carbohydrates, 2% protein, and 1% fat (table). In a reference amount of 100 grams (3+1⁄2 ounces), raw kumquat supplies 296 kilojoules (71 kilocalories) of food energy and is a rich source of vitamin C (49% of the Daily Value), with no other micronutrients in significant content (table).",
+        "The essential oil of the kumquat peel contains much of the aroma of the fruit, and is composed principally of limonene, which makes up around 93% of the total. Besides limonene and alpha-pinene (0.34%), both of which are considered monoterpenes, the oil is unusually rich (0.38% total) in sesquiterpenes such as α-bergamotene (0.021%), caryophyllene (0.18%), α-humulene (0.07%) and α-muurolene (0.06%), and these contribute to the spicy and woody flavor of the fruit. Carbonyl compounds make up much of the remainder, and these are responsible for much of the distinctive flavor."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Herbal & Uses",
+        "buttonLabel": "Full Uses & Ethnobotany article on Kumquat",
+        "url": "https://uses.plantipedia.org/species/kumquat",
+        "live": false,
+        "summary": "Cultural history, horticultural roles, documented traditional uses, and practical safety guidance for Kumquat."
+      }
+    },
+    {
+      "id": "cultivation",
+      "heading": "Cultivation and care",
+      "paragraphs": [
+        "Kumquats are much hardier than citrus plants such as oranges. Sowing seeds in the spring is ideal because the temperature is pleasant, with more chances of rain and sunshine. This also gives the tree enough time to become well established before winter. Early spring is the best time to transplant a sapling. They do best in direct sunlight (needing 6–7 hours a day) and are planted directly in the ground. Kumquats do well in USDA hardy zones 9 and 10 and can survive in temperatures as low as 18 degrees Fahrenheit (−8 degrees Celsius). On trees mature enough, kumquats will form in about 90 days.",
+        "In cultivation in the UK, Citrus japonica has gained the Royal Horticultural Society's Award of Garden Merit (confirmed 2017)."
+      ],
+      "bullets": [
+        "Kumquats do not grow well from seeds and so are vegetatively propagated by using rootstock of another citrus fruit, air layering, or cuttings."
+      ],
+      "topicLink": {
+        "siteName": "Plantipedia Grow",
+        "buttonLabel": "Full Cultivation & Care guide for Kumquat",
+        "url": "https://grow.plantipedia.org/species/kumquat",
+        "live": false,
+        "summary": "Detailed watering cadence, soil recipes, fertilizer schedules, pruning calendars, and propagation methods for Kumquat."
+      }
+    },
+    {
+      "id": "facts",
+      "heading": "Interesting facts",
+      "paragraphs": [],
+      "bullets": [
+        "The English word kumquat is a borrowing of the Cantonese gām gwāt (IPA: [kɐ́m kʷɐ́t̚]; Chinese: 金橘), from gām 'golden' + gwāt 'mandarin orange'.",
+        "The Nordmann seedless is a seedless cultivar of the Nagami kumquat (Citrus margarita).",
+        "It is similar to Nagami but with a slightly different shape and lighter skin.",
+        "The Centennial Variegated is another cultivar of the Nagami kumquat.",
+        "It originated from the open pollination of a Nagami kumquat tree."
+      ]
+    }
+  ],
+  "relatedSlugs": [
+    "sapodilla",
+    "wood-apple",
+    "bael"
+  ]
+}

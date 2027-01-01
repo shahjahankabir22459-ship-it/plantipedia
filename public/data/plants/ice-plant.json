@@ -1,0 +1,120 @@
+{
+  "schemaVersion": "2.0",
+  "slug": "ice-plant",
+  "legacyId": 171,
+  "status": "published",
+  "inMyGarden": false,
+  "updatedAt": "2027-01-01",
+  "names": {
+    "common": "Ice Plant",
+    "scientific": "Delosperma cooperi",
+    "synonyms": [
+      "trailing ice plant"
+    ]
+  },
+  "classification": {
+    "Kingdom": "Plantae",
+    "Clade": "Eudicots",
+    "Order": "Caryophyllales",
+    "Family": "Aizoaceae",
+    "Genus": "Delosperma",
+    "Species": "Delosperma cooperi"
+  },
+  "category": "Flowering Plant",
+  "groups": [
+    "flowering-plants",
+    "succulents-cacti"
+  ],
+  "featured": false,
+  "summary": "Delosperma cooperi (syn. Mesembryanthemum cooperi), the trailing iceplant, hardy iceplant or pink carpet, is a dwarf perennial plant native to South Africa. It forms a dense lawn with abundant, long-lasting flowers.",
+  "theme": {
+    "accent": "#be123c",
+    "surface": "#fff1f3",
+    "ink": "#59081d"
+  },
+  "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/%28MHNT%29_Delosperma_cooperi_-_Flower.jpg/960px-%28MHNT%29_Delosperma_cooperi_-_Flower.jpg",
+  "images": [
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/%28MHNT%29_Delosperma_cooperi_-_Flower_buds.jpg/960px-%28MHNT%29_Delosperma_cooperi_-_Flower_buds.jpg",
+      "alt": "Ice Plant (Delosperma cooperi) — (MHNT) Delosperma cooperi - Flower buds",
+      "caption": "(MHNT) Delosperma cooperi - Flower buds"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/%28MHNT%29_Delosperma_cooperi_-_Fruit.jpg/960px-%28MHNT%29_Delosperma_cooperi_-_Fruit.jpg",
+      "alt": "Ice Plant (Delosperma cooperi) — (MHNT) Delosperma cooperi - Fruit",
+      "caption": "(MHNT) Delosperma cooperi - Fruit"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Delosperma_Cooperi.jpg/960px-Delosperma_Cooperi.jpg",
+      "alt": "Ice Plant (Delosperma cooperi) — Delosperma Cooperi",
+      "caption": "Delosperma Cooperi"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Delosperma_March_2015-2.jpg/960px-Delosperma_March_2015-2.jpg",
+      "alt": "Ice Plant (Delosperma cooperi) — Delosperma March 2015-2",
+      "caption": "Delosperma March 2015-2"
+    }
+  ],
+  "quickFacts": {
+    "Family": "Aizoaceae",
+    "Plant type": "Flowering perennial or annual herb",
+    "Native range": "South Africa",
+    "Genus": "Delosperma",
+    "Scientific name": "Delosperma cooperi",
+    "Known aliases": "trailing ice plant"
+  },
+  "sections": [
+    {
+      "id": "introduction",
+      "heading": "Introduction",
+      "paragraphs": [
+        "Delosperma cooperi (syn. Mesembryanthemum cooperi), the trailing iceplant, hardy iceplant or pink carpet, is a dwarf perennial plant native to South Africa. It forms a dense lawn with abundant, long-lasting flowers. It reaches sizes of approximately 10–15 cm (4–6 in) tall, with fleshy leaves that are linear and simple and can grow up to 1.5 inches long and a trailing stem that hangs down. These fleshy roots help provide the ability for the plants to recover and grow rapidly if a disturbance has occurred."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "description",
+      "heading": "Botanical description",
+      "paragraphs": [
+        "The flowers are the most brilliant aspect of this plant, with the production of a great quantity of vermillion, magenta or pink flowers that often covers the entire site, hence the popular name \"pink carpet\". The plant contains ramified stems that are spread out, carrying sheets opposed,? and are long and narrow, with the end of the stems increasing into a quantity of isolated small flowers, with diameters ranging from 3 to 5 cm (1 to 2 in). These abundant and long-lasting flowers remains in bloom from June to October. The plant is sun-loving, and thrives in very dry and hot environments. While it adapts well to various soil types, it will suffer under water stagnation, and thus prefers well drained soils, or even rocky terrain.",
+        "According to the New Mexico State University extension, the common name, \"ice plant\" is because \"they have bladder-like hairs on the leaf surface that reflect and refract light in a manner to make it appear that they sparkle like ice crystals\" (or tiny glass beads). This certainly applies to Mesembryanthemum crystallinum, however, many other species of succulent so-called \"ice plant\" ground covers have smooth and hairless leaves."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "classification",
+      "heading": "Scientific classification",
+      "paragraphs": [
+        "Ice Plant (Delosperma cooperi) belongs to the family Aizoaceae in the order Caryophyllales. Its scientific classification is listed below."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "uses",
+      "heading": "Uses and importance",
+      "paragraphs": [
+        "It can be cultivated in a wide range of areas with a Mediterranean climate. Unlike many ice plants, this species is hardy to −20 °F (−29 °C), successfully overwintering at locations such as Denver, Colorado and Chicago, Illinois. The leaves turn red in cold winter temperatures. Due to the low need for maintenance, it is suitable for urban environments and high temperature regions. It can often be found in large, extensive patches. The trailing stems also make it suitable for flowerpots and terraces.",
+        "Propagation can be accomplished by taking a flowerless cutting, stripping a couple of bottom leaves off, and then replanting in the same soil."
+      ],
+      "bullets": [
+        "The plant contains the hallucinogen chemicals DMT and 5-MeO-DMT, which can be extracted from the leaves.",
+        "The concentration of these chemicals varies over the year.",
+        "The content of 5-MeO-DMT rises during the summer and the content of DMT instead rises during the winter.",
+        "In South Africa, Delosperma cooperi is used for preparation of khadi, an alcoholic wine.",
+        "The plant's roots are known to be involved in the process of fermentation but the leaves are the important source for the production of khadi."
+      ],
+      "topicLink": {
+        "siteName": "Herbal & Uses",
+        "buttonLabel": "Full Uses & Ethnobotany article on Ice Plant",
+        "url": "https://uses.plantipedia.org/species/ice-plant",
+        "live": false,
+        "summary": "Cultural history, horticultural roles, documented traditional uses, and practical safety guidance for Ice Plant."
+      }
+    }
+  ],
+  "relatedSlugs": [
+    "camellia",
+    "chinese-lantern",
+    "coreopsis"
+  ]
+}

@@ -1,0 +1,169 @@
+{
+  "schemaVersion": "2.0",
+  "slug": "rambutan",
+  "legacyId": 269,
+  "status": "published",
+  "inMyGarden": false,
+  "updatedAt": "2027-01-01",
+  "names": {
+    "common": "Rambutan",
+    "scientific": "Nephelium lappaceum",
+    "synonyms": [
+      "hairy lychee"
+    ]
+  },
+  "classification": {
+    "Kingdom": "Plantae",
+    "Clade": "Eudicots",
+    "Order": "Sapindales",
+    "Family": "Sapindaceae",
+    "Genus": "Nephelium",
+    "Species": "Nephelium lappaceum"
+  },
+  "category": "Fruit Tree",
+  "groups": [
+    "fruit-plants",
+    "trees-palms"
+  ],
+  "featured": false,
+  "summary": "Rambutan (Nephelium lappaceum) is a medium-sized tropical tree in the family Sapindaceae, and the edible fruit of this tree. The fruit is sweet, with a hairy leathery rind and a single seed.",
+  "theme": {
+    "accent": "#c26b0c",
+    "surface": "#fef5e8",
+    "ink": "#5c2f05"
+  },
+  "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Buds_on_branch_of_rambutan_tree.JPG/960px-Buds_on_branch_of_rambutan_tree.JPG",
+  "images": [
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Fowers_of_rambutan_Pj_IMG_20211031.jpg/960px-Fowers_of_rambutan_Pj_IMG_20211031.jpg",
+      "alt": "Rambutan (Nephelium lappaceum) — Fowers of rambutan Pj",
+      "caption": "Fowers of rambutan Pj"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Nephelium_lappaceum_at_Kota_Damansara_20240101_133139.jpg/960px-Nephelium_lappaceum_at_Kota_Damansara_20240101_133139.jpg",
+      "alt": "Rambutan (Nephelium lappaceum) — Nephelium lappaceum at Kota Damansara 133139",
+      "caption": "Nephelium lappaceum at Kota Damansara 133139"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/RambutanKuning.jpg/960px-RambutanKuning.jpg",
+      "alt": "Rambutan (Nephelium lappaceum) — Rambutan Kuning",
+      "caption": "Rambutan Kuning"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/Rambutan_Binjai_Pasar_Baru_Jakarta.JPG/960px-Rambutan_Binjai_Pasar_Baru_Jakarta.JPG",
+      "alt": "Rambutan (Nephelium lappaceum) — Rambutan Binjai Pasar Baru Jakarta",
+      "caption": "Rambutan Binjai Pasar Baru Jakarta"
+    }
+  ],
+  "quickFacts": {
+    "Family": "Sapindaceae",
+    "Plant type": "Fruit-bearing tree",
+    "Native range": "Southeast Asia",
+    "Genus": "Nephelium",
+    "Scientific name": "Nephelium lappaceum",
+    "Known aliases": "hairy lychee"
+  },
+  "sections": [
+    {
+      "id": "introduction",
+      "heading": "Introduction",
+      "paragraphs": [
+        "Rambutan (Nephelium lappaceum) is a medium-sized tropical tree in the family Sapindaceae, and the edible fruit of this tree. The fruit is sweet, with a hairy leathery rind and a single seed. The rambutan is native to Southeast Asia; its centre of diversity is in Indonesia."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "description",
+      "heading": "Botanical description",
+      "paragraphs": [
+        "The rambutan is closely related to several other edible tropical fruits, including the lychee, longan, pulasan, and quenepa.",
+        "The fruit is a round to oval single-seeded drupe, 3–6 cm (1+1⁄4–2+1⁄4 in) long, rarely to 8 cm (3+1⁄4 in) long and 3–4 cm (1+1⁄4–1+1⁄2 in) broad, borne in a loose pendant cluster of ten to twenty fruits together. The leathery skin is reddish (rarely orange or yellow) and covered with fleshy pliable spines, hence the name, which means 'hairy'. The spines (or \"spinterns\") allow the fruit to transpire water out into its surrounding environment; water loss can affect the fruit's quality. The seed is sometimes eaten, but is bitter and has narcotic properties."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "classification",
+      "heading": "Scientific classification",
+      "paragraphs": [
+        "Rambutan (Nephelium lappaceum) belongs to the family Sapindaceae in the order Sapindales. Its scientific classification is listed below."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "habitat",
+      "heading": "Habitat and distribution",
+      "paragraphs": [
+        "The center of rambutan genetic diversity is Indonesia. The tree has been widely cultivated in Southeast Asia including in Malaysia, Thailand, Myanmar, Sri Lanka, Indonesia, Singapore, and the Philippines. It has spread from there to parts of Asia, Africa, Oceania, and Central America."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Atlas",
+        "buttonLabel": "Full Habitat & Distribution guide for Rambutan",
+        "url": "https://atlas.plantipedia.org/species/rambutan",
+        "live": false,
+        "summary": "Native range maps, climate suitability zones, soil ecology, and global distribution history for Rambutan."
+      }
+    },
+    {
+      "id": "uses",
+      "heading": "Uses and importance",
+      "paragraphs": [
+        "As an un-pigmented fruit flesh, rambutan does not contain significant polyphenol content, but its colorful rind displays diverse phenolic acids, such as syringic, coumaric, gallic, caffeic, and ellagic acids. Rambutan seeds contain equal proportions of saturated and unsaturated fatty acids, where arachidic (34%) and oleic (42%) acids, respectively, are the highest in fat content.",
+        "The pleasant fragrance of rambutan fruit derives from numerous volatile organic compounds, including beta-damascenone, vanillin, phenylacetic acid, and cinnamic acid."
+      ],
+      "bullets": [
+        "The flesh of the rambutan may be eaten raw by splitting the peel.",
+        "It can be stewed or canned to provide a dessert.",
+        "A jam is made in Malaysia, with the flesh cooked with sugar and cloves.",
+        "The seed is high in fatty acids, especially oleic acid and arachidic acid, and used in the manufacture of soap.",
+        "The roots, bark, and leaves are used in traditional medicine."
+      ],
+      "topicLink": {
+        "siteName": "Herbal & Uses",
+        "buttonLabel": "Full Uses & Ethnobotany article on Rambutan",
+        "url": "https://uses.plantipedia.org/species/rambutan",
+        "live": false,
+        "summary": "Cultural history, horticultural roles, documented traditional uses, and practical safety guidance for Rambutan."
+      }
+    },
+    {
+      "id": "cultivation",
+      "heading": "Cultivation and care",
+      "paragraphs": [
+        "Rambutans are grown commercially within 12–15° of the equator. The trees grow well at elevations up to 500 m (1,600 ft) above sea level and do best in deep soil, clay loam, or sandy loam rich in organic matter. They grow on hilly terrain where there is good drainage.",
+        "Rambutans can be grown from seed, but since as many as 2/3 of the resulting trees are male, and most of the female trees are unproductive, vegetative propagation with some form of grafting on to a rootstock is essential for commercial production. Air-layering and traditional graft methods such as cleft-grafting are described as not very satisfactory; budding works much better."
+      ],
+      "bullets": [
+        "In some areas, rambutan trees bear fruit twice annually, once in late fall and early winter, with a shorter season in late spring and early summer.",
+        "Other areas, such as Costa Rica, have a single fruit season, with the start of the rainy season in April stimulating flowering, and the fruit is usually ripe in August and September.",
+        "The fragile fruit must ripen on the tree, then they are harvested over a four- to seven-week period.",
+        "The fresh fruit are easily bruised and have a limited shelf life.",
+        "An average tree may produce 5,000–6,000 or more fruit (60–70 kg or 130–155 lb per tree)."
+      ],
+      "topicLink": {
+        "siteName": "Plantipedia Grow",
+        "buttonLabel": "Full Cultivation & Care guide for Rambutan",
+        "url": "https://grow.plantipedia.org/species/rambutan",
+        "live": false,
+        "summary": "Detailed watering cadence, soil recipes, fertilizer schedules, pruning calendars, and propagation methods for Rambutan."
+      }
+    },
+    {
+      "id": "facts",
+      "heading": "Interesting facts",
+      "paragraphs": [],
+      "bullets": [
+        "The name rambutan is derived from the Malay word rambut meaning 'hair', for hairy protuberances on the fruits, with the noun-building suffix -an.",
+        "Around the 13th to 15th centuries, Arab traders, who played a major role in Indian Ocean trade, introduced rambutans to Zanzibar and Pemba in East Africa.",
+        "In the 19th century, the Dutch introduced rambutans from Indonesia in Southeast Asia, to Suriname in South America.",
+        "Subsequently, the plants spread to the tropical Americas, planted in the coastal lowlands of Colombia, Ecuador, Honduras, Costa Rica, Trinidad, and Cuba.",
+        "In 1912, rambutans were introduced to the Philippines from Indonesia."
+      ]
+    }
+  ],
+  "relatedSlugs": [
+    "litchi",
+    "miracle-fruit",
+    "pecan"
+  ]
+}

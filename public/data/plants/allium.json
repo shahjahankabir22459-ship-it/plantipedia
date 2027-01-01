@@ -1,0 +1,181 @@
+{
+  "schemaVersion": "2.0",
+  "slug": "allium",
+  "legacyId": 110,
+  "status": "published",
+  "inMyGarden": false,
+  "updatedAt": "2027-01-01",
+  "names": {
+    "common": "Allium",
+    "scientific": "Allium giganteum",
+    "synonyms": [
+      "giant onion",
+      "ornamental onion"
+    ]
+  },
+  "classification": {
+    "Kingdom": "Plantae",
+    "Clade": "Monocots",
+    "Order": "Asparagales",
+    "Family": "Amaryllidaceae",
+    "Genus": "Allium",
+    "Species": "Allium giganteum"
+  },
+  "category": "Flowering Plant",
+  "groups": [
+    "flowering-plants"
+  ],
+  "featured": false,
+  "summary": "Allium is a large genus of monocotyledonous flowering plants with 1112 accepted species, making Allium the largest genus in the family Amaryllidaceae and among the largest plant genera in the world.",
+  "theme": {
+    "accent": "#be123c",
+    "surface": "#fff1f3",
+    "ink": "#59081d"
+  },
+  "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/02_Allium_sp._02.jpg/960px-02_Allium_sp._02.jpg",
+  "images": [
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Allium_Giganteum_%281%29.jpg/960px-Allium_Giganteum_%281%29.jpg",
+      "alt": "Allium (Allium giganteum) — Allium Giganteum",
+      "caption": "Allium Giganteum"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Allium_oreophilum_%C3%96BG_2014-05-25_%2804%29.jpg/960px-Allium_oreophilum_%C3%96BG_2014-05-25_%2804%29.jpg",
+      "alt": "Allium (Allium giganteum) — Allium oreophilum ÖBG 2014-05-25",
+      "caption": "Allium oreophilum ÖBG 2014-05-25"
+    },
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/b/b9/Alliumspecies.jpg",
+      "alt": "Allium (Allium giganteum) — Alliumspecies",
+      "caption": "Alliumspecies"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Selection_of_cultivated_Alliums.jpg/960px-Selection_of_cultivated_Alliums.jpg",
+      "alt": "Allium (Allium giganteum) — Selection of cultivated Alliums",
+      "caption": "Selection of cultivated Alliums"
+    }
+  ],
+  "quickFacts": {
+    "Family": "Amaryllidaceae",
+    "Plant type": "Flowering perennial or annual herb",
+    "Native range": "Northern Hemisphere, being spread throughout the holarctic re",
+    "Genus": "Allium",
+    "Scientific name": "Allium giganteum",
+    "Known aliases": "giant onion, ornamental onion"
+  },
+  "sections": [
+    {
+      "id": "introduction",
+      "heading": "Introduction",
+      "paragraphs": [
+        "Allium is a large genus of monocotyledonous flowering plants with 1112 accepted species, making Allium the largest genus in the family Amaryllidaceae and among the largest plant genera in the world. Many of the species are edible, and some have a long history of cultivation and human consumption such as the onion, garlic, scallions, shallots, leeks, and chives.",
+        "Allium species occur in temperate climates of the Northern Hemisphere, except for a few species occurring in Chile (such as A. juncifolium), Brazil (A. sellovianum), and tropical Africa (A. spathaceum). They vary in height between 5–150 centimetres (2–59 in). The flowers form an umbel at the top of a leafless stalk. The bulbs vary in size between species, from small (around 2–3 mm in diameter) to rather large (8–10 cm). Some species (such as Welsh onion A. fistulosum and leeks (A. ampeloprasum)) develop thickened leaf-bases rather than forming bulbs as such.",
+        "Carl Linnaeus first described the genus Allium in 1753. The generic name Allium is the Latin word for garlic, and the type species for the genus is Allium sativum which means \"cultivated garlic\". The decision to include a species in the genus Allium is taxonomically difficult, and species boundaries are unclear. Estimates of the number of species are as low as 260, and as high as 979. In the APG III classification system, Allium is placed in the family Amaryllidaceae, subfamily Allioideae (formerly the family Alliaceae). In some of the older classification systems, Allium was placed in Liliaceae. Molecular phylogenetic studies have shown this circumscription of Liliaceae is not monophyletic."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "description",
+      "heading": "Botanical description",
+      "paragraphs": [
+        "The genus Allium (alliums) is characterised by herbaceous geophyte perennials with true bulbs, some of which are borne on rhizomes, and an onion or garlic odor and flavor.",
+        "The bulbs are solitary or clustered and tunicate and the plants are perennialized by the bulbs reforming annually from the base of the old bulbs, or are produced on the ends of rhizomes or, in a few species, at the ends of stolons. A small number of species have tuberous roots. The bulbs' outer coats are commonly brown or grey, with a smooth texture, and are fibrous, or with cellular reticulation. The inner coats of the bulbs are membranous.",
+        "Many alliums have basal leaves that commonly wither away from the tips downward before or while the plants flower, but some species have persistent foliage. Plants produce from one to 12 leaves, most species having linear, channeled or flat leaf blades. The leaf blades are straight or variously coiled, but some species have broad leaves, including A. victorialis and A. tricoccum. The leaves are sessile, and very rarely narrowed into a petiole.",
+        "The flowers, which are produced on scapes are erect or in some species pendent, having six petal-like tepals produced in two whorls. The flowers have one style and six epipetalous stamens; the anthers and pollen can vary in color depending on the species. The ovaries are superior, and three-lobed with three locules."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "classification",
+      "heading": "Scientific classification",
+      "paragraphs": [
+        "Allium (Allium giganteum) belongs to the family Amaryllidaceae in the order Asparagales. Its scientific classification is listed below.",
+        "With over 850 to 1,000 species Allium is the sole genus in the Allieae, one of four tribes of subfamily Allioideae (Amaryllidaceae). New species continue to be described and Allium is one of the largest monocotyledonous genera, but the precise taxonomy of Allium is poorly understood, with incorrect descriptions being widespread. The difficulties arise from the fact that the genus displays considerable polymorphism and has adapted to a wide variety of habitats. Furthermore, traditional classifications had been based on homoplasious characteristics (the independent evolution of similar features in species of different lineages)."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "habitat",
+      "heading": "Habitat and distribution",
+      "paragraphs": [
+        "The majority of Allium species are native to the Northern Hemisphere, being spread throughout the holarctic region, from dry subtropics to the boreal zone, predominantly in Asia. Of the latter, 138 species occur in China, about a sixth of all Allium species, representing five subgenera. A few species are native to Africa and Central and South America. A single known exception, Allium dregeanum occurs in the Southern Hemisphere (South Africa). There are two centres of diversity, a major one from the Mediterranean Basin to Central Asia and Pakistan, while a minor one is found in western North America. The genus is especially diverse in the eastern Mediterranean."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Atlas",
+        "buttonLabel": "Full Habitat & Distribution guide for Allium",
+        "url": "https://atlas.plantipedia.org/species/allium",
+        "live": false,
+        "summary": "Native range maps, climate suitability zones, soil ecology, and global distribution history for Allium."
+      }
+    },
+    {
+      "id": "ecology",
+      "heading": "Ecology and reproduction",
+      "paragraphs": [
+        "Species grow in various conditions from dry, well-drained mineral-based soils to moist, organic soils; most grow in sunny locations, but a number also grow in forests (e.g., A. ursinum), or even in swamps or water.",
+        "Various Allium species are used as food plants by the larvae of the leek moth and onion fly as well as other Lepidoptera including cabbage moth, common swift moth (recorded on garlic), garden dart moth, large yellow underwing moth, nutmeg moth, setaceous Hebrew character moth, turnip moth and Schinia rosea, a moth that feeds exclusively on Allium species."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Origins",
+        "buttonLabel": "Explore Evolution & Ecology of Allium",
+        "url": "https://shahjahankabir22459-ship-it.github.io/plantipedia-origin/",
+        "live": true,
+        "summary": "Pollination relationships, ecological niches, and the deep evolutionary story connecting Allium to early plant lineages."
+      }
+    },
+    {
+      "id": "uses",
+      "heading": "Uses and importance",
+      "paragraphs": [
+        "Dogs and cats are very susceptible to poisoning after the consumption of certain species. Cattle have occasionally suffered onion toxicosis as well. There are concerns about Allium consumption by people with G6PD deficiency, a genetic disorder that renders red blood cells highly susceptible to oxidative insult.",
+        "The suspected toxic substance in Allium are the sulfur-containing chemicals, specifically disulfides and S-methylcysteine sulfoxide (SMCO): ironically the same ones associated with alleged health benefits in humans and rodents."
+      ],
+      "bullets": [
+        "Some have been used as traditional medicines.",
+        "Members of the genus and plants with similar properties, often called 'leeks', had a prominent role in Germanic paganism.",
+        "Indeed, leeks, laukaz 'leek', are the only botanical term found in runic inscriptions, likely for protection and healing."
+      ],
+      "topicLink": {
+        "siteName": "Herbal & Uses",
+        "buttonLabel": "Full Uses & Ethnobotany article on Allium",
+        "url": "https://uses.plantipedia.org/species/allium",
+        "live": false,
+        "summary": "Cultural history, horticultural roles, documented traditional uses, and practical safety guidance for Allium."
+      }
+    },
+    {
+      "id": "cultivation",
+      "heading": "Cultivation and care",
+      "paragraphs": [
+        "Many Allium species have been harvested through human history, but only about a dozen are still economically important today as crops or garden vegetables."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Grow",
+        "buttonLabel": "Full Cultivation & Care guide for Allium",
+        "url": "https://grow.plantipedia.org/species/allium",
+        "live": false,
+        "summary": "Detailed watering cadence, soil recipes, fertilizer schedules, pruning calendars, and propagation methods for Allium."
+      }
+    },
+    {
+      "id": "facts",
+      "heading": "Interesting facts",
+      "paragraphs": [],
+      "bullets": [
+        "When Linnaeus formerly described the genus Allium in his Species Plantarum (1753), there were thirty species with this name.",
+        "He placed Allium in a grouping he referred to as Hexandria monogynia (i.e. six stamens and one pistil) containing 51 genera in all.",
+        "Many Allium species and hybrids are cultivated as ornamentals.",
+        "These include A. cristophii and A. giganteum, which are used as border plants for their ornamental flowers, and their \"architectural\" qualities.",
+        "Several hybrids have been bred, or selected, with rich purple flowers."
+      ]
+    }
+  ],
+  "relatedSlugs": [
+    "mussaenda",
+    "pansy",
+    "plumbago"
+  ]
+}

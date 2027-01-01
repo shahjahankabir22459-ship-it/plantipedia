@@ -1,0 +1,132 @@
+{
+  "schemaVersion": "2.0",
+  "slug": "yuzu",
+  "legacyId": 281,
+  "status": "published",
+  "inMyGarden": false,
+  "updatedAt": "2027-01-01",
+  "names": {
+    "common": "Yuzu",
+    "scientific": "Citrus junos",
+    "synonyms": [
+      "yuja"
+    ]
+  },
+  "classification": {
+    "Kingdom": "Plantae",
+    "Clade": "Eudicots",
+    "Order": "Sapindales",
+    "Family": "Rutaceae",
+    "Genus": "Citrus",
+    "Species": "Citrus junos"
+  },
+  "category": "Fruit Tree",
+  "groups": [
+    "fruit-plants",
+    "trees-palms"
+  ],
+  "featured": false,
+  "summary": "Yuzu (Citrus × junos, from Japanese 柚子 or ユズ) or yuja (in Korean: 유자) is a citrus fruit and plant in the family Rutaceae of Chinese origin.",
+  "theme": {
+    "accent": "#c26b0c",
+    "surface": "#fef5e8",
+    "ink": "#5c2f05"
+  },
+  "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Basket_of_Yuzu_for_sale_-_Kanagawa_-_2025_Dec_23.jpeg/960px-Basket_of_Yuzu_for_sale_-_Kanagawa_-_2025_Dec_23.jpeg",
+  "images": [
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/4/42/Citrus_junos_fruits.jpg",
+      "alt": "Yuzu (Citrus junos) — Citrus junos fruits",
+      "caption": "Citrus junos fruits"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Yuzu_bread.jpg/960px-Yuzu_bread.jpg",
+      "alt": "Yuzu (Citrus junos) — Yuzu bread",
+      "caption": "Yuzu bread"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Yuzu_oranges_%286459456959%29.jpg/960px-Yuzu_oranges_%286459456959%29.jpg",
+      "alt": "Yuzu (Citrus junos) — Yuzu oranges",
+      "caption": "Yuzu oranges"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Yuzuandmandarine.JPG/960px-Yuzuandmandarine.JPG",
+      "alt": "Yuzu (Citrus junos) — Yuzuandmandarine",
+      "caption": "Yuzuandmandarine"
+    }
+  ],
+  "quickFacts": {
+    "Family": "Rutaceae",
+    "Plant type": "Fruit-bearing tree",
+    "Native range": "Central China as an F1 hybrid of the mangshanyeju (Chinese: 莽山野橘)",
+    "Genus": "Citrus",
+    "Scientific name": "Citrus junos",
+    "Known aliases": "yuja"
+  },
+  "sections": [
+    {
+      "id": "introduction",
+      "heading": "Introduction",
+      "paragraphs": [
+        "Yuzu (Citrus × junos, from Japanese 柚子 or ユズ) or yuja (in Korean: 유자) is a citrus fruit and plant in the family Rutaceae of Chinese origin. Yuzu has been cultivated mainly in East Asia especially Japan, though it has also recently been grown in New Zealand, Australia, Spain, Italy, and France.",
+        "It is believed to have originated in central China as an F1 hybrid of the mangshanyeju (Chinese: 莽山野橘) subspecies of mandarin orange and the ichang papeda."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "description",
+      "heading": "Botanical description",
+      "paragraphs": [
+        "This fruit resembles a yellow clementine with uneven skin and can be either yellow or green depending on the degree of ripeness. Yuzu fruits, which are very aromatic, typically range between 5.5 and 7.5 cm (2+1⁄8 and 3 in) in diameter but can be as large as the more familiar grapefruit (up to 10 cm or 4 in, or larger).",
+        "Yuzu forms as an upright shrub or small tree, which commonly has many large thorns. Leaves are notable for a large, leaf-like petiole, resembling those of the related makrut lime and ichang papeda, and are heavily scented.",
+        "Yuzu closely resembles sudachi (Citrus sudachi, a yuzu–mandarin cross from Tokushima Prefecture) in many regards, though, unlike the sudachi, yuzu eventually ripen to an orange color and there are subtle differences between the flavors of the fruit.",
+        "The body of the taepyeongso, a Korean traditional oboe-like instrument close to the Chinese suona or the zurna, is often made from yuzu wood."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "classification",
+      "heading": "Scientific classification",
+      "paragraphs": [
+        "Yuzu (Citrus junos) belongs to the family Rutaceae in the order Sapindales. Its scientific classification is listed below."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "uses",
+      "heading": "Uses and importance",
+      "paragraphs": [
+        "Because yuzu is a very aromatic fruit it is used often in perfumery its used in fragrances like lattafa khamra waha and other fragrances like fabulous yuzu"
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Herbal & Uses",
+        "buttonLabel": "Full Uses & Ethnobotany article on Yuzu",
+        "url": "https://uses.plantipedia.org/species/yuzu",
+        "live": false,
+        "summary": "Cultural history, horticultural roles, documented traditional uses, and practical safety guidance for Yuzu."
+      }
+    },
+    {
+      "id": "cultivation",
+      "heading": "Cultivation and care",
+      "paragraphs": [
+        "The yuzu originated and grew wild in Tibet and central China. It was introduced to Japan and Korea during the Tang dynasty (simultaneously with the Heian era) and is still cultivated there. The Japanese name yuzu is first lexicalized in Wamyō Ruijushō around 7 Anno Jōhei/938 CE as yu (with man'yōgana 由); the kanji 柚 yu in 柚子 yuzu once solely denoted this cultivar until the Yamato Bonzo in 1709 where it gained another double meaning of the larger pomelo with a synonym of 文旦 bundan, and later the synonym 朱欒 shuran in the Wakan Sansai Zue (1712).",
+        "It grows slowly, generally requiring ten years to fruit. To shorten the duration to fruiting, it may be grafted onto karatachi (P. trifoliata). It is unusual among citrus plants in being relatively frost-hardy, due to its cold-hardy Ichang papeda ancestry, and can be grown in regions with winters as low as −7 °C (19 °F) where more sensitive citrus would not thrive."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Grow",
+        "buttonLabel": "Full Cultivation & Care guide for Yuzu",
+        "url": "https://grow.plantipedia.org/species/yuzu",
+        "live": false,
+        "summary": "Detailed watering cadence, soil recipes, fertilizer schedules, pruning calendars, and propagation methods for Yuzu."
+      }
+    }
+  ],
+  "relatedSlugs": [
+    "elderberry",
+    "hazelnut",
+    "kumquat"
+  ]
+}

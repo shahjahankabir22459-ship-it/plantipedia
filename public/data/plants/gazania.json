@@ -1,0 +1,131 @@
+{
+  "schemaVersion": "2.0",
+  "slug": "gazania",
+  "legacyId": 157,
+  "status": "published",
+  "inMyGarden": false,
+  "updatedAt": "2027-01-01",
+  "names": {
+    "common": "Gazania",
+    "scientific": "Gazania rigens",
+    "synonyms": [
+      "treasure flower"
+    ]
+  },
+  "classification": {
+    "Kingdom": "Plantae",
+    "Clade": "Eudicots",
+    "Order": "Asterales",
+    "Family": "Asteraceae",
+    "Genus": "Gazania",
+    "Species": "Gazania rigens"
+  },
+  "category": "Flowering Plant",
+  "groups": [
+    "flowering-plants"
+  ],
+  "featured": false,
+  "summary": "Gazania is a genus of flowering plants in the family Asteraceae, native to Southern Africa. They produce large, daisy-like composite flowerheads in brilliant shades of yellow and orange, over a long period in summer.",
+  "theme": {
+    "accent": "#be123c",
+    "surface": "#fff1f3",
+    "ink": "#59081d"
+  },
+  "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Closed_Gazania_rigens_with_raindrops.jpg/960px-Closed_Gazania_rigens_with_raindrops.jpg",
+  "images": [
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Gazania_rigens-2.jpg/960px-Gazania_rigens-2.jpg",
+      "alt": "Gazania (Gazania rigens) — Gazania rigens-2",
+      "caption": "Gazania rigens-2"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Gazania_rigens_Treasure_Flower_04.jpg/960px-Gazania_rigens_Treasure_Flower_04.jpg",
+      "alt": "Gazania (Gazania rigens) — Gazania rigens Treasure Flower",
+      "caption": "Gazania rigens Treasure Flower"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/Gazania_rigens_leucolaena_BotGardBln0906.jpg/960px-Gazania_rigens_leucolaena_BotGardBln0906.jpg",
+      "alt": "Gazania (Gazania rigens) — Gazania rigens leucolaena Bot Gard Bln0906",
+      "caption": "Gazania rigens leucolaena Bot Gard Bln0906"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Gazania_Rigens_Yellow_White_%281%29.jpg/960px-Gazania_Rigens_Yellow_White_%281%29.jpg",
+      "alt": "Gazania (Gazania rigens) — Gazania Rigens Yellow White",
+      "caption": "Gazania Rigens Yellow White"
+    }
+  ],
+  "quickFacts": {
+    "Family": "Asteraceae",
+    "Plant type": "Flowering perennial or annual herb",
+    "Native range": "Southern Africa",
+    "Genus": "Gazania",
+    "Scientific name": "Gazania rigens",
+    "Known aliases": "treasure flower"
+  },
+  "sections": [
+    {
+      "id": "introduction",
+      "heading": "Introduction",
+      "paragraphs": [
+        "Gazania is a genus of flowering plants in the family Asteraceae, native to Southern Africa. They produce large, daisy-like composite flowerheads in brilliant shades of yellow and orange, over a long period in summer. They are often planted as drought-tolerant groundcover, but regarded as an environmental weed in parts of Australia, the Mediterranean, New Zealand, and California, where they have become naturalised."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "description",
+      "heading": "Botanical description",
+      "paragraphs": [
+        "Gazania species produce large, daisy-like composite flowerheads in brilliant shades of yellow and orange, over a long period in summer."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "classification",
+      "heading": "Scientific classification",
+      "paragraphs": [
+        "Gazania (Gazania rigens) belongs to the family Asteraceae in the order Asterales. Its scientific classification is listed below.",
+        "The genus was first formally described by German botanist Joseph Gaertner in the second volume of his major work De Fructibus et Seminibus Plantarum in 1791. Gaertner named the genus after Theodorus Gaza, a 15th-century translator of the works of Theophrastus."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "habitat",
+      "heading": "Habitat and distribution",
+      "paragraphs": [
+        "The gazania is native to Southern Africa. The genus occurs from low-altitude sands to alpine meadows in South Africa, Mozambique, Tanzania, and Angola.",
+        "Several species have been introduced and declared to be environmental weeds in parts of Australia, New Zealand, the Mediterranean, and California."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Atlas",
+        "buttonLabel": "Full Habitat & Distribution guide for Gazania",
+        "url": "https://atlas.plantipedia.org/species/gazania",
+        "live": false,
+        "summary": "Native range maps, climate suitability zones, soil ecology, and global distribution history for Gazania."
+      }
+    },
+    {
+      "id": "cultivation",
+      "heading": "Cultivation and care",
+      "paragraphs": [
+        "Gazania species are grown for the brilliant colour of their flowerheads which appear in the late spring and are often in bloom throughout the summer into autumn. They prefer a sunny position and are tolerant of dryness and poor soils.",
+        "Numerous cultivars have been selected for variety of colour and habit. In temperate regions, they are usually grown as half-hardy annuals. A commonly grown variety is the trailing gazania (Gazania rigens var. leucolaena). It is commonly used as groundcover and can be planted en masse to cover large areas or embankments, assisted by its fast growth rate. Cultivars of this variety include 'Sunburst', 'Sunglow', and 'Sunrise Yellow'. Another popular cultivated variety is the clumping gazania (Gazania rigens), which has a number of named cultivars including 'Aztec', 'Burgundy', 'Copper King', 'Fiesta Red', 'Goldrush' and 'Moonglow'."
+      ],
+      "bullets": [
+        "The following cultivars have gained the Royal Horticultural Society's Award of Garden Merit:"
+      ],
+      "topicLink": {
+        "siteName": "Plantipedia Grow",
+        "buttonLabel": "Full Cultivation & Care guide for Gazania",
+        "url": "https://grow.plantipedia.org/species/gazania",
+        "live": false,
+        "summary": "Detailed watering cadence, soil recipes, fertilizer schedules, pruning calendars, and propagation methods for Gazania."
+      }
+    }
+  ],
+  "relatedSlugs": [
+    "sweet-william",
+    "tulip",
+    "yellow-iris"
+  ]
+}

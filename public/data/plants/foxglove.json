@@ -1,0 +1,150 @@
+{
+  "schemaVersion": "2.0",
+  "slug": "foxglove",
+  "legacyId": 155,
+  "status": "published",
+  "inMyGarden": false,
+  "updatedAt": "2027-01-01",
+  "names": {
+    "common": "Foxglove",
+    "scientific": "Digitalis purpurea",
+    "synonyms": [
+      "common foxglove",
+      "lady glove"
+    ]
+  },
+  "classification": {
+    "Kingdom": "Plantae",
+    "Clade": "Eudicots",
+    "Order": "Lamiales",
+    "Family": "Plantaginaceae",
+    "Genus": "Digitalis",
+    "Species": "Digitalis purpurea"
+  },
+  "category": "Flowering Plant",
+  "groups": [
+    "flowering-plants",
+    "herbs-shrubs"
+  ],
+  "featured": false,
+  "summary": "Digitalis ( or ) is a genus of about 20 species of herbaceous perennial plants, shrubs, and biennials, commonly called foxgloves.",
+  "theme": {
+    "accent": "#be123c",
+    "surface": "#fff1f3",
+    "ink": "#59081d"
+  },
+  "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Bysedd_y_cwn_ger_Solfach_-_Foxgloves_near_Solva%2C_Sir_Benfro_Pembrokeshire%2C_Wales_10.jpg/960px-Bysedd_y_cwn_ger_Solfach_-_Foxgloves_near_Solva%2C_Sir_Benfro_Pembrokeshire%2C_Wales_10.jpg",
+  "images": [
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/a/a1/Digitalis_purpurea_-_flower_view01.jpg",
+      "alt": "Foxglove (Digitalis purpurea) — Digitalis purpurea - flower view01",
+      "caption": "Digitalis purpurea - flower view01"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Digitalis_purpurea_004.JPG/960px-Digitalis_purpurea_004.JPG",
+      "alt": "Foxglove (Digitalis purpurea) — Digitalis purpurea 004",
+      "caption": "Digitalis purpurea 004"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Digitalis_seed_2.JPG/960px-Digitalis_seed_2.JPG",
+      "alt": "Foxglove (Digitalis purpurea) — Digitalis seed",
+      "caption": "Digitalis seed"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/Terminal_Foxglove_Buds.jpg/960px-Terminal_Foxglove_Buds.jpg",
+      "alt": "Foxglove (Digitalis purpurea) — Terminal Foxglove Buds",
+      "caption": "Terminal Foxglove Buds"
+    }
+  ],
+  "quickFacts": {
+    "Family": "Plantaginaceae",
+    "Plant type": "Flowering perennial or annual herb",
+    "Native range": "Europe, Western Asia",
+    "Genus": "Digitalis",
+    "Scientific name": "Digitalis purpurea",
+    "Known aliases": "common foxglove, lady glove"
+  },
+  "sections": [
+    {
+      "id": "introduction",
+      "heading": "Introduction",
+      "paragraphs": [
+        "Digitalis ( or ) is a genus of about 20 species of herbaceous perennial plants, shrubs, and biennials, commonly called foxgloves.",
+        "Digitalis is native to Europe, Western Asia, and northwestern Africa. The flowers are tubular in shape, produced on a tall spike, and vary in colour with species, from purple to pink, white, and yellow. The name derives from the Latin word for \"finger\". The genus was traditionally placed in the figwort family, Scrophulariaceae, but phylogenetic research led taxonomists to move it to the Veronicaceae in 2001. More recent phylogenetic work has placed it in the much enlarged family Plantaginaceae.",
+        "The best-known species is the common foxglove, Digitalis purpurea. This biennial is often grown as an ornamental plant due to its vivid flowers, which range in colour from various purple tints through pink and pure white. The flowers can also possess various marks and spottings. Other garden-worthy species include D. ferruginea, D. grandiflora, D. lutea, and D. parviflora."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "description",
+      "heading": "Botanical description",
+      "paragraphs": [
+        "An herbaceous biennial or short-lived perennial, the plant produces a basal rosette of leaves during the first year of growth and develops an erect flowering stem in the second year. The leaves are simple, spirally arranged, and covered with pubescent and glandular hairs that give them a woolly texture. Flowers are borne in elongated terminal clusters and are tubular and pendent in form, typically purple in color with spotted inner surfaces. The fruit is a capsule containing numerous small seeds."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "classification",
+      "heading": "Scientific classification",
+      "paragraphs": [
+        "Foxglove (Digitalis purpurea) belongs to the family Plantaginaceae in the order Lamiales. Its scientific classification is listed below.",
+        "It was published by Carl Linnaeus in 1753. The lectotype species Digitalis purpurea L. was designated in 1930."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "ecology",
+      "heading": "Ecology and reproduction",
+      "paragraphs": [
+        "Larvae of the foxglove pug, a moth, consume the flowers of the common foxglove for food. Other species of Lepidoptera eat the leaves, including the lesser yellow underwing. The shape of the foxglove's flowers makes it especially attractive to long-tongued bees, such as the common carder bee. The bright flowers attract the bee, which lands on the lower lip of the bloom before climbing up the tube. This means that the bee is likely to drop any pollen it may have collected from other foxgloves, thereby facilitating propagation."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Origins",
+        "buttonLabel": "Explore Evolution & Ecology of Foxglove",
+        "url": "https://shahjahankabir22459-ship-it.github.io/plantipedia-origin/",
+        "live": true,
+        "summary": "Pollination relationships, ecological niches, and the deep evolutionary story connecting Foxglove to early plant lineages."
+      }
+    },
+    {
+      "id": "uses",
+      "heading": "Uses and importance",
+      "paragraphs": [
+        "Nicholas Culpeper included Foxglove in his 1652 herbal medicine guide, The English Physician. He cited its use for healing wounds (both fresh and old), as a purgative, for \"the King's Evil\" (mycobacterial cervical lymphadenitis), for \"the falling sickness\" (epilepsy), and for \"a scabby head\". There is no empirical evidence for these claims, and it is not used for these conditions in modern medicine, only for slowing excessive heart rate in certain circumstances and/or strengthening heart muscle contraction in heart failure.",
+        "In 18th and 19th centuries, Digitalis preparations were used in dropsy, cardiovascular disorders, and for conditions including pneumonia, delirium tremens, epilepsy, haemorrhage, and febrile illnesses."
+      ],
+      "bullets": [
+        "Digitalis is an example of a drug derived from a plant that was formerly used by herbalists; herbalists have largely abandoned its use because of its narrow therapeutic index and the difficulty of determining the amount of active drug in herbal preparations.",
+        "Once the usefulness of digitalis in regulating the human pulse was understood, it was employed for a variety of purposes, including the treatment of epilepsy and other seizure disorders, which are now considered to be inappropriate treatments.",
+        "A group of medicines extracted from foxglove plants are called digitalin.",
+        "The use of D. purpurea extract containing cardiac glycosides for the treatment of heart conditions was first described in the English-speaking medical literature by William Withering, in 1785, which is considered the beginning of modern therapeutics.",
+        "In contemporary medicine, digitalis (usually digoxin) is obtained from D. lanata."
+      ],
+      "topicLink": {
+        "siteName": "Herbal & Uses",
+        "buttonLabel": "Full Uses & Ethnobotany article on Foxglove",
+        "url": "https://uses.plantipedia.org/species/foxglove",
+        "live": false,
+        "summary": "Cultural history, horticultural roles, documented traditional uses, and practical safety guidance for Foxglove."
+      }
+    },
+    {
+      "id": "facts",
+      "heading": "Interesting facts",
+      "paragraphs": [],
+      "bullets": [
+        "The generic epithet Digitalis is from the Latin digitus (finger).",
+        "Although the name \"foxglove\" is recorded in Old English as foxes glofe and foxes glofa (meaning \"fox's glove\"), the Old English name is not attested being used of Digitalis purpurea, but rather as a translation of the Latin names of various other plants.",
+        "This was one of a number of Old English plant-names to mention foxes.",
+        "Over time, folk myths obscured the literal origins of the name, for example insinuating that foxes wore the flowers on their paws to silence their movements as they stealthily hunted their prey.",
+        "The woody hillsides where the foxes made their dens were often covered with the toxic flowers."
+      ]
+    }
+  ],
+  "relatedSlugs": [
+    "tabebuia",
+    "verbena",
+    "zinnia"
+  ]
+}

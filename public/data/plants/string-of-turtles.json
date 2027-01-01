@@ -1,0 +1,155 @@
+{
+  "schemaVersion": "2.0",
+  "slug": "string-of-turtles",
+  "legacyId": 495,
+  "status": "published",
+  "inMyGarden": false,
+  "updatedAt": "2027-01-01",
+  "names": {
+    "common": "String of Turtles",
+    "scientific": "Peperomia prostrata",
+    "synonyms": [
+      "turtle vine"
+    ]
+  },
+  "classification": {
+    "Kingdom": "Plantae",
+    "Clade": "Eudicots",
+    "Order": "Piperales",
+    "Family": "Piperaceae",
+    "Genus": "Peperomia",
+    "Species": "Peperomia prostrata"
+  },
+  "category": "Indoor Plant",
+  "groups": [
+    "indoor-climbers",
+    "succulents-cacti"
+  ],
+  "featured": false,
+  "summary": "Peperomia is one of the two large genera of the family Piperaceae. It is estimated that there are over 1,000 species, occurring in all tropical and subtropical regions of the world.",
+  "theme": {
+    "accent": "#0f766e",
+    "surface": "#effaf8",
+    "ink": "#073c38"
+  },
+  "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Peperomia_prostrata_kz01.jpg/960px-Peperomia_prostrata_kz01.jpg",
+  "images": [
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Starr_010704-0011_Peperomia_blanda.jpg/960px-Starr_010704-0011_Peperomia_blanda.jpg",
+      "alt": "String of Turtles (Peperomia prostrata) — Peperomia blanda",
+      "caption": "Peperomia blanda"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Peperomia_prostrata_a1.jpg/960px-Peperomia_prostrata_a1.jpg",
+      "alt": "String of Turtles (Peperomia prostrata) — Peperomia prostrata a1",
+      "caption": "Peperomia prostrata a1"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Peperomia_prostrata%2C_Phipps_Conservatory%2C_2024-08-24.jpg/960px-Peperomia_prostrata%2C_Phipps_Conservatory%2C_2024-08-24.jpg",
+      "alt": "String of Turtles (Peperomia prostrata) — Peperomia prostrata, Phipps Conservatory, 2024-08-24",
+      "caption": "Peperomia prostrata, Phipps Conservatory, 2024-08-24"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Peperomia_prostrata_2018-05-04_0457.jpg/960px-Peperomia_prostrata_2018-05-04_0457.jpg",
+      "alt": "String of Turtles (Peperomia prostrata) — Peperomia prostrata 2018-05-04 0457",
+      "caption": "Peperomia prostrata 2018-05-04 0457"
+    }
+  ],
+  "quickFacts": {
+    "Family": "Piperaceae",
+    "Plant type": "Ornamental foliage plant",
+    "Genus": "Peperomia",
+    "Scientific name": "Peperomia prostrata",
+    "Known aliases": "turtle vine"
+  },
+  "sections": [
+    {
+      "id": "introduction",
+      "heading": "Introduction",
+      "paragraphs": [
+        "Peperomia is one of the two large genera of the family Piperaceae. It is estimated that there are over 1,000 species, occurring in all tropical and subtropical regions of the world. They are concentrated in South and Central America, but may also be found in southern North America, the Caribbean islands, Africa, Oceania, and southern and eastern parts of Asia. The exact number of species is difficult to determine, as some plants have been recorded several times with different names, and new species continue to be discovered. Peperomias have adapted to many different environments and their appearances vary greatly.",
+        "Some Peperomias have thick, waxy, succulent leaves and stems; still, others are rather delicate, with paper-thin leaves. Many species will easily sunburn, preferring filtered or indirect, bright sunlight. Most of the Peperomias have minimal to virtually non-existent root systems (species-depending), with the entire mass often being nothing more than a collection of tiny, hair-like appendages used to anchor the plant. These roots, while delicate, also enable the plants to survive in less-than-ideal conditions; however, their fragility also places them at a greater risk for root rot if water does not drain sufficiently quickly.",
+        "The genus name Peperomia was coined by Spanish botanists Ruiz López and Pavón Jiménez in 1794 after their travels in Peru and Chile. Peperomia plants do not have a widely- accepted common name, and some argue that it is better to use the genus name, as is the case with genera such as Petunia and Begonia. They are sometimes called radiator plants, a name possibly coined by L.H. Bailey because many of them enjoy bright and dry environments similar to a windowsill above a radiator."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "description",
+      "heading": "Botanical description",
+      "paragraphs": [
+        "Peperomias vary considerably in appearance (see gallery below) and there is no universally accepted method of categorising them, although three main groups can be distinguished. Most species are compact and usually do not exceed 30 cm (12 in) in height.",
+        "First are plants with decorative foliage, which often grow in rain or cloud forests as epiphytes. They are adapted to living in small shady crevices on, for example, trees, with small root systems. As they do not have access to ground water they are typically succulent to a certain degree, which in many species shows as thick, fleshy leaves which have a waxy surface and are sometimes rippled. The leaves may be oval with the leafstalk at or near the center of the leaf blade, or they may be heart-shaped or lance-shaped; their size varies from 2.5–10 cm (1–4 in) long. They may be green or striped, marbled or bordered with pale green, red or gray, and the petioles of some kinds are red.",
+        "The second group consists of more arid-climate, succulent peperomias, which are often found at higher altitudes. They are adapted to withstanding a long warm season followed by a colder winter and very little rainfall. They store water both in their stout stems and in their succulent leaves, which typically form a sort of “tube” or “burrito”, appearing U- or V-shaped in cross-section, often with epidermal windows on the top-side. P. columella, P. ferreyrae, P. graveolens and P. nivalis fall into this category.",
+        "The third group contains geophytic peperomias. These plants have leaves that fall off in the colder dry season, survive due to their underground tubers, and grow the leaves back as more rain falls. Examples include P. macrorhiza, P. peruviana, and P. umbilicata. Currently just under 50 species of geophytic peperomias are known, but new ones continue to be discovered."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "classification",
+      "heading": "Scientific classification",
+      "paragraphs": [
+        "String of Turtles (Peperomia prostrata) belongs to the family Piperaceae in the order Piperales. Its scientific classification is listed below."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "habitat",
+      "heading": "Habitat and distribution",
+      "paragraphs": [
+        "Peperomias are found in tropical and sub-tropical regions around the world. Northern South America and Central America host the largest number of species, but peperomias can also be found in Africa, southern Asia, and Oceania. The exact number of peperomia species continues to change as new plants are discovered and some distinct plant names, perhaps catalogued in separate geographical regions, are realised to describe the same species. Therefore, the table below gives only a rough overall impression of the worldwide distribution.",
+        "Note that many peperomias are found in wide overlapping regions, for example everywhere in tropical America or Asia, and so may have not been included in the species count for individual areas."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Atlas",
+        "buttonLabel": "Full Habitat & Distribution guide for String of Turtles",
+        "url": "https://atlas.plantipedia.org/species/string-of-turtles",
+        "live": false,
+        "summary": "Native range maps, climate suitability zones, soil ecology, and global distribution history for String of Turtles."
+      }
+    },
+    {
+      "id": "uses",
+      "heading": "Uses and importance",
+      "paragraphs": [
+        "Many peperomias are herbs in the sense that their leaves carry a spicy flavour and, when crushed, emit a strong odour. Therefore, some species, such as Peperomia pellucida, are used in salads and cooking, or to flavour drinks. But it is advised that people should not try to eat the peperomias sold as houseplants.",
+        "Some species, including Peperomia inaequalifolia, Peperomia congona and Peperomia pellucida, are also used in herbal medicine for various health conditions."
+      ],
+      "bullets": [
+        "While such folk medicine usage is common in Peru and elsewhere, the possible medicinal qualities of peperomias remain poorly investigated, although there has been a growing interest for the subject recently."
+      ],
+      "topicLink": {
+        "siteName": "Herbal & Uses",
+        "buttonLabel": "Full Uses & Ethnobotany article on String of Turtles",
+        "url": "https://uses.plantipedia.org/species/string-of-turtles",
+        "live": false,
+        "summary": "Cultural history, horticultural roles, documented traditional uses, and practical safety guidance for String of Turtles."
+      }
+    },
+    {
+      "id": "cultivation",
+      "heading": "Cultivation and care",
+      "paragraphs": [
+        "Peperomias are often grown for their ornamental foliage and many species are considered easy to grow in homes and greenhouses. Several species have been given the Award of Garden Merit by the Royal Horticultural Society. Peperomias are considered non-toxic and are recommended for households with children or animals.",
+        "Out of the 1,000+ Peperomia species, currently only about 40 of them are commonly used as houseplants. These peperomias fare well in average home conditions and can relatively easily be found in stores and garden centers."
+      ],
+      "bullets": [
+        "There can be, however, several cultivars available from each species.",
+        "Identifying species can be challenging as plants are often sold under marketing names, older synonyms, or under names that have not been officially accepted.",
+        "This is the case, for example, with Peperomia orba (often sold as Peperomia 'Pixie'), Peperomia viridis, and Peperomia axillaris.",
+        "In addition to natural species and their cultivars, some artificial hybrid varieties can also be found on the market, such as Peperomia 'Hope' (a cross between P. deppeana and P. quadrifolia).",
+        "Most species need airy, well-draining substrate and want to dry out to some extent or even completely between waterings."
+      ],
+      "topicLink": {
+        "siteName": "Plantipedia Grow",
+        "buttonLabel": "Full Cultivation & Care guide for String of Turtles",
+        "url": "https://grow.plantipedia.org/species/string-of-turtles",
+        "live": false,
+        "summary": "Detailed watering cadence, soil recipes, fertilizer schedules, pruning calendars, and propagation methods for String of Turtles."
+      }
+    }
+  ],
+  "relatedSlugs": [
+    "fittonia"
+  ]
+}

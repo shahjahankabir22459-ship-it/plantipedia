@@ -1,0 +1,171 @@
+{
+  "schemaVersion": "2.0",
+  "slug": "feijoa",
+  "legacyId": 240,
+  "status": "published",
+  "inMyGarden": false,
+  "updatedAt": "2027-01-01",
+  "names": {
+    "common": "Feijoa",
+    "scientific": "Feijoa sellowiana",
+    "synonyms": [
+      "pineapple guava",
+      "guavasteen"
+    ]
+  },
+  "classification": {
+    "Kingdom": "Plantae",
+    "Clade": "Eudicots",
+    "Order": "Myrtales",
+    "Family": "Myrtaceae",
+    "Genus": "Feijoa",
+    "Species": "Feijoa sellowiana"
+  },
+  "category": "Fruit Shrub",
+  "groups": [
+    "fruit-plants",
+    "herbs-shrubs"
+  ],
+  "featured": false,
+  "summary": "Feijoa sellowiana, also known as Acca sellowiana, is a species of plant in the family Myrtaceae native to Argentina, Brazil, and Uruguay. It is the only species in the monotypic genus Feijoa.",
+  "theme": {
+    "accent": "#c26b0c",
+    "surface": "#fef5e8",
+    "ink": "#5c2f05"
+  },
+  "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Feijoa_sellowiana_%28O.Berg%29_O.Berg.jpg/960px-Feijoa_sellowiana_%28O.Berg%29_O.Berg.jpg",
+  "images": [
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Feijoa_spread.jpg/960px-Feijoa_spread.jpg",
+      "alt": "Feijoa (Feijoa sellowiana) — Feijoa spread",
+      "caption": "Feijoa spread"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Feijoas_in_New_Zealand_20230418_155309.jpg/960px-Feijoas_in_New_Zealand_20230418_155309.jpg",
+      "alt": "Feijoa (Feijoa sellowiana) — Feijoas in New Zealand 155309",
+      "caption": "Feijoas in New Zealand 155309"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Folhas_da_Feijoa_sellowiana%2C_a_goiaba-serrana%2C_ou_guarobi_%28do_guarani_%27fruto_verde%27%29_em_Bag%C3%A9%2C_RS%2C_Brasil.jpg/960px-Folhas_da_Feijoa_sellowiana%2C_a_goiaba-serrana%2C_ou_guarobi_%28do_guarani_%27fruto_verde%27%29_em_Bag%C3%A9%2C_RS%2C_Brasil.jpg",
+      "alt": "Feijoa (Feijoa sellowiana) — Folhas da Feijoa sellowiana, a goiaba-serrana, ou guarobi (do guarani 'frut…",
+      "caption": "Folhas da Feijoa sellowiana, a goiaba-serrana, ou guarobi (do guarani 'frut…"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Young_feijoa_seedling.jpg/960px-Young_feijoa_seedling.jpg",
+      "alt": "Feijoa (Feijoa sellowiana) — Young feijoa seedling",
+      "caption": "Young feijoa seedling"
+    }
+  ],
+  "quickFacts": {
+    "Family": "Myrtaceae",
+    "Plant type": "Fruit-bearing shrub",
+    "Native range": "Northeast Argentina, South and Southeast Brazil",
+    "Genus": "Feijoa",
+    "Scientific name": "Feijoa sellowiana",
+    "Known aliases": "pineapple guava, guavasteen"
+  },
+  "sections": [
+    {
+      "id": "introduction",
+      "heading": "Introduction",
+      "paragraphs": [
+        "Feijoa sellowiana, also known as Acca sellowiana, is a species of plant in the family Myrtaceae native to Argentina, Brazil, and Uruguay. It is the only species in the monotypic genus Feijoa. It is commonly known as feijoa, quirina (lusitanized from Kaingang: kanê kriyne), or pineapple guava."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "description",
+      "heading": "Botanical description",
+      "paragraphs": [
+        "Feijoa sellowiana is an evergreen shrub or small tree, 1–7 metres (3.3–23.0 ft) in height. The oblong leaves are about 5 cm (2.0 in) long, dark green on the upper side and white underneath. The flowers have five whitish petals which are puffy, possibly filled with some gas. There are about 25 dark red stamens projecting from the centre.",
+        "The fruit matures in autumn and the skin is green. Its shape is roughly that of a prolate spheroid, and it is about the size of a chicken egg. It is sweet, slightly tart, with an aromatic bouquet reminiscent of other tropical fruit, such as passion fruit or cherry guava. The flesh is juicy and is divided into a clear, gelatinous seed pulp and a firmer, slightly granular, opaque flesh nearer the skin. The fruit falls to the ground when ripe and at its fullest flavour, but it may be picked from the tree prior to falling to prevent bruising.",
+        "The fruit pulp resembles the closely related guava, having a gritty texture. The pulp is used in some natural cosmetic products as an exfoliant. Feijoa fruit has a distinctive, potent smell that resembles that of a fine perfume. The aroma is due to methyl benzoate and related compounds in the fruit."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "classification",
+      "heading": "Scientific classification",
+      "paragraphs": [
+        "Feijoa (Feijoa sellowiana) belongs to the family Myrtaceae in the order Myrtales. Its scientific classification is listed below.",
+        "Feijoa sellowiana was formerly widely treated in the genus Acca, as Acca sellowiana (O.Berg) Burret, but genetic research showed that the type species of Acca (Acca lanuginosa) is more closely related to the genus Myrrhinium than it is to \"A. sellowiana\", thus leaving Acca polyphyletic with respect to Myrrhinium if \"A. sellowiana\" is included. Separated into Feijoa, it is the only species in this genus."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "habitat",
+      "heading": "Habitat and distribution",
+      "paragraphs": [
+        "It is native to Northeast Argentina, South and Southeast Brazil, and Uruguay, where it grows in tropical, moist montane forests, tropical, moist lowland forests, tropical, dry forets, as well as in temperate grasslands. In Brazil, it is naturally found around Araucaria angustifolia forests at altitudes more than 900 metres.",
+        "*It can also be found in Georgia (Europe), connection is still being discovered, how long has it been harvested there."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Atlas",
+        "buttonLabel": "Full Habitat & Distribution guide for Feijoa",
+        "url": "https://atlas.plantipedia.org/species/feijoa",
+        "live": false,
+        "summary": "Native range maps, climate suitability zones, soil ecology, and global distribution history for Feijoa."
+      }
+    },
+    {
+      "id": "uses",
+      "heading": "Uses and importance",
+      "paragraphs": [
+        "Feijoa sellowiana fruit is eaten fresh as a dessert fruit, or is canned or jellied. The fruits are also used to produce juice, alcoholic drinks, and sweets.",
+        "Although the skin is edible, the fruit usually is eaten by cutting it in half, then scooping out the pulp with a spoon. The fruit has a juicy, sweet seed pulp and slightly gritty flesh nearer the skin. The flower petals are edible. The most common uses are eating raw, desserts such as sorbet, sweet pies, crumbles, or in salads. They are regularly consumed by birds."
+      ],
+      "bullets": [
+        "However, intercontinental shipping of feijoa by sea or air has been successful.",
+        "Because of the relatively short shelf life, storekeepers need to be careful to replace older fruit regularly to ensure high quality.",
+        "In some countries, they also may be purchased at roadside stalls, often at a lower price.",
+        "Feijoas may be cool-stored for approximately a month and still have a few days of shelf life at optimum eating maturity.",
+        "They also may be frozen for up to one year without a loss in quality."
+      ],
+      "topicLink": {
+        "siteName": "Herbal & Uses",
+        "buttonLabel": "Full Uses & Ethnobotany article on Feijoa",
+        "url": "https://uses.plantipedia.org/species/feijoa",
+        "live": false,
+        "summary": "Cultural history, horticultural roles, documented traditional uses, and practical safety guidance for Feijoa."
+      }
+    },
+    {
+      "id": "cultivation",
+      "heading": "Cultivation and care",
+      "paragraphs": [
+        "The plant is a warm-temperate, subtropical plant that also will grow in the tropics, but requires at least 50 hours of winter chilling to fruit, and is frost-tolerant. When grown from seed, feijoas are noted for slow growth during their first year or two, and young plants, though cold tolerant, can be sensitive to high wind.",
+        "In the Northern Hemisphere, the species has been cultivated in the United Kingdom and as far north as western Scotland, but under such conditions it does not fruit every year, as winter temperatures below approximately −9 °C (16 °F) kill the flower buds. Summer temperatures above 32 °C (90 °F) may also have an adverse effect upon fruit set. Feijoas are somewhat tolerant of drought and salt in soils, though fruit production can be adversely affected. Tolerant to partial shade, regular watering is essential while the fruit is maturing."
+      ],
+      "bullets": [
+        "The main cultivation areas are in countries such as New Zealand, the United States (especially California), and Colombia, rather than feijoa's native region.",
+        "Some cultivars of F. sellowiana, widely distributed internationally, derive from a small number of introductions of \"Uruguayan type\" plants.",
+        "In 1890, Professor Edouard André introduced a specimen or a few specimens of the species from Uruguay to France, which were the origin of the seedlings introduced in California and which later reached New Zealand.",
+        "Subsequently, Colombia introduced materials from various parts of the world.",
+        "Uruguay continues to have breeding and commercialization programs focused on creating cultivars better for commercial production, with better fruit characteristics, such as including thinner skin, smaller seeds and better flavor and color."
+      ],
+      "topicLink": {
+        "siteName": "Plantipedia Grow",
+        "buttonLabel": "Full Cultivation & Care guide for Feijoa",
+        "url": "https://grow.plantipedia.org/species/feijoa",
+        "live": false,
+        "summary": "Detailed watering cadence, soil recipes, fertilizer schedules, pruning calendars, and propagation methods for Feijoa."
+      }
+    },
+    {
+      "id": "facts",
+      "heading": "Interesting facts",
+      "paragraphs": [],
+      "bullets": [
+        "Feijoa sellowiana was named by German botanist, Ernst Berger.",
+        "The genus is named for João da Silva Feijó, a Portuguese naturalist, and the specific name honours Friedrich Sellow, a German who first collected specimens of Feijoa in southern Brazil.",
+        "Other common English names in various countries include pineapple guava, fig guava and guavasteen, although it is not a true guava."
+      ]
+    }
+  ],
+  "relatedSlugs": [
+    "mango",
+    "peach",
+    "plum"
+  ]
+}

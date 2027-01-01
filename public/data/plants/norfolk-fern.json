@@ -1,0 +1,95 @@
+{
+  "schemaVersion": "2.0",
+  "slug": "norfolk-fern",
+  "legacyId": 484,
+  "status": "published",
+  "inMyGarden": false,
+  "updatedAt": "2027-01-01",
+  "names": {
+    "common": "Norfolk Fern",
+    "scientific": "Davallia fejeensis",
+    "synonyms": [
+      "rabbit foot fern"
+    ]
+  },
+  "classification": {
+    "Kingdom": "Plantae",
+    "Clade": "Ferns (Monilophytes)",
+    "Order": "Polypodiales",
+    "Family": "Davalliaceae",
+    "Genus": "Davallia",
+    "Species": "Davallia fejeensis"
+  },
+  "category": "Indoor Plant",
+  "groups": [
+    "indoor-climbers"
+  ],
+  "featured": false,
+  "summary": "Davallia fejeensis, or Davallia solida var. fejeensis, is a species of epiphytic fern in the family Davalliaceae, commonly referred to as rabbit's foot fern. The ferns are best known for their furry, brown and yellow rhizomes, which resemble rabbit's feet.",
+  "theme": {
+    "accent": "#0f766e",
+    "surface": "#effaf8",
+    "ink": "#073c38"
+  },
+  "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/DavalliaFejeensis.jpg/960px-DavalliaFejeensis.jpg",
+  "images": [
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Davallia_fejeensis_5zz.jpg/960px-Davallia_fejeensis_5zz.jpg",
+      "alt": "Norfolk Fern (Davallia fejeensis) — Davallia fejeensis 5zz",
+      "caption": "Davallia fejeensis 5zz"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Davallia_fejeensis_3zz.jpg/960px-Davallia_fejeensis_3zz.jpg",
+      "alt": "Norfolk Fern (Davallia fejeensis) — Davallia fejeensis 3zz",
+      "caption": "Davallia fejeensis 3zz"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Davallia_fejeensis_2zz.jpg/960px-Davallia_fejeensis_2zz.jpg",
+      "alt": "Norfolk Fern (Davallia fejeensis) — Davallia fejeensis 2zz",
+      "caption": "Davallia fejeensis 2zz"
+    },
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/c/c2/Davallia_fejeensis_1zz.jpg",
+      "alt": "Norfolk Fern (Davallia fejeensis) — Davallia fejeensis 1zz",
+      "caption": "Davallia fejeensis 1zz"
+    }
+  ],
+  "quickFacts": {
+    "Family": "Davalliaceae",
+    "Plant type": "Ornamental foliage plant",
+    "Native range": "Fiji Islands in Oceania",
+    "Genus": "Davallia",
+    "Scientific name": "Davallia fejeensis",
+    "Known aliases": "rabbit foot fern"
+  },
+  "sections": [
+    {
+      "id": "introduction",
+      "heading": "Introduction",
+      "paragraphs": [
+        "Davallia fejeensis, or Davallia solida var. fejeensis, is a species of epiphytic fern in the family Davalliaceae, commonly referred to as rabbit's foot fern. The ferns are best known for their furry, brown and yellow rhizomes, which resemble rabbit's feet.",
+        "It is native to the Fiji Islands in Oceania. They survive from approximately 60–75 °F (16–24 °C) and cannot survive below 55 °F (13 °C). Their fronds can grow up to 2 feet (61 centimeters) in height."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "description",
+      "heading": "Botanical description",
+      "paragraphs": [
+        "It is native to the Fiji Islands in Oceania. They survive from approximately 60–75 °F (16–24 °C) and cannot survive below 55 °F (13 °C). Their fronds can grow up to 2 feet (61 centimeters) in height."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "classification",
+      "heading": "Scientific classification",
+      "paragraphs": [
+        "Norfolk Fern (Davallia fejeensis) belongs to the family Davalliaceae in the order Polypodiales. Its scientific classification is listed below."
+      ],
+      "bullets": []
+    }
+  ],
+  "relatedSlugs": [
+    "fiddle-leaf-fig"
+  ]
+}

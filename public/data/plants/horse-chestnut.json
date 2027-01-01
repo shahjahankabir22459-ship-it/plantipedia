@@ -1,0 +1,179 @@
+{
+  "schemaVersion": "2.0",
+  "slug": "horse-chestnut",
+  "legacyId": 320,
+  "status": "published",
+  "inMyGarden": false,
+  "updatedAt": "2027-01-01",
+  "names": {
+    "common": "Horse Chestnut",
+    "scientific": "Aesculus hippocastanum",
+    "synonyms": [
+      "conker tree"
+    ]
+  },
+  "classification": {
+    "Kingdom": "Plantae",
+    "Clade": "Eudicots",
+    "Order": "Sapindales",
+    "Family": "Sapindaceae",
+    "Genus": "Aesculus",
+    "Species": "Aesculus hippocastanum"
+  },
+  "category": "Tree",
+  "groups": [
+    "trees-palms"
+  ],
+  "featured": false,
+  "summary": "Aesculus hippocastanum, the horse chestnut, is a species of flowering plant in the maple, soapberry and lychee family Sapindaceae. It is a large, deciduous, synoecious (hermaphroditic-flowered) tree.",
+  "theme": {
+    "accent": "#166534",
+    "surface": "#edf7f0",
+    "ink": "#0c3b1e"
+  },
+  "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/10_Pest_damage_-_horse-chestnut_leaf_miner_%28Cameraria_ohridella%29_in_Parma%2C_Italy.jpg/960px-10_Pest_damage_-_horse-chestnut_leaf_miner_%28Cameraria_ohridella%29_in_Parma%2C_Italy.jpg",
+  "images": [
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/Aesculus_hippocastanum_fruit.jpg/960px-Aesculus_hippocastanum_fruit.jpg",
+      "alt": "Horse Chestnut (Aesculus hippocastanum) — Aesculus hippocastanum fruit",
+      "caption": "Aesculus hippocastanum fruit"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Aesculus_assamica_%28Assam_Horse-chestnut%29%2C_Bjoka_Gewog%2C_Zhemgang%2C_Bhutan_179092185.jpg/960px-Aesculus_assamica_%28Assam_Horse-chestnut%29%2C_Bjoka_Gewog%2C_Zhemgang%2C_Bhutan_179092185.jpg",
+      "alt": "Horse Chestnut (Aesculus hippocastanum) — Aesculus assamica (Assam Horse-chestnut), Bjoka Gewog, Zhemgang, Bhutan 179…",
+      "caption": "Aesculus assamica (Assam Horse-chestnut), Bjoka Gewog, Zhemgang, Bhutan 179…"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Aesculus_carnea_BotGartenMuenster_PurpurKastanie_6685.jpg/960px-Aesculus_carnea_BotGartenMuenster_PurpurKastanie_6685.jpg",
+      "alt": "Horse Chestnut (Aesculus hippocastanum) — Aesculus carnea Bot Garten Muenster Purpur Kastanie 6685",
+      "caption": "Aesculus carnea Bot Garten Muenster Purpur Kastanie 6685"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Aesculus_chinensis--IMG_20190517_131621.jpg/960px-Aesculus_chinensis--IMG_20190517_131621.jpg",
+      "alt": "Horse Chestnut (Aesculus hippocastanum) — Aesculus chinensis-- 131621",
+      "caption": "Aesculus chinensis-- 131621"
+    }
+  ],
+  "quickFacts": {
+    "Family": "Sapindaceae",
+    "Plant type": "Woody tree",
+    "Native range": "Balkans (Albania, Bulgaria",
+    "Genus": "Aesculus",
+    "Scientific name": "Aesculus hippocastanum",
+    "Known aliases": "conker tree"
+  },
+  "sections": [
+    {
+      "id": "introduction",
+      "heading": "Introduction",
+      "paragraphs": [
+        "Aesculus hippocastanum, the horse chestnut, is a species of flowering plant in the maple, soapberry and lychee family Sapindaceae. It is a large, deciduous, synoecious (hermaphroditic-flowered) tree. It is also called horse-chestnut, European horsechestnut, buckeye, and conker tree. It is not to be confused with the sweet chestnut or Spanish chestnut, Castanea sativa, which is a tree in another family, Fagaceae."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "description",
+      "heading": "Botanical description",
+      "paragraphs": [
+        "Aesculus hippocastanum is a large tree, growing to about 39 m (128 ft) tall with a domed crown of stout branches. On old trees, the outer branches are often pendulous with curled-up tips. The leaves are opposite and palmately compound, with 5–7 leaflets 13–30 cm (5–12 in) long, making the whole leaf up to 60 cm (24 in) across, with a 7–20 cm (3–8 in) petiole. The leaf scars, left on twigs after leaves fall, have a distinctive horseshoe shape, complete with seven \"nails\".",
+        "In late spring, polygamomonoecious erect panicles of about 4–5 flowers bloom from jointed pedicels. The petals are usually white with a yellow to pink blotch at the base. The pollen is not poisonous for honey bees. Usually only 1–5 fruits develop on each panicle. The shell is a green, spiky capsule containing one (rarely two or three) nut-like seeds called conkers or horse-chestnuts. Each conker is 2–4 cm (0.8–1.6 in) in diameter, glossy nut-brown with a whitish scar at the base. Mature trees can reach up to 40 metres (130 ft) in height, and can live for around 300 years. The interior wood is pale coloured and relatively soft."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "classification",
+      "heading": "Scientific classification",
+      "paragraphs": [
+        "Horse Chestnut (Aesculus hippocastanum) belongs to the family Sapindaceae in the order Sapindales. Its scientific classification is listed below."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "habitat",
+      "heading": "Habitat and distribution",
+      "paragraphs": [
+        "The native distribution of Aesculus hippocastanum given by different sources varies. As of March 2023, Plants of the World Online considered it to be native to the Balkans (Albania, Bulgaria, Greece and former Yugoslavia), but also to Turkey and Turkmenistan. A 2017 assessment for the IUCN Red List restricted the native distribution to the Balkan area: Albania, Bulgaria, mainland Greece and North Macedonia. It has been introduced and planted around the world. It can be found in many parts of Europe as far north as Harstad north of the Arctic Circle in Norway, and Gästrikland in Sweden as well as in many parks and cities around the northern United States and Canada such as Edmonton in Alberta.",
+        "The compact native population of horse chestnut in Bulgaria is distinct from the horse chestnut forests of northern Greece, western North Macedonia and Albania. It is limited to an area of 9 ha (22 acres) in the Preslav Mountain north of the Balkan Mountains, in the valleys of the Dervishka and Lazarska rivers. Bulgaria's relict horse chestnut forests are critically endangered at the national level and protected as part of the Dervisha Managed Nature Reserve. In its native distribution, it is confined to relatively isolated humid valley regions.",
+        "During the Pleistocene, the horse chestnut naturally ranged across Southern Europe, including Italy, southern France and the Iberian Peninsula."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Atlas",
+        "buttonLabel": "Full Habitat & Distribution guide for Horse Chestnut",
+        "url": "https://atlas.plantipedia.org/species/horse-chestnut",
+        "live": false,
+        "summary": "Native range maps, climate suitability zones, soil ecology, and global distribution history for Horse Chestnut."
+      }
+    },
+    {
+      "id": "ecology",
+      "heading": "Ecology and reproduction",
+      "paragraphs": [
+        "Aesculus hippocastanum is affected by the leaf-mining moth Cameraria ohridella, whose larvae feed on horse chestnut leaves, causing premature colour changes and leaf loss. The moth was described from North Macedonia where the species was discovered in 1984 but took 18 years to reach Britain.",
+        "Bleeding canker. Half of all horse-chestnuts in Great Britain are now showing symptoms to some degree of this potentially lethal bacterial infection.",
+        "Guignardia leaf blotch, caused by the fungus Guignardia aesculi"
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Origins",
+        "buttonLabel": "Explore Evolution & Ecology of Horse Chestnut",
+        "url": "https://shahjahankabir22459-ship-it.github.io/plantipedia-origin/",
+        "live": true,
+        "summary": "Pollination relationships, ecological niches, and the deep evolutionary story connecting Horse Chestnut to early plant lineages."
+      }
+    },
+    {
+      "id": "uses",
+      "heading": "Uses and importance",
+      "paragraphs": [
+        "Raw horse chestnut seed, leaf, bark and flower are toxic due to the presence of aesculin and should not be ingested. Horse chestnut seed is classified by the US Food and Drug Administration as an unsafe herb. The glycoside and saponin constituents are considered toxic.",
+        "The seeds, especially those that are young and fresh, are slightly poisonous, containing alkaloid saponins and glucosides. Although not dangerous to touch, they cause sickness when eaten; consumed by horses, they can cause tremors and lack of coordination."
+      ],
+      "bullets": [
+        "Horse chestnut wood is rarely used for timber due its soft nature, though it can be used as a carving wood.",
+        "Prior to the advent of mechanical refrigeration, German beer brewers would dig cellars for lagering and plant horse chestnut trees to further protect them from the summer heat due to their dense canopies and shallow roots.",
+        "The practice of serving beer at these sites evolved into the modern beer garden.",
+        "In Britain and Ireland, the seeds are used for the popular children's game conkers.",
+        "During World War I, there was a campaign to ask for everyone (including children) to collect the seeds and donate them to the government."
+      ],
+      "topicLink": {
+        "siteName": "Herbal & Uses",
+        "buttonLabel": "Full Uses & Ethnobotany article on Horse Chestnut",
+        "url": "https://uses.plantipedia.org/species/horse-chestnut",
+        "live": false,
+        "summary": "Cultural history, horticultural roles, documented traditional uses, and practical safety guidance for Horse Chestnut."
+      }
+    },
+    {
+      "id": "cultivation",
+      "heading": "Cultivation and care",
+      "paragraphs": [
+        "It is widely cultivated in streets and parks throughout the temperate world, and has been particularly successful in places like Ireland, Great Britain and New Zealand, where it is commonly found in parks, streets and avenues. Cultivation for its spectacular spring flowers is successful in a wide range of temperate climatic conditions provided summers are not too hot, with trees being grown as far north as Edmonton, Alberta, Canada, the Faroe Islands, Reykjavík, Iceland and Harstad, Norway.",
+        "The horse-chestnut is a favorite subject for bonsai."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Grow",
+        "buttonLabel": "Full Cultivation & Care guide for Horse Chestnut",
+        "url": "https://grow.plantipedia.org/species/horse-chestnut",
+        "live": false,
+        "summary": "Detailed watering cadence, soil recipes, fertilizer schedules, pruning calendars, and propagation methods for Horse Chestnut."
+      }
+    },
+    {
+      "id": "facts",
+      "heading": "Interesting facts",
+      "paragraphs": [],
+      "bullets": [
+        "Although it is sometimes known as buckeye, for the resemblance of the seed to a deer's eye, the term buckeye is more commonly used for New World members of the genus Aesculus, such as Aesculus glabra.",
+        "A horse-chestnut tree stood outside the window of the \"secret annex\" in the centre of Amsterdam and was mentioned by Anne Frank in her diary.",
+        "The tree survived until August 2010, when a heavy wind blew it over.",
+        "Eleven young specimens, sprouted from seeds from this tree, were transported to the US.",
+        "After a long quarantine in Indianapolis, each tree was shipped off to a new home at a notable museum or institution in the US, such as 9/11 Memorial Park, Little Rock Central High School, and two Holocaust Centers."
+      ]
+    }
+  ],
+  "relatedSlugs": [
+    "dawn-redwood"
+  ]
+}

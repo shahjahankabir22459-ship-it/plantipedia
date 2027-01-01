@@ -1,0 +1,173 @@
+{
+  "schemaVersion": "2.0",
+  "slug": "rice",
+  "legacyId": 417,
+  "status": "published",
+  "inMyGarden": false,
+  "updatedAt": "2027-01-01",
+  "names": {
+    "common": "Rice",
+    "scientific": "Oryza sativa",
+    "synonyms": [
+      "dhan",
+      "Asian rice"
+    ]
+  },
+  "classification": {
+    "Kingdom": "Plantae",
+    "Clade": "Monocots",
+    "Order": "Poales",
+    "Family": "Poaceae",
+    "Genus": "Oryza",
+    "Species": "Oryza sativa"
+  },
+  "category": "Grass",
+  "groups": [
+    "herbs-shrubs"
+  ],
+  "featured": false,
+  "summary": "Rice is a cereal grain and, in its domesticated form, is the staple food of over half of the world's population, particularly in Africa and Asia. Rice is the seed of the grass species Oryza sativa (Asian rice)—or, less commonly, Oryza glaberrima (African rice).",
+  "theme": {
+    "accent": "#15803d",
+    "surface": "#eef9f1",
+    "ink": "#0b3d1e"
+  },
+  "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Jumli_Marshi_Oryza_sativa_Rice.jpg/960px-Jumli_Marshi_Oryza_sativa_Rice.jpg",
+  "images": [
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Mature_Rice_%28India%29_by_Augustus_Binu.jpg/960px-Mature_Rice_%28India%29_by_Augustus_Binu.jpg",
+      "alt": "Rice (Oryza sativa) — Mature Rice (India) by Augustus Binu",
+      "caption": "Mature Rice (India) by Augustus Binu"
+    },
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/6/64/Medicinal_Rice.jpg",
+      "alt": "Rice (Oryza sativa) — Medicinal Rice",
+      "caption": "Medicinal Rice"
+    },
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/5/51/Niyamgiri_rice.jpg",
+      "alt": "Rice (Oryza sativa) — Niyamgiri rice",
+      "caption": "Niyamgiri rice"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/RiceStemcs400x1.jpg/960px-RiceStemcs400x1.jpg",
+      "alt": "Rice (Oryza sativa) — Rice Stemcs400x1",
+      "caption": "Rice Stemcs400x1"
+    }
+  ],
+  "quickFacts": {
+    "Family": "Poaceae",
+    "Plant type": "Grass (Poaceae or fibre crop)",
+    "Genus": "Oryza",
+    "Scientific name": "Oryza sativa",
+    "Known aliases": "dhan, Asian rice"
+  },
+  "sections": [
+    {
+      "id": "introduction",
+      "heading": "Introduction",
+      "paragraphs": [
+        "Rice is a cereal grain and, in its domesticated form, is the staple food of over half of the world's population, particularly in Africa and Asia. Rice is the seed of the grass species Oryza sativa (Asian rice)—or, less commonly, Oryza glaberrima (African rice). Asian rice was domesticated approximately 13,500 to 8,200 years ago in what is now China; African rice was domesticated independently in West Africa about 3,000 years ago. Rice has become commonplace in many cultures worldwide; in 2023, 800 million tons were produced, placing it third after sugarcane and maize. Only some 8% of rice is traded internationally.",
+        "Dry rice grain is milled to remove the outer layers; depending on how much is removed, products range from brown rice to rice with germ and white rice. Some is parboiled to make it easy to cook. Rice contains no gluten; it provides protein but not all the essential amino acids needed for good health. Rice of different types is eaten around the world. The composition of starch components within the grain, amylose and amylopectin, gives it different texture properties.",
+        "Production of rice is estimated to have caused over 1% of global greenhouse gas emissions in 2022. Predictions of how rice yields will be affected by climate change vary across geographies and socioeconomic contexts. In human culture, rice plays a role in various religions and traditions, such as in weddings."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "description",
+      "heading": "Botanical description",
+      "paragraphs": [
+        "The rice plant can grow to over 1 m (3 ft) tall; if in deep water, it can reach a length of 5 m (16 ft). From seed to harvest, it takes about six months. A single plant may have several leafy stems or tillers. The upright stem is jointed with nodes along its length; a long slender leaf arises from each node. The self-fertile flowers are produced in a panicle, a branched inflorescence which arises from the last internode on the stem. There can be up to 350 spikelets in a panicle, each containing male and female flower parts (anthers and ovule). A fertilised ovule develops into the edible grain or caryopsis.",
+        "Rice is a cereal belonging to the family Poaceae. As a tropical crop, it can be grown during the two distinct seasons (dry and wet) of the year provided that sufficient water is made available. It is normally an annual, but in the tropics it can survive as a perennial, producing a ratoon crop."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "classification",
+      "heading": "Scientific classification",
+      "paragraphs": [
+        "Rice (Oryza sativa) belongs to the family Poaceae in the order Poales. Its scientific classification is listed below.",
+        "The edible rice species are members of the BOP clade within the grass family, the Poaceae. The rice subfamily, Oryzoideae, is sister to the bamboos, Bambusoideae, and the cereal subfamily Pooideae. The rice genus Oryza is one of eleven in the Oryzeae; it is sister to the Phyllorachideae. The edible rice species O. sativa and O. glaberrima are among some 300 species or subspecies in the genus."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "habitat",
+      "heading": "Habitat and distribution",
+      "paragraphs": [
+        "Predictions of climate change's effects on rice cultivation vary. Global rice yield has been projected to decrease by around 3.2% with each 1°C increase in global average temperature while another study predicts global rice cultivation will increase initially, plateauing at about 3°C warming (2091–2100 relative to 1850–1900).",
+        "The impacts of climate change on rice cultivation vary across geographic location and socioeconomic context. For example, rising temperatures and decreasing solar radiation during the later years of the 20th century decreased rice yield by between 10% and 20% across 200 farms in seven Asian countries. This may have been caused by increased night-time respiration. IRRI has predicted that Asian rice yields will fall by some 20% per 1°C rise in global mean temperature. Further, rice is unable to yield grain if the flowers experience a temperature of 35°C or more for over one hour, so the crop would be lost under these conditions.",
+        "In the Po Valley in Italy, the arborio and carnaroli risotto rice varieties have suffered poor harvests through drought in the 21st century. The Ente Nazionale Risi is developing drought-resistant varieties; its nuovo prometeo variety has deep roots that enable it to tolerate drought, but is not suitable for risotto."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Atlas",
+        "buttonLabel": "Full Habitat & Distribution guide for Rice",
+        "url": "https://atlas.plantipedia.org/species/rice",
+        "live": false,
+        "summary": "Native range maps, climate suitability zones, soil ecology, and global distribution history for Rice."
+      }
+    },
+    {
+      "id": "uses",
+      "heading": "Uses and importance",
+      "paragraphs": [
+        "In 2023, world production of rice was 800 million tonnes, led by China and India with a combined 52% of the total. This placed rice third in the list of crops by production, after sugarcane and maize. Other major producers were Bangladesh, Indonesia and Vietnam. Ninety percent of world production is from Asia.",
+        "Rice is a major food staple in Asia, Latin America, and some parts of Africa, feeding over half the world's population. However, a substantial part of the crop can be lost post-harvest through inefficient transportation, storage, and milling. A quarter of the crop in Nigeria is lost after harvest. Storage losses include damage by mould fungi if the rice is not dried sufficiently. In China, losses in modern metal silos were just 0.2%, compared to 7–13% when rice was stored by rural households."
+      ],
+      "bullets": [
+        "Cooked white rice is 69% water, 29% carbohydrates, 2% protein, and contains negligible fat (table).",
+        "In a reference serving of 100 grams (3.5 oz), cooked white rice provides 130 calories of food energy, and contains moderate levels of manganese (18% DV), with no other micronutrients in significant content (all less than 10% of the Daily Value).",
+        "In 2018, the World Health Organization strongly recommended fortifying rice with iron, and conditionally recommended fortifying it with vitamin A and with folic acid.",
+        "Rice does not contain gluten, so it is suitable for people who are on a gluten-free diet.",
+        "Rice can be a good source of protein, but it is not a complete protein as it does not contain all of the essential amino acids in sufficient amounts for good health."
+      ],
+      "topicLink": {
+        "siteName": "Herbal & Uses",
+        "buttonLabel": "Full Uses & Ethnobotany article on Rice",
+        "url": "https://uses.plantipedia.org/species/rice",
+        "live": false,
+        "summary": "Cultural history, horticultural roles, documented traditional uses, and practical safety guidance for Rice."
+      }
+    },
+    {
+      "id": "cultivation",
+      "heading": "Cultivation and care",
+      "paragraphs": [
+        "Like all crops, rice depends for its growth on both biotic and abiotic environmental factors. The principal biotic factors are crop variety, pests, and plant diseases. Abiotic factors include the soil type, whether lowland or upland, amount of rain or irrigation water, temperature, day length, and intensity of sunlight.",
+        "Rice grains can be planted directly into the field where they will grow, or seedlings can be grown in a seedbed and transplanted into the field. Direct seeding needs some 60 to 80 kilograms per hectare (54 to 71 lb/acre) of grain, while transplanting needs less, around 40 kilograms per hectare (36 lb/acre), but requires far more labour. Most rice in Asia is transplanted by hand. Mechanical transplanting takes less time but requires a carefully prepared field and seedlings raised on mats or in trays to fit the machine. Rice does not thrive if continuously submerged."
+      ],
+      "bullets": [
+        "Across Asia, unmilled rice or \"paddy\" (Malay padi), was traditionally the product of smallholder agriculture, with manual harvesting.",
+        "Larger farms make use of machines such as combine harvesters to reduce the input of labour.",
+        "The grain is ready to harvest when the moisture content is 20–25%.",
+        "Harvesting involves reaping, stacking the cut stalks, threshing to separate the grain, and cleaning by winnowing or screening.",
+        "The rice grain is dried as soon as possible to bring the moisture content down to a level that is safe from mould fungi."
+      ],
+      "topicLink": {
+        "siteName": "Plantipedia Grow",
+        "buttonLabel": "Full Cultivation & Care guide for Rice",
+        "url": "https://grow.plantipedia.org/species/rice",
+        "live": false,
+        "summary": "Detailed watering cadence, soil recipes, fertilizer schedules, pruning calendars, and propagation methods for Rice."
+      }
+    },
+    {
+      "id": "facts",
+      "heading": "Interesting facts",
+      "paragraphs": [],
+      "bullets": [
+        "The English word rice appeared in the 13th century and was borrowed from the Old French ris, a descendant of the Latin oriza, which is cognate with the Sanskrit vrihi-s (\"rice\").",
+        "Oryza sativa rice was first domesticated in China 9,000 years ago, by people of Neolithic cultures in the Upper and Lower Yangtze, associated with Hmong–Mien speakers and pre-Austronesians, respectively.",
+        "The functional allele for nonshattering, the critical indicator of domestication in grains, as well as five other single-nucleotide polymorphisms, is identical in both indica and japonica.",
+        "This implies a single domestication event for O. sativa.",
+        "Both indica and japonica forms of Asian rice sprang from a single domestication event in China from the wild rice Oryza rufipogon."
+      ]
+    }
+  ],
+  "relatedSlugs": [
+    "dill",
+    "gotu-kola",
+    "indigo"
+  ]
+}

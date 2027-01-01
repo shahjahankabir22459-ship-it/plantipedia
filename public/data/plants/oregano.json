@@ -1,0 +1,157 @@
+{
+  "schemaVersion": "2.0",
+  "slug": "oregano",
+  "legacyId": 409,
+  "status": "published",
+  "inMyGarden": false,
+  "updatedAt": "2027-01-01",
+  "names": {
+    "common": "Oregano",
+    "scientific": "Origanum vulgare",
+    "synonyms": [
+      "wild marjoram"
+    ]
+  },
+  "classification": {
+    "Kingdom": "Plantae",
+    "Clade": "Eudicots",
+    "Order": "Lamiales",
+    "Family": "Lamiaceae",
+    "Genus": "Origanum",
+    "Species": "Origanum vulgare"
+  },
+  "category": "Herb",
+  "groups": [
+    "herbs-shrubs"
+  ],
+  "featured": false,
+  "summary": "Oregano (US:, UK:; Origanum vulgare), sometimes called wild marjoram, is a species of flowering plant in the mint family, Lamiaceae. It is native to Europe, Asia and North Africa.",
+  "theme": {
+    "accent": "#15803d",
+    "surface": "#eef9f1",
+    "ink": "#0b3d1e"
+  },
+  "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Bombus_lucorum_-_Origanum_vulgare_-_Keila.jpg/960px-Bombus_lucorum_-_Origanum_vulgare_-_Keila.jpg",
+  "images": [
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Oregano_%28%E0%A6%85%E0%A6%B0%E0%A7%87%E0%A6%97%E0%A6%BE%E0%A6%A8%E0%A7%8B%29.JPG/960px-Oregano_%28%E0%A6%85%E0%A6%B0%E0%A7%87%E0%A6%97%E0%A6%BE%E0%A6%A8%E0%A7%8B%29.JPG",
+      "alt": "Oregano (Origanum vulgare) — Oregano (অরেগানো)",
+      "caption": "Oregano (অরেগানো)"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Origanum_vulgare_inflorescence_-_Keila.jpg/960px-Origanum_vulgare_inflorescence_-_Keila.jpg",
+      "alt": "Oregano (Origanum vulgare) — Origanum vulgare inflorescence - Keila",
+      "caption": "Origanum vulgare inflorescence - Keila"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Origanum_vulgare_young_plant_2.JPG/960px-Origanum_vulgare_young_plant_2.JPG",
+      "alt": "Oregano (Origanum vulgare) — Origanum vulgare young plant",
+      "caption": "Origanum vulgare young plant"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/Origanum_vulgare_-_harilik_pune.jpg/960px-Origanum_vulgare_-_harilik_pune.jpg",
+      "alt": "Oregano (Origanum vulgare) — Origanum vulgare - harilik pune",
+      "caption": "Origanum vulgare - harilik pune"
+    }
+  ],
+  "quickFacts": {
+    "Family": "Lamiaceae",
+    "Plant type": "Herbaceous plant",
+    "Native range": "Europe, Asia and North Africa",
+    "Genus": "Origanum",
+    "Scientific name": "Origanum vulgare",
+    "Known aliases": "wild marjoram"
+  },
+  "sections": [
+    {
+      "id": "introduction",
+      "heading": "Introduction",
+      "paragraphs": [
+        "Oregano (US:, UK:; Origanum vulgare), sometimes called wild marjoram, is a species of flowering plant in the mint family, Lamiaceae. It is native to Europe, Asia and North Africa. It is naturalised elsewhere in the temperate Northern Hemisphere, particularly the United States and Mexico.",
+        "Oregano is a woody perennial plant, growing up to 90 cm (35 in) tall, with opposite leaves 1–4 cm (0.5–1.5 in) long covered with trichome. Young stems are typically square and hairy and become woody with age. The flowers, which can be white, pink or light purple, are 3–4 mm (0.12–0.18 in) long and produced in clustered, erect spikes in summer.",
+        "Along with its close relative O. majorana (sweet marjoram), oregano is widely used as a culinary herb. Although once used in folk medicine, there is no clinical evidence that oregano provides any health or anti-disease effects. Oregano is also an ornamental plant, with numerous cultivars bred for varying leaf colour, flower colour and habit."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "description",
+      "heading": "Botanical description",
+      "paragraphs": [
+        "Oregano is a perennial, although it is grown as an annual in colder climates, as it often does not survive the winter.",
+        "It grows to 90 centimetres (35 in) tall and 50 cm (20 in) wide. The leaves are spade-shaped and olive-green. The flowers are purple, pink or white, 4–7 cm (1+1⁄2–2+3⁄4 in) long and grouped in clusters.",
+        "Oregano is related to the herb marjoram, sometimes being referred to as wild marjoram."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "classification",
+      "heading": "Scientific classification",
+      "paragraphs": [
+        "Oregano (Origanum vulgare) belongs to the family Lamiaceae in the order Lamiales. Its scientific classification is listed below.",
+        "Many subspecies and strains of oregano have been developed by humans over centuries for their unique flavours or other characteristics. Tastes range from spicy or astringent to more complicated and sweet. Simple oregano sold in garden stores as O. vulgare may have a bland taste and larger, less-dense leaves, and is not considered the best for culinary use, with a taste less remarkable and pungent. It can pollinate other more sophisticated strains, but the offspring are rarely better in quality."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "uses",
+      "heading": "Uses and importance",
+      "paragraphs": [
+        "Oregano contains polyphenols, including numerous flavones.",
+        "The essential oil of oregano is composed primarily of monoterpenoids and monoterpenes, with the relative concentration of each compound varying widely across geographic origin and other factors. Over 60 different compounds have been identified, with the primary ones being carvacrol and thymol ranging to over 80%, while lesser abundant compounds include p-cymene, γ-terpinene, caryophyllene, spathulenol, germacrene D, β-fenchyl alcohol and δ-terpineol."
+      ],
+      "bullets": [
+        "Drying of the plant material affects both quantity and distribution of volatile compounds, with methods using higher heat and longer drying times having greater negative impact.",
+        "A sample of fresh whole plant material found to contain 33 g/kg dry weight (3.1 g/kg wet) decreased to below a third after warm-air convection drying.",
+        "Much higher concentrations of volatile compounds are achieved towards the end of the growing season.",
+        "Oregano is a culinary herb, used for the flavour of its leaves, which can be more intense when dried than fresh.",
+        "It has an earthy, warm, and slightly bitter taste, which can vary in intensity."
+      ],
+      "topicLink": {
+        "siteName": "Herbal & Uses",
+        "buttonLabel": "Full Uses & Ethnobotany article on Oregano",
+        "url": "https://uses.plantipedia.org/species/oregano",
+        "live": false,
+        "summary": "Cultural history, horticultural roles, documented traditional uses, and practical safety guidance for Oregano."
+      }
+    },
+    {
+      "id": "cultivation",
+      "heading": "Cultivation and care",
+      "paragraphs": [
+        "Oregano is planted in early spring, the plants being spaced 30 cm (12 in) apart in fairly dry soil, with full sun. It will grow in a pH range between 6.0 (mildly acidic) and 9.0 (strongly alkaline), with a preferred range between 6.0 and 8.0. It prefers a hot, relatively dry climate, but does well in other environments.",
+        "Coleus amboinicus, known as Cuban oregano, orégano poleo ('pennyroyal oregano'), orégano francés ('French oregano'), Mexican mint, Mexican thyme, and many other names, is also of the mint family (Lamiaceae). It has large and somewhat succulent leaves. Common throughout the tropics, including Latin America, Africa, and Southeast Asia, it is probably of eastern-hemisphere origin."
+      ],
+      "bullets": [
+        "Lippia graveolens, Mexican oregano, known in Spanish as orégano cimarrón ('wild oregano'), is not in the mint family, but in the related vervain family (Verbenaceae).",
+        "The flavour of Mexican oregano has a stronger savory component instead of the piney hint of rosemary-like flavour in true oregano, and its citrus accent might be more aromatic than in oregano.",
+        "It is becoming more commonly sold outside of Mexico, especially in the southeastern United States.",
+        "It is sometimes used as a substitute for epazote leaves.",
+        "Hedeoma patens, known in Spanish as orégano chiquito ('small oregano'), is also among the Lamiaceae."
+      ],
+      "topicLink": {
+        "siteName": "Plantipedia Grow",
+        "buttonLabel": "Full Cultivation & Care guide for Oregano",
+        "url": "https://grow.plantipedia.org/species/oregano",
+        "live": false,
+        "summary": "Detailed watering cadence, soil recipes, fertilizer schedules, pruning calendars, and propagation methods for Oregano."
+      }
+    },
+    {
+      "id": "facts",
+      "heading": "Interesting facts",
+      "paragraphs": [],
+      "bullets": [
+        "The English word \"oregano\" is a borrowing of the Spanish orégano, which derives from the Latin orīganum, which itself comes from Classical Greek ὀρίγανον (orī́ganon).",
+        "The ultimate origin is disputed; some claim it is a compound Greek term that consists of ὄρος (óros) meaning \"mountain\", and γάνος (gános) meaning \"joy\" while The Oxford English Dictionary states it is \"probably a loanword [as] the plant comes from Africa\".",
+        "'Aureum' – golden foliage (greener if grown in shade), mild taste: It has gained the Royal Horticultural Society's Award of Garden Merit",
+        "Cultivars traded as Italian, Sicilian, etc. are usually hardy sweet marjoram (O. × majoricum), a hybrid between the southern Adriatic O. v. subsp. hirtum and sweet marjoram (O. majorana).",
+        "They have a reputation for sweet and spicy tones, with little bitterness, and are prized for their flavour and compatibility with various recipes and sauces."
+      ]
+    }
+  ],
+  "relatedSlugs": [
+    "holy-basil",
+    "lemon-balm",
+    "mint"
+  ]
+}

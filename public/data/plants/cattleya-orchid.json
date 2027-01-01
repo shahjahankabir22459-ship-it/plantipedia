@@ -1,0 +1,97 @@
+{
+  "schemaVersion": "2.0",
+  "slug": "cattleya-orchid",
+  "legacyId": 133,
+  "status": "published",
+  "inMyGarden": false,
+  "updatedAt": "2027-01-01",
+  "names": {
+    "common": "Cattleya Orchid",
+    "scientific": "Cattleya labiata",
+    "synonyms": [
+      "crimson cattleya",
+      "corsage orchid"
+    ]
+  },
+  "classification": {
+    "Kingdom": "Plantae",
+    "Clade": "Monocots",
+    "Order": "Asparagales",
+    "Family": "Orchidaceae",
+    "Genus": "Cattleya",
+    "Species": "Cattleya labiata"
+  },
+  "category": "Flowering Plant",
+  "groups": [
+    "flowering-plants",
+    "indoor-climbers"
+  ],
+  "featured": false,
+  "summary": "Cattleya labiata, also known as the crimson cattleya or ruby-lipped cattleya, is the type species of Cattleya, discovered in 1818 in Brazil.",
+  "theme": {
+    "accent": "#be123c",
+    "surface": "#fff1f3",
+    "ink": "#59081d"
+  },
+  "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Labiata.jpg/960px-Labiata.jpg",
+  "images": [
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/Cattleya_labiata_Orchi_1013.jpg/960px-Cattleya_labiata_Orchi_1013.jpg",
+      "alt": "Cattleya Orchid (Cattleya labiata) — Cattleya labiata Orchi 1013",
+      "caption": "Cattleya labiata Orchi 1013"
+    },
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/0/0c/Cattleya_labiata.jpg",
+      "alt": "Cattleya Orchid (Cattleya labiata) — Cattleya labiata",
+      "caption": "Cattleya labiata"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Cattleya_labiata_3.jpg/960px-Cattleya_labiata_3.jpg",
+      "alt": "Cattleya Orchid (Cattleya labiata) — Cattleya labiata",
+      "caption": "Cattleya labiata"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Cattleya_labiata_var._coerulea_1zz.jpg/960px-Cattleya_labiata_var._coerulea_1zz.jpg",
+      "alt": "Cattleya Orchid (Cattleya labiata) — Cattleya labiata var. coerulea 1zz",
+      "caption": "Cattleya labiata var. coerulea 1zz"
+    }
+  ],
+  "quickFacts": {
+    "Family": "Orchidaceae",
+    "Plant type": "Flowering perennial or annual herb",
+    "Genus": "Cattleya",
+    "Scientific name": "Cattleya labiata",
+    "Known aliases": "crimson cattleya, corsage orchid"
+  },
+  "sections": [
+    {
+      "id": "introduction",
+      "heading": "Introduction",
+      "paragraphs": [
+        "Cattleya labiata, also known as the crimson cattleya or ruby-lipped cattleya, is the type species of Cattleya, discovered in 1818 in Brazil."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "description",
+      "heading": "Botanical description",
+      "paragraphs": [
+        "This plant grows in Pernambuco, Alagoas, Ceará, and Sergipe in northeastern Brazil and is considered of Least Concern (LC) by the IUCN. It attains different sizes depending on the area from which it originates. Plants in Pernambuco are smaller with mostly lilac flowers. The interior part of the flower is a dark lilac color. Plants from Alagoas are bigger and have larger flowers. Some varieties, such as Cattleya labiata var. semialba, have large white flowers with a touch of yellow. There is another variety of semialba, with lilac in the inferior part of the flower. The plant is an epiphyte, growing on trees where light is plentiful. There are many other places where the plant also grows, such as directly on rock with little soil.",
+        "The plant itself is a medium-sized unifoliate (labiate) Cattleya, with a medium-sized rhizome. The plant has long leaves with a tough (coriaceous) consistency due to aridity in the tree's canopy, which results from a short dry season. For water requirements, the plant has a pseudobulb under every leaf to store water and nutritive substances during the short dry season. In the wet season, new leaves grow rapidly, producing a large flowered inflorescence. Flowers are white or lavender, with a darker spot on the lip. Pollination is performed by insects, usually by a scent-collecting male euglossine bee. The result is a capsule with a very large number of seeds (10,000-20,000).",
+        "The diploid chromosome number of C. labiata has been variously determined as 2n = 40, 41, and 46. The haploid chromosome number of C. labiata has been variously determined as n = 21 and 21."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "classification",
+      "heading": "Scientific classification",
+      "paragraphs": [
+        "Cattleya Orchid (Cattleya labiata) belongs to the family Orchidaceae in the order Asparagales. Its scientific classification is listed below."
+      ],
+      "bullets": []
+    }
+  ],
+  "relatedSlugs": [
+    "rhododendron"
+  ]
+}

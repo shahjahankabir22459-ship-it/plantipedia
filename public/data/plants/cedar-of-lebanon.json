@@ -1,0 +1,163 @@
+{
+  "schemaVersion": "2.0",
+  "slug": "cedar-of-lebanon",
+  "legacyId": 300,
+  "status": "published",
+  "inMyGarden": false,
+  "updatedAt": "2027-01-01",
+  "names": {
+    "common": "Cedar of Lebanon",
+    "scientific": "Cedrus libani",
+    "synonyms": [
+      "Lebanese cedar"
+    ]
+  },
+  "classification": {
+    "Kingdom": "Plantae",
+    "Clade": "Gymnosperms",
+    "Order": "Pinales",
+    "Family": "Pinaceae",
+    "Genus": "Cedrus",
+    "Species": "Cedrus libani"
+  },
+  "category": "Tree",
+  "groups": [
+    "trees-palms"
+  ],
+  "featured": false,
+  "summary": "Cedrus libani, commonly known as cedar of Lebanon, Lebanon cedar, or Lebanese cedar (Arabic: أرز لبناني, romanized: ʾarz lubnāniyy), is a species of large conifer in the pine family, Pinaceae, and is native to the mountains of the Eastern Mediterranean basin.",
+  "theme": {
+    "accent": "#166534",
+    "surface": "#edf7f0",
+    "ink": "#0c3b1e"
+  },
+  "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Baby_Cedrus_Libani.jpg/960px-Baby_Cedrus_Libani.jpg",
+  "images": [
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Cedars01%28js%29.jpg/960px-Cedars01%28js%29.jpg",
+      "alt": "Cedar of Lebanon (Cedrus libani) — Cedars01(js)",
+      "caption": "Cedars01(js)"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Cedrus_libani_University_of_Washington_Quad_Seattle_2026.jpg/960px-Cedrus_libani_University_of_Washington_Quad_Seattle_2026.jpg",
+      "alt": "Cedar of Lebanon (Cedrus libani) — Cedrus libani University of Washington Quad Seattle 2026",
+      "caption": "Cedrus libani University of Washington Quad Seattle 2026"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Cedrus_libani_shoot.jpg/960px-Cedrus_libani_shoot.jpg",
+      "alt": "Cedar of Lebanon (Cedrus libani) — Cedrus libani shoot",
+      "caption": "Cedrus libani shoot"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/085.Cedars_Are_Cut_Down_for_the_Jerusalem_Temple.jpg/960px-085.Cedars_Are_Cut_Down_for_the_Jerusalem_Temple.jpg",
+      "alt": "Cedar of Lebanon (Cedrus libani) — 085.Cedars Are Cut Down for the Jerusalem Temple",
+      "caption": "085.Cedars Are Cut Down for the Jerusalem Temple"
+    }
+  ],
+  "quickFacts": {
+    "Family": "Pinaceae",
+    "Plant type": "Woody tree",
+    "Native range": "Elevated mountains around the Eastern Mediterranean in Leban",
+    "Genus": "Cedrus",
+    "Scientific name": "Cedrus libani",
+    "Known aliases": "Lebanese cedar"
+  },
+  "sections": [
+    {
+      "id": "introduction",
+      "heading": "Introduction",
+      "paragraphs": [
+        "Cedrus libani, commonly known as cedar of Lebanon, Lebanon cedar, or Lebanese cedar (Arabic: أرز لبناني, romanized: ʾarz lubnāniyy), is a species of large conifer in the pine family, Pinaceae, and is native to the mountains of the Eastern Mediterranean basin. Known for its longevity, height, and durable wood, it has held profound significance for millennia. The tree features in ancient Mesopotamian literature. It is the national emblem of Lebanon and is widely used as an ornamental tree in parks and gardens. Historically, the ancient Phoenicians used cedar wood for shipbuilding and traded cedar trees with Ancient Egypt, Ancient Greece, Anatolians, Iberians, Punics, Sicilians, Romans and Ancient Iraq.",
+        "Cedrus libani can reach 40 m (130 ft) in height, with a massive monopodial columnar trunk up to 2.5 m (8 ft 2 in) in diameter. The trunks of old, open-grown trees often fork into several large, erect branches. The rough and scaly bark is dark grey to blackish brown, and is run through by deep, horizontal fissures that peel in small chips. The first-order branches are ascending in young trees; they grow to a massive size and take on a horizontal, wide-spreading disposition. Second-order branches are dense and grow in a horizontal plane. The crown is conical when young, becoming broadly tabular with age with fairly level branches; trees growing in dense forests maintain more conical shape."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "description",
+      "heading": "Botanical description",
+      "paragraphs": [
+        "The shoots are dimorphic, with both long and short shoots. New shoots are pale brown, older shoots turn grey, grooved and scaly. C. libani has slightly resinous ovoid vegetative buds measuring 2 to 3 mm (0.079 to 0.118 in) long and 1.5 to 2 mm (0.059 to 0.079 in) wide enclosed by pale brown deciduous scales. The leaves are needle-like, arranged in spirals and concentrated at the proximal end of the long shoots, and in clusters of 15–35 on the short shoots; they are 5 to 35 mm (0.20 to 1.38 in) long and 1 to 1.5 mm (0.039 to 0.059 in) wide, rhombic in cross-section, and vary from light green to glaucous green with stomatal bands on all four sides."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "classification",
+      "heading": "Scientific classification",
+      "paragraphs": [
+        "Cedar of Lebanon (Cedrus libani) belongs to the family Pinaceae in the order Pinales. Its scientific classification is listed below.",
+        "Cedrus is the Latin name for true cedars. The specific epithet refers to the Lebanon mountain range where the species was first described by French botanist Achille Richard; the tree is commonly known as the Lebanon cedar or cedar of Lebanon. Two to three distinct types are accepted as varieties: C. libani var. libani, C. libani var. brevifolia, and C. libani var. stenocoma; the last not being considered distinct by all authorities."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "habitat",
+      "heading": "Habitat and distribution",
+      "paragraphs": [
+        "C. libani var. libani is endemic to elevated mountains around the Eastern Mediterranean in Lebanon, Syria, and Turkey. The tree grows in well-drained calcareous lithosols on rocky, north- and west-facing slopes and ridges and thrives in rich loam or a sandy clay in full sun. Its natural habitat is characterised by warm, dry summers and cool, moist winters with an annual precipitation of 1,000 to 1,500 mm (39 to 59 in); the trees are blanketed by a heavy snow cover at the higher elevations.",
+        "C. libani var. brevifolia grows in similar conditions in the Troodos Mountains of Cyprus at medium to high elevations ranging from 900 to 1,525 m (2,953 to 5,003 ft).",
+        "Over the centuries, extensive deforestation has occurred, with only small remnants of the original forests surviving. Deforestation has been particularly severe in Lebanon and on Cyprus; on Cyprus, only small trees up to 25 m (82 ft) tall survive, though Pliny the Elder recorded cedars 40 m (130 ft) tall there. Attempts have been made at various times throughout history to conserve the Lebanon cedars. The first was made by the Roman emperor Hadrian; he created an imperial forest and ordered it marked by inscribing boundary stones, two of which are in the museum of the American University of Beirut.",
+        "Extensive reforestation of cedar is carried out in the Mediterranean region. In Turkey, over 50 million young cedars are planted annually, covering an area around 300 square kilometres (74,000 acres). Lebanese cedar populations are also expanding through an active program combining replanting and protection of natural regeneration from browsing goats, hunting, forest fires, and woodworms. The Lebanese approach emphasizes natural regeneration by creating proper growing conditions. The Lebanese state has created several reserves, including the Chouf Cedar Reserve, the Jaj Cedar Reserve, the Tannourine Reserve, the Ammouaa and Karm Shbat Reserves in the Akkar district, and the Cedars of God forest near Bsharri."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Atlas",
+        "buttonLabel": "Full Habitat & Distribution guide for Cedar of Lebanon",
+        "url": "https://atlas.plantipedia.org/species/cedar-of-lebanon",
+        "live": false,
+        "summary": "Native range maps, climate suitability zones, soil ecology, and global distribution history for Cedar of Lebanon."
+      }
+    },
+    {
+      "id": "uses",
+      "heading": "Uses and importance",
+      "paragraphs": [
+        "Cedar wood is prized for its fine grain, attractive yellow colour, and fragrance. It is exceptionally durable and immune to insect ravages. Wood from C. libani has a density of 560 kg/m3; it is used for furniture, construction, and handicrafts. In Turkey, shelterwood cutting and clearcutting techniques are used to harvest timber and promote uniform forest regeneration. Cedar resin (cedria) and cedar essential oil (cedrum) are prized extracts from the timber and cones of the cedar tree."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Herbal & Uses",
+        "buttonLabel": "Full Uses & Ethnobotany article on Cedar of Lebanon",
+        "url": "https://uses.plantipedia.org/species/cedar-of-lebanon",
+        "live": false,
+        "summary": "Cultural history, horticultural roles, documented traditional uses, and practical safety guidance for Cedar of Lebanon."
+      }
+    },
+    {
+      "id": "cultivation",
+      "heading": "Cultivation and care",
+      "paragraphs": [
+        "Cultivation of Lebanon cedar dates back at least 3,200 years, when the Hittite Empire established two populations of the species in northern Turkey where it did not occur naturally.",
+        "The Lebanon cedar is now widely planted as an ornamental tree in parks and gardens."
+      ],
+      "bullets": [
+        "In order to germinate Cedrus libani seeds, potting soil is preferred, since it is less likely to contain fungal species which may kill the seedling in its early stages.",
+        "Before sowing it is important to soak the seed at room temperature for a period of 24 hours followed by cold stratification (~3–5 °C) for two to four weeks.",
+        "Once the seeds have been sown, it is recommended that they be kept at room temperature (~20 °C) and in the vicinity of sunlight.",
+        "The soil should be kept slightly damp with low frequency watering.",
+        "Over-watering may cause damping off which will quickly kill the seedlings."
+      ],
+      "topicLink": {
+        "siteName": "Plantipedia Grow",
+        "buttonLabel": "Full Cultivation & Care guide for Cedar of Lebanon",
+        "url": "https://grow.plantipedia.org/species/cedar-of-lebanon",
+        "live": false,
+        "summary": "Detailed watering cadence, soil recipes, fertilizer schedules, pruning calendars, and propagation methods for Cedar of Lebanon."
+      }
+    },
+    {
+      "id": "facts",
+      "heading": "Interesting facts",
+      "paragraphs": [],
+      "bullets": [
+        "In the Epic of Gilgamesh, one of the earliest great works of literature, the Sumerian hero Gilgamesh and his friend Enkidu travel to the legendary Cedar Forest to kill its guardian and cut down its trees.",
+        "While early versions of the story place the forest in Iran, later Babylonian accounts of the story place the Cedar Forest in Lebanon.",
+        "The Lebanon cedar is mentioned several times in the Bible.",
+        "Hebrew priests were ordered by Moses to use the bark of the Lebanon cedar in the treatment of leprosy.",
+        "Solomon also procured cedar timber to build the Temple in Jerusalem."
+      ]
+    }
+  ],
+  "relatedSlugs": [
+    "foxtail-palm"
+  ]
+}

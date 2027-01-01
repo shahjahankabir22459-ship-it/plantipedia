@@ -1,0 +1,147 @@
+{
+  "schemaVersion": "2.0",
+  "slug": "african-violet",
+  "legacyId": 108,
+  "status": "published",
+  "inMyGarden": false,
+  "updatedAt": "2027-01-01",
+  "names": {
+    "common": "African Violet",
+    "scientific": "Saintpaulia ionantha",
+    "synonyms": [
+      "Usambara violet"
+    ]
+  },
+  "classification": {
+    "Kingdom": "Plantae",
+    "Clade": "Eudicots",
+    "Order": "Lamiales",
+    "Family": "Gesneriaceae",
+    "Genus": "Streptocarpus",
+    "Species": "Saintpaulia ionantha"
+  },
+  "category": "Indoor Plant",
+  "groups": [
+    "flowering-plants",
+    "indoor-climbers"
+  ],
+  "featured": false,
+  "summary": "Saintpaulia is a section within Streptocarpus subgenus Streptocarpella consisting of about ten species of herbaceous perennial flowering plants in the family Gesneriaceae, native to Tanzania and adjacent southeastern Kenya in eastern tropical Africa.",
+  "theme": {
+    "accent": "#be123c",
+    "surface": "#fff1f3",
+    "ink": "#59081d"
+  },
+  "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/2007-04-20Saintpaulia_ionantha03.jpg/960px-2007-04-20Saintpaulia_ionantha03.jpg",
+  "images": [
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/African_violet_%28Saintpaulia%29.jpg/960px-African_violet_%28Saintpaulia%29.jpg",
+      "alt": "African Violet (Saintpaulia ionantha) — African violet (Saintpaulia)",
+      "caption": "African violet (Saintpaulia)"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Saintpaulia_%27Pink_Amiss%27_02.jpg/960px-Saintpaulia_%27Pink_Amiss%27_02.jpg",
+      "alt": "African Violet (Saintpaulia ionantha) — Saintpaulia 'Pink Amiss'",
+      "caption": "Saintpaulia 'Pink Amiss'"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Saintpaulia_%27Red_Velvet%27_02.jpg/960px-Saintpaulia_%27Red_Velvet%27_02.jpg",
+      "alt": "African Violet (Saintpaulia ionantha) — Saintpaulia 'Red Velvet'",
+      "caption": "Saintpaulia 'Red Velvet'"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Saintpaulia_ionantha.jpg/960px-Saintpaulia_ionantha.jpg",
+      "alt": "African Violet (Saintpaulia ionantha) — Saintpaulia ionantha",
+      "caption": "Saintpaulia ionantha"
+    }
+  ],
+  "quickFacts": {
+    "Family": "Gesneriaceae",
+    "Plant type": "Ornamental foliage plant",
+    "Native range": "Eastern tropical Africa",
+    "Genus": "Streptocarpus",
+    "Scientific name": "Saintpaulia ionantha",
+    "Known aliases": "Usambara violet"
+  },
+  "sections": [
+    {
+      "id": "introduction",
+      "heading": "Introduction",
+      "paragraphs": [
+        "Streptocarpus sect. Saintpaulia is a section within Streptocarpus subgenus Streptocarpella consisting of about ten species of herbaceous perennial flowering plants in the family Gesneriaceae, native to Tanzania and adjacent southeastern Kenya in eastern tropical Africa. The section was previously treated as a separate genus, Saintpaulia, but molecular phylogenetic studies showed that it was nested within the genus Streptocarpus.",
+        "Species and cultivars are commonly called African violets (although they are not closely related to true violets) or saintpaulias. They are commonly sold as house plants.",
+        "Several of the species and subspecies of the section are endangered, and many more are threatened, as their native cloud forest habitats are cleared for agriculture. The conservation status of Streptocarpus ionanthus has been classed as near-threatened."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "description",
+      "heading": "Botanical description",
+      "paragraphs": [
+        "Saintpaulias, which grow 6–15 cm (2.4–5.9 in) tall, can be anywhere from 6 to 30 cm (2.4 to 11.8 in) wide. They are of a rosette growth habit, and grow 5-lobed, often bi-lobed flowers. The leaves are rounded to oval, 2.5–8.5 cm (1.0–3.3 in) long with a 2–10 cm (0.8–3.9 in) petiole, finely hairy, and have a fleshy texture. The flowers are 2–3 cm (0.8–1.2 in) in diameter, with a five-lobed velvety corolla (\"petals\"), and grow in clusters of 3–10 or more on slender stalks called peduncles. Secondary stems called pedicels arise from peduncles to support single blooms. Multiple such pedicels can arise from a peduncle.",
+        "Wild species can have violet, purple, pale blue, or white flowers.",
+        "The plants get their common name \"African violet\" from their superficial resemblance to true violets (Viola, family Violaceae).",
+        "The African violet is a day-neutral plant regarding flower development."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "classification",
+      "heading": "Scientific classification",
+      "paragraphs": [
+        "African Violet (Saintpaulia ionantha) belongs to the family Gesneriaceae in the order Lamiales. Its scientific classification is listed below.",
+        "This group of plants has lived in the biodiverse Eastern Arc Usambara Mountains in Tanga Province for millions of years. The name in the local Kisambaa language is Dughulushi. The Germans officially colonialized this area from about 1885, and shortly before this, Baron Walter von Saint Paul-Illaire (1860–1940) was made district commissioner of Tanga province, Tanganyika (now Tanzania) in Africa. He used to enjoy walking in the rainforest and they reminded him of the violets back home. He called them Usambaraveilchen (Usambara violets)."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "habitat",
+      "heading": "Habitat and distribution",
+      "paragraphs": [
+        "Saintpaulias are native to eastern tropical Africa. There is a concentration of species in the Nguru mountains of Tanzania."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Atlas",
+        "buttonLabel": "Full Habitat & Distribution guide for African Violet",
+        "url": "https://atlas.plantipedia.org/species/african-violet",
+        "live": false,
+        "summary": "Native range maps, climate suitability zones, soil ecology, and global distribution history for African Violet."
+      }
+    },
+    {
+      "id": "cultivation",
+      "heading": "Cultivation and care",
+      "paragraphs": [
+        "Saintpaulias are widely cultivated as house plants. Until recently, only a few of the ten or so species that exist have been used in breeding programs for the hybrids available in the market; most of the cultivars available as house plants are derived from Streptocarpus ionanthus (syn. S. kewensis). A wider range of species is now being looked at as sources of genes to introduce into modern cultivars.",
+        "The African Violet Society of America is the International Cultivar Registration Authority for the section and its cultivars."
+      ],
+      "bullets": [
+        "African violets are commonly propagated asexually.",
+        "Plants can be divided into smaller daughter plants or even grown from leaf cuttings.",
+        "Growing African violets from seed is rare, and most commercially available plants are produced from cuttings and tissue culture."
+      ],
+      "topicLink": {
+        "siteName": "Plantipedia Grow",
+        "buttonLabel": "Full Cultivation & Care guide for African Violet",
+        "url": "https://grow.plantipedia.org/species/african-violet",
+        "live": false,
+        "summary": "Detailed watering cadence, soil recipes, fertilizer schedules, pruning calendars, and propagation methods for African Violet."
+      }
+    },
+    {
+      "id": "facts",
+      "heading": "Interesting facts",
+      "paragraphs": [],
+      "bullets": [
+        "African violets have become a traditional gift in the developed world.",
+        "They are often offered for sale at holidays.",
+        "They are a popular house plant in many countries, as they can flower during most of the year and are fairly durable to neglect.",
+        "In the 1997 film Amistad, ex-president John Quincy Adams shows the lead slave Joseph Cinqué his flower collection which contains an African violet which Cinque then recognises from his home land."
+      ]
+    }
+  ],
+  "relatedSlugs": [
+    "hollyhock"
+  ]
+}

@@ -1,0 +1,139 @@
+{
+  "schemaVersion": "2.0",
+  "slug": "tiger-aloe",
+  "legacyId": 459,
+  "status": "published",
+  "inMyGarden": false,
+  "updatedAt": "2027-01-01",
+  "names": {
+    "common": "Tiger Aloe",
+    "scientific": "Gonialoe variegata",
+    "synonyms": [
+      "partridge-breasted aloe"
+    ]
+  },
+  "classification": {
+    "Kingdom": "Plantae",
+    "Clade": "Monocots",
+    "Order": "Asparagales",
+    "Family": "Asphodelaceae",
+    "Genus": "Gonialoe",
+    "Species": "Gonialoe variegata"
+  },
+  "category": "Succulent Plant",
+  "groups": [
+    "succulents-cacti"
+  ],
+  "featured": false,
+  "summary": "Gonialoe variegata (syn. Aloe variegata), also known as tiger aloe and partridge-breasted aloe, is a species of flowering plant in the family Asphodelaceae. It is an evergreen succulent perennial indigenous to South Africa and Namibia.",
+  "theme": {
+    "accent": "#b45309",
+    "surface": "#fdf4eb",
+    "ink": "#572804"
+  },
+  "heroImage": "https://upload.wikimedia.org/wikipedia/commons/1/1e/Aloe_variegata.jpg",
+  "images": [
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/3/39/Aloe_variegata00.jpg",
+      "alt": "Tiger Aloe (Gonialoe variegata) — Aloe variegata00",
+      "caption": "Aloe variegata00"
+    }
+  ],
+  "quickFacts": {
+    "Family": "Asphodelaceae",
+    "Plant type": "Succulent plant",
+    "Native range": "Arid Karoo region of southern Africa",
+    "Genus": "Gonialoe",
+    "Scientific name": "Gonialoe variegata",
+    "Known aliases": "partridge-breasted aloe"
+  },
+  "sections": [
+    {
+      "id": "introduction",
+      "heading": "Introduction",
+      "paragraphs": [
+        "Gonialoe variegata (syn. Aloe variegata), also known as tiger aloe and partridge-breasted aloe, is a species of flowering plant in the family Asphodelaceae. It is an evergreen succulent perennial indigenous to South Africa and Namibia. It is common in cultivation."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "description",
+      "heading": "Botanical description",
+      "paragraphs": [
+        "Plants grow to around 20–30 centimetres (7.9–11.8 in) with 18–24 leaves arranged in three ranks. New leaves appear individually over time from the centre of the plant, flattening older leaves and pushing them outward in a spiral fashion. Each leaf is a rich green colour with irregular light green banding made up of amalgamated, slightly raised oval spots, and similarly light coloured fine serrations along each edge. In mature plants the outer, and thus oldest, leaves are 10–15 centimetres (3.9–5.9 in) long and approximately 3–6 centimetres (1.2–2.4 in) broad at the base. Depending on trauma, space, water availability or even old age, outer leaves will die off, turning golden brown and shriveling away.",
+        "Plants reach maturity in three to seven years, again largely dependent on the space, sunlight and water available, at which point they will begin to send out racemes of flowers. Flowers develop in a cluster at the head of the raceme and are spaced out by its rapid elongation.",
+        "The flowers are orange, arranged in a raceme of around 20–30 centimetres (7.9–11.8 in) in height. In its natural habitat in southern Africa, flowers are produced from July to September, with offsets being readily formed."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "classification",
+      "heading": "Scientific classification",
+      "paragraphs": [
+        "Tiger Aloe (Gonialoe variegata) belongs to the family Asphodelaceae in the order Asparagales. Its scientific classification is listed below.",
+        "G. variegata was formerly part of the Serrulatae series of very closely related Aloe species, together with Aloe dinteri and Aloe sladeniana. Recent phylogenetic studies have shown these three species to possibly constitute an entirely separate genus, with the name Gonialoe. While this species looks rather similar to its two sister species, it can easily be distinguished from them by its shorter, stouter inflorescence with larger pink flowers."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "habitat",
+      "heading": "Habitat and distribution",
+      "paragraphs": [
+        "The tiger aloe is indigenous to the arid Karoo region of southern Africa. In South Africa, it is found in the dry areas of the Western Cape, Eastern Cape, Northern Cape and Free State. It generally grows in rocky terrain and outcrops where they may grow between boulders, but may also grow in soils with sharp drainage, such as sandy soils. It is usually found in the semi-shade shelter of either rock crevices or shrubs, which provide some protection from the sun.",
+        "This species predominates in winter-rainfall areas. To the north, as the climate gradually changes to a summer rainfall one, this species is replaced by its sister species Gonialoe sladeniana (in the intermediate rainfall region) which then gradually makes way for Gonialoe dinteri in the summer rainfall areas of far northern Namibia."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Atlas",
+        "buttonLabel": "Full Habitat & Distribution guide for Tiger Aloe",
+        "url": "https://atlas.plantipedia.org/species/tiger-aloe",
+        "live": false,
+        "summary": "Native range maps, climate suitability zones, soil ecology, and global distribution history for Tiger Aloe."
+      }
+    },
+    {
+      "id": "ecology",
+      "heading": "Ecology and reproduction",
+      "paragraphs": [
+        "Since Aloe flowers are usually reddish in colour, sunbirds are attracted to them for the nectar they produce, and are likely the plant's main pollinators. Other creatures which visit flowers are usually insects such as bees, wasps, beetles and ants."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Origins",
+        "buttonLabel": "Explore Evolution & Ecology of Tiger Aloe",
+        "url": "https://shahjahankabir22459-ship-it.github.io/plantipedia-origin/",
+        "live": true,
+        "summary": "Pollination relationships, ecological niches, and the deep evolutionary story connecting Tiger Aloe to early plant lineages."
+      }
+    },
+    {
+      "id": "cultivation",
+      "heading": "Cultivation and care",
+      "paragraphs": [
+        "In temperate regions it can be grown outdoors during the summer months. However it does not tolerate cold below 5 °C (41 °F) or wet conditions, and requires the protection of glass in winter. In cultivation in the UK this plant gained the Royal Horticultural Society's Award of Garden Merit in 1993."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Grow",
+        "buttonLabel": "Full Cultivation & Care guide for Tiger Aloe",
+        "url": "https://grow.plantipedia.org/species/tiger-aloe",
+        "live": false,
+        "summary": "Detailed watering cadence, soil recipes, fertilizer schedules, pruning calendars, and propagation methods for Tiger Aloe."
+      }
+    },
+    {
+      "id": "facts",
+      "heading": "Interesting facts",
+      "paragraphs": [],
+      "bullets": [
+        "The first record of this species was an account in the diary of Simon van der Stel (the first Governor of the Cape), when he travelled in 1685 to Namaqualand in the Northern Cape.",
+        "In addition, this was one of the species cultivated in the Dutch East India Company's garden in Cape Town in 1695."
+      ]
+    }
+  ],
+  "relatedSlugs": [
+    "peyote",
+    "string-of-hearts",
+    "bear-paw"
+  ]
+}

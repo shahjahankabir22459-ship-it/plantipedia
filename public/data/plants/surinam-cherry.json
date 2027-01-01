@@ -1,0 +1,115 @@
+{
+  "schemaVersion": "2.0",
+  "slug": "surinam-cherry",
+  "legacyId": 278,
+  "status": "published",
+  "inMyGarden": false,
+  "updatedAt": "2027-01-01",
+  "names": {
+    "common": "Surinam Cherry",
+    "scientific": "Eugenia uniflora",
+    "synonyms": [
+      "pitanga",
+      "Brazilian cherry"
+    ]
+  },
+  "classification": {
+    "Kingdom": "Plantae",
+    "Clade": "Eudicots",
+    "Order": "Myrtales",
+    "Family": "Myrtaceae",
+    "Genus": "Eugenia",
+    "Species": "Eugenia uniflora"
+  },
+  "category": "Fruit Shrub",
+  "groups": [
+    "fruit-plants",
+    "herbs-shrubs"
+  ],
+  "featured": false,
+  "summary": "Eugenia uniflora is a flowering plant in the family Myrtaceae, native to tropical and subtropical South America's east coast, ranging from Suriname, French Guiana to southern Brazil, as well as Uruguay and parts of Paraguay and Argentina.",
+  "theme": {
+    "accent": "#c26b0c",
+    "surface": "#fef5e8",
+    "ink": "#5c2f05"
+  },
+  "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Eugenia_uniflora_-young_leaves.jpg/960px-Eugenia_uniflora_-young_leaves.jpg",
+  "images": [
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Eugenia_uniflora_fruits.jpg/960px-Eugenia_uniflora_fruits.jpg",
+      "alt": "Surinam Cherry (Eugenia uniflora) — Eugenia uniflora fruits",
+      "caption": "Eugenia uniflora fruits"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Starr_080610-8163_Eugenia_uniflora.jpg/960px-Starr_080610-8163_Eugenia_uniflora.jpg",
+      "alt": "Surinam Cherry (Eugenia uniflora) — Eugenia uniflora",
+      "caption": "Eugenia uniflora"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Z_Eugenia_uniflora%2C_Pitanga140525NI1.JPG/960px-Z_Eugenia_uniflora%2C_Pitanga140525NI1.JPG",
+      "alt": "Surinam Cherry (Eugenia uniflora) — Z Eugenia uniflora, Pitanga140525NI1",
+      "caption": "Z Eugenia uniflora, Pitanga140525NI1"
+    },
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/8/8d/Eugenia_unifloraZZ.jpg",
+      "alt": "Surinam Cherry (Eugenia uniflora) — Eugenia uniflora ZZ",
+      "caption": "Eugenia uniflora ZZ"
+    }
+  ],
+  "quickFacts": {
+    "Family": "Myrtaceae",
+    "Plant type": "Fruit-bearing shrub",
+    "Native range": "Tropical and subtropical South America's east coast, ranging from Suriname",
+    "Genus": "Eugenia",
+    "Scientific name": "Eugenia uniflora",
+    "Known aliases": "pitanga, Brazilian cherry"
+  },
+  "sections": [
+    {
+      "id": "introduction",
+      "heading": "Introduction",
+      "paragraphs": [
+        "Eugenia uniflora is a flowering plant in the family Myrtaceae, native to tropical and subtropical South America's east coast, ranging from Suriname, French Guiana to southern Brazil, as well as Uruguay and parts of Paraguay and Argentina.",
+        "It is also known as Brazilian cherry, Cayenne cherry, cerisier carré, monkimonki kersie, ñangapirí, pitanga, shimarucu, and Suriname cherry.",
+        "It is often used in gardens as a hedge or screen."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "description",
+      "heading": "Botanical description",
+      "paragraphs": [
+        "Eugenia uniflora is a large shrub or small tree with a conical form, growing slowly to 8 metres (26 ft) high. When bruised, crushed, or cut, the leaves and branches have a spicy resinous fragrance, which can cause respiratory discomfort in susceptible individuals. The leaves are without stipules, ovate, glossy, and held in opposite pairs. New leaves are bronze, copper, or coppery-pinkish in color, maturing to deep glossy green, up to 4 centimetres (1+1⁄2 in) long. During winter, the leaves turn red.",
+        "Flowers have four white petals and are borne on long, slender stalks, with a conspicuous central cluster of white stamens ending in yellow anthers. Flowers develop into ribbed fruits 2 to 4 centimetres (3⁄4 to 1+1⁄2 in) long, starting as green, then ranging through orange, scarlet, and maroon as they ripen. Because fruit-eating birds distribute the seeds, they can become a weed in suitable tropical and subtropical habitats, displacing native flora."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "classification",
+      "heading": "Scientific classification",
+      "paragraphs": [
+        "Surinam Cherry (Eugenia uniflora) belongs to the family Myrtaceae in the order Myrtales. Its scientific classification is listed below."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "uses",
+      "heading": "Uses and importance",
+      "paragraphs": [
+        "The edible fruit is a botanical berry. The taste ranges from sweet to sour, depending on the cultivar and level of ripeness (the darker red to black range is quite sweet, while the green to orange range is strikingly tart). Its predominant food use is as a flavoring and base for jams and jellies. The fruit is high in vitamin C and a source of provitamin A.",
+        "Eugenia uniflora has several significant pharmacological properties. Its essential oil is antihypertensive, antidiabetic, antitumor and analgesic, and it has shown antiviral and antifungal activity. It has performed against microorganisms such as Trichomonas gallinae (in vitro), Trypanosoma cruzi and Leishmania amazonensis."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Herbal & Uses",
+        "buttonLabel": "Full Uses & Ethnobotany article on Surinam Cherry",
+        "url": "https://uses.plantipedia.org/species/surinam-cherry",
+        "live": false,
+        "summary": "Cultural history, horticultural roles, documented traditional uses, and practical safety guidance for Surinam Cherry."
+      }
+    }
+  ],
+  "relatedSlugs": [
+    "kumquat"
+  ]
+}

@@ -1,0 +1,165 @@
+{
+  "schemaVersion": "2.0",
+  "slug": "dandelion",
+  "legacyId": 382,
+  "status": "published",
+  "inMyGarden": false,
+  "updatedAt": "2027-01-01",
+  "names": {
+    "common": "Dandelion",
+    "scientific": "Taraxacum officinale",
+    "synonyms": [
+      "common dandelion"
+    ]
+  },
+  "classification": {
+    "Kingdom": "Plantae",
+    "Clade": "Eudicots",
+    "Order": "Asterales",
+    "Family": "Asteraceae",
+    "Genus": "Taraxacum",
+    "Species": "Taraxacum officinale"
+  },
+  "category": "Medicinal Herb",
+  "groups": [
+    "herbs-shrubs",
+    "flowering-plants"
+  ],
+  "featured": false,
+  "summary": "Taraxacum is a genus of flowering plants in the family Asteraceae which consists of species commonly known as dandelions. The scientific and hobby study of the genus is known as taraxacology.",
+  "theme": {
+    "accent": "#15803d",
+    "surface": "#eef9f1",
+    "ink": "#0b3d1e"
+  },
+  "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Bombus_ruderarius_-_Taraxacum_officinale_-_Keila.jpg/960px-Bombus_ruderarius_-_Taraxacum_officinale_-_Keila.jpg",
+  "images": [
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Dandelion12.jpg/960px-Dandelion12.jpg",
+      "alt": "Dandelion (Taraxacum officinale) — Dandelion12",
+      "caption": "Dandelion12"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Dandelion_flower_head_%282008-05-04_pic02%29.jpg/960px-Dandelion_flower_head_%282008-05-04_pic02%29.jpg",
+      "alt": "Dandelion (Taraxacum officinale) — Dandelion flower head (2008-05-04 pic02)",
+      "caption": "Dandelion flower head (2008-05-04 pic02)"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Taraxacum_officinale_039.jpg/960px-Taraxacum_officinale_039.jpg",
+      "alt": "Dandelion (Taraxacum officinale) — Taraxacum officinale 039",
+      "caption": "Taraxacum officinale 039"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Taraxacum_officinale_PID1200-1.jpg/960px-Taraxacum_officinale_PID1200-1.jpg",
+      "alt": "Dandelion (Taraxacum officinale) — Taraxacum officinale PID1200-1",
+      "caption": "Taraxacum officinale PID1200-1"
+    }
+  ],
+  "quickFacts": {
+    "Family": "Asteraceae",
+    "Plant type": "Medicinal herb",
+    "Genus": "Taraxacum",
+    "Scientific name": "Taraxacum officinale",
+    "Known aliases": "common dandelion"
+  },
+  "sections": [
+    {
+      "id": "introduction",
+      "heading": "Introduction",
+      "paragraphs": [
+        "Taraxacum is a genus of flowering plants in the family Asteraceae which consists of species commonly known as dandelions. The scientific and hobby study of the genus is known as taraxacology. The genus has a near-cosmopolitan distribution, absent only from tropical and polar areas. Two of the most common species worldwide, T. officinale (the common dandelion) and T. erythrospermum (the red-seeded dandelion), are European species. These have also been introduced into North America, where they are non native. Dandelions thrive in temperate regions and can be found in yards, gardens, sides of roads, among crops, and in many other habitats.",
+        "Like other members of the family Asteraceae, they have very small flowers collected together into a composite flower head. Each single flower in a head is called a floret. In part due to their abundance, along with being a generalist species, dandelions are one of the most vital early spring nectar sources for a wide host of pollinators. Many Taraxacum species produce seeds asexually by apomixis, where the seeds are produced without pollination, resulting in offspring that are genetically identical to the parent plant."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "description",
+      "heading": "Botanical description",
+      "paragraphs": [
+        "Taraxacum species are tap-rooted, perennial, herbaceous plants, native to temperate areas of the Northern Hemisphere. The genus contains many species, which usually (or in the case of triploids, obligately) reproduce by apomixis, resulting in many local populations and endemism. In the British Isles alone, 234 microspecies (i.e. morphologically distinct clonal populations) are recognised in nine loosely defined sections. A number of Taraxacum species can act as ruderals, pioneer species that rapidly colonise disturbed soil. The common dandelion (T. officinale) has been introduced over much of the temperate world, and it is especially effective at spreading along roads, cemeteries, lawns, and pastures.",
+        "In general, the leaves are 5–25 centimetres (2.0–9.8 in) long or longer, simple, lobed-to-pinnatisect, forming a basal rosette above the central taproot. The flower heads range from yellow to orange, and are typically open during sunlight and\\or on warmer days, but closed at night. The heads are attached to a hollow stem (scape) that is usually leafless and rises 1–10 centimetres (0.4–3.9 in) or more above the ground. Stems and leaves exude a white, milky latex when broken. A rosette may produce several flowering stems at a time.",
+        "The seeds are able to cover large distances when dispersed due to the unique morphology of the pappus, which works to create a unique type of vortex ring that stays attached to the seed rather than being sent downstream. In addition to the creation of this vortex ring, the pappus can adjust its morphology depending on the moisture in the air; this allows the plume of seeds to close up and reduce the chance to separate from the stem, waiting for optimal conditions that will maximise dispersal and germination.In Taraxacum ovules, the megaspore mother cell is the only cell committed to enter the meiotic process.",
+        "Taraxacum flowers contain various phytochemicals, including polyphenols such as flavonoids apigenin, isoquercitrin (a quercetin-like compound), and caffeic acid, as well as terpenoids, triterpenes, and sesquiterpenes. The roots contain a substantial amount of the prebiotic fibre inulin. Dandelion greens contain lutein. Taraxalisin, a serine proteinase, is found in the latex of dandelion roots. Maximal activity of the proteinase in the roots is attained in April, at the beginning of plant development after the winter period. Each dandelion seed produced in the spring weighs about half a milligram (mg). Seeds produced in summer are lighter, around 0.3 mg."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "classification",
+      "heading": "Scientific classification",
+      "paragraphs": [
+        "Dandelion (Taraxacum officinale) belongs to the family Asteraceae in the order Asterales. Its scientific classification is listed below.",
+        "The genus is taxonomically complex due to the presence of apomixis; any morphologically distinct clonal population would deserve its own microspecies. About 235 apomictic and polyploid microspecies have been recorded in Great Britain and Ireland alone. Phylogenetic approaches are also complicated by the accelerated mutation in apomixic lines and repeated ancient hybridisation events in the genus."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "habitat",
+      "heading": "Habitat and distribution",
+      "paragraphs": [
+        "Dandelions can cause significant economic damage as an invasive species and infestation of other crops worldwide. In Canada, the species T. officinale is listed as a noxious weed by Saskatchewan, Québec, and Manitoba. It can also be considered invasive in protected areas such as national parks. For example, Denali National Park and Preserve in Alaska lists Taraxacum officinale as the most common invasive species in the park and hosts an annual \"Dandelion Demolition\" event where volunteers are trained to remove the plant from the park's roadsides."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Atlas",
+        "buttonLabel": "Full Habitat & Distribution guide for Dandelion",
+        "url": "https://atlas.plantipedia.org/species/dandelion",
+        "live": false,
+        "summary": "Native range maps, climate suitability zones, soil ecology, and global distribution history for Dandelion."
+      }
+    },
+    {
+      "id": "uses",
+      "heading": "Uses and importance",
+      "paragraphs": [
+        "Dandelions do not depend on wildlife for distribution or pollination; however much of wildlife benefits from the abundance of the plant. Rabbits, wild turkeys, white-tailed deer, eastern chipmunks, bobwhite quail, and many species of bird will consume the seeds and foliage. Additionally, many insects will collect nectar from the flower, especially in early spring when there are very few other flowers in bloom.",
+        "The entire plant, including the leaves, stems, flowers, and roots, is edible and rich in nutrients such as calcium, iron, and vitamins A and K. Dandelions grow wild on every continent except Antarctica. Most commercial varieties are native to Eurasia. It is a perennial plant with a taproot, so the greens can be repeatedly harvested if the root remains in the ground. Raw dandelion greens contain high amounts of vitamins A, C, and K, and are moderate sources of calcium, potassium, iron, and manganese. Raw dandelion greens are 86% water, 9% carbohydrates, 3% protein, and 1% fat. A 100 gram (3+1⁄2oz) reference amount supplies 45 Calories."
+      ],
+      "bullets": [
+        "Dandelions contain bitter but water-soluble sesquiterpenes.",
+        "The bitterness increases later in the season, after the flowers bloom, and as the leaves mature.",
+        "To make dandelion greens more palatable, they can be blanched, picked young, served with other strong flavours, or some combination.",
+        "In the Southern United States, they are traditionally served with a hot bacon dressing (similar to spinach salad).",
+        "In Italy, the leaves are sauteed, added to soups, or added raw to salads."
+      ],
+      "topicLink": {
+        "siteName": "Herbal & Uses",
+        "buttonLabel": "Full Uses & Ethnobotany article on Dandelion",
+        "url": "https://uses.plantipedia.org/species/dandelion",
+        "live": false,
+        "summary": "Cultural history, horticultural roles, documented traditional uses, and practical safety guidance for Dandelion."
+      }
+    },
+    {
+      "id": "cultivation",
+      "heading": "Cultivation and care",
+      "paragraphs": [
+        "Many plants in the family Asteraceae with yellow flowers are sometimes known as false dandelions. In the case of cat's ear (Hypochaeris), both plants carry similar flowers, which form into windborne seeds. However, dandelion have unbranched, hairless and leafless, hollow stems, while cat's ear stems are branched, solid, and carry bracts. Both plants have a basal rosette of leaves and a central taproot. However, the leaves of dandelions are smooth, whereas those of cat's ear are hairy."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Grow",
+        "buttonLabel": "Full Cultivation & Care guide for Dandelion",
+        "url": "https://grow.plantipedia.org/species/dandelion",
+        "live": false,
+        "summary": "Detailed watering cadence, soil recipes, fertilizer schedules, pruning calendars, and propagation methods for Dandelion."
+      }
+    },
+    {
+      "id": "facts",
+      "heading": "Interesting facts",
+      "paragraphs": [],
+      "bullets": [
+        "The Latin name Taraxacum derives from the Arabic tarakhshaqūn, meaning \"bitter herb\".",
+        "The Arabic term is possibly of Persian origin.",
+        "Persian polymath Al-Razi used the word tarakhshaqūn in relation to dandelions, chicory, and endives.",
+        "Al-Razi wrote \"the tarakhshaqūn is like chicory, but more efficacious\"; it is unclear exactly to which plant Al-Razi referred however.",
+        "If Persian in origin, the word could have originally meant \"bitter purslane\" from تلک (talk, 'bitter') and چکش (chakūk, 'purslane')."
+      ]
+    }
+  ],
+  "relatedSlugs": [
+    "shatavari",
+    "thyme",
+    "alfalfa"
+  ]
+}

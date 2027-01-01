@@ -1,0 +1,155 @@
+{
+  "schemaVersion": "2.0",
+  "slug": "heliotrope",
+  "legacyId": 166,
+  "status": "published",
+  "inMyGarden": false,
+  "updatedAt": "2027-01-01",
+  "names": {
+    "common": "Heliotrope",
+    "scientific": "Heliotropium arborescens",
+    "synonyms": [
+      "garden heliotrope",
+      "cherry pie plant"
+    ]
+  },
+  "classification": {
+    "Kingdom": "Plantae",
+    "Clade": "Eudicots",
+    "Order": "Boraginales",
+    "Family": "Heliotropiaceae",
+    "Genus": "Heliotropium",
+    "Species": "Heliotropium arborescens"
+  },
+  "category": "Flowering Shrub",
+  "groups": [
+    "flowering-plants",
+    "herbs-shrubs"
+  ],
+  "featured": false,
+  "summary": "Heliotropium arborescens, the garden heliotrope or just heliotrope, is a species of flowering plant in the family Heliotropiaceae, native to Bolivia, Colombia, and Peru. Common names also include cherry pie and common heliotrope.",
+  "theme": {
+    "accent": "#be123c",
+    "surface": "#fff1f3",
+    "ink": "#59081d"
+  },
+  "heroImage": "https://upload.wikimedia.org/wikipedia/commons/4/48/Heliotropium_arborescens1.jpg",
+  "images": [
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Heliotropium_arborescens_%27Mini_Marine%27_Heliotrope_Cluster_3000px.jpg/960px-Heliotropium_arborescens_%27Mini_Marine%27_Heliotrope_Cluster_3000px.jpg",
+      "alt": "Heliotrope (Heliotropium arborescens) — Heliotropium arborescens 'Mini Marine' Heliotrope Cluster 3000px",
+      "caption": "Heliotropium arborescens 'Mini Marine' Heliotrope Cluster 3000px"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Heliotropium_arborescens_%27Mini_Marine%27_Heliotrope_Flower_2500px.jpg/960px-Heliotropium_arborescens_%27Mini_Marine%27_Heliotrope_Flower_2500px.jpg",
+      "alt": "Heliotrope (Heliotropium arborescens) — Heliotropium arborescens 'Mini Marine' Heliotrope Flower 2500px",
+      "caption": "Heliotropium arborescens 'Mini Marine' Heliotrope Flower 2500px"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Heliotropium_arborescens_%27Mini_Marine%27_Heliotrope_Leaves_2580px.jpg/960px-Heliotropium_arborescens_%27Mini_Marine%27_Heliotrope_Leaves_2580px.jpg",
+      "alt": "Heliotrope (Heliotropium arborescens) — Heliotropium arborescens 'Mini Marine' Heliotrope Leaves 2580px",
+      "caption": "Heliotropium arborescens 'Mini Marine' Heliotrope Leaves 2580px"
+    }
+  ],
+  "quickFacts": {
+    "Family": "Heliotropiaceae",
+    "Plant type": "Flowering shrub",
+    "Native range": "Bolivia, Colombia",
+    "Genus": "Heliotropium",
+    "Scientific name": "Heliotropium arborescens",
+    "Known aliases": "garden heliotrope, cherry pie plant"
+  },
+  "sections": [
+    {
+      "id": "introduction",
+      "heading": "Introduction",
+      "paragraphs": [
+        "Heliotropium arborescens, the garden heliotrope or just heliotrope, is a species of flowering plant in the family Heliotropiaceae, native to Bolivia, Colombia, and Peru. Common names also include cherry pie and common heliotrope."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "description",
+      "heading": "Botanical description",
+      "paragraphs": [
+        "Growing to 1.2 m (3.9 ft) tall and broad, it is a bushy, evergreen, short-lived shrub with dense clusters of bright purple flowers, notable for their intense, rather vanilla-like fragrance. Like many borage plants, the vanilla flower also contains poisonous pyrrolizidine alkaloids in addition to the fragrances."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "classification",
+      "heading": "Scientific classification",
+      "paragraphs": [
+        "Heliotrope (Heliotropium arborescens) belongs to the family Heliotropiaceae in the order Boraginales. Its scientific classification is listed below."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "habitat",
+      "heading": "Habitat and distribution",
+      "paragraphs": [
+        "The species is native to Bolivia, Colombia, and Peru."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Atlas",
+        "buttonLabel": "Full Habitat & Distribution guide for Heliotrope",
+        "url": "https://atlas.plantipedia.org/species/heliotrope",
+        "live": false,
+        "summary": "Native range maps, climate suitability zones, soil ecology, and global distribution history for Heliotrope."
+      }
+    },
+    {
+      "id": "uses",
+      "heading": "Uses and importance",
+      "paragraphs": [
+        "The seeds are poisonous. The ASPCA's Animal Poison Control Center article on heliotropes lists them as a substance which is toxic to horses and can induce liver failure in equines. The plant is not very palatable, but will be eaten by animals with no other forage; poisonings typically occur from ingestion of green plant material or material in hay.",
+        "The toxic components can cause liver failure, referred to as \"walking disease\" or \"sleepy staggers\". Signs include weight loss, weakness, sleepiness, yawning, incoordination, yellowish discoloration to mucous membranes (icterus), neurologic problems secondary to liver failure (aimless walking, chewing motions, head pressing). Animals may appear to be normal at first, then become suddenly affected; the syndrome progresses rapidly over a few days to a week."
+      ],
+      "bullets": [
+        "Pyrrolizidine alkaloids often cause upset stomachs and liver damage for humans who ingest any part of the plant.",
+        "The purple coloration of the flower lent itself to the so-called \"heliotrope cyanosis\" that was characteristic of severely ill patients in the 1918 flu pandemic."
+      ],
+      "topicLink": {
+        "siteName": "Herbal & Uses",
+        "buttonLabel": "Full Uses & Ethnobotany article on Heliotrope",
+        "url": "https://uses.plantipedia.org/species/heliotrope",
+        "live": false,
+        "summary": "Cultural history, horticultural roles, documented traditional uses, and practical safety guidance for Heliotrope."
+      }
+    },
+    {
+      "id": "cultivation",
+      "heading": "Cultivation and care",
+      "paragraphs": [
+        "As a perennial, it is hardy in zones 10 to 11, and requires wintering indoors in zones 9 or colder. It is hardy down to about 5 °C (41 °F). It can also be grown as a half-hardy annual (grown from seed under glass and planted out after all danger of frost has passed) in those areas. Alternatively soft-wood cuttings may be taken in summer.",
+        "During the Victorian era in England this plant gained great recognition, often appearing in gardens and the herbaceous borders of parks. They were also grown as standards. A vanilla-scented heliotrope was laid on the coffin of the American poet Emily Dickinson. Note that the common name \"garden heliotrope\" may also refer to valerian, which is not closely related."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Grow",
+        "buttonLabel": "Full Cultivation & Care guide for Heliotrope",
+        "url": "https://grow.plantipedia.org/species/heliotrope",
+        "live": false,
+        "summary": "Detailed watering cadence, soil recipes, fertilizer schedules, pruning calendars, and propagation methods for Heliotrope."
+      }
+    },
+    {
+      "id": "facts",
+      "heading": "Interesting facts",
+      "paragraphs": [],
+      "bullets": [
+        "Its popularity may have become less in more modern times, but hardy and colourful cultivars, such as 'Princess Marina', have ensured that this plant still regularly appears in seed catalogues and garden centres.",
+        "Other popular cultivars include, 'Mary Fox', the highly scented 'White Lady' or 'White Queen' and the taller 'Florence Nightingale'.",
+        "'Fragrant delight' has more fragrant purple flowers, and leaves with purple highlights.",
+        "'Marine' has large highly fragrant dark purple flowerheads to 15 cm (6 in) diameter, and burgundy leaves.",
+        "'Sweet heaven' has paler fragrant flowers and is more heat-tolerant."
+      ]
+    }
+  ],
+  "relatedSlugs": [
+    "wisteria",
+    "allium",
+    "ashoka-tree"
+  ]
+}

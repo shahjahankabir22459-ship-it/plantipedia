@@ -1,0 +1,170 @@
+{
+  "schemaVersion": "2.0",
+  "slug": "breadfruit",
+  "legacyId": 228,
+  "status": "published",
+  "inMyGarden": false,
+  "updatedAt": "2027-01-01",
+  "names": {
+    "common": "Breadfruit",
+    "scientific": "Artocarpus altilis",
+    "synonyms": [
+      "ulu",
+      "breadnut"
+    ]
+  },
+  "classification": {
+    "Kingdom": "Plantae",
+    "Clade": "Eudicots",
+    "Order": "Rosales",
+    "Family": "Moraceae",
+    "Genus": "Artocarpus",
+    "Species": "Artocarpus altilis"
+  },
+  "category": "Fruit Tree",
+  "groups": [
+    "fruit-plants",
+    "trees-palms"
+  ],
+  "featured": false,
+  "summary": "Breadfruit (Artocarpus altilis) is a species of flowering tree in the mulberry and jackfruit family Moraceae. Its name is derived from the texture of the moderately ripe fruit when cooked, similar to freshly baked bread and having a potato-like flavor.",
+  "theme": {
+    "accent": "#c26b0c",
+    "surface": "#fef5e8",
+    "ink": "#5c2f05"
+  },
+  "heroImage": "https://upload.wikimedia.org/wikipedia/commons/9/96/ARS_breadfruit49.jpg",
+  "images": [
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/5/58/Artocarpus_altilis.jpg",
+      "alt": "Breadfruit (Artocarpus altilis) — Artocarpus altilis",
+      "caption": "Artocarpus altilis"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Artocarpus_altilis_%28Hawaii%29.jpg/960px-Artocarpus_altilis_%28Hawaii%29.jpg",
+      "alt": "Breadfruit (Artocarpus altilis) — Artocarpus altilis (Hawaii)",
+      "caption": "Artocarpus altilis (Hawaii)"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Breadfruit_4.jpg/960px-Breadfruit_4.jpg",
+      "alt": "Breadfruit (Artocarpus altilis) — Breadfruit",
+      "caption": "Breadfruit"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Kolo_%28breadfruit%29_slices%2C_Philippines.jpg/960px-Kolo_%28breadfruit%29_slices%2C_Philippines.jpg",
+      "alt": "Breadfruit (Artocarpus altilis) — Kolo (breadfruit) slices, Philippines",
+      "caption": "Kolo (breadfruit) slices, Philippines"
+    }
+  ],
+  "quickFacts": {
+    "Family": "Moraceae",
+    "Plant type": "Fruit-bearing tree",
+    "Genus": "Artocarpus",
+    "Scientific name": "Artocarpus altilis",
+    "Known aliases": "ulu, breadnut"
+  },
+  "sections": [
+    {
+      "id": "introduction",
+      "heading": "Introduction",
+      "paragraphs": [
+        "Breadfruit (Artocarpus altilis) is a species of flowering tree in the mulberry and jackfruit family Moraceae. Its name is derived from the texture of the moderately ripe fruit when cooked, similar to freshly baked bread and having a potato-like flavor.",
+        "Breadfruit was spread into Oceania via the Austronesian expansion and is believed to have been selectively bred in Polynesia from the breadnut (Artocarpus camansi). British and French navigators introduced a few Polynesian seedless varieties to Caribbean islands during the late 18th century. Today it is widely grown in tropical regions throughout South and Southeast Asia, the Pacific and Caribbean islands, lowland Central America, northern South America and Africa.",
+        "In addition to the fruit serving as a staple food in many cultures, the light, sturdy timber of breadfruit has been used for making furniture, houses, and surfboards."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "description",
+      "heading": "Botanical description",
+      "paragraphs": [
+        "Breadfruit trees grow to a height of 26 m (85 ft). The large and thick leaves are deeply cut into pinnate lobes. All parts of the tree yield latex, which is useful for boat caulking.",
+        "The trees are monoecious, with male and female flowers growing on the same tree. The male flowers emerge first, followed shortly afterward by the female flowers. The latter grow into capitula, which are capable of pollination just three days later. Pollination occurs mainly by fruit bats, but cultivated varieties produce fruit without pollination. The compound, false fruit develops from the swollen perianth, and originates from 1,500 to 2,000 flowers visible on the skin of the fruit as hexagon-like disks.",
+        "Breadfruit is one of the highest-yielding food plants, with a single tree producing up to 200 or more grapefruit-sized fruits per season, requiring limited care. In the South Pacific, the trees yield 50 to 150 fruits per year, usually round, oval, or oblong, and weighing 0.25 to 6.0 kg (0.55 to 13 lb). Productivity varies between wet and dry areas. Studies in Barbados indicate a reasonable potential of 15 to 30 t/ha (6.7 to 13.4 short ton/acre). The ovoid fruit has a rough surface, and each fruit is divided into many achenes, each surrounded by a fleshy perianth and growing on a fleshy receptacle.",
+        "Breadfruit is closely related to the breadnut. It is similar in appearance to its relative of the same genus, the jackfruit (Artocarpus heterophyllus). The closely related Artocarpus camansi can be distinguished from A. altilis by having spinier fruits with numerous seeds. Artocarpus mariannensis can be distinguished by having dark green, elongated fruits with darker yellow flesh, as well as entire or shallowly lobed leaves."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "classification",
+      "heading": "Scientific classification",
+      "paragraphs": [
+        "Breadfruit (Artocarpus altilis) belongs to the family Moraceae in the order Rosales. Its scientific classification is listed below.",
+        "According to DNA fingerprinting studies, the seeded wild ancestor of breadfruit is the breadnut (A. camansi), which is native to New Guinea, the Maluku Islands, and the Philippines."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "habitat",
+      "heading": "Habitat and distribution",
+      "paragraphs": [
+        "Breadfruit is an equatorial, lowland species. It has been spread from its Pacific source to many tropical regions.",
+        "In 1769, Joseph Banks was stationed in Tahiti as part of the Endeavour expedition commanded by Captain James Cook. The late-18th-century quest for cheap, high-energy food sources for slaves in British colonies prompted colonial administrators and plantation owners to call for breadfruit to be brought to the Caribbean. As president of the Royal Society, Banks provided a cash bounty and gold medal for success in this endeavor and successfully lobbied for a British Naval expedition.",
+        "The plant grows best at elevations below 650 m (2,130 ft), but is found at elevations of 1,550 m (5,090 ft). Its preferred soils are neutral to alkaline (pH of 6.1–7.4) and either sand, sandy loam, loam, or sandy clay loam. Breadfruit is able to grow in coral sands and saline soils. The breadfruit is ultra-tropical, requiring a temperature range of 16–38 °C (61–100 °F) and an annual rainfall of 2,000–2,500 mm (80–100 in)."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Atlas",
+        "buttonLabel": "Full Habitat & Distribution guide for Breadfruit",
+        "url": "https://atlas.plantipedia.org/species/breadfruit",
+        "live": false,
+        "summary": "Native range maps, climate suitability zones, soil ecology, and global distribution history for Breadfruit."
+      }
+    },
+    {
+      "id": "uses",
+      "heading": "Uses and importance",
+      "paragraphs": [
+        "Breadfruit is 71% water, 27% carbohydrates, and 1% protein, and contains negligible fat (table). In a reference amount of 100 g (3.5 oz), raw breadfruit supplies 103 calories, is a rich source of vitamin C (32% of the Daily Value, DV), and provides a moderate source of potassium (16% DV), with no other nutrients in significant content.",
+        "Breadfruit is a staple food in many tropical regions. Most breadfruit varieties produce fruit throughout the year. Both ripe and unripe fruit have culinary uses; unripe breadfruit is cooked before consumption. Before being eaten, the fruit is roasted, baked, fried, or boiled. When cooked, the taste of moderately ripe breadfruit is described as potato-like, or similar to freshly baked bread."
+      ],
+      "bullets": [
+        "One breadfruit tree can produce 200 kilograms (450 lb) each season.",
+        "Because breadfruit trees usually produce large crops at certain times of the year, the preservation of harvested fruit is an issue.",
+        "One traditional preservation technique known throughout Oceania is to bury peeled and washed fruits in a leaf-lined pit, where they ferment over several weeks and produce a sour, sticky paste (masi in Samoa and Tonga, māhi in Tahiti, mā in the Carolines).",
+        "Stored in this way, the product may endure a year or more.",
+        "Some pits are reported to have produced edible contents more than 20 years after burial."
+      ],
+      "topicLink": {
+        "siteName": "Herbal & Uses",
+        "buttonLabel": "Full Uses & Ethnobotany article on Breadfruit",
+        "url": "https://uses.plantipedia.org/species/breadfruit",
+        "live": false,
+        "summary": "Cultural history, horticultural roles, documented traditional uses, and practical safety guidance for Breadfruit."
+      }
+    },
+    {
+      "id": "cultivation",
+      "heading": "Cultivation and care",
+      "paragraphs": [
+        "Breadfruit is propagated mainly by seeds, though seedless cultivars can be propagated by transplanting suckers that grow from the surface roots of the tree. The roots can be deliberately injured to induce the growth of suckers, which are then separated from the root and planted in a pot or directly transplanted into the ground. Pruning also induces sucker growth. Sucker cuttings are placed in plastic bags containing a mixture of soil, peat, and sand, and kept in the shade while moistened with liquid fertilizer. Once roots have developed, the transplant is put in full sun until it is ready for planting in the orchard.",
+        "For large-scale propagation, root cuttings are preferred, with segments about 10 cm (2 in) thick and 20 cm (9 in) long. Roots may take up to 5 months to develop, with the young trees ready for planting when they are 60 cm (2 ft) high."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Grow",
+        "buttonLabel": "Full Cultivation & Care guide for Breadfruit",
+        "url": "https://grow.plantipedia.org/species/breadfruit",
+        "live": false,
+        "summary": "Detailed watering cadence, soil recipes, fertilizer schedules, pruning calendars, and propagation methods for Breadfruit."
+      }
+    },
+    {
+      "id": "facts",
+      "heading": "Interesting facts",
+      "paragraphs": [],
+      "bullets": [
+        "The term \"breadfruit\" was first used in the 17th century to describe the bread-like texture of the fruit when baked.",
+        "Breadfruit has hundreds of varieties and numerous common names varying by its geographic distribution.",
+        "On Puluwat in the Caroline Islands, in the context of sacred yitang lore, breadfruit (poi) is a figure of speech for knowledge.",
+        "This lore is organized into five categories: war, magic, meetings, navigation, and breadfruit.",
+        "According to an etiological Hawaiian myth, the breadfruit originated from the sacrifice of the war god Kū."
+      ]
+    }
+  ],
+  "relatedSlugs": [
+    "watermelon",
+    "avocado",
+    "blueberry"
+  ]
+}

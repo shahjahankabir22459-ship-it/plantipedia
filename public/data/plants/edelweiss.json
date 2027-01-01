@@ -1,0 +1,179 @@
+{
+  "schemaVersion": "2.0",
+  "slug": "edelweiss",
+  "legacyId": 149,
+  "status": "published",
+  "inMyGarden": false,
+  "updatedAt": "2027-01-01",
+  "names": {
+    "common": "Edelweiss",
+    "scientific": "Leontopodium nivale",
+    "synonyms": [
+      "alpine edelweiss"
+    ]
+  },
+  "classification": {
+    "Kingdom": "Plantae",
+    "Clade": "Eudicots",
+    "Order": "Asterales",
+    "Family": "Asteraceae",
+    "Genus": "Leontopodium",
+    "Species": "Leontopodium nivale"
+  },
+  "category": "Flowering Plant",
+  "groups": [
+    "flowering-plants"
+  ],
+  "featured": false,
+  "summary": "Leontopodium nivale, commonly called edelweiss (lit. 'noble white'), is a mountain flower belonging to the daisy or sunflower family Asteraceae. The plant prefers rocky limestone places at about 1,800–3,400 metres (5,900–11,200 ft) altitude.",
+  "theme": {
+    "accent": "#be123c",
+    "surface": "#fff1f3",
+    "ink": "#59081d"
+  },
+  "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Alpen_Edelwei%C3%9F%2C_Leontopodium_alpinum_2.JPG/960px-Alpen_Edelwei%C3%9F%2C_Leontopodium_alpinum_2.JPG",
+  "images": [
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Farm_Edelweiss_in_Namibia_Bird_Eye_View.jpg/960px-Farm_Edelweiss_in_Namibia_Bird_Eye_View.jpg",
+      "alt": "Edelweiss (Leontopodium nivale) — Farm Edelweiss in Namibia Bird Eye View",
+      "caption": "Farm Edelweiss in Namibia Bird Eye View"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/Leontopodium_alpinum_070707.jpg/960px-Leontopodium_alpinum_070707.jpg",
+      "alt": "Edelweiss (Leontopodium nivale) — Leontopodium alpinum 070707",
+      "caption": "Leontopodium alpinum 070707"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Leontopodium_alpinum_280808.jpg/960px-Leontopodium_alpinum_280808.jpg",
+      "alt": "Edelweiss (Leontopodium nivale) — Leontopodium alpinum 280808",
+      "caption": "Leontopodium alpinum 280808"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Leontopodium_alpinum_Szarotka_alpejska_01.jpg/960px-Leontopodium_alpinum_Szarotka_alpejska_01.jpg",
+      "alt": "Edelweiss (Leontopodium nivale) — Leontopodium alpinum Szarotka alpejska",
+      "caption": "Leontopodium alpinum Szarotka alpejska"
+    }
+  ],
+  "quickFacts": {
+    "Family": "Asteraceae",
+    "Plant type": "Flowering perennial or annual herb",
+    "Native range": "European mountains with a distribution centred on the Alps and ex",
+    "Genus": "Leontopodium",
+    "Scientific name": "Leontopodium nivale",
+    "Known aliases": "alpine edelweiss"
+  },
+  "sections": [
+    {
+      "id": "introduction",
+      "heading": "Introduction",
+      "paragraphs": [
+        "Leontopodium nivale, commonly called edelweiss (lit. 'noble white'), is a mountain flower belonging to the daisy or sunflower family Asteraceae. The plant prefers rocky limestone places at about 1,800–3,400 metres (5,900–11,200 ft) altitude. It is a non-toxic plant. Its leaves and flowers are covered with dense hairs, which appear to protect the plant from cold, aridity, and ultraviolet radiation. The filamentary wool (tomentum) has sub-micrometer internal structure that contributes to scattering and absorption of near-ultraviolet radiation, which is interpreted as an adaptive trait for high-altitude UV exposure."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "description",
+      "heading": "Botanical description",
+      "paragraphs": [
+        "The plant's leaves and flowers are covered with white hairs, and appear woolly (tomentose). Flowering stalks of edelweiss can grow to a size of 3–20 centimetres (1–8 in) in the wild, or, up to 40 cm (16 in) in cultivation. Each bloom consists of five to six small yellow clustered spikelet-florets (5 mm, 3⁄16 in) surrounded by fuzzy white \"petals\" (technically, bracts) in a double-star formation. The flowers bloom between July and September."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "classification",
+      "heading": "Scientific classification",
+      "paragraphs": [
+        "Edelweiss (Leontopodium nivale) belongs to the family Asteraceae in the order Asterales. Its scientific classification is listed below.",
+        "Since 1822, Leontopodium has no longer been considered part of the genus Gnaphalium, but classified alongside it as a distinct genus within the tribe Gnaphalieae. In 2003, Leontopodium alpinum was re-classified as a subspecies of Leontopodium nivale (publication in Willdenowia 2003). The World Flora Online and subsequent taxonomic resources reflect this subspecific treatment: Leontopodium nivale subsp. alpinum (Cass.) Greuter and Leontopodium nivale subsp. nivale."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "habitat",
+      "heading": "Habitat and distribution",
+      "paragraphs": [
+        "Leontopodium nivale prefers rocky limestone locations in the Alps, Pyrenees Mountains, and the Italian Apennines at about 1,800–3,400 metres (5,900–11,200 ft) altitude.",
+        "The species is native to European mountains with a distribution centred on the Alps and extending westwards to the Pyrenees and eastwards into parts of the Balkans and the Apennines. Populations are typically restricted to exposed, calcareous (limestone and dolomite) scree and rocky cliffs, often on north-facing slopes where microclimate and substrate reduce competition from taller vegetation. Modern taxonomic resources (World Flora Online, Kew) map the species and its subspecies across central and southern European mountain ranges.",
+        "Leontopodium nivale is considered a least concern species by the IUCN. The IUCN assessment notes historic population declines in places due to overcollection (for souvenirs and horticulture) and local habitat loss, but reports that the overall species is not currently at high risk of extinction across its full range. Conservation measures that have helped stabilize populations include national legal protection in some countries, establishment of protected mountain areas and national parks that encompass large habitat patches, and ex-situ conservation (botanic gardens and seed collections)."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Atlas",
+        "buttonLabel": "Full Habitat & Distribution guide for Edelweiss",
+        "url": "https://atlas.plantipedia.org/species/edelweiss",
+        "live": false,
+        "summary": "Native range maps, climate suitability zones, soil ecology, and global distribution history for Edelweiss."
+      }
+    },
+    {
+      "id": "ecology",
+      "heading": "Ecology and reproduction",
+      "paragraphs": [
+        "Typical elevations are approximately 1,800–3,400 m (6,000–11,000 ft), although local populations may occur slightly outside this range depending on exposure and substrate. Plants are adapted to high UV, strong winds, wide temperature fluctuations and thin soils; the woolly hairs on leaves and bracts reduce water loss and block or scatter harmful ultraviolet wavelengths."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Origins",
+        "buttonLabel": "Explore Evolution & Ecology of Edelweiss",
+        "url": "https://shahjahankabir22459-ship-it.github.io/plantipedia-origin/",
+        "live": true,
+        "summary": "Pollination relationships, ecological niches, and the deep evolutionary story connecting Edelweiss to early plant lineages."
+      }
+    },
+    {
+      "id": "uses",
+      "heading": "Uses and importance",
+      "paragraphs": [
+        "In the 19th century, the edelweiss became a symbol of the rugged purity of the Alpine region and of its native inhabitants.",
+        "The passion for edelweiss, which had previously been neglected, began in the middle of the 19th century. The focus is on an incident from 1856, when the Austrian Emperor Franz Joseph I went on a mountain hike to the Pasterzen Glacier on the Großglockner with his wife Sisi. There the emperor picked his wife an edelweiss from the steep rock with the words \"The first in my life that I picked myself\". The affection for edelweiss was a common feature of the famous couple and this well-known story raised people's attention to this alpine plant."
+      ],
+      "bullets": [
+        "The plant became known as a symbol of the Austrian Empress Elisabeth.",
+        "A portrait by the painter Franz Xaver Winterhalter painted in 1865 shows Empress Elisabeth with nine artificial edelweiss stars braided in her hair.",
+        "The jewelry made of precious metal and diamonds was designed in the years after 1850 by the then court and chamber jeweler Alexander Emanuel Köchert.",
+        "With the rise of mountain tourism at the end of the 19th century, the edelweiss became the badge and symbol of alpinists and mountaineers.",
+        "In order to prevent the extinction of the often picked symbolic species, it was placed under nature protection early on."
+      ],
+      "topicLink": {
+        "siteName": "Herbal & Uses",
+        "buttonLabel": "Full Uses & Ethnobotany article on Edelweiss",
+        "url": "https://uses.plantipedia.org/species/edelweiss",
+        "live": false,
+        "summary": "Cultural history, horticultural roles, documented traditional uses, and practical safety guidance for Edelweiss."
+      }
+    },
+    {
+      "id": "cultivation",
+      "heading": "Cultivation and care",
+      "paragraphs": [
+        "Leontopodium nivale is grown in gardens for its interesting inflorescence and silver foliage. It grows in the end of May The plants are short lived and can be grown from seed.",
+        "Edelweiss is best cultivated in rock gardens or well-drained gritty substrates that mimic its natural calcareous scree habitat. It requires full sun, excellent drainage, and low to moderate fertility; poorly drained soils or heavy fertilization quickly reduce plant vigor and longevity. Plants are generally short-lived perennials in cultivation but can be maintained by regular sowing from seed or by lifting and dividing clumps where permitted. Propagation is most commonly by seed (cold stratification improves germination), and some horticultural varieties have been selected for compact habit or longer flowering. Because wild collection was historically a threat, responsible horticulture relies on nursery-propagated stock and seed provenance records."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Grow",
+        "buttonLabel": "Full Cultivation & Care guide for Edelweiss",
+        "url": "https://grow.plantipedia.org/species/edelweiss",
+        "live": false,
+        "summary": "Detailed watering cadence, soil recipes, fertilizer schedules, pruning calendars, and propagation methods for Edelweiss."
+      }
+    },
+    {
+      "id": "facts",
+      "heading": "Interesting facts",
+      "paragraphs": [],
+      "bullets": [
+        "The flower's common name Edelweiß is German (and Edelwyss or Alpe-Edelwyss in Alemannic German), and is a compound of edel \"noble\" and weiß \"white\".",
+        "The Slovene name is planika, meaning mountain girl.",
+        "In Romanian, it is known as floare de colț, which means \"cliff flower\".",
+        "The flower is referred to as stella alpina in the Italian-speaking Alps and étoile des Alpes in the French Alps, meaning \"star of the Alps\".",
+        "Edelweiß was one of several regional names for the plant and achieved wide usage during the first half of the 19th century in the context of early Alpine tourism."
+      ]
+    }
+  ],
+  "relatedSlugs": [
+    "madhabilata",
+    "morning-glory",
+    "orchid"
+  ]
+}

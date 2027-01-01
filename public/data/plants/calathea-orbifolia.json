@@ -1,0 +1,96 @@
+{
+  "schemaVersion": "2.0",
+  "slug": "calathea-orbifolia",
+  "legacyId": 467,
+  "status": "published",
+  "inMyGarden": false,
+  "updatedAt": "2027-01-01",
+  "names": {
+    "common": "Calathea Orbifolia",
+    "scientific": "Goeppertia orbifolia",
+    "synonyms": [
+      "round-leaf calathea"
+    ]
+  },
+  "classification": {
+    "Kingdom": "Plantae",
+    "Clade": "Monocots",
+    "Order": "Zingiberales",
+    "Family": "Marantaceae",
+    "Genus": "Goeppertia",
+    "Species": "Goeppertia orbifolia"
+  },
+  "category": "Indoor Plant",
+  "groups": [
+    "indoor-climbers"
+  ],
+  "featured": false,
+  "summary": "Goeppertia is a genus of flowering plants in the family Marantaceae, native to the New World Tropics. It contains 246 accepted species, many of which were assigned to Calathea prior to the 2010s.",
+  "theme": {
+    "accent": "#0f766e",
+    "surface": "#effaf8",
+    "ink": "#073c38"
+  },
+  "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Calathea_orbifolia_2.jpg/960px-Calathea_orbifolia_2.jpg",
+  "images": [
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Prayer_plant_%28Calathea_orbifolia%29.jpg/960px-Prayer_plant_%28Calathea_orbifolia%29.jpg",
+      "alt": "Calathea Orbifolia (Goeppertia orbifolia) — Prayer plant (Calathea orbifolia)",
+      "caption": "Prayer plant (Calathea orbifolia)"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Calathea_orbifolia.jpg/960px-Calathea_orbifolia.jpg",
+      "alt": "Calathea Orbifolia (Goeppertia orbifolia) — Calathea orbifolia",
+      "caption": "Calathea orbifolia"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Calathea_rotundifolia1.jpg/960px-Calathea_rotundifolia1.jpg",
+      "alt": "Calathea Orbifolia (Goeppertia orbifolia) — Calathea rotundifolia1",
+      "caption": "Calathea rotundifolia1"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Calathea_fasciata_kz2.jpg/960px-Calathea_fasciata_kz2.jpg",
+      "alt": "Calathea Orbifolia (Goeppertia orbifolia) — Calathea fasciata kz2",
+      "caption": "Calathea fasciata kz2"
+    }
+  ],
+  "quickFacts": {
+    "Family": "Marantaceae",
+    "Plant type": "Ornamental foliage plant",
+    "Native range": "New World Tropics",
+    "Genus": "Goeppertia",
+    "Scientific name": "Goeppertia orbifolia",
+    "Known aliases": "round-leaf calathea"
+  },
+  "sections": [
+    {
+      "id": "introduction",
+      "heading": "Introduction",
+      "paragraphs": [
+        "Goeppertia is a genus of flowering plants in the family Marantaceae, native to the New World Tropics. It contains 246 accepted species, many of which were assigned to Calathea prior to the 2010s."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "description",
+      "heading": "Botanical description",
+      "paragraphs": [
+        "In the 2012 work, Finn Borchsenius proposed a new definition for both taxa, including a new Goeppertia one.",
+        "He describes Goeppertia as plants with basal and/or cauline leaves. With green or patterned leaves, which sometimes only show on juvenile specimen. With spirally arranged bracts and flowers with one outer staminode and an ovary with three fertile locules. The fruit has 3 seeds with a white aril. Their range is from Mexico and Caribbean islands to Argentina and Paraguay."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "classification",
+      "heading": "Scientific classification",
+      "paragraphs": [
+        "Calathea Orbifolia (Goeppertia orbifolia) belongs to the family Marantaceae in the order Zingiberales. Its scientific classification is listed below.",
+        "It was first described by Nees von Esenbeck in 1831, who erroneously erected another genus Goeppertia in 1836, which has now been synonymized with Endlicheria. In 1862 August Grisebach described another genus Goeppertia; this has now been synonymized with Bisgoeppertia. The genus name of Goeppertia is in honour of Heinrich Göppert (1800–1884), a German botanist and paleontologist."
+      ],
+      "bullets": []
+    }
+  ],
+  "relatedSlugs": [
+    "string-of-turtles"
+  ]
+}

@@ -1,0 +1,189 @@
+{
+  "schemaVersion": "2.0",
+  "slug": "nettle",
+  "legacyId": 405,
+  "status": "published",
+  "inMyGarden": false,
+  "updatedAt": "2027-01-01",
+  "names": {
+    "common": "Nettle",
+    "scientific": "Urtica dioica",
+    "synonyms": [
+      "stinging nettle"
+    ]
+  },
+  "classification": {
+    "Kingdom": "Plantae",
+    "Clade": "Eudicots",
+    "Order": "Rosales",
+    "Family": "Urticaceae",
+    "Genus": "Urtica",
+    "Species": "Urtica dioica"
+  },
+  "category": "Medicinal Herb",
+  "groups": [
+    "herbs-shrubs"
+  ],
+  "featured": false,
+  "summary": "Urtica dioica, often known as common nettle, burn nettle, stinging nettle, nettle leaf, or just a nettle or stinger, is a herbaceous perennial flowering plant in the family Urticaceae.",
+  "theme": {
+    "accent": "#15803d",
+    "surface": "#eef9f1",
+    "ink": "#0b3d1e"
+  },
+  "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Mariasdorf_Burgenland_2021-08-20_Tschabach_2_Tagpfauenauge_Aglais_io_Brennnesseln_Urtica.jpg/960px-Mariasdorf_Burgenland_2021-08-20_Tschabach_2_Tagpfauenauge_Aglais_io_Brennnesseln_Urtica.jpg",
+  "images": [
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/Nettle_Sting.JPG/960px-Nettle_Sting.JPG",
+      "alt": "Nettle (Urtica dioica) — Nettle Sting",
+      "caption": "Nettle Sting"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Stinging_Nettle_Leaf_Detail.jpg/960px-Stinging_Nettle_Leaf_Detail.jpg",
+      "alt": "Nettle (Urtica dioica) — Stinging Nettle Leaf Detail",
+      "caption": "Stinging Nettle Leaf Detail"
+    },
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/8/8d/Urtica_dioica19_ies.jpg",
+      "alt": "Nettle (Urtica dioica) — Urtica dioica19 ies",
+      "caption": "Urtica dioica19 ies"
+    },
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/0/05/Urtica_dioica26_ies.jpg",
+      "alt": "Nettle (Urtica dioica) — Urtica dioica26 ies",
+      "caption": "Urtica dioica26 ies"
+    }
+  ],
+  "quickFacts": {
+    "Family": "Urticaceae",
+    "Plant type": "Medicinal herb",
+    "Native range": "Europe, much of temperate Asia and western North",
+    "Genus": "Urtica",
+    "Scientific name": "Urtica dioica",
+    "Known aliases": "stinging nettle"
+  },
+  "sections": [
+    {
+      "id": "introduction",
+      "heading": "Introduction",
+      "paragraphs": [
+        "Urtica dioica, often known as common nettle, burn nettle, stinging nettle, nettle leaf, or just a nettle or stinger, is a herbaceous perennial flowering plant in the family Urticaceae. Originally native to Europe, much of temperate Asia and western North Africa, it is now found worldwide.",
+        "The species is divided into six subspecies, five of which have many hollow stinging hairs called trichomes on the leaves and stems, which act like hypodermic needles, injecting histamine and other chemicals that produce a stinging sensation upon contact (\"contact urticaria\", a form of contact dermatitis).",
+        "The plant has a long history of use as a source for traditional medicine, food, tea, and textile raw material in ancient (such as Saxon) and modern societies."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "description",
+      "heading": "Botanical description",
+      "paragraphs": [
+        "Urtica dioica is a dioecious, herbaceous, and perennial plant. It grows to 0.9 to 2 metres (3 to 7 feet) tall in the summer and dying down to the ground in winter. It has widely spreading rhizomes and stolons, which are bright yellow, as are the roots. The soft, green leaves are around 8 cm long, ranging from 3 to 20 cm (1 to 6 in), appearing in opposite pairs. The leaves have a strongly serrated margin, a cordate base, and an acuminate tip with a terminal leaf tooth longer than adjacent laterals. It bears small, greenish or brownish, numerous flowers in dense axillary inflorescences.",
+        "The leaves and stems are very hairy with non-stinging hairs, and in most subspecies, also bear many stinging hairs (trichomes or spicules), whose tips come off when touched, transforming the hair into a needle that can inject several chemicals causing a painful sting or paresthesia, giving the species its common names: stinging nettle, burn-nettle, burn-weed, or burn-hazel."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "classification",
+      "heading": "Scientific classification",
+      "paragraphs": [
+        "Nettle (Urtica dioica) belongs to the family Urticaceae in the order Rosales. Its scientific classification is listed below.",
+        "Credit for the scientific naming of Urtica dioica is given to Carl Linnaeus, who published it in Species Plantarum in 1753. The taxonomy of Urtica species is confused, and sources are likely to use a variety of systematic names for these plants. Until 2014 there was broad consensus that the nettles native to the Americas, now classified as Urtica gracilis, were subspecies of U. dioica. However, in that year the paper \"Weeding the Nettles II\" was published in the journal Phytotaxa demonstrating the genetic distinctness of New World nettles."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "habitat",
+      "heading": "Habitat and distribution",
+      "paragraphs": [
+        "U. dioica is considered to be native to Europe, much of temperate Asia and western North Africa. It is found commonly on disturbed soil or by river banks. It has been introduced to many other parts of the world. In North America, it is widely distributed in Canada and the United States, where it is found in every province and state except for Hawaii, and also can be found in northernmost Mexico. It grows in abundance in the Pacific Northwest, especially in places where annual rainfall is high. The European subspecies has been introduced into Australia, North America and South America.",
+        "In Europe, nettles have a strong association with human habitation and buildings. The presence of nettles may indicate the site of a long-abandoned building, and can also indicate soil fertility. Human and animal waste may be responsible for elevated levels of phosphate and nitrogen in the soil, providing an ideal environment for nettles."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Atlas",
+        "buttonLabel": "Full Habitat & Distribution guide for Nettle",
+        "url": "https://atlas.plantipedia.org/species/nettle",
+        "live": false,
+        "summary": "Native range maps, climate suitability zones, soil ecology, and global distribution history for Nettle."
+      }
+    },
+    {
+      "id": "ecology",
+      "heading": "Ecology and reproduction",
+      "paragraphs": [
+        "Nettles are the larval food plant for several species of butterflies in the Nymphalidae family, such as the peacock butterfly, comma (Polygonia c-album), and the small tortoiseshell. It is also eaten by the larvae of some moths including angle shades, buff ermine, dot moth, the flame, the gothic, grey chi, grey pug, lesser broad-bordered yellow underwing, mouse moth, setaceous Hebrew character, and small angle shades. The roots are sometimes eaten by the larva of the ghost moth (Hepialus humuli).",
+        "It is a known host to the pathogenic fungus Phoma herbarum.",
+        "Stinging nettle is particularly found as an understory plant in wetter environments, but it is also found in meadows. Although nutritious, it is not widely eaten by either wildlife or livestock, presumably because of the sting. It spreads by abundant seeds and also by rhizomes, and is often able to survive and re-establish quickly after fire."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Origins",
+        "buttonLabel": "Explore Evolution & Ecology of Nettle",
+        "url": "https://shahjahankabir22459-ship-it.github.io/plantipedia-origin/",
+        "live": true,
+        "summary": "Pollination relationships, ecological niches, and the deep evolutionary story connecting Nettle to early plant lineages."
+      }
+    },
+    {
+      "id": "uses",
+      "heading": "Uses and importance",
+      "paragraphs": [
+        "The stinging nettle can also be grown in controlled-environment agriculture systems, such as soil-less medium cultivations or aeroponics, which may achieve higher yields, standardise quality, and reduce harvesting costs and contamination.",
+        "U. dioica has a flavour similar to spinach when cooked. Young plants are harvested by many Native American communities and are cooked and eaten in spring when other food plants are scarce. Soaking stinging nettles in water or cooking removes the stinging chemicals from the plant, which allows them to be handled and eaten without injury. After the stinging nettle enters its flowering and seed-setting stages, the leaves develop gritty particles called cystoliths. Many sources claim consumption of these can irritate the kidneys and urinary tract, but there is no medical evidence to support this claim."
+      ],
+      "bullets": [
+        "Nettles can be used in a variety of recipes, such as polenta, pesto, and purée. Nettle soup is a common use of the plant, particularly in Northern and Eastern Europe.",
+        "Nettles are sometimes used in cheesemaking, such as for Cornish Yarg and as a flavouring in varieties of Gouda.",
+        "Nettles are used in Albania, Montenegro, Serbia, North Macedonia and Bosnia and Herzegovina as part of the dough filling for the börek pastry.",
+        "The top baby leaves are selected and simmered, and then mixed with other ingredients such as herbs and rice, before being used as a filling between dough layers.",
+        "Similarly, in Greece the tender leaves are often used, after simmering, as a filling for hortopita, which is similar to spanakopita, but with wild greens rather than spinach for filling."
+      ],
+      "topicLink": {
+        "siteName": "Herbal & Uses",
+        "buttonLabel": "Full Uses & Ethnobotany article on Nettle",
+        "url": "https://uses.plantipedia.org/species/nettle",
+        "live": false,
+        "summary": "Cultural history, horticultural roles, documented traditional uses, and practical safety guidance for Nettle."
+      }
+    },
+    {
+      "id": "cultivation",
+      "heading": "Cultivation and care",
+      "paragraphs": [
+        "Three cultivation techniques can be used for the stinging nettle: 1) direct sowing, 2) growing seedlings in nurseries with subsequent transplantation and 3) vegetative propagation via stolons or head cuttings.",
+        "Direct sowing: The seedbed should have a loose and fine structure, but should be reconsolidated using a packer roller imminently prior to sowing. Sowing time can be either in autumn or in spring. Seed density should be 6 kilograms/hectare with row spacing of 30 cm (12 in) and 42–50 cm in autumn and spring, respectively. The disadvantage of direct sowing is that it usually leads to incomplete plant coverage. This drawback can be mitigated by covering the seedbed with a transparent perforated foil in order to improve seed germination. Further, weed control can be problematic as the stinging nettle has a slow seedling development time."
+      ],
+      "bullets": [
+        "Growing seedlings: For this technique pre-germinated seeds are sown between mid-/end-February and beginning of April and grown in nurseries.",
+        "Seedlings are grown in tuffs with 3–5 plants/tuff and a seed density of 1.2–1.6 kg/1000 tuffs.",
+        "Faster germination is achieved by alternating high temperature during daytime (30 °C for 8 h) and lower temperature during nighttime (20 °C for 16 h).",
+        "Before transplanting, the seedlings should be fertilised and acclimated to cold temperatures.",
+        "Transplantation should start around Mid-April with row spacing of 42–50 cm (17–20 in) and plant spacing within rows of 25–30 cm."
+      ],
+      "topicLink": {
+        "siteName": "Plantipedia Grow",
+        "buttonLabel": "Full Cultivation & Care guide for Nettle",
+        "url": "https://grow.plantipedia.org/species/nettle",
+        "live": false,
+        "summary": "Detailed watering cadence, soil recipes, fertilizer schedules, pruning calendars, and propagation methods for Nettle."
+      }
+    },
+    {
+      "id": "facts",
+      "heading": "Interesting facts",
+      "paragraphs": [],
+      "bullets": [
+        "Urtica is derived from a Latin word meaning 'sting'.",
+        "Dioica (δίοικος) is derived from Greek, meaning 'of two houses' (having separate staminate and pistillate plants; dioecious).",
+        "The English name nettle is derived from Proto-Germanic *natilǭ, from *natǭ (nettle) with the instrumental suffix *-ilǭ. *natǭ might be related to the word \"net\" as the fibers were twisted and used for net-making.",
+        "In Great Britain and Ireland, U. dioica and the annual nettle Urtica urens are the only common stinging plants and have found a place in several figures of speech in the English language.",
+        "Shakespeare's Hotspur urges that \"out of this nettle, danger, we pluck this flower, safety\" (Henry IV, Part 1, Act II Scene 3)."
+      ]
+    }
+  ],
+  "relatedSlugs": [
+    "ashwagandha",
+    "bitter-gourd",
+    "carrot"
+  ]
+}

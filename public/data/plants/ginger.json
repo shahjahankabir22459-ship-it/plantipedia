@@ -1,0 +1,156 @@
+{
+  "schemaVersion": "2.0",
+  "slug": "ginger",
+  "legacyId": 388,
+  "status": "published",
+  "inMyGarden": false,
+  "updatedAt": "2027-01-01",
+  "names": {
+    "common": "Ginger",
+    "scientific": "Zingiber officinale",
+    "synonyms": [
+      "ada",
+      "garden ginger"
+    ]
+  },
+  "classification": {
+    "Kingdom": "Plantae",
+    "Clade": "Monocots",
+    "Order": "Zingiberales",
+    "Family": "Zingiberaceae",
+    "Genus": "Zingiber",
+    "Species": "Zingiber officinale"
+  },
+  "category": "Medicinal Plant",
+  "groups": [
+    "herbs-shrubs"
+  ],
+  "featured": false,
+  "summary": "Ginger (Zingiber officinale) is a flowering plant whose rhizome, ginger root or ginger, is widely used as a spice and a folk medicine.",
+  "theme": {
+    "accent": "#15803d",
+    "surface": "#eef9f1",
+    "ink": "#0b3d1e"
+  },
+  "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Flower_of_Ginger1.jpg/960px-Flower_of_Ginger1.jpg",
+  "images": [
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Fresh_ginger.jpg/960px-Fresh_ginger.jpg",
+      "alt": "Ginger (Zingiber officinale) — Fresh ginger",
+      "caption": "Fresh ginger"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Gari_ginger.jpg/960px-Gari_ginger.jpg",
+      "alt": "Ginger (Zingiber officinale) — Gari ginger",
+      "caption": "Gari ginger"
+    },
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/c/c1/Ginger_Plant_vs.jpg",
+      "alt": "Ginger (Zingiber officinale) — Ginger Plant vs",
+      "caption": "Ginger Plant vs"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Ginger_flower_stamen.jpg/960px-Ginger_flower_stamen.jpg",
+      "alt": "Ginger (Zingiber officinale) — Ginger flower stamen",
+      "caption": "Ginger flower stamen"
+    }
+  ],
+  "quickFacts": {
+    "Family": "Zingiberaceae",
+    "Plant type": "Medicinal perennial plant",
+    "Native range": "Maritime Southeast Asia",
+    "Genus": "Zingiber",
+    "Scientific name": "Zingiber officinale",
+    "Known aliases": "ada, garden ginger"
+  },
+  "sections": [
+    {
+      "id": "introduction",
+      "heading": "Introduction",
+      "paragraphs": [
+        "Ginger (Zingiber officinale) is a flowering plant whose rhizome, ginger root or ginger, is widely used as a spice and a folk medicine. It is an herbaceous perennial that grows annual pseudostems (false stems made of the rolled bases of leaves) about one meter tall, bearing narrow leaf blades. The inflorescences bear flowers having pale yellow petals with purple edges, and arise directly from the rhizome on separate shoots.",
+        "Ginger is in the family Zingiberaceae, which also includes turmeric (Curcuma longa), cardamom (Elettaria cardamomum), and galangal. Ginger originated in Maritime Southeast Asia and was likely domesticated first by the Austronesian peoples. It was transported with them throughout the Indo-Pacific during the Austronesian expansion (c. 5,000 BP), reaching as far as Hawaii. Ginger is one of the first spices to have been exported from Asia, arriving in Europe with the spice trade, and was used by ancient Greeks and Romans. The distantly related dicots in the genus Asarum are commonly called wild ginger because of their similar taste.",
+        "Ginger has been used in traditional medicine in China, India and Japan for centuries, and as a modern dietary supplement. Ginger may offer benefits over placebo for nausea and vomiting during pregnancy, but there is no good evidence that it helps with nausea during chemotherapy. It remains uncertain whether ginger is effective for treating any disease. In 2023, world production of ginger was 4.9 million tonnes, led by India with 45% of the total."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "description",
+      "heading": "Botanical description",
+      "paragraphs": [
+        "Ginger is in the family Zingiberaceae, which also includes turmeric (Curcuma longa), cardamom (Elettaria cardamomum), and galangal. Ginger originated in Maritime Southeast Asia and was likely domesticated first by the Austronesian peoples. It was transported with them throughout the Indo-Pacific during the Austronesian expansion (c. 5,000 BP), reaching as far as Hawaii. Ginger is one of the first spices to have been exported from Asia, arriving in Europe with the spice trade, and was used by ancient Greeks and Romans. The distantly related dicots in the genus Asarum are commonly called wild ginger because of their similar taste."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "classification",
+      "heading": "Scientific classification",
+      "paragraphs": [
+        "Ginger (Zingiber officinale) belongs to the family Zingiberaceae in the order Zingiberales. Its scientific classification is listed below.",
+        "Ginger originated in Maritime Southeast Asia. It is a true cultigen and does not exist in its wild state. The most ancient evidence of its domestication is among the Austronesian peoples where it was among several species of ginger cultivated and exploited since ancient times. They cultivated other gingers including turmeric (Curcuma longa), white turmeric (Curcuma zedoaria), and bitter ginger (Zingiber zerumbet). The rhizomes and the leaves were used to flavour food or eaten directly. The leaves were also used to weave mats. Aside from these uses, ginger had religious significance among Austronesians, being used in rituals for healing and for asking protection from spirits. It was also used in the blessing of Austronesian ships."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "uses",
+      "heading": "Uses and importance",
+      "paragraphs": [
+        "In 2023, world production of raw ginger was 4.9 million tonnes, led by India with 45% of the total, and Nigeria and China as secondary producers.",
+        "Though it is grown in many areas across the globe, ginger is \"among the earliest recorded spices to be cultivated and exported from southwest India\". India holds the seventh position in ginger export worldwide, however is the \"largest producer of ginger in the world\". Regions in southwest and Northeast India are most suitable for ginger production due to their warm and humid climate, average rainfall and land space."
+      ],
+      "bullets": [
+        "Ginger has the ability to grow in a wide variety of land types and areas, however is best produced when grown in a warm, humid environment, at an elevation between 300 and 900 m (1,000 and 3,000 ft), and in well-drained soils at least 30 cm deep.",
+        "A period of low rainfall prior to growing and well-distributed rainfall during growing are also essential for the ginger to thrive well in the soil.",
+        "Ginger produced in India is most often farmed through homestead farming, with work adaptively shared by available family and community members.",
+        "Ginger is a common spice used worldwide, whether for meals or as a folk medicine.",
+        "Ginger can be used for a variety of food items such as vegetables, candy, soda, pickles, and alcoholic beverages."
+      ],
+      "topicLink": {
+        "siteName": "Herbal & Uses",
+        "buttonLabel": "Full Uses & Ethnobotany article on Ginger",
+        "url": "https://uses.plantipedia.org/species/ginger",
+        "live": false,
+        "summary": "Cultural history, horticultural roles, documented traditional uses, and practical safety guidance for Ginger."
+      }
+    },
+    {
+      "id": "cultivation",
+      "heading": "Cultivation and care",
+      "paragraphs": [
+        "Ginger produces clusters of white and pink flower buds that bloom into yellow flowers. Because of its aesthetic appeal and the adaptation of the plant to warm climates, it is often used as landscaping around subtropical homes. It is a perennial reed-like plant with annual leafy stems, about a meter (3 to 4 feet) tall. Traditionally, the rhizome is gathered when the stalk withers; it is immediately scalded, or washed and scraped, to kill it and prevent sprouting. The fragrant perisperm of the Zingiberaceae is used as sweetmeats by Bantu, and also as a condiment and sialogogue.",
+        "The size of the ginger rhizome is essential to the production of ginger. The larger the rhizome piece, the faster ginger will be produced and therefore the faster it will be sold onto the market. Prior to planting the seed rhizomes, farmers are required to treat the seeds to prevent pests, and rhizome rot and other seed-borne diseases. Various ways Indian farmers do seed treatment include dipping the seeds in cow dung emulsion, smoking the seeds before storage, and hot water treatment."
+      ],
+      "bullets": [
+        "Once the seeds are properly treated, the farmland in which they are to be planted must be thoroughly dug or ploughed by the farmer to break up the soil.",
+        "After the soil is sufficiently ploughed (at least 3–5 times), water channels are made 60–80 feet (18–24 m) apart to irrigate the crop.",
+        "The next step is planting the rhizome seed.",
+        "In India, planting the irrigated ginger crop is usually done in the months between March and June as those months account for the beginning of the monsoon, or rainy season.",
+        "Once the planting stage is done, farmers go on to mulch the crop to conserve moisture and check weed growth, as well as check surface run-off to conserve soil."
+      ],
+      "topicLink": {
+        "siteName": "Plantipedia Grow",
+        "buttonLabel": "Full Cultivation & Care guide for Ginger",
+        "url": "https://grow.plantipedia.org/species/ginger",
+        "live": false,
+        "summary": "Detailed watering cadence, soil recipes, fertilizer schedules, pruning calendars, and propagation methods for Ginger."
+      }
+    },
+    {
+      "id": "facts",
+      "heading": "Interesting facts",
+      "paragraphs": [],
+      "bullets": [
+        "The word probably was readopted in Middle English from the Old French gingibre (modern French gingembre).",
+        "The first written record of ginger comes from the Analects, written by the Disciples of Confucius in China during the Warring States period (475–221 BCE).",
+        "In it, Confucius was said to eat ginger with every meal.",
+        "In 406, the monk Faxian wrote that ginger was grown in pots and carried on Chinese ships to prevent scurvy.",
+        "During the Song dynasty (960–1279), ginger was being imported into China from southern countries."
+      ]
+    }
+  ],
+  "relatedSlugs": [
+    "indigo",
+    "licorice",
+    "okra"
+  ]
+}

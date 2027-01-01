@@ -1,0 +1,138 @@
+{
+  "schemaVersion": "2.0",
+  "slug": "agapanthus",
+  "legacyId": 109,
+  "status": "published",
+  "inMyGarden": false,
+  "updatedAt": "2027-01-01",
+  "names": {
+    "common": "Agapanthus",
+    "scientific": "Agapanthus praecox",
+    "synonyms": [
+      "African lily",
+      "lily of the Nile"
+    ]
+  },
+  "classification": {
+    "Kingdom": "Plantae",
+    "Clade": "Monocots",
+    "Order": "Asparagales",
+    "Family": "Amaryllidaceae",
+    "Genus": "Agapanthus",
+    "Species": "Agapanthus praecox"
+  },
+  "category": "Flowering Plant",
+  "groups": [
+    "flowering-plants"
+  ],
+  "featured": false,
+  "summary": "Agapanthus is a genus of plants, the only one in the subfamily Agapanthoideae of the family Amaryllidaceae. The subfamily was formerly treated as a separate family, Agapanthaceae.",
+  "theme": {
+    "accent": "#be123c",
+    "surface": "#fff1f3",
+    "ink": "#59081d"
+  },
+  "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/AgapanthusPraecoxOrientalis.jpg/960px-AgapanthusPraecoxOrientalis.jpg",
+  "images": [
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Agapanthus_Postbloom.jpg/960px-Agapanthus_Postbloom.jpg",
+      "alt": "Agapanthus (Agapanthus praecox) — Agapanthus Postbloom",
+      "caption": "Agapanthus Postbloom"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Agapanthus_praecox-IMG_8965.JPG/960px-Agapanthus_praecox-IMG_8965.JPG",
+      "alt": "Agapanthus (Agapanthus praecox) — Agapanthus praecox-",
+      "caption": "Agapanthus praecox-"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Agapanthus_praecox-IMG_8971.JPG/960px-Agapanthus_praecox-IMG_8971.JPG",
+      "alt": "Agapanthus (Agapanthus praecox) — Agapanthus praecox-",
+      "caption": "Agapanthus praecox-"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Agapanthus_praecox_MHNT.BOT.2009.7.4.jpg/960px-Agapanthus_praecox_MHNT.BOT.2009.7.4.jpg",
+      "alt": "Agapanthus (Agapanthus praecox) — Agapanthus praecox MHNT.BOT.2009.7.4",
+      "caption": "Agapanthus praecox MHNT.BOT.2009.7.4"
+    }
+  ],
+  "quickFacts": {
+    "Family": "Amaryllidaceae",
+    "Plant type": "Flowering perennial or annual herb",
+    "Native range": "Southern Africa (South Africa, Lesotho",
+    "Genus": "Agapanthus",
+    "Scientific name": "Agapanthus praecox",
+    "Known aliases": "African lily, lily of the Nile"
+  },
+  "sections": [
+    {
+      "id": "introduction",
+      "heading": "Introduction",
+      "paragraphs": [
+        "Agapanthus is a genus of plants, the only one in the subfamily Agapanthoideae of the family Amaryllidaceae. The subfamily was formerly treated as a separate family, Agapanthaceae. The family is in the monocot order Asparagales. The name is derived from Ancient Greek ἀγάπη (agápē), meaning \"love\", and ἄνθος (ánthos), meaning \"flower\".",
+        "Some species of Agapanthus are commonly known as lily of the Nile, or African lily in the UK. However, they are not lilies, and all of the species are native to Southern Africa (South Africa, Lesotho, Eswatini, Mozambique), though some have become naturalized in scattered places around the world (Australia, Great Britain, Mexico, Ethiopia, Jamaica, etc.).",
+        "Species boundaries are not clear in the genus, and in spite of having been intensively studied, the number of species recognized by different authorities varies from 6 to 10. The type species for the genus is Agapanthus africanus. Many hybrids and cultivars have been produced. They are cultivated throughout warm areas of the world. They can especially be spotted throughout Northern California. Most of these were described in a book published in 2004."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "description",
+      "heading": "Botanical description",
+      "paragraphs": [
+        "Agapanthus is a genus of herbaceous perennials that mostly bloom in summer. This leads to the Australian common name, Star of Bethlehem, as it blooms just before Christmas. The leaves are basal, curved, and linear, growing up to 60 cm (24 in) long. They are rather leathery and arranged in two opposite rows. The plant has a mostly underground stem called a rhizome (like a ginger 'root') that is used as a storage organ. The roots, which grow out of the rhizome, are white, thick and fleshy.",
+        "The inflorescence is a pseudo-umbel subtended by two large deciduous bracts at the apex of a long, erect scape, up to 2 m (6.6 ft) tall. They have funnel-shaped or tubular flowers, in hues of blue to purple, shading to white. Some hybrids and cultivars have colors not found in wild plants which includes bi-colored blue/lavender and white flowers flushed with pink as the blooms mature. The ovary is superior. The style is hollow. Agapanthus does not have the distinctive chemistry of Allioideae."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "classification",
+      "heading": "Scientific classification",
+      "paragraphs": [
+        "Agapanthus (Agapanthus praecox) belongs to the family Amaryllidaceae in the order Asparagales. Its scientific classification is listed below.",
+        "The genus Agapanthus was established by Charles Louis L'Héritier de Brutelle in 1788."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "habitat",
+      "heading": "Habitat and distribution",
+      "paragraphs": [
+        "In some regions, some agapanthus are listed as invasive species of plants. In New Zealand, Agapanthus praecox is classed as an \"environmental weed\" and calls to have it added to the National Pest Plant Accord have encountered opposition from gardeners."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Atlas",
+        "buttonLabel": "Full Habitat & Distribution guide for Agapanthus",
+        "url": "https://atlas.plantipedia.org/species/agapanthus",
+        "live": false,
+        "summary": "Native range maps, climate suitability zones, soil ecology, and global distribution history for Agapanthus."
+      }
+    },
+    {
+      "id": "cultivation",
+      "heading": "Cultivation and care",
+      "paragraphs": [
+        "Agapanthus praecox can be grown within USDA plant hardiness zones 9 to 11. In lower-numbered zones, the rhizomes should be placed deeper in the soil and mulched well in the fall. Summer water should be provided. Agapanthus can be propagated by dividing clumps or by seeds. The seeds of most varieties are fertile.",
+        "Several hundred cultivars and hybrids are cultivated as garden and landscape plants. Several are winter-hardy to USDA Zone 7."
+      ],
+      "bullets": [
+        "In the UK the following cultivars have received the Royal Horticultural Society's Award of Garden Merit:",
+        "There are seven UK National Collection of Agapanthus, held by:",
+        "Ian Scroggy at Bali-Hai Nursery in Carnlough, County Antrim.",
+        "As a rule, Agapanthus species are pest-hardy, neither being much attacked nor drastically affected by common garden pests.",
+        "However, since the early 21st century Agapanthus in the far south of South Africa have fallen victim to a species of noctuid moth, the Agapanthus borer, Neuranethes spodopterodes."
+      ],
+      "topicLink": {
+        "siteName": "Plantipedia Grow",
+        "buttonLabel": "Full Cultivation & Care guide for Agapanthus",
+        "url": "https://grow.plantipedia.org/species/agapanthus",
+        "live": false,
+        "summary": "Detailed watering cadence, soil recipes, fertilizer schedules, pruning calendars, and propagation methods for Agapanthus."
+      }
+    }
+  ],
+  "relatedSlugs": [
+    "gardenia",
+    "golden-rain-tree",
+    "hibiscus"
+  ]
+}

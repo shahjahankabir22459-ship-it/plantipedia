@@ -1,0 +1,111 @@
+{
+  "schemaVersion": "2.0",
+  "slug": "burro-tail",
+  "legacyId": 439,
+  "status": "published",
+  "inMyGarden": false,
+  "updatedAt": "2027-01-01",
+  "names": {
+    "common": "Burro Tail",
+    "scientific": "Sedum morganianum",
+    "synonyms": [
+      "donkey tail"
+    ]
+  },
+  "classification": {
+    "Kingdom": "Plantae",
+    "Clade": "Eudicots",
+    "Order": "Saxifragales",
+    "Family": "Crassulaceae",
+    "Genus": "Sedum",
+    "Species": "Sedum morganianum"
+  },
+  "category": "Succulent Plant",
+  "groups": [
+    "succulents-cacti",
+    "indoor-climbers"
+  ],
+  "featured": false,
+  "summary": "Sedum morganianum, the donkey tail or burro's tail, is a species of flowering plant in the family Crassulaceae, native to southern Mexico.",
+  "theme": {
+    "accent": "#b45309",
+    "surface": "#fdf4eb",
+    "ink": "#572804"
+  },
+  "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Sedum_burrito.jpg/960px-Sedum_burrito.jpg",
+  "images": [
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Sedum_morganianum_%27Burrito%27_c-3098_-_02.jpg/960px-Sedum_morganianum_%27Burrito%27_c-3098_-_02.jpg",
+      "alt": "Burro Tail (Sedum morganianum) — Sedum morganianum 'Burrito' c-3098 -",
+      "caption": "Sedum morganianum 'Burrito' c-3098 -"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Sedum_morganianum.jpg/960px-Sedum_morganianum.jpg",
+      "alt": "Burro Tail (Sedum morganianum) — Sedum morganianum",
+      "caption": "Sedum morganianum"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Sedum_morganianum_%27Burrito%27_c-3098_-_01.jpg/960px-Sedum_morganianum_%27Burrito%27_c-3098_-_01.jpg",
+      "alt": "Burro Tail (Sedum morganianum) — Sedum morganianum 'Burrito' c-3098 -",
+      "caption": "Sedum morganianum 'Burrito' c-3098 -"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Donkey%27s_tail_in_bloom_March_06.jpg/960px-Donkey%27s_tail_in_bloom_March_06.jpg",
+      "alt": "Burro Tail (Sedum morganianum) — Donkey's tail in bloom March",
+      "caption": "Donkey's tail in bloom March"
+    }
+  ],
+  "quickFacts": {
+    "Family": "Crassulaceae",
+    "Plant type": "Succulent plant",
+    "Native range": "Southern Mexico",
+    "Genus": "Sedum",
+    "Scientific name": "Sedum morganianum",
+    "Known aliases": "donkey tail"
+  },
+  "sections": [
+    {
+      "id": "introduction",
+      "heading": "Introduction",
+      "paragraphs": [
+        "Sedum morganianum, the donkey tail or burro's tail, is a species of flowering plant in the family Crassulaceae, native to southern Mexico. It is a succulent perennial producing trailing stems up to 60 cm (24 in) long, with fleshy blue-green leaves and terminal pink to red flowers in summer. S. morganianum has been found wild in two ravines at Tenampa county, in central Veracruz, in eastern Mexico and on vertical cliffs of igneous rock in the Tropical Deciduous Forest zone. Due to its restricted geographic distribution, it should be regarded as a micro-endemic species."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "classification",
+      "heading": "Scientific classification",
+      "paragraphs": [
+        "Burro Tail (Sedum morganianum) belongs to the family Crassulaceae in the order Saxifragales. Its scientific classification is listed below."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "cultivation",
+      "heading": "Cultivation and care",
+      "paragraphs": [
+        "With a minimum temperature of 5–7 °C (41–45 °F), in temperate regions S. morganianum is often cultivated as a houseplant in a suspended container, with the trailing stems hanging down, vertically. Alternatively, when the trailing stems are allowed to make prolonged, direct contact with the ground, or soil or other substrate (such as in an adjacent container), the nodes will be triggered to root and attach, as is the case with numerous genera among the Crassulaceae.",
+        "This plant has gained the Royal Horticultural Society's Award of Garden Merit."
+      ],
+      "bullets": [
+        "Sedum morganianum grows well outside in appropriate climates, provided frost is not a threat, in very good light but protected from the brightest portions of the day.",
+        "Indoors, the plant is best grown in a window full of sunlight for strongest growth and to enhance leaf coloration.",
+        "It requires regular, moderate watering all year, except in winter, when it should be infrequently watered.",
+        "Excess irrigation and poor drainage can rot the plant in a short amount of time.",
+        "If grown outside, this plant should also be sheltered from extreme heat and excess rainfall; the delicate and fragile leaves will fall from the plant extremely easily, often with the slightest touch, especially during rainstorms."
+      ],
+      "topicLink": {
+        "siteName": "Plantipedia Grow",
+        "buttonLabel": "Full Cultivation & Care guide for Burro Tail",
+        "url": "https://grow.plantipedia.org/species/burro-tail",
+        "live": false,
+        "summary": "Detailed watering cadence, soil recipes, fertilizer schedules, pruning calendars, and propagation methods for Burro Tail."
+      }
+    }
+  ],
+  "relatedSlugs": [
+    "echeveria",
+    "hens-and-chicks",
+    "ponytail-palm"
+  ]
+}

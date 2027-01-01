@@ -1,0 +1,142 @@
+{
+  "schemaVersion": "2.0",
+  "slug": "balloon-flower",
+  "legacyId": 119,
+  "status": "published",
+  "inMyGarden": false,
+  "updatedAt": "2027-01-01",
+  "names": {
+    "common": "Balloon Flower",
+    "scientific": "Platycodon grandiflorus",
+    "synonyms": [
+      "Chinese bellflower"
+    ]
+  },
+  "classification": {
+    "Kingdom": "Plantae",
+    "Clade": "Eudicots",
+    "Order": "Asterales",
+    "Family": "Campanulaceae",
+    "Genus": "Platycodon",
+    "Species": "Platycodon grandiflorus"
+  },
+  "category": "Flowering Plant",
+  "groups": [
+    "flowering-plants"
+  ],
+  "featured": false,
+  "summary": "Platycodon grandiflorus (from Ancient Greek πλατύς (platús), meaning \"flat\", and κώδων (kódon) meaning \"bell\") is a species of herbaceous flowering perennial plant of the family Campanulaceae, and the only member of the genus Platycodon.",
+  "theme": {
+    "accent": "#be123c",
+    "surface": "#fff1f3",
+    "ink": "#59081d"
+  },
+  "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Platycodon_grandiflorus_2.jpg/960px-Platycodon_grandiflorus_2.jpg",
+  "images": [
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Platycodon_grandiflorus_flower.jpg/960px-Platycodon_grandiflorus_flower.jpg",
+      "alt": "Balloon Flower (Platycodon grandiflorus) — Platycodon grandiflorus flower",
+      "caption": "Platycodon grandiflorus flower"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/Root_of_platycodon_grandiflorus.jpg/960px-Root_of_platycodon_grandiflorus.jpg",
+      "alt": "Balloon Flower (Platycodon grandiflorus) — Root of platycodon grandiflorus",
+      "caption": "Root of platycodon grandiflorus"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Platycodon_grandiflorum2.jpg/960px-Platycodon_grandiflorum2.jpg",
+      "alt": "Balloon Flower (Platycodon grandiflorus) — Platycodon grandiflorum2",
+      "caption": "Platycodon grandiflorum2"
+    },
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/b/bf/Doraji-cha.jpg",
+      "alt": "Balloon Flower (Platycodon grandiflorus) — Doraji-cha",
+      "caption": "Doraji-cha"
+    }
+  ],
+  "quickFacts": {
+    "Family": "Campanulaceae",
+    "Plant type": "Flowering perennial or annual herb",
+    "Native range": "East Asia (China, Korea",
+    "Genus": "Platycodon",
+    "Scientific name": "Platycodon grandiflorus",
+    "Known aliases": "Chinese bellflower"
+  },
+  "sections": [
+    {
+      "id": "introduction",
+      "heading": "Introduction",
+      "paragraphs": [
+        "Platycodon grandiflorus (from Ancient Greek πλατύς (platús), meaning \"flat\", and κώδων (kódon) meaning \"bell\") is a species of herbaceous flowering perennial plant of the family Campanulaceae, and the only member of the genus Platycodon. It is native to East Asia (China, Korea, Japan, and the Russian Far East). It is commonly known as balloon flower (referring to the balloon-shaped flower buds), Chinese bellflower, or platycodon."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "description",
+      "heading": "Botanical description",
+      "paragraphs": [
+        "Growing to 60 cm (24 in) tall by 30 cm (12 in) wide, it is an herbaceous perennial with dark green leaves and blue flowers in late summer. A notable feature of the plant is the flower bud, which swells like a balloon before fully opening. The five petals are fused together into a bell shape at the base, like its relatives, the campanulas."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "classification",
+      "heading": "Scientific classification",
+      "paragraphs": [
+        "Balloon Flower (Platycodon grandiflorus) belongs to the family Campanulaceae in the order Asterales. Its scientific classification is listed below."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "ecology",
+      "heading": "Ecology and reproduction",
+      "paragraphs": [
+        "Platycodon grandiflorus is a perennial plant which is commonly grown in mountains and fields. It is 40 to 100 centimeters (16 to 39 in) high and has thick roots, and white juice comes out when the stem is cut. Leaves are 5 to 12 centimeters (2.0 to 4.7 in) long, with narrow ends and teeth on the edges.",
+        "Flowers bloom purple or white in July and August, with one or several running upward at the end of the circle. The flower crown is divided into five branches in the shape of an open bell.",
+        "It lives throughout Japan, China, and eastern Siberia, including the Korean Peninsula."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Origins",
+        "buttonLabel": "Explore Evolution & Ecology of Balloon Flower",
+        "url": "https://shahjahankabir22459-ship-it.github.io/plantipedia-origin/",
+        "live": true,
+        "summary": "Pollination relationships, ecological niches, and the deep evolutionary story connecting Balloon Flower to early plant lineages."
+      }
+    },
+    {
+      "id": "uses",
+      "heading": "Uses and importance",
+      "paragraphs": [
+        "The extracts and purified platycoside compounds (saponins) from the roots of Platycodon grandiflorum may exhibit neuroprotective, antimicrobial, anti-inflammatory, anti-cancer, anti-allergy, improved insulin resistance, and cholesterol-lowering properties. Evidence for these potential effects was mainly observed in vitro, with the exception of cholesterol-lowering effects documented in vitro and in rats. The lack of efficacy and limited safety data in humans, however, necessitate further research."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Herbal & Uses",
+        "buttonLabel": "Full Uses & Ethnobotany article on Balloon Flower",
+        "url": "https://uses.plantipedia.org/species/balloon-flower",
+        "live": false,
+        "summary": "Cultural history, horticultural roles, documented traditional uses, and practical safety guidance for Balloon Flower."
+      }
+    },
+    {
+      "id": "cultivation",
+      "heading": "Cultivation and care",
+      "paragraphs": [
+        "This plant is hardy down to −40 °C (−40 °F), and can be cultivated in USDA zones 3A to 9b. It dies down completely in winter, reappearing in late spring and flowering in summer. However, plants are widely available from nurseries in full flower from April onwards.",
+        "Though the species has blue flowers, there are varieties with white, pink, and purple blooms. In Korea, white flowers are more common. This plant, together with its cultivars 'Apoyama group' and 'Mariesii', have gained the Royal Horticultural Society's Award of Garden Merit."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Grow",
+        "buttonLabel": "Full Cultivation & Care guide for Balloon Flower",
+        "url": "https://grow.plantipedia.org/species/balloon-flower",
+        "live": false,
+        "summary": "Detailed watering cadence, soil recipes, fertilizer schedules, pruning calendars, and propagation methods for Balloon Flower."
+      }
+    }
+  ],
+  "relatedSlugs": [
+    "rhododendron"
+  ]
+}

@@ -1,0 +1,172 @@
+{
+  "schemaVersion": "2.0",
+  "slug": "garlic",
+  "legacyId": 387,
+  "status": "published",
+  "inMyGarden": false,
+  "updatedAt": "2027-01-01",
+  "names": {
+    "common": "Garlic",
+    "scientific": "Allium sativum",
+    "synonyms": [
+      "roshun"
+    ]
+  },
+  "classification": {
+    "Kingdom": "Plantae",
+    "Clade": "Monocots",
+    "Order": "Asparagales",
+    "Family": "Amaryllidaceae",
+    "Genus": "Allium",
+    "Species": "Allium sativum"
+  },
+  "category": "Vegetable Plant",
+  "groups": [
+    "herbs-shrubs"
+  ],
+  "featured": false,
+  "summary": "Garlic (Allium sativum) is a species of bulbous flowering plants in the genus Allium. Its close relatives include the onion, shallot, leek, chives, Welsh onion, and Chinese onion.",
+  "theme": {
+    "accent": "#15803d",
+    "surface": "#eef9f1",
+    "ink": "#0b3d1e"
+  },
+  "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/A_garlic_clove_and_its_head.jpg/960px-A_garlic_clove_and_its_head.jpg",
+  "images": [
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/All_Garlic_Ail_Ajo.jpg/960px-All_Garlic_Ail_Ajo.jpg",
+      "alt": "Garlic (Allium sativum) — All Garlic Ail Ajo",
+      "caption": "All Garlic Ail Ajo"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/Allium_sativum._Restra_de_allos_de_Oroso-_Galiza.jpg/960px-Allium_sativum._Restra_de_allos_de_Oroso-_Galiza.jpg",
+      "alt": "Garlic (Allium sativum) — Allium sativum. Restra de allos de Oroso- Galiza",
+      "caption": "Allium sativum. Restra de allos de Oroso- Galiza"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Allium_sativum_003.JPG/960px-Allium_sativum_003.JPG",
+      "alt": "Garlic (Allium sativum) — Allium sativum 003",
+      "caption": "Allium sativum 003"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Blended_garlic_confit.jpg/960px-Blended_garlic_confit.jpg",
+      "alt": "Garlic (Allium sativum) — Blended garlic confit",
+      "caption": "Blended garlic confit"
+    }
+  ],
+  "quickFacts": {
+    "Family": "Amaryllidaceae",
+    "Plant type": "Cultivated vegetable plant",
+    "Native range": "Central Asia, northeastern Iran and the foothills of H",
+    "Genus": "Allium",
+    "Scientific name": "Allium sativum",
+    "Known aliases": "roshun"
+  },
+  "sections": [
+    {
+      "id": "introduction",
+      "heading": "Introduction",
+      "paragraphs": [
+        "Garlic (Allium sativum) is a species of bulbous flowering plants in the genus Allium. Its close relatives include the onion, shallot, leek, chives, Welsh onion, and Chinese onion. Garlic is native to Central Asia, northeastern Iran and the foothills of Himalayas. It has naturalized in many other parts of the world, including Mediterranean Europe and China. There are two subspecies and hundreds of varieties of garlic.",
+        "Garlic has been used for thousands of years as a seasoning, culinary ingredient, and traditional medical remedy. It was known in many ancient civilizations, including the Babylonians, Egyptians, Jews, Romans, and Chinese, and remains significant in many cuisines and folk treatments, especially across the Mediterranean and Asia. Sulfur compounds give garlic its pungent odor and flavor. There is little clinical evidence to indicate that consuming garlic affects health or reduces disease risk.",
+        "Garlic is cultivated in a variety of climates and countries; China was the largest producer in 2024, accounting for 73% of the world's supply."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "description",
+      "heading": "Botanical description",
+      "paragraphs": [
+        "Garlic is a perennial flowering plant that is native to Central Asia. It grows from a bulb, with a tall, erect flowering stem that reaches up to 1 m (3 ft). The leaf blade is flat, linear, solid, and approximately 1.25–2.5 cm (0.5–1.0 in) wide, with an acute apex.",
+        "The plant may produce pink to purple flowers from July to September in the Northern Hemisphere. The bulb has a strong odor and is typically made up of 10 to 20 cloves. The cloves close to the center are symmetrical, and those surrounding the center can be asymmetrical. Each clove is enclosed in an inner sheathing leaf surrounded by layers of outer sheathing leaves. If garlic is planted at the proper time and depth, it can be grown as far north as Alaska. It produces hermaphroditic flowers. It is pollinated by butterflies, moths, and other insects."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "classification",
+      "heading": "Scientific classification",
+      "paragraphs": [
+        "Garlic (Allium sativum) belongs to the family Amaryllidaceae in the order Asparagales. Its scientific classification is listed below.",
+        "Identification of the wild progenitor of common garlic is difficult due to the sterility of its many cultivars, which limits the ability to cross test with wild relatives. Genetically and morphologically, garlic is most similar to the wild species Allium longicuspis, which grows in central and southwestern Asia. However, because A. longicuspis is also mostly sterile, it is doubtful that it is the ancestor of A. sativum. Other candidates that have been suggested include A. tuncelianum, A. macrochaetum, and A. truncatum, all of which are native to the Middle East."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "ecology",
+      "heading": "Ecology and reproduction",
+      "paragraphs": [
+        "Garlic plants are usually hardy and not affected by many pests or diseases, however, a pest that damages its seeds are Delia platura, commonly known as seed corn maggots. Garlic plants are said to repel rabbits and moles. The California Department of Food and Agriculture conducts a certification program to assure freedom from nematode and white rot disease caused by Stromatinia cepivora, two pathogens that can both destroy a crop and remain in the soil indefinitely once introduced. Garlic may also suffer from pink root, a typically non-fatal disease that stunts the roots and turns them pink or red; or leek rust, which usually appears as bright orange spots. The larvae of the leek moth attack garlic by mining into the leaves or bulbs.",
+        "Botrytis neck and bulb rot is a disease of onion, garlic, leek and shallot. Botrytis allii and Botrytis aclada cause this disease in onion and Botrytis porri causes it in garlic. According to the University of California,Initial symptoms usually begin at the neck, where affected tissue softens, becomes water-soaked, and turns brown. In a humid atmosphere, a gray and feltlike growth (where spores are produced) appears on rotting scales, and mycelia may develop between scales. Dark-brown-to-black sclerotia (the resting bodies of the pathogen) may eventually develop in the neck or between scales."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Origins",
+        "buttonLabel": "Explore Evolution & Ecology of Garlic",
+        "url": "https://shahjahankabir22459-ship-it.github.io/plantipedia-origin/",
+        "live": true,
+        "summary": "Pollination relationships, ecological niches, and the deep evolutionary story connecting Garlic to early plant lineages."
+      }
+    },
+    {
+      "id": "uses",
+      "heading": "Uses and importance",
+      "paragraphs": [
+        "Fresh or crushed garlic yields the sulfur-containing compounds allicin, ajoene, diallyl polysulfides, vinyldithiins, and S-allylcysteine, as well as enzymes, saponins, flavonoids, and Maillard reaction products when cooked, which are not sulfur-containing compounds.",
+        "The phytochemicals responsible for the sharp flavor of garlic are produced when the plant's cells are damaged. When a cell is broken by chopping, chewing, or crushing, enzymes stored in cell vacuoles trigger the breakdown of several sulfur-containing compounds stored in the cell fluids (cytosol). The resultant compounds are responsible for the sharp or hot taste and strong smell of garlic. Some of the compounds are unstable and continue to react over time."
+      ],
+      "bullets": [
+        "Among alliums, garlic has by far the highest concentrations of initial reaction products, making garlic much more potent than onion, shallot, or leeks.",
+        "Although many humans enjoy the taste of garlic, these compounds are believed to have evolved as a defensive mechanism, deterring animals such as birds, insects, and worms from eating the plant.",
+        "Numerous sulfur compounds contribute to the smell and taste of garlic.",
+        "Allicin has been found to be the compound most responsible for the \"hot\" sensation of raw garlic.",
+        "This chemical opens thermo-transient receptor potential channels that are responsible for the burning sense of heat in foods."
+      ],
+      "topicLink": {
+        "siteName": "Herbal & Uses",
+        "buttonLabel": "Full Uses & Ethnobotany article on Garlic",
+        "url": "https://uses.plantipedia.org/species/garlic",
+        "live": false,
+        "summary": "Cultural history, horticultural roles, documented traditional uses, and practical safety guidance for Garlic."
+      }
+    },
+    {
+      "id": "cultivation",
+      "heading": "Cultivation and care",
+      "paragraphs": [
+        "Garlic is easy to cultivate and may grow year-round in mild climates. While sexual propagation of garlic is possible, nearly all of the garlic in cultivation is propagated asexually by planting individual cloves in the ground.",
+        "In colder climates, cloves are best planted about six weeks before the soil freezes. The goal is to have the bulbs produce only roots and no shoots above the ground."
+      ],
+      "bullets": [
+        "Garlic plants can be grown closely together, leaving enough space for the bulbs to mature, and are easily grown in containers of sufficient depth.",
+        "Garlic does well in loose, dry, well-drained soils in sunny locations, and is hardy throughout USDA climate zones 4–9.",
+        "When selecting garlic for planting, it is important to pick large bulbs from which to separate cloves.",
+        "Large cloves, along with proper spacing in the planting bed, will also increase bulb size.",
+        "Garlic plants prefer to grow in a soil with a high organic material content, but are capable of growing in a wide range of soil conditions and pH levels."
+      ],
+      "topicLink": {
+        "siteName": "Plantipedia Grow",
+        "buttonLabel": "Full Cultivation & Care guide for Garlic",
+        "url": "https://grow.plantipedia.org/species/garlic",
+        "live": false,
+        "summary": "Detailed watering cadence, soil recipes, fertilizer schedules, pruning calendars, and propagation methods for Garlic."
+      }
+    },
+    {
+      "id": "facts",
+      "heading": "Interesting facts",
+      "paragraphs": [],
+      "bullets": [
+        "There are two subspecies of A. sativum, ten major groups of varieties, and hundreds of varieties, or cultivars.",
+        "A. sativum var. ophioscorodon (Link) Döll, called Ophioscorodon or hardneck garlic, includes porcelain garlics, rocambole garlic, and purple stripe garlics.",
+        "It is sometimes considered to be a separate species, Allium ophioscorodon G.Don.",
+        "A. sativum var. sativum, or softneck garlic, includes artichoke garlic, silverskin garlic, and creole garlic.",
+        "There are at least 120 cultivars originating from Central Asia, making it the main center of garlic biodiversity."
+      ]
+    }
+  ],
+  "relatedSlugs": [
+    "artichoke",
+    "beetroot",
+    "caraway"
+  ]
+}

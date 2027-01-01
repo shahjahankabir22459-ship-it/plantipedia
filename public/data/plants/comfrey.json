@@ -1,0 +1,143 @@
+{
+  "schemaVersion": "2.0",
+  "slug": "comfrey",
+  "legacyId": 378,
+  "status": "published",
+  "inMyGarden": false,
+  "updatedAt": "2027-01-01",
+  "names": {
+    "common": "Comfrey",
+    "scientific": "Symphytum officinale",
+    "synonyms": [
+      "common comfrey",
+      "knitbone"
+    ]
+  },
+  "classification": {
+    "Kingdom": "Plantae",
+    "Clade": "Eudicots",
+    "Order": "Boraginales",
+    "Family": "Boraginaceae",
+    "Genus": "Symphytum",
+    "Species": "Symphytum officinale"
+  },
+  "category": "Medicinal Herb",
+  "groups": [
+    "herbs-shrubs"
+  ],
+  "featured": false,
+  "summary": "Symphytum officinale is a perennial flowering plant in the family Boraginaceae. Along with 34 other species of Symphytum, it is known as comfrey (from the Latin confervere to 'heal' or literally to 'boil together', referring to uses in ancient traditional medicine).",
+  "theme": {
+    "accent": "#15803d",
+    "surface": "#eef9f1",
+    "ink": "#0b3d1e"
+  },
+  "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Symphytum_officinale_2_RF.jpg/960px-Symphytum_officinale_2_RF.jpg",
+  "images": [
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/0/0b/Russian_comfrey_close_800.jpg",
+      "alt": "Comfrey (Symphytum officinale) — Russian comfrey close 800",
+      "caption": "Russian comfrey close 800"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Symphytum_officinale_01.jpg/960px-Symphytum_officinale_01.jpg",
+      "alt": "Comfrey (Symphytum officinale) — Symphytum officinale",
+      "caption": "Symphytum officinale"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Symphytum_uplandicum_x_Bocking_14.jpg/960px-Symphytum_uplandicum_x_Bocking_14.jpg",
+      "alt": "Comfrey (Symphytum officinale) — Symphytum uplandicum x Bocking",
+      "caption": "Symphytum uplandicum x Bocking"
+    }
+  ],
+  "quickFacts": {
+    "Family": "Boraginaceae",
+    "Plant type": "Medicinal herb",
+    "Native range": "Europe, growing in damp",
+    "Genus": "Symphytum",
+    "Scientific name": "Symphytum officinale",
+    "Known aliases": "common comfrey, knitbone"
+  },
+  "sections": [
+    {
+      "id": "introduction",
+      "heading": "Introduction",
+      "paragraphs": [
+        "Symphytum officinale is a perennial flowering plant in the family Boraginaceae. Along with 34 other species of Symphytum, it is known as comfrey (from the Latin confervere to 'heal' or literally to 'boil together', referring to uses in ancient traditional medicine). Internal or long-term topical use of comfrey is discouraged due to its strong potential to cause liver toxicity.",
+        "To differentiate it from other members of the genus Symphytum, this species is known as common comfrey or true comfrey. Other English names include boneset, knitbone, consound, and slippery-root.",
+        "It is native to Europe, growing in damp, grassy places. It is found throughout Ireland and Britain on river banks and ditches. It occurs in North America as an introduced species and weed. The flowers are mostly visited by bumblebees."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "description",
+      "heading": "Botanical description",
+      "paragraphs": [
+        "The plant can grow 0.3–1.5 metres (1–5 ft) tall with branched, strongly winged stems. The root system has a pronounced taproot, reaching up to 1.8 m deep. The internally white roots are covered with black bark. Above ground the plant is covered in long, downward-pointing, tapering hairs that are bristly on the stems and softer on the leaves. Along the erect stems grow large simple, mostly stalked leaves in an alternate pattern. They are oval-lanceolate and 4 to 25 centimetres (1+1⁄2 to 10 in) long. In the upper parts they are narrower, without stalks, and with margins that extend down the stems. The chromosome count is 2n = 24, 26, 36, 40, 48 or 54.",
+        "The plant flowers from May to June with forked cymes that are initially coiled and later open out. They bear two rows of hermaphrodite flowers on nodding stalks that are 2 to 6 millimetres (1⁄16 to 1⁄4 in) long. The small flowers measure 8–20 mm (1⁄4–3⁄4 in) in length and 12 to 18 mm across the corolla. The flowers are radially symmetrical with five equal petals that are fused into a tubular or narrowly bell-shaped corolla with pointed, recurved teeth that are 2 mm long. Petals come in mainly two colours – typically cream to yellow or pink to purplish."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "classification",
+      "heading": "Scientific classification",
+      "paragraphs": [
+        "Comfrey (Symphytum officinale) belongs to the family Boraginaceae in the order Boraginales. Its scientific classification is listed below.",
+        "The latin name epithet officinale refers to its use for medicinal preparations. The official first formal scientific species description appeared in 1753 in Species Plantarum by Carl Linnaeus, Tomus I, page 136."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "habitat",
+      "heading": "Habitat and distribution",
+      "paragraphs": [
+        "Comfrey is found in moist grasslands or along riverbanks and ditches in western Asia, Europe, and North America. It is a perennial herb that is cold hardy down to −35 °C (−31 °F) and drought tolerant."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Atlas",
+        "buttonLabel": "Full Habitat & Distribution guide for Comfrey",
+        "url": "https://atlas.plantipedia.org/species/comfrey",
+        "live": false,
+        "summary": "Native range maps, climate suitability zones, soil ecology, and global distribution history for Comfrey."
+      }
+    },
+    {
+      "id": "uses",
+      "heading": "Uses and importance",
+      "paragraphs": [
+        "Comfrey is mildly toxic. Like most Boraginaceae, it contains pyrrolizidine alkaloids which are toxic compounds readily absorbed via the stomach or skin, and have potential to increase the risk of fatal liver toxicity. In 2001, the US Food and Drug Administration and Federal Trade Commission banned the sale of comfrey products for internal use and use on open wounds due to its potential toxicities. A 2018 review on pyrrolizidine alkaloids present in comfrey indicated widespread potential toxicity to humans and livestock, and the opportunity for drug development from these compounds.",
+        "Despite its toxicity, the leaves and shoots have been considered edible, even raw; the stalks are said to be best collected prior to flowering and blanched prior to steaming; the leaves may also be used in tea."
+      ],
+      "bullets": [
+        "In folklore, Symphytum officinale roots were used in traditional medicine internally (as a herbal tea or tincture) or externally (as ointment, compresses, or alcoholic extract) for treatment of various disorders.",
+        "John Gerard, an English herbalist (1545–1612), mentions \"the slimie substance of the roote made in a possett of ale\" would help back pains.",
+        "Poultices may be used with the intent to heal broken bones, giving it the name \"knitbone\".",
+        "For such topical uses, comfrey can be infused in oil to then be mixed into ointments or balms.",
+        "In 2004, a double-blind, randomized study of patients suffering from acute ankle sprains found that comfrey's anti-inflammatory and analgesic properties to be highly effective, in addition to its tissue regenerating abilities."
+      ],
+      "topicLink": {
+        "siteName": "Herbal & Uses",
+        "buttonLabel": "Full Uses & Ethnobotany article on Comfrey",
+        "url": "https://uses.plantipedia.org/species/comfrey",
+        "live": false,
+        "summary": "Cultural history, horticultural roles, documented traditional uses, and practical safety guidance for Comfrey."
+      }
+    },
+    {
+      "id": "facts",
+      "heading": "Interesting facts",
+      "paragraphs": [],
+      "bullets": [
+        "Over centuries, comfrey was cultivated in Asia, and Europe including the United Kingdom as a vegetable and herbal medicine.",
+        "Its early common names, knitbone or boneset, reflect its historical use by poultices of leaves and roots to treat sprains, bruises or bone fractures.",
+        "The roots were mashed then packed around a broken limb, and once dried they formed a hardened 'plaster cast'."
+      ]
+    }
+  ],
+  "relatedSlugs": [
+    "licorice",
+    "okra",
+    "pumpkin"
+  ]
+}

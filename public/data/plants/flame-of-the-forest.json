@@ -1,0 +1,132 @@
+{
+  "schemaVersion": "2.0",
+  "slug": "flame-of-the-forest",
+  "legacyId": 151,
+  "status": "published",
+  "inMyGarden": false,
+  "updatedAt": "2027-01-01",
+  "names": {
+    "common": "Flame of the Forest",
+    "scientific": "Butea monosperma",
+    "synonyms": [
+      "palash",
+      "bastard teak"
+    ]
+  },
+  "classification": {
+    "Kingdom": "Plantae",
+    "Clade": "Eudicots",
+    "Order": "Fabales",
+    "Family": "Fabaceae",
+    "Genus": "Butea",
+    "Species": "Butea monosperma"
+  },
+  "category": "Flowering Tree",
+  "groups": [
+    "flowering-plants",
+    "trees-palms"
+  ],
+  "featured": false,
+  "summary": "Butea monosperma is a species of Butea native to tropical and sub-tropical parts of South Asia and Southeast Asia. It is also known as flame of the forest, Bengal kino, dhak, palash, and bastard teak.",
+  "theme": {
+    "accent": "#be123c",
+    "surface": "#fff1f3",
+    "ink": "#59081d"
+  },
+  "heroImage": "https://upload.wikimedia.org/wikipedia/commons/0/0d/Bankh_prepared_from_Butea_roots.jpg",
+  "images": [
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Butea_monosperma-_flower_and_buds_11.JPG/960px-Butea_monosperma-_flower_and_buds_11.JPG",
+      "alt": "Flame of the Forest (Butea monosperma) — Butea monosperma- flower and buds",
+      "caption": "Butea monosperma- flower and buds"
+    },
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/b/b1/Butea_monosperma_%28Dhak%29_fruits_at_Canopy_W2_IMG_7498.jpg",
+      "alt": "Flame of the Forest (Butea monosperma) — Butea monosperma (Dhak) fruits at Canopy W2",
+      "caption": "Butea monosperma (Dhak) fruits at Canopy W2"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Butea_monosperma_buds_coming_out_of_trunk.jpg/960px-Butea_monosperma_buds_coming_out_of_trunk.jpg",
+      "alt": "Flame of the Forest (Butea monosperma) — Butea monosperma buds coming out of trunk",
+      "caption": "Butea monosperma buds coming out of trunk"
+    },
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/a/a7/Butea_monosperma_young_leaves_W_IMG_7645.jpg",
+      "alt": "Flame of the Forest (Butea monosperma) — Butea monosperma young leaves W",
+      "caption": "Butea monosperma young leaves W"
+    }
+  ],
+  "quickFacts": {
+    "Family": "Fabaceae",
+    "Plant type": "Flowering tree",
+    "Native range": "Tropical and sub-tropical parts of South Asia and Southeast Asia",
+    "Genus": "Butea",
+    "Scientific name": "Butea monosperma",
+    "Known aliases": "palash, bastard teak"
+  },
+  "sections": [
+    {
+      "id": "introduction",
+      "heading": "Introduction",
+      "paragraphs": [
+        "Butea monosperma is a species of Butea native to tropical and sub-tropical parts of South Asia and Southeast Asia. It is also known as flame of the forest, Bengal kino, dhak, palash, and bastard teak. Revered as sacred by Hindus, it is prized for producing an abundance of vivid blooms, and it is also cultivated elsewhere as an ornamental.",
+        "Bangladesh, India, Nepal, Pakistan, Sri Lanka, Myanmar, Thailand, Laos, Cambodia, Vietnam, Malaysia, and western Indonesia."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "description",
+      "heading": "Botanical description",
+      "paragraphs": [
+        "Butea monosperma is a small-sized dry-season deciduous tree, growing to 15 m (49 ft) tall. It is slow-growing: young trees have a growth rate of a few feet per year. The leaves are pinnate, with an 8–16 cm (3.1–6.3 in) petiole and three leaflets. Each leaflet is 10–20 cm (3.9–7.9 in) long. The flowers are 2.5 cm (0.98 in) long, bright orange-red, and produced in racemes up to 15 cm (5.9 in) long. The fruit is a pod 15–20 cm (5.9–7.9 in) long and 4–5 cm (1.6–2.0 in) broad.",
+        "The flowers frequently have a spectacular bloom sometime from February to April, although the trees do not flower every year. Each flower features five petals, two wings, and a keel that resembles the curled beak of a parrot. If the winter season is too cold, too dry, or too rainy, trees may not blossom."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "classification",
+      "heading": "Scientific classification",
+      "paragraphs": [
+        "Flame of the Forest (Butea monosperma) belongs to the family Fabaceae in the order Fabales. Its scientific classification is listed below."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "uses",
+      "heading": "Uses and importance",
+      "paragraphs": [
+        "The plant is used to make timber, resin, fodder, and dye. The wood is dirty white and soft. Being durable under water, it is used for well curbs and water scoops. Spoons and ladles made of its wood are used in various Hindu rituals to pour ghee into the fire. Good charcoal can be obtained from it. Farmers typically plant trees on field bunds and use them to reduce soil erosion. Young shoots are grazed by buffaloes as fodder. The leaves were once used to serve food where plastic plates would be used today.",
+        "Fixed oil in the seed and glucoside butrin of the flower sap are considered to be poisonous. Its consumption may cause dizziness, headache, and hypotension."
+      ],
+      "bullets": [
+        "In India, the tree serves as a crucial host for the lac bug (Laccifer lacca), which creates shellac.",
+        "It produces the most lac sticks per hectare of any lac tree.",
+        "The bark produces a crimson exudate that, when dried, hardens into a substance called \"Butea gum\" or \"Bengal kino\".",
+        "The gum is considered valuable by druggists because of its astringent qualities and by leather workers because of its tannin.",
+        "The flowers are used to prepare a traditional Holi colour called \"kesari\"."
+      ],
+      "topicLink": {
+        "siteName": "Herbal & Uses",
+        "buttonLabel": "Full Uses & Ethnobotany article on Flame of the Forest",
+        "url": "https://uses.plantipedia.org/species/flame-of-the-forest",
+        "live": false,
+        "summary": "Cultural history, horticultural roles, documented traditional uses, and practical safety guidance for Flame of the Forest."
+      }
+    },
+    {
+      "id": "facts",
+      "heading": "Interesting facts",
+      "paragraphs": [],
+      "bullets": [
+        "Historically, palash originated in Bihar and Jharkhand.",
+        "Dhak forests covered much of the Doaba area between the Ganges and the Yamuna rivers, but these were cleared for agriculture in the early 19th century as the English East India Company increased tax demands on the peasants.",
+        "The plant is known as palāśa in Sanskrit and is found in Sanskrit texts including the Rigveda and Yajur Veda.",
+        "The first sloka of the Sukla Yajurveda speaks about the Palasa tree.",
+        "The flame of the forest is mentioned in the description of the landscape of Punjab in Khushwant Singh's A History of the Sikhs Vol."
+      ]
+    }
+  ],
+  "relatedSlugs": [
+    "buttercup"
+  ]
+}

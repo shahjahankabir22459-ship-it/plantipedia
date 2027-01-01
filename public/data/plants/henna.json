@@ -1,0 +1,133 @@
+{
+  "schemaVersion": "2.0",
+  "slug": "henna",
+  "legacyId": 392,
+  "status": "published",
+  "inMyGarden": false,
+  "updatedAt": "2027-01-01",
+  "names": {
+    "common": "Henna",
+    "scientific": "Lawsonia inermis",
+    "synonyms": [
+      "mehendi",
+      "mignonette tree"
+    ]
+  },
+  "classification": {
+    "Kingdom": "Plantae",
+    "Clade": "Eudicots",
+    "Order": "Myrtales",
+    "Family": "Lythraceae",
+    "Genus": "Lawsonia",
+    "Species": "Lawsonia inermis"
+  },
+  "category": "Flowering Shrub",
+  "groups": [
+    "herbs-shrubs"
+  ],
+  "featured": false,
+  "summary": "Henna is a dye made from dried, powdered leaves of Lawsonia inermis (part of the Lythraceae family), used to produce reddish stains used in body art.",
+  "theme": {
+    "accent": "#15803d",
+    "surface": "#eef9f1",
+    "ink": "#0b3d1e"
+  },
+  "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Lawsonia_inermis_%283709419835%29.jpg/960px-Lawsonia_inermis_%283709419835%29.jpg",
+  "images": [
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Lawsonia_inermis_henna_Egyptian_privet_Vijayanrajapuram_01.jpg/960px-Lawsonia_inermis_henna_Egyptian_privet_Vijayanrajapuram_01.jpg",
+      "alt": "Henna (Lawsonia inermis) — Lawsonia inermis henna Egyptian privet Vijayanrajapuram",
+      "caption": "Lawsonia inermis henna Egyptian privet Vijayanrajapuram"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Lawsonia_inermis_henna_Egyptian_privet_Vijayanrajapuram_02.jpg/960px-Lawsonia_inermis_henna_Egyptian_privet_Vijayanrajapuram_02.jpg",
+      "alt": "Henna (Lawsonia inermis) — Lawsonia inermis henna Egyptian privet Vijayanrajapuram",
+      "caption": "Lawsonia inermis henna Egyptian privet Vijayanrajapuram"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Lawsonia_inermis_henna_Egyptian_privet_Vijayanrajapuram_05.jpg/960px-Lawsonia_inermis_henna_Egyptian_privet_Vijayanrajapuram_05.jpg",
+      "alt": "Henna (Lawsonia inermis) — Lawsonia inermis henna Egyptian privet Vijayanrajapuram",
+      "caption": "Lawsonia inermis henna Egyptian privet Vijayanrajapuram"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/Lawsonia_inermis_henna_Egyptian_privet_Vijayanrajapuram_07.jpg/960px-Lawsonia_inermis_henna_Egyptian_privet_Vijayanrajapuram_07.jpg",
+      "alt": "Henna (Lawsonia inermis) — Lawsonia inermis henna Egyptian privet Vijayanrajapuram",
+      "caption": "Lawsonia inermis henna Egyptian privet Vijayanrajapuram"
+    }
+  ],
+  "quickFacts": {
+    "Family": "Lythraceae",
+    "Plant type": "Flowering shrub",
+    "Native range": "North Africa and the Middle East",
+    "Genus": "Lawsonia",
+    "Scientific name": "Lawsonia inermis",
+    "Known aliases": "mehendi, mignonette tree"
+  },
+  "sections": [
+    {
+      "id": "introduction",
+      "heading": "Introduction",
+      "paragraphs": [
+        "Henna is a dye made from dried, powdered leaves of Lawsonia inermis (part of the Lythraceae family), used to produce reddish stains used in body art. It originates in North Africa and the Middle East, and has been used since at least antiquity across the region, including in ancient Egypt, as well as in ancient Mesopotamia and broader pre-Islamic Arabian cultures, as a hair and body dye, notably in the temporary body art of mehndi (or “henna tattoo”) resulting from the staining of the skin using dyes from the henna plant.",
+        "Henna has been used in ancient Egypt, ancient Near East and the Indian subcontinent to dye skin, hair, and fingernails; as well as fabrics including silk, wool, and leather. Historically, henna originates from North Africa, particularly ancient Egypt and the Maghreb (including present-day Morocco, Algeria, and Tunisia), as well as from the Middle East, including the Arabian Peninsula and West Asia. From these regions, its use gradually spread to Carthage and other parts of West Africa, Central Africa, the Horn of Africa, and later to the Indian subcontinent, as well as Eastern Europe; particularly in the Balkan, North Caucasian, Crimean, and Volga regions among Turkic, Slavic, Vlach, Albanian, and Kavkaz peoples.",
+        "The name henna is used in other skin and hair dyes, such as black henna and neutral henna, neither of which is derived from the henna plant."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "description",
+      "heading": "Botanical description",
+      "paragraphs": [
+        "Henna has been used in ancient Egypt, ancient Near East and the Indian subcontinent to dye skin, hair, and fingernails; as well as fabrics including silk, wool, and leather. Historically, henna originates from North Africa, particularly ancient Egypt and the Maghreb (including present-day Morocco, Algeria, and Tunisia), as well as from the Middle East, including the Arabian Peninsula and West Asia. From these regions, its use gradually spread to Carthage and other parts of West Africa, Central Africa, the Horn of Africa, and later to the Indian subcontinent, as well as Eastern Europe; particularly in the Balkan, North Caucasian, Crimean, and Volga regions among Turkic, Slavic, Vlach, Albanian, and Kavkaz peoples."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "classification",
+      "heading": "Scientific classification",
+      "paragraphs": [
+        "Henna (Lawsonia inermis) belongs to the family Lythraceae in the order Myrtales. Its scientific classification is listed below."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "uses",
+      "heading": "Uses and importance",
+      "paragraphs": [
+        "Commercially packaged henna, intended for use as a cosmetic hair dye, originated in ancient Egypt and the ancient Near East and is now popular in many countries in South Asia, Europe, Australia, and North America. The color that results from dyeing with henna depends on the original color of the hair, as well as the quality of the henna, and can range from orange to auburn to burgundy. Henna can be mixed with other natural hair dyes, including Cassia obovata for lighter shades of red or even blond and indigo to achieve brown and black shades. Some products sold as \"henna\" include these other natural dyes.",
+        "The dried henna is mixed with water and in some cases other additives and left out for a couple of hours up to a day. This releases the lawsone molecules from the plant and makes it possible to dye hair with it. The preparation is very similar to paste for body art."
+      ],
+      "bullets": [
+        "The paste is then applied to the hair and left in place for at least a couple of hours.",
+        "It is common to wrap the hair during this time to keep the paste wet, as it will be very difficult to rinse when dry.",
+        "After application, the stain will get darker during the first week.",
+        "The color will be permanent if the henna was applied correctly.",
+        "Apart from its use as a hair dye, henna has recently been used as a temporary substitute for an eyebrow pencil or even as eyebrow embroidery."
+      ],
+      "topicLink": {
+        "siteName": "Herbal & Uses",
+        "buttonLabel": "Full Uses & Ethnobotany article on Henna",
+        "url": "https://uses.plantipedia.org/species/henna",
+        "live": false,
+        "summary": "Cultural history, horticultural roles, documented traditional uses, and practical safety guidance for Henna."
+      }
+    },
+    {
+      "id": "facts",
+      "heading": "Interesting facts",
+      "paragraphs": [],
+      "bullets": [
+        "The word henna comes from the Arabic حِنَّاء.",
+        "The origins of the initial human uses of henna are uncertain; however, there are records that the plant was marketed in Babylonia, and was used in Ancient Egypt on some mummies to dye their hair, skin, nails, or funeral wrappings.",
+        "It arrived in the Maghreb region during the Punic civilization through Phoenician Diasporas where it was used as a beautification tool.",
+        "Pliny the Elder wrote about its use in the Roman Empire as a medicine, a perfume, and a dye.",
+        "In Ancient Egypt, Ahmose-Henuttamehu (17th Dynasty, 1574 BCE) was probably a daughter of Seqenenre Tao and Ahmose Inhapy."
+      ]
+    }
+  ],
+  "relatedSlugs": [
+    "angelica",
+    "basil",
+    "brahmi"
+  ]
+}

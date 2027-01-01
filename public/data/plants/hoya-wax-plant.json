@@ -1,0 +1,132 @@
+{
+  "schemaVersion": "2.0",
+  "slug": "hoya-wax-plant",
+  "legacyId": 480,
+  "status": "published",
+  "inMyGarden": false,
+  "updatedAt": "2027-01-01",
+  "names": {
+    "common": "Hoya Wax Plant",
+    "scientific": "Hoya carnosa",
+    "synonyms": [
+      "porcelain flower"
+    ]
+  },
+  "classification": {
+    "Kingdom": "Plantae",
+    "Clade": "Eudicots",
+    "Order": "Gentianales",
+    "Family": "Apocynaceae",
+    "Genus": "Hoya",
+    "Species": "Hoya carnosa"
+  },
+  "category": "Flowering Climber",
+  "groups": [
+    "indoor-climbers",
+    "flowering-plants"
+  ],
+  "featured": false,
+  "summary": "Hoya carnosa, the porcelain flower or wax plant, is a species of flowering plant in the family Apocynaceae, native to East Asia. It is a common house plant grown for its attractive waxy foliage, and sweetly scented flowers.",
+  "theme": {
+    "accent": "#0f766e",
+    "surface": "#effaf8",
+    "ink": "#073c38"
+  },
+  "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Hoya_FR_2013.jpg/960px-Hoya_FR_2013.jpg",
+  "images": [
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/7/72/Hoya_carnosa.jpg",
+      "alt": "Hoya Wax Plant (Hoya carnosa) — Hoya carnosa",
+      "caption": "Hoya carnosa"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Hoya_carnosa0.jpg/960px-Hoya_carnosa0.jpg",
+      "alt": "Hoya Wax Plant (Hoya carnosa) — Hoya carnosa0",
+      "caption": "Hoya carnosa0"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Hoya_carnosa1HUNDA.jpg/960px-Hoya_carnosa1HUNDA.jpg",
+      "alt": "Hoya Wax Plant (Hoya carnosa) — Hoya carnosa1HUNDA",
+      "caption": "Hoya carnosa1HUNDA"
+    },
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/3/3a/Hoya_carnosa_inflorescence_ies.jpg",
+      "alt": "Hoya Wax Plant (Hoya carnosa) — Hoya carnosa inflorescence ies",
+      "caption": "Hoya carnosa inflorescence ies"
+    }
+  ],
+  "quickFacts": {
+    "Family": "Apocynaceae",
+    "Plant type": "Flowering climbing vine",
+    "Native range": "Southern China (",
+    "Genus": "Hoya",
+    "Scientific name": "Hoya carnosa",
+    "Known aliases": "porcelain flower"
+  },
+  "sections": [
+    {
+      "id": "introduction",
+      "heading": "Introduction",
+      "paragraphs": [
+        "Hoya carnosa, the porcelain flower or wax plant, is a species of flowering plant in the family Apocynaceae, native to East Asia. It is a common house plant grown for its attractive waxy foliage, and sweetly scented flowers. It is grown well in pots and hanging baskets.",
+        "Hoya carnosa has been in cultivation for more than 200 years and has given rise to many cultivars that vary in foliage form or flower color. In cultivation in the UK it has gained the Royal Horticultural Society's Award of Garden Merit."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "description",
+      "heading": "Botanical description",
+      "paragraphs": [
+        "Hoya carnosa makes faintly succulent shoots with smooth, pale gray, and bare surfaces that twine and climb. The perennial leaves are wide oval to longitudinal oval or heart-shaped. They are slightly succulent, fleshy with a waxy glossy surface, 3–5 centimetres (1.2–2.0 in) wide and 3.5–13 centimetres (1.4–5.1 in) long, with a petiole of about 1–1.5 centimetres (0.39–0.59 in). The spindle-shaped fruits measure 6 to 10 × 0.5 to 1.5 cm.",
+        "The inflorescence is made up of numerous flowers, hanging or more upright, which are grouped in an umbel. The flowers are typically light pink, but may vary from near-white to dark pink; they are star-shaped, and are borne in clusters. The thick flower corollas look as if made from porcelaine or from wax, leading to the plant's common names. The surface of the flowers is covered in tiny hairs giving them a fuzzy sheen. They are heavily scented and may produce excess nectar that drips from the flowers. A single flower (corolla) has a diameter of 1.5 to 2 cm.",
+        "Like most species of Hoya, H. carnosa flowers grow from specialised perennial peduncles; sometimes these structures are referred to as spurs. These appear from the axils of the leaves and stem; flowers may not be produced when the spurs first appear, but in time buds emerge from their tips. New flowers are produced on these same spurs every year, so they should not be removed.",
+        "The plant flowers from spring to late summer, it can produce umbels of 10 to 50 small star-shaped flowers that mature gradually (2 to 3 weeks) on the same peduncle. The scent is nocturnal with a pheromonal tendency."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "classification",
+      "heading": "Scientific classification",
+      "paragraphs": [
+        "Hoya Wax Plant (Hoya carnosa) belongs to the family Apocynaceae in the order Gentianales. Its scientific classification is listed below."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "habitat",
+      "heading": "Habitat and distribution",
+      "paragraphs": [
+        "Hoya carnosa is native to southern China (including Hainan), Taiwan, Laos and Japan (including the Ryukyu Islands)."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Atlas",
+        "buttonLabel": "Full Habitat & Distribution guide for Hoya Wax Plant",
+        "url": "https://atlas.plantipedia.org/species/hoya-wax-plant",
+        "live": false,
+        "summary": "Native range maps, climate suitability zones, soil ecology, and global distribution history for Hoya Wax Plant."
+      }
+    },
+    {
+      "id": "cultivation",
+      "heading": "Cultivation and care",
+      "paragraphs": [
+        "Hoya carnosa prefers indirect bright light, but will tolerate much less. Though it will tolerate low temperatures (but not freezing), the optimal temperature is 60–85 °F (16–29 °C). It can be propagated by air layering or by stem cuttings. It benefits from an open potting medium that allows some air to get to the roots. Typical mixes include large-grade drainage material such as perlite, pumice, or ceramic balls. The plants should be fed regularly with a fertilizer suitable for epiphytic plants.",
+        "There is a persistent piece of belief that hoyas prefer to be pot-bound (kept in a small pot). It is said that this will hasten flowering."
+      ],
+      "bullets": [
+        "Studies at the University of Georgia, published in 2009, have shown H. carnosa to be an excellent remover of pollutants in the indoor environment."
+      ],
+      "topicLink": {
+        "siteName": "Plantipedia Grow",
+        "buttonLabel": "Full Cultivation & Care guide for Hoya Wax Plant",
+        "url": "https://grow.plantipedia.org/species/hoya-wax-plant",
+        "live": false,
+        "summary": "Detailed watering cadence, soil recipes, fertilizer schedules, pruning calendars, and propagation methods for Hoya Wax Plant."
+      }
+    }
+  ],
+  "relatedSlugs": [
+    "swedish-ivy"
+  ]
+}

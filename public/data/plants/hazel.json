@@ -1,0 +1,137 @@
+{
+  "schemaVersion": "2.0",
+  "slug": "hazel",
+  "legacyId": 317,
+  "status": "published",
+  "inMyGarden": false,
+  "updatedAt": "2027-01-01",
+  "names": {
+    "common": "Hazel",
+    "scientific": "Corylus maxima",
+    "synonyms": [
+      "giant filbert"
+    ]
+  },
+  "classification": {
+    "Kingdom": "Plantae",
+    "Clade": "Eudicots",
+    "Order": "Fagales",
+    "Family": "Betulaceae",
+    "Genus": "Corylus",
+    "Species": "Corylus maxima"
+  },
+  "category": "Tree",
+  "groups": [
+    "trees-palms"
+  ],
+  "featured": false,
+  "summary": "Hazels are plants of the genus Corylus of deciduous trees and large shrubs native to the temperate Northern Hemisphere.",
+  "theme": {
+    "accent": "#166534",
+    "surface": "#edf7f0",
+    "ink": "#0c3b1e"
+  },
+  "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/Corylus_maxima_%27Purpurea%27.jpg/960px-Corylus_maxima_%27Purpurea%27.jpg",
+  "images": [
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/%28ms%29_Corylus_colurna_6.jpg/960px-%28ms%29_Corylus_colurna_6.jpg",
+      "alt": "Hazel (Corylus maxima) — (ms) Corylus colurna",
+      "caption": "(ms) Corylus colurna"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Catkins_Corylus_avellana-Mont_Bart-5124~2015_12_26.JPG/960px-Catkins_Corylus_avellana-Mont_Bart-5124~2015_12_26.JPG",
+      "alt": "Hazel (Corylus maxima) — Catkins Corylus avellana-Mont Bart-5124~2015 12",
+      "caption": "Catkins Corylus avellana-Mont Bart-5124~2015 12"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Corylus_avellana_0001.JPG/960px-Corylus_avellana_0001.JPG",
+      "alt": "Hazel (Corylus maxima) — Corylus avellana 0001",
+      "caption": "Corylus avellana 0001"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Haselnuss_Corylus_avellana_%2815%29.jpg/960px-Haselnuss_Corylus_avellana_%2815%29.jpg",
+      "alt": "Hazel (Corylus maxima) — Haselnuss Corylus avellana",
+      "caption": "Haselnuss Corylus avellana"
+    }
+  ],
+  "quickFacts": {
+    "Family": "Betulaceae",
+    "Plant type": "Woody tree",
+    "Native range": "Temperate Northern Hemisphere",
+    "Genus": "Corylus",
+    "Scientific name": "Corylus maxima",
+    "Known aliases": "giant filbert"
+  },
+  "sections": [
+    {
+      "id": "introduction",
+      "heading": "Introduction",
+      "paragraphs": [
+        "Hazels are plants of the genus Corylus of deciduous trees and large shrubs native to the temperate Northern Hemisphere. The genus is usually placed in the birch family, Betulaceae, though some botanists split the hazels (with the hornbeams and allied genera) into a separate family Corylaceae. The fruit of the hazel is the hazelnut; the trees are also grown as ornaments in hedges or gardens."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "classification",
+      "heading": "Scientific classification",
+      "paragraphs": [
+        "Hazel (Corylus maxima) belongs to the family Betulaceae in the order Fagales. Its scientific classification is listed below."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "ecology",
+      "heading": "Ecology and reproduction",
+      "paragraphs": [
+        "At least 21 species of fungus have a mutualistic relationship with hazel. Lactarius pyrogalus grows almost exclusively on hazel, and hazel is one of two kinds of host for the rare Hypocreopsis rhododendri. Several rare species of Graphidion lichen depend on hazel trees. In the UK, five species of moth are specialised to feed on hazel including Parornix devoniella. Animals which eat hazelnuts include red deer, dormouse and red squirrel.",
+        "Myzocallis coryli, a European species of aphid uses this genus exclusively as its host plant, and has caused major agricultural damage in Oregon to Hazel farms after its introduction to the United States."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Origins",
+        "buttonLabel": "Explore Evolution & Ecology of Hazel",
+        "url": "https://shahjahankabir22459-ship-it.github.io/plantipedia-origin/",
+        "live": true,
+        "summary": "Pollination relationships, ecological niches, and the deep evolutionary story connecting Hazel to early plant lineages."
+      }
+    },
+    {
+      "id": "uses",
+      "heading": "Uses and importance",
+      "paragraphs": [
+        "Hazels have many uses and for this reason have been called the \"Swiss Army knife of plants\".",
+        "The nuts of all hazels are edible. The common hazel is the species most extensively grown for its nuts, followed in importance by the filbert. Nuts are also harvested from the other species, but apart from the filbert, none is of significant commercial importance."
+      ],
+      "bullets": [
+        "Hazel is a traditional material used for making wattle, withy fencing, beanpoles, baskets, and the frames of coracle boats.",
+        "The tree can be coppiced, and regenerating shoots allow for harvests every few years.",
+        "There is a seven-year cycle (cut and grow) for hurdle (fence) making.",
+        "Hazels are used as food plants by the larvae of various species of Lepidoptera including Eriocrania chrysolepidella."
+      ],
+      "topicLink": {
+        "siteName": "Herbal & Uses",
+        "buttonLabel": "Full Uses & Ethnobotany article on Hazel",
+        "url": "https://uses.plantipedia.org/species/hazel",
+        "live": false,
+        "summary": "Cultural history, horticultural roles, documented traditional uses, and practical safety guidance for Hazel."
+      }
+    },
+    {
+      "id": "facts",
+      "heading": "Interesting facts",
+      "paragraphs": [],
+      "bullets": [
+        "The Celts believed hazelnuts gave one wisdom and inspiration.",
+        "There are numerous variations on an ancient tale that nine hazel trees grew around a sacred pool, dropping into the water nuts that were eaten by salmon (a fish sacred to Druids), which absorbed the wisdom.",
+        "A Druid teacher, in his bid to become omniscient, caught one of these special salmon and asked a student to cook the fish, but not to eat it.",
+        "While he was cooking it, a blister formed and the pupil used his thumb to burst it, which he naturally sucked to cool, thereby absorbing the fish's wisdom.",
+        "This boy was called Fionn Mac Cumhail (Fin McCool) and went on to become one of the most heroic leaders in Gaelic mythology."
+      ]
+    }
+  ],
+  "relatedSlugs": [
+    "yew",
+    "australian-pine",
+    "bismarck-palm"
+  ]
+}

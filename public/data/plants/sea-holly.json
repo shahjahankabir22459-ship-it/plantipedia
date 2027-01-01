@@ -1,0 +1,74 @@
+{
+  "schemaVersion": "2.0",
+  "slug": "sea-holly",
+  "legacyId": 201,
+  "status": "published",
+  "inMyGarden": false,
+  "updatedAt": "2027-01-01",
+  "names": {
+    "common": "Sea Holly",
+    "scientific": "Eryngium planum",
+    "synonyms": [
+      "blue eryngo",
+      "flat sea holly"
+    ]
+  },
+  "classification": {
+    "Kingdom": "Plantae",
+    "Clade": "Eudicots",
+    "Order": "Apiales",
+    "Family": "Apiaceae",
+    "Genus": "Eryngium",
+    "Species": "Eryngium planum"
+  },
+  "category": "Flowering Plant",
+  "groups": [
+    "flowering-plants"
+  ],
+  "featured": false,
+  "summary": "Eryngium planum, the blue eryngo or flat sea holly, is a species of flowering plant in the family Apiaceae, native to the area that includes central and southeastern Europe and Central Asia.",
+  "theme": {
+    "accent": "#be123c",
+    "surface": "#fff1f3",
+    "ink": "#59081d"
+  },
+  "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Eryngium_planum_bgiu.jpg/960px-Eryngium_planum_bgiu.jpg",
+  "images": [
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Eryngium_planum_2.jpg/960px-Eryngium_planum_2.jpg",
+      "alt": "Sea Holly (Eryngium planum) — Eryngium planum",
+      "caption": "Eryngium planum"
+    }
+  ],
+  "quickFacts": {
+    "Family": "Apiaceae",
+    "Plant type": "Flowering perennial or annual herb",
+    "Native range": "Area that includes central and southeastern Europe and Centra",
+    "Genus": "Eryngium",
+    "Scientific name": "Eryngium planum",
+    "Known aliases": "blue eryngo, flat sea holly"
+  },
+  "sections": [
+    {
+      "id": "introduction",
+      "heading": "Introduction",
+      "paragraphs": [
+        "Eryngium planum, the blue eryngo or flat sea holly, is a species of flowering plant in the family Apiaceae, native to the area that includes central and southeastern Europe and Central Asia. It is a thistle-like herbaceous perennial growing to 50 cm (20 in) with branched silvery-blue stems, and numerous small blue conical flowerheads surrounded by spiky bracts in summer."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "classification",
+      "heading": "Scientific classification",
+      "paragraphs": [
+        "Sea Holly (Eryngium planum) belongs to the family Apiaceae in the order Apiales. Its scientific classification is listed below."
+      ],
+      "bullets": []
+    }
+  ],
+  "relatedSlugs": [
+    "jasmine",
+    "lily",
+    "mallow"
+  ]
+}

@@ -1,0 +1,134 @@
+{
+  "schemaVersion": "2.0",
+  "slug": "anemone",
+  "legacyId": 114,
+  "status": "published",
+  "inMyGarden": false,
+  "updatedAt": "2027-01-01",
+  "names": {
+    "common": "Anemone",
+    "scientific": "Anemone coronaria",
+    "synonyms": [
+      "poppy anemone",
+      "Spanish marigold"
+    ]
+  },
+  "classification": {
+    "Kingdom": "Plantae",
+    "Clade": "Eudicots",
+    "Order": "Ranunculales",
+    "Family": "Ranunculaceae",
+    "Genus": "Anemone",
+    "Species": "Anemone coronaria"
+  },
+  "category": "Flowering Plant",
+  "groups": [
+    "flowering-plants"
+  ],
+  "featured": false,
+  "summary": "Anemone is a genus of flowering plants in the buttercup family Ranunculaceae. Plants of the genus are commonly called windflowers.",
+  "theme": {
+    "accent": "#be123c",
+    "surface": "#fff1f3",
+    "ink": "#59081d"
+  },
+  "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Anemone_%28Red_and_white%29.jpg/960px-Anemone_%28Red_and_white%29.jpg",
+  "images": [
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Anemone_coronaria_in_Troodos_Mountains%2C_Cyprus.jpg/960px-Anemone_coronaria_in_Troodos_Mountains%2C_Cyprus.jpg",
+      "alt": "Anemone (Anemone coronaria) — Anemone coronaria in Troodos Mountains, Cyprus",
+      "caption": "Anemone coronaria in Troodos Mountains, Cyprus"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Anemones5.jpg/960px-Anemones5.jpg",
+      "alt": "Anemone (Anemone coronaria) — Anemones5",
+      "caption": "Anemones5"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Blue-Anemone_coronaria.jpg/960px-Blue-Anemone_coronaria.jpg",
+      "alt": "Anemone (Anemone coronaria) — Blue-Anemone coronaria",
+      "caption": "Blue-Anemone coronaria"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Colorful-Anemone-coronaria-Zachi-Evenor.jpg/960px-Colorful-Anemone-coronaria-Zachi-Evenor.jpg",
+      "alt": "Anemone (Anemone coronaria) — Colorful-Anemone-coronaria-Zachi-Evenor",
+      "caption": "Colorful-Anemone-coronaria-Zachi-Evenor"
+    }
+  ],
+  "quickFacts": {
+    "Family": "Ranunculaceae",
+    "Plant type": "Flowering perennial or annual herb",
+    "Native range": "Temperate and subtropical regions of all continents except Au",
+    "Genus": "Anemone",
+    "Scientific name": "Anemone coronaria",
+    "Known aliases": "poppy anemone, Spanish marigold"
+  },
+  "sections": [
+    {
+      "id": "introduction",
+      "heading": "Introduction",
+      "paragraphs": [
+        "Anemone is a genus of flowering plants in the buttercup family Ranunculaceae. Plants of the genus are commonly called windflowers. They are native to the temperate and subtropical regions of all continents except Australia and Antarctica. The genus is closely related to several other genera including Anemonoides, Anemonastrum, Hepatica, and Pulsatilla. Some botanists include these genera within Anemone."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "description",
+      "heading": "Botanical description",
+      "paragraphs": [
+        "Anemone are perennials that have basal leaves with long leaf-stems that can be upright or prostrate. Leaves are simple or compound with lobed, parted, or undivided leaf blades. The leaf margins are toothed or entire.",
+        "Flowers with 4–27 sepals are produced singly, in cymes of 2–9 flowers, or in umbels, above a cluster of leaf- or sepal-like bracts. Sepals can be any color. The pistils have one ovule. The flowers have nectaries, but petals are missing in the majority of species.",
+        "The fruits are ovoid to obovoid shaped achenes that are collected together in a tight cluster, ending variously lengthened stalks, although many species have sessile clusters terminating the stems. The achenes are beaked and some species have feathery hairs attached to them."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "classification",
+      "heading": "Scientific classification",
+      "paragraphs": [
+        "Anemone (Anemone coronaria) belongs to the family Ranunculaceae in the order Ranunculales. Its scientific classification is listed below.",
+        "In 1753, Carl Linnaeus named the Anemone, which is situated in the tribe Anemoneae, subfamily Ranunculoideae, and the buttercup family Ranunculaceae."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "cultivation",
+      "heading": "Cultivation and care",
+      "paragraphs": [
+        "Anemone species are sometimes targeted by cutworms, the larvae of noctuid moths such as angle shades and heart and dart.",
+        "Some of the species are grown in gardens. Their popularity varies by species and region. In addition to certain straight species being available, hybrids and cultivars are available for certain species. Certain species, such as Anemone coronaria, are typically only available in hybrid form while others, such as Anemonoides blanda are nearly always sold in straight species form."
+      ],
+      "bullets": [
+        "Cultivated anemones are nearly always one of the following colors: bluish violet, white, pink, red, and hues in a range between violet and pink.",
+        "There are no truly blue anemones, despite the frequent use of the label \"blue\" in marketing to describe blue-violet flowers (flowers that are more violet than blue).",
+        "One species of anemone, Anemone ranunculoides, is unusual for its yellow flowers.",
+        "In horticultural terms there are three main groups:",
+        "spring-flowering species found in woodland and alpine meadows, often tuberous or rhizomatous; e.g. Anemonoides nemorosa, Anemonoides blanda"
+      ],
+      "topicLink": {
+        "siteName": "Plantipedia Grow",
+        "buttonLabel": "Full Cultivation & Care guide for Anemone",
+        "url": "https://grow.plantipedia.org/species/anemone",
+        "live": false,
+        "summary": "Detailed watering cadence, soil recipes, fertilizer schedules, pruning calendars, and propagation methods for Anemone."
+      }
+    },
+    {
+      "id": "facts",
+      "heading": "Interesting facts",
+      "paragraphs": [],
+      "bullets": [
+        "According to the Oxford English Dictionary, Greek ἀνεμώνη (anemōnē) means 'daughter of the wind', from ἄνεμος (ánemos, 'wind') + feminine patronymic suffix -ώνη (-ṓnē, so 'daughter of').",
+        "Nowadays, the common name windflower is used for the entire genus.",
+        "Ovid's Metamorphoses says that the plant was created by the goddess Aphrodite when she sprinkled nectar on the blood off the body of her lover Adonis gored to death, and that nectar turning the blood into a flower.",
+        "According to Ovid, the blood-red color of the anemone comes from Adonis' blood, while the name \"anemone\" refers to the frailty of the petals that can be easily blown away by the wind.",
+        "Some versions say the flower came from the mixing with Aphrodite's tears."
+      ]
+    }
+  ],
+  "relatedSlugs": [
+    "sunflower",
+    "trumpet-vine",
+    "wisteria"
+  ]
+}

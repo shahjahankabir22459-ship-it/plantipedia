@@ -1,0 +1,174 @@
+{
+  "schemaVersion": "2.0",
+  "slug": "wheat",
+  "legacyId": 432,
+  "status": "published",
+  "inMyGarden": false,
+  "updatedAt": "2027-01-01",
+  "names": {
+    "common": "Wheat",
+    "scientific": "Triticum aestivum",
+    "synonyms": [
+      "gom",
+      "bread wheat"
+    ]
+  },
+  "classification": {
+    "Kingdom": "Plantae",
+    "Clade": "Monocots",
+    "Order": "Poales",
+    "Family": "Poaceae",
+    "Genus": "Triticum",
+    "Species": "Triticum aestivum"
+  },
+  "category": "Grass",
+  "groups": [
+    "herbs-shrubs"
+  ],
+  "featured": false,
+  "summary": "Wheat is a group of wild and domesticated grasses of the genus Triticum. As cereals, they are cultivated for their grains, which are staple foods around the world.",
+  "theme": {
+    "accent": "#15803d",
+    "surface": "#eef9f1",
+    "ink": "#0b3d1e"
+  },
+  "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/A_field_of_wheat.JPG/960px-A_field_of_wheat.JPG",
+  "images": [
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Triticum_aestivum_subsp._aestivum_MHNT.BOT.2015.2.31.jpg/960px-Triticum_aestivum_subsp._aestivum_MHNT.BOT.2015.2.31.jpg",
+      "alt": "Wheat (Triticum aestivum) — Triticum aestivum subsp. aestivum MHNT.BOT.2015.2.31",
+      "caption": "Triticum aestivum subsp. aestivum MHNT.BOT.2015.2.31"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Triticum_aestivum_subsp._vavilovii_MHNT.BOT.2015.34.15.jpg/960px-Triticum_aestivum_subsp._vavilovii_MHNT.BOT.2015.34.15.jpg",
+      "alt": "Wheat (Triticum aestivum) — Triticum aestivum subsp. vavilovii MHNT.BOT.2015.34.15",
+      "caption": "Triticum aestivum subsp. vavilovii MHNT.BOT.2015.34.15"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/John_Constable%2C_The_Wheat_Field.jpg/960px-John_Constable%2C_The_Wheat_Field.jpg",
+      "alt": "Wheat (Triticum aestivum) — John Constable, The Wheat Field",
+      "caption": "John Constable, The Wheat Field"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Naked_and_hulled_wheat.jpg/960px-Naked_and_hulled_wheat.jpg",
+      "alt": "Wheat (Triticum aestivum) — Naked and hulled wheat",
+      "caption": "Naked and hulled wheat"
+    }
+  ],
+  "quickFacts": {
+    "Family": "Poaceae",
+    "Plant type": "Grass (Poaceae or fibre crop)",
+    "Genus": "Triticum",
+    "Scientific name": "Triticum aestivum",
+    "Known aliases": "gom, bread wheat"
+  },
+  "sections": [
+    {
+      "id": "introduction",
+      "heading": "Introduction",
+      "paragraphs": [
+        "Wheat is a group of wild and domesticated grasses of the genus Triticum. As cereals, they are cultivated for their grains, which are staple foods around the world. Well-known wheat species and hybrids include the most widely grown common wheat (T. aestivum), spelt, durum, emmer, einkorn, and Khorasan or Kamut. The archaeological record suggests that wheat was first cultivated in the regions of the Fertile Crescent around 9600 BC.",
+        "Wheat is grown on a larger area of land than any other food crop (219.5 million hectares or 542 million acres in 2024). World trade in wheat is greater than that of all other crops combined. In 2024, world wheat production was 799 million tonnes (881 million short tons), making it the second most-produced cereal after maize (known as corn in North America and Australia). Since 1960, world production of wheat and other grain crops has tripled and is expected to grow further through the middle of the 21st century. Global demand for wheat is increasing because of the usefulness of gluten to the food industry.",
+        "Wheat is an important source of carbohydrates. Globally, it is the leading source of vegetable proteins in human food, having a protein content of about 13%, which is relatively high compared to other major cereals but relatively low in protein quality (supplying essential amino acids). When eaten as the whole grain, wheat is a source of multiple nutrients and dietary fibre. In a small part of the general population, gluten – which comprises most of the protein in wheat – can trigger coeliac disease, noncoeliac gluten sensitivity, gluten ataxia, and dermatitis herpetiformis."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "description",
+      "heading": "Botanical description",
+      "paragraphs": [
+        "Wheat is a stout grass of medium to tall height. Its stem is jointed and usually hollow, forming a straw. There can be many stems on one plant. It has long narrow leaves, their bases sheathing the stem, one above each joint. At the top of the stem is the flower head, containing some 20 to 100 flowers.",
+        "Leaves emerge from the shoot apical meristem in a telescoping fashion until the transition to reproduction i.e. flowering. The last leaf produced by a wheat plant is known as the flag leaf. It is denser and has a higher photosynthetic rate than other leaves, to supply carbohydrate to the developing ear. In temperate countries the flag leaf, along with the second and third highest leaves on the plant, supply the majority of carbohydrate in the grain; their condition is critical for crop yield. Wheat is unusual in having more stomata on the upper (adaxial) side of the leaf, than on the under (abaxial) side.",
+        "Wheat roots are among the deepest of arable crops, extending as far down as 2 metres (6 ft 7 in). While the roots of a wheat plant are growing, the plant accumulates an energy store in its stem, in the form of fructans, which helps the plant to yield under drought and disease pressure, but there is a trade-off between root growth and stem non-structural carbohydrate reserves. Root growth is likely to be prioritised in drought-adapted crops, while stem non-structural carbohydrate is prioritised in varieties developed for countries where disease is a bigger issue.",
+        "Depending on variety, wheat may be awned or not. Producing awns incurs a cost in grain number, but wheat awns photosynthesise more efficiently than leaves with regards to water usage, so awns are much more frequent in varieties of wheat grown in hot drought-prone countries than those in temperate countries. For this reason, awned varieties could become more widespread due to climate change. In Europe, wheat's climate resilience has declined."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "classification",
+      "heading": "Scientific classification",
+      "paragraphs": [
+        "Wheat (Triticum aestivum) belongs to the family Poaceae in the order Poales. Its scientific classification is listed below.",
+        "Some wheat species are diploid, with two sets of chromosomes, but many are stable polyploids, with four sets (tetraploid) or six (hexaploid). Einkorn is diploid (AA, two complements of seven chromosomes, 2n=14). Most tetraploid wheats (e.g. emmer and durum wheat) are derived from wild emmer. Wild emmer is itself the result of a hybridisation between two diploid wild grasses, T. urartu and a wild goatgrass such as Ae. speltoides. The hybridisation that formed wild emmer (AABB, four complements of seven chromosomes in two groups, 4n=28) occurred in the wild, long before domestication, and was driven by natural selection."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "habitat",
+      "heading": "Habitat and distribution",
+      "paragraphs": [
+        "Domestic wheat was quickly spread to regions where its wild ancestors did not grow naturally. Emmer was introduced to Cyprus as early as 8600 BC and einkorn c. 7500 BC; emmer reached Greece by 6500 BC, Egypt shortly after 6000 BC, and Germany and Spain by 5000 BC. \"The early Egyptians were developers of bread and the use of the oven and developed baking into one of the first large-scale food production industries.\" By 4000 BC, wheat had reached the British Isles and Scandinavia. Wheat was also cultivated in India around 3500 BC. Wheat likely appeared in China's lower Yellow River around 2600 BC.",
+        "The oldest evidence for hexaploid wheat is through DNA analysis of wheat seeds from around 6400–6200 BC at Çatalhöyük. As of 2023, the earliest known wheat with sufficient gluten for yeasted breads is from a granary at Assiros in Macedonia dated to 1350 BC. Wheat continued to spread across Europe and to the Americas in the Columbian exchange. In the British Isles, wheat straw (thatch) was used for roofing in the Bronze Age, remaining in common use until the late 19th century. White wheat bread was historically a high status food, but during the nineteenth century it became in Britain an item of mass consumption, displacing oats, barley and rye from diets in the North of the country."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Atlas",
+        "buttonLabel": "Full Habitat & Distribution guide for Wheat",
+        "url": "https://atlas.plantipedia.org/species/wheat",
+        "live": false,
+        "summary": "Native range maps, climate suitability zones, soil ecology, and global distribution history for Wheat."
+      }
+    },
+    {
+      "id": "uses",
+      "heading": "Uses and importance",
+      "paragraphs": [
+        "Wheat is a staple cereal worldwide. Raw wheat berries can be ground into flour or, using hard durum wheat only, can be ground into semolina; germinated and dried creating malt; crushed or cut into cracked wheat; parboiled (or steamed), dried, and de-branned into groats, then crushed into bulgur. If the raw wheat is broken into parts at the mill, the outer husk or bran is removed. Wheat is a major ingredient in baked foods, such as bread, rolls, crackers, biscuits, pancakes, pasta, pies, pastries, pizza, cakes, cookies, and muffins; in fried foods, such as doughnuts; in breakfast cereals, gravy, porridge, and muesli; in semolina; and in drinks such as beer, vodka, and boza (a fermented beverage).",
+        "Raw red winter wheat is 13% water, 71% carbohydrates including 12% dietary fibre, 13% protein, and 2% fat (table). Some 75–80% of the protein content is as gluten. In a reference amount of 100 grams (3.5 oz), wheat provides 1,368 kilojoules (327 kilocalories) of food energy and is a rich source (20% or more of the Daily Value, DV) of multiple dietary minerals, such as manganese, phosphorus, magnesium, zinc, and iron (table). The B vitamins, niacin (36% DV), thiamine (33% DV), and vitamin B6 (23% DV), are present in significant amounts (table)."
+      ],
+      "bullets": [
+        "Wheat is a significant source of vegetable proteins in human food, having a relatively high protein content compared to other major cereals.",
+        "However, wheat proteins have a low quality for human nutrition, according to the DIAAS protein quality evaluation method.",
+        "Though they contain adequate amounts of the other essential amino acids, at least for adults, wheat proteins are deficient in the essential amino acid lysine.",
+        "Because the gluten proteins present in endosperm are particularly poor in lysine, white flours are more deficient in lysine than are whole grains.",
+        "Plant breeders have sought to develop lysine-rich wheat varieties, without success, as of 2017."
+      ],
+      "topicLink": {
+        "siteName": "Herbal & Uses",
+        "buttonLabel": "Full Uses & Ethnobotany article on Wheat",
+        "url": "https://uses.plantipedia.org/species/wheat",
+        "live": false,
+        "summary": "Cultural history, horticultural roles, documented traditional uses, and practical safety guidance for Wheat."
+      }
+    },
+    {
+      "id": "cultivation",
+      "heading": "Cultivation and care",
+      "paragraphs": [
+        "Einkorn and emmer are considered two of the founder crops cultivated by the first farming societies in Neolithic West Asia. These communities also cultivated naked wheats (T. aestivum and T. durum) and a now-extinct domesticated form of Zanduri wheat (T. timopheevii), as well as a wide variety of other cereal and non-cereal crops. Wheat was relatively uncommon for the first thousand years of the Neolithic (when barley predominated), but became a staple after around 8500 BC. Early wheat cultivation did not demand much labour.",
+        "Wheat grain was stored after threshing, with the chaff removed. It was then processed into flour using ground stone mortars. A bread-like food with ground einkorn and the tubers of the tuberous bulrush Bolboschoenus glaucus was made as early as 12,400 BC. At Çatalhöyük (c. 7100–6000 BC), both wholegrain wheat and flour was used to prepare bread, porridge and gruel. Apart from food, wheat may also have been important to Neolithic societies as a source of straw, which could be used for fuel, wicker-making, or wattle and daub construction."
+      ],
+      "bullets": [
+        "It can be planted in autumn and harvested in early summer as winter wheat in climates that are not too severe, or planted in spring and harvested in autumn as spring wheat.",
+        "It is normally planted after tilling the soil by ploughing and then harrowing to kill weeds and create an even surface.",
+        "The seeds are then scattered on the surface, or drilled into the soil in rows.",
+        "Spring wheat does not undergo dormancy.",
+        "It grows best at between 21 and 24°C, but can tolerate a range between 4°C and 35°C. Germination below 4°C or maturation above 35°C reduce crop yield."
+      ],
+      "topicLink": {
+        "siteName": "Plantipedia Grow",
+        "buttonLabel": "Full Cultivation & Care guide for Wheat",
+        "url": "https://grow.plantipedia.org/species/wheat",
+        "live": false,
+        "summary": "Detailed watering cadence, soil recipes, fertilizer schedules, pruning calendars, and propagation methods for Wheat."
+      }
+    },
+    {
+      "id": "facts",
+      "heading": "Interesting facts",
+      "paragraphs": [],
+      "bullets": [
+        "The Dutch post-Impressionist artist Vincent van Gogh created the series Wheat Fields between 1885 and 1890, consisting of dozens of paintings made mostly in different parts of rural France.",
+        "They depict wheat crops, sometimes with farm workers, in varied seasons and styles, sometimes green, sometimes at harvest.",
+        "Wheatfield with Crows was one of his last paintings, and is considered to be among his greatest works.",
+        "In 1967, the American Regionalist artist Thomas Hart Benton made his oil on wood painting Wheat, showing a row of uncut wheat plants, occupying almost the whole height of the painting, between rows of freshly-cut stubble.",
+        "The painting is held by the Smithsonian American Art Museum."
+      ]
+    }
+  ],
+  "relatedSlugs": [
+    "sweet-potato",
+    "vetiver",
+    "artichoke"
+  ]
+}

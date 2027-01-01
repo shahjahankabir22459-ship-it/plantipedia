@@ -1,0 +1,106 @@
+{
+  "schemaVersion": "2.0",
+  "slug": "pink-princess",
+  "legacyId": 487,
+  "status": "published",
+  "inMyGarden": false,
+  "updatedAt": "2027-01-01",
+  "names": {
+    "common": "Pink Princess",
+    "scientific": "Philodendron erubescens",
+    "synonyms": [
+      "blushing philodendron"
+    ]
+  },
+  "classification": {
+    "Kingdom": "Plantae",
+    "Clade": "Monocots",
+    "Order": "Alismatales",
+    "Family": "Araceae",
+    "Genus": "Philodendron",
+    "Species": "Philodendron erubescens"
+  },
+  "category": "Indoor Plant",
+  "groups": [
+    "indoor-climbers"
+  ],
+  "featured": false,
+  "summary": "Philodendron erubescens, the blushing philodendron or red-leaf philodendron, is a species of flowering plant in the family Araceae, native to Colombia.",
+  "theme": {
+    "accent": "#0f766e",
+    "surface": "#effaf8",
+    "ink": "#073c38"
+  },
+  "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Fleur_de_Philodendron_erubescens_%28face%29.jpg/960px-Fleur_de_Philodendron_erubescens_%28face%29.jpg",
+  "images": [
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Philodendron_erubescens_-_Leaves.jpg/960px-Philodendron_erubescens_-_Leaves.jpg",
+      "alt": "Pink Princess (Philodendron erubescens) — Philodendron erubescens - Leaves",
+      "caption": "Philodendron erubescens - Leaves"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Philodendron_bipinnatifidum.jpg/960px-Philodendron_bipinnatifidum.jpg",
+      "alt": "Pink Princess (Philodendron erubescens) — Philodendron bipinnatifidum",
+      "caption": "Philodendron bipinnatifidum"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/PhilodendronMaximum.jpg/960px-PhilodendronMaximum.jpg",
+      "alt": "Pink Princess (Philodendron erubescens) — PhilodendronMaximum",
+      "caption": "PhilodendronMaximum"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Philodendron_martianum.jpg/960px-Philodendron_martianum.jpg",
+      "alt": "Pink Princess (Philodendron erubescens) — Philodendron martianum",
+      "caption": "Philodendron martianum"
+    }
+  ],
+  "quickFacts": {
+    "Family": "Araceae",
+    "Plant type": "Ornamental foliage plant",
+    "Native range": "Colombia",
+    "Genus": "Philodendron",
+    "Scientific name": "Philodendron erubescens",
+    "Known aliases": "blushing philodendron"
+  },
+  "sections": [
+    {
+      "id": "introduction",
+      "heading": "Introduction",
+      "paragraphs": [
+        "Philodendron erubescens, the blushing philodendron or red-leaf philodendron, is a species of flowering plant in the family Araceae, native to Colombia. It is a robust evergreen climber growing to 3–6 m (10–20 ft), with red stems and heart-shaped leaves up to 40 cm (16 in) in length. The flowers are deep red, fragrant spathes up to 15 cm (6 in) long, in summer and autumn. The specific epithet erubescens means \"blushing\"."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "classification",
+      "heading": "Scientific classification",
+      "paragraphs": [
+        "Pink Princess (Philodendron erubescens) belongs to the family Araceae in the order Alismatales. Its scientific classification is listed below."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "cultivation",
+      "heading": "Cultivation and care",
+      "paragraphs": [
+        "With a minimum temperature of 15 °C (59 °F), in temperate regions it must be grown under glass or as a houseplant. It prefers indirect or filtered sunlight but will also tolerate lower light conditions. Similarly high humidity is ideal but it will manage with less.",
+        "More than a dozen hybrid cultivars of P. erubescens can commonly be found in cultivation, including 'Black Cardinal', 'Burgundy', 'Green Emerald', 'Green Princess', 'Imperial Green', 'Imperial Red', 'McColley’s Finale', 'Moonlight', 'Pink Princess', 'Prince of Orange', 'Red Emerald', 'White Princess', and 'White Wizard'."
+      ],
+      "bullets": [
+        "Most of these cultivars are considered “self-heading”, and not climbing; in time, they form dense, compact colonies of individual plants, originating from a single larger stalk.",
+        "The species, as well as some cultivars, have gained the Royal Horticultural Society's Award of Garden Merit.",
+        "All parts of P. erubescens are toxic due to calcium oxalate and should be kept away from pets and young children."
+      ],
+      "topicLink": {
+        "siteName": "Plantipedia Grow",
+        "buttonLabel": "Full Cultivation & Care guide for Pink Princess",
+        "url": "https://grow.plantipedia.org/species/pink-princess",
+        "live": false,
+        "summary": "Detailed watering cadence, soil recipes, fertilizer schedules, pruning calendars, and propagation methods for Pink Princess."
+      }
+    }
+  ],
+  "relatedSlugs": [
+    "bird-nest-fern"
+  ]
+}

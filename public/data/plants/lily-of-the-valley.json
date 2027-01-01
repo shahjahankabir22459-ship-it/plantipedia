@@ -1,0 +1,164 @@
+{
+  "schemaVersion": "2.0",
+  "slug": "lily-of-the-valley",
+  "legacyId": 178,
+  "status": "published",
+  "inMyGarden": false,
+  "updatedAt": "2027-01-01",
+  "names": {
+    "common": "Lily of the Valley",
+    "scientific": "Convallaria majalis",
+    "synonyms": [
+      "May bells",
+      "Mary tears"
+    ]
+  },
+  "classification": {
+    "Kingdom": "Plantae",
+    "Clade": "Monocots",
+    "Order": "Asparagales",
+    "Family": "Asparagaceae",
+    "Genus": "Convallaria",
+    "Species": "Convallaria majalis"
+  },
+  "category": "Flowering Plant",
+  "groups": [
+    "flowering-plants"
+  ],
+  "featured": false,
+  "summary": "Lily-of-the-valley (Convallaria majalis), also written as lily of the valley, is a Eurasian woodland plant. Growing to 15–35 cm (6–14 in) tall, the plant produces sweetly scented racemes of pendulous, bell-shaped white flowers.",
+  "theme": {
+    "accent": "#be123c",
+    "surface": "#fff1f3",
+    "ink": "#59081d"
+  },
+  "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Royal_Vale_%27Lily_Of_The_Valley%27_cup_and_saucer_-_2024-11-20_-_Andy_Mabbett_-_01.jpg/960px-Royal_Vale_%27Lily_Of_The_Valley%27_cup_and_saucer_-_2024-11-20_-_Andy_Mabbett_-_01.jpg",
+  "images": [
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/e/ec/Convallaria-oliv-r2.jpg",
+      "alt": "Lily of the Valley (Convallaria majalis) — Convallaria-oliv-r2",
+      "caption": "Convallaria-oliv-r2"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Convallaria_majalis_2016-11-08_4871.jpg/960px-Convallaria_majalis_2016-11-08_4871.jpg",
+      "alt": "Lily of the Valley (Convallaria majalis) — Convallaria majalis 2016-11-08 4871",
+      "caption": "Convallaria majalis 2016-11-08 4871"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Convallaria_majalis_Kemi%2C_Finland_02.06.2013.jpg/960px-Convallaria_majalis_Kemi%2C_Finland_02.06.2013.jpg",
+      "alt": "Lily of the Valley (Convallaria majalis) — Convallaria majalis Kemi, Finland 02.06.2013",
+      "caption": "Convallaria majalis Kemi, Finland 02.06.2013"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Convallaria_majalis_inflorescence_-_Keila.jpg/960px-Convallaria_majalis_inflorescence_-_Keila.jpg",
+      "alt": "Lily of the Valley (Convallaria majalis) — Convallaria majalis inflorescence - Keila",
+      "caption": "Convallaria majalis inflorescence - Keila"
+    }
+  ],
+  "quickFacts": {
+    "Family": "Asparagaceae",
+    "Plant type": "Flowering perennial or annual herb",
+    "Native range": "Europe, Western Asia",
+    "Genus": "Convallaria",
+    "Scientific name": "Convallaria majalis",
+    "Known aliases": "May bells, Mary tears"
+  },
+  "sections": [
+    {
+      "id": "introduction",
+      "heading": "Introduction",
+      "paragraphs": [
+        "Lily-of-the-valley (Convallaria majalis), also written as lily of the valley, is a Eurasian woodland plant. Growing to 15–35 cm (6–14 in) tall, the plant produces sweetly scented racemes of pendulous, bell-shaped white flowers.",
+        "Due to the concentration of potent cardiac glycosides (cardenolides), the plant is highly poisonous if consumed. It is used in floristry and perfumes have been based on its scent, although no aromatic extract can be produced from the plant itself. It has also been referenced in works of art and literature."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "description",
+      "heading": "Botanical description",
+      "paragraphs": [
+        "Convallaria majalis is a herbaceous perennial plant that often forms extensive colonies by spreading underground stems called rhizomes. New upright shoots are formed at the ends of stolons in summer. These grow in the spring into new leafy shoots that still remain connected to the other shoots under ground. The stems grow to 15–35 cm (6–14 in) tall, with two (rarely three) leaves 5–20 cm (2–8 in) long and 3–7 cm (1–3 in) broad. The flowering stems have a one-sided raceme of six to twelve pendulous flowers on the upper part of the stem.",
+        "The flowers have six white tepals (rarely pink, as in the cultivar Convallaria majalis 'Rosea', which has pink tepals), fused at the base to form a bell shape with reflexed tips; they are 5–10 mm (0.2–0.4 in) diameter, and are sweetly scented. Flowering is in late spring, typically May to June in Britain. The fruit is a poisonous small orange-red berry approximately 5–7 mm (0.2–0.3 in) diameter, containing an average of 3.9 large whitish to brownish seeds that dry to a clear translucent round bead 1–3 mm (0.04–0.12 in) wide. The fruit persists for an average of 47.5 days. The fruit averages 85.8% water, and their dry weight includes 14.6% carbohydrates and 1.3% lipids."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "classification",
+      "heading": "Scientific classification",
+      "paragraphs": [
+        "Lily of the Valley (Convallaria majalis) belongs to the family Asparagaceae in the order Asparagales. Its scientific classification is listed below.",
+        "In the APG III system, the genus is placed in the family Asparagaceae, subfamily Convallarioideae (formerly the family Ruscaceae). It was formerly placed in its own family Convallariaceae, and, like many lilioid monocots, before that in the lily family, Liliaceae."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "habitat",
+      "heading": "Habitat and distribution",
+      "paragraphs": [
+        "Convallaria majalis is native to Europe, Western Asia, and Northern Asia. In Europe, it largely avoids the Mediterranean margin, and is also absent from Ireland as a native species, though is naturalised there.",
+        "Like many perennial flowering plants, C. majalis exhibits dual reproductive modes by producing offspring asexually by vegetative means and sexually by seed, produced via the fusion of gametes."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Atlas",
+        "buttonLabel": "Full Habitat & Distribution guide for Lily of the Valley",
+        "url": "https://atlas.plantipedia.org/species/lily-of-the-valley",
+        "live": false,
+        "summary": "Native range maps, climate suitability zones, soil ecology, and global distribution history for Lily of the Valley."
+      }
+    },
+    {
+      "id": "ecology",
+      "heading": "Ecology and reproduction",
+      "paragraphs": [
+        "Convallaria majalis is a plant of partial shade, and a mesophile type that prefers warm summers. It grows widely in both acidic soils and alkaline soils, liking soils that are silty or sandy, but also locally in wet fen soils, with preferably a plentiful amount of humus. It is a Euroasiatic and suboceanic species that occurs from sea level up to 490 m (1,600 ft) altitude in Great Britain, and in central and southern Europe up to 2,300 m (7,500 ft) altitude.",
+        "Convallaria majalis is used as a food plant by the larvae of some moth and butterfly (Lepidoptera) species including the grey chi. Adults and larvae of the leaf beetle Lilioceris merdigera are also able to tolerate the cardenolides and thus feed on the leaves.",
+        "The fruit is sometimes removed by graniviorous rodents, consuming most of the seeds but only a small proportion of the fruit pulp. Their hoarding of both seeds and whole fruit has been observed. As some seeds inevitably escape predation, they also act as seed dispersers."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Origins",
+        "buttonLabel": "Explore Evolution & Ecology of Lily of the Valley",
+        "url": "https://shahjahankabir22459-ship-it.github.io/plantipedia-origin/",
+        "live": true,
+        "summary": "Pollination relationships, ecological niches, and the deep evolutionary story connecting Lily of the Valley to early plant lineages."
+      }
+    },
+    {
+      "id": "uses",
+      "heading": "Uses and importance",
+      "paragraphs": [
+        "Roughly 38 different cardiac glycosides (cardenolides) – which are highly toxic if consumed by humans or animals – occur in the plant, including:",
+        "The scent of lily-of-the-valley, specifically the ligand bourgeonal, was once thought to attract mammalian sperm. The 2003 discovery of this phenomenon prompted research into odour reception, but a 2012 study demonstrated instead that at high concentrations, bourgeonal imitated the role of progesterone in stimulating sperm to swim (chemotaxis), a process unrelated to odour reception."
+      ],
+      "bullets": [
+        "All parts of the plant are potentially poisonous, including the red berries, which may be attractive to children.",
+        "If ingested, the plant can cause abdominal pain, nausea, vomiting, and irregular heartbeats.",
+        "The plant has been used in folk medicine for centuries.",
+        "There is no scientific evidence that lily of the valley has any effective medicinal uses for treating human diseases."
+      ],
+      "topicLink": {
+        "siteName": "Herbal & Uses",
+        "buttonLabel": "Full Uses & Ethnobotany article on Lily of the Valley",
+        "url": "https://uses.plantipedia.org/species/lily-of-the-valley",
+        "live": false,
+        "summary": "Cultural history, horticultural roles, documented traditional uses, and practical safety guidance for Lily of the Valley."
+      }
+    },
+    {
+      "id": "facts",
+      "heading": "Interesting facts",
+      "paragraphs": [],
+      "bullets": [
+        "The genus name Convallaria (coined by Carl Linnaeus) derives from lilium convallium, the term used in the Vulgate translation of Song of Songs.",
+        "Convallaria majalis is widely grown in gardens for its scented flowers and ground-covering abilities in shady locations.",
+        "It has gained the Royal Horticultural Society's Award of Garden Merit.",
+        "In favourable conditions it can form large colonies.",
+        "Various cultivars are grown, selected for double flowers, rose-coloured flowers, variegated foliage, and larger size than the typical species."
+      ]
+    }
+  ],
+  "relatedSlugs": [
+    "daffodil"
+  ]
+}

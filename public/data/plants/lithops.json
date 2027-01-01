@@ -1,0 +1,153 @@
+{
+  "schemaVersion": "2.0",
+  "slug": "lithops",
+  "legacyId": 448,
+  "status": "published",
+  "inMyGarden": false,
+  "updatedAt": "2027-01-01",
+  "names": {
+    "common": "Lithops",
+    "scientific": "Lithops aucampiae",
+    "synonyms": [
+      "living stones",
+      "pebble plant"
+    ]
+  },
+  "classification": {
+    "Kingdom": "Plantae",
+    "Clade": "Eudicots",
+    "Order": "Caryophyllales",
+    "Family": "Aizoaceae",
+    "Genus": "Lithops",
+    "Species": "Lithops aucampiae"
+  },
+  "category": "Succulent Plant",
+  "groups": [
+    "succulents-cacti"
+  ],
+  "featured": false,
+  "summary": "Lithops is a genus of succulent plants in the ice plant family, Aizoaceae. Members of the genus are native to southern Africa.",
+  "theme": {
+    "accent": "#b45309",
+    "surface": "#fdf4eb",
+    "ink": "#572804"
+  },
+  "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Lithopsaucampiae.jpg/960px-Lithopsaucampiae.jpg",
+  "images": [
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Dissected_Lithops_0133_%283137859955%29%28cropped%29.JPG/960px-Dissected_Lithops_0133_%283137859955%29%28cropped%29.JPG",
+      "alt": "Lithops (Lithops aucampiae) — Dissected Lithops 0133 (cropped)",
+      "caption": "Dissected Lithops 0133 (cropped)"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Lithops_2.jpg/960px-Lithops_2.jpg",
+      "alt": "Lithops (Lithops aucampiae) — Lithops",
+      "caption": "Lithops"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Lithops_3.jpg/960px-Lithops_3.jpg",
+      "alt": "Lithops (Lithops aucampiae) — Lithops",
+      "caption": "Lithops"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Lithops_Seedlings.jpg/960px-Lithops_Seedlings.jpg",
+      "alt": "Lithops (Lithops aucampiae) — Lithops Seedlings",
+      "caption": "Lithops Seedlings"
+    }
+  ],
+  "quickFacts": {
+    "Family": "Aizoaceae",
+    "Plant type": "Succulent plant",
+    "Native range": "Southern Africa",
+    "Genus": "Lithops",
+    "Scientific name": "Lithops aucampiae",
+    "Known aliases": "living stones, pebble plant"
+  },
+  "sections": [
+    {
+      "id": "introduction",
+      "heading": "Introduction",
+      "paragraphs": [
+        "Lithops is a genus of succulent plants in the ice plant family, Aizoaceae. Members of the genus are native to southern Africa. They avoid being eaten by herbivores with their camouflage as small stones, and are often known as pebble plants or living stones.",
+        "\"Lithops\" is both the genus name and the common name, and is singular as well as plural. The name is derived from the Ancient Greek words λίθος (líthos) 'stone' and ὄψ (óps) 'face', referring to the stone-like appearance of the plants."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "description",
+      "heading": "Botanical description",
+      "paragraphs": [
+        "Individual Lithops consist of one or more pairs of bulbous, almost fused leaves opposite each other and hardly any stem. The slit between the leaves contains the meristem and produces flowers and new leaves. The leaves of Lithops are mostly buried below the surface of the soil, with a partially or completely translucent top surface known as a leaf window which allows light to enter the interior of the leaves for photosynthesis.",
+        "During winter a new leaf pair, or occasionally more than one, grows inside the existing fused leaf pair. In spring the old leaf pair parts to reveal the new leaves and the old leaves will then dry up. Lithops leaves may shrink and disappear below ground level during drought. Yellow or white flowers emerge from the fissure between the leaves after the new leaf pair fully matures, one per leaf pair. This is usually in autumn, but can be before the summer solstice in L. pseudotruncatella and after the winter solstice in L. optica. The flowers are often sweetly scented.",
+        "The most startling adaptation of Lithops is the colouring of the leaves. The leaves are fenestrated, and the epidermal windows are patterned in various shades of cream, grey, and brown, with darker windowed areas, dots, and red lines, according to species and local conditions. The markings function as remarkable camouflage for the plant in its typically stony environment. As is typical of a window plant, the green tissue lines the inside of the leaves and is covered with translucent tissue beneath the epidermal windows.",
+        "Lithops are obligate outcrossers and require pollination from a separate plant. Like most mesembs, Lithops fruit is a dry capsule that opens when it becomes wet; some seeds may be ejected by falling raindrops, and the capsule re-closes when it dries out. Capsules may also sometimes detach and be distributed intact, or may disintegrate after several years."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "classification",
+      "heading": "Scientific classification",
+      "paragraphs": [
+        "Lithops (Lithops aucampiae) belongs to the family Aizoaceae in the order Caryophyllales. Its scientific classification is listed below.",
+        "Many of the species listed have named subspecies or varieties and some have many regional forms identified by old names or habitat locations. Identification of species is primarily by flower colour and leaf patterns. The species list here follows Cole & Cole (2006)."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "habitat",
+      "heading": "Habitat and distribution",
+      "paragraphs": [
+        "Lithops occur naturally across wide areas of Namibia and South Africa, as well as small bordering areas in Botswana and possibly Angola, from sea level to high mountains. Nearly a thousand individual populations are documented, each covering just a small area of dry grassland, veld, or bare rocky ground. Different Lithops species are preferentially found in particular environments, usually restricted to a particular type of rock. Lithops have not naturalised outside this region.",
+        "Rainfall in Lithops habitats ranges from approximately 700 mm/year to near zero. Rainfall patterns range from exclusively summer rain to exclusively winter rain, with a few species relying almost entirely on dew formation for moisture. Temperatures are usually hot in summer and cool to cold in winter, but one species is found right at the coast with very moderate temperatures year round.",
+        "At least half of the species listed in the Red List of South African Plants are classified as critically endangered, endangered, or threatened for various reasons, including poaching for the succulent horticultural trade, habitat degradation, and decreased or restricted range due to urban and agriculture expansion."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Atlas",
+        "buttonLabel": "Full Habitat & Distribution guide for Lithops",
+        "url": "https://atlas.plantipedia.org/species/lithops",
+        "live": false,
+        "summary": "Native range maps, climate suitability zones, soil ecology, and global distribution history for Lithops."
+      }
+    },
+    {
+      "id": "cultivation",
+      "heading": "Cultivation and care",
+      "paragraphs": [
+        "Lithops are popular house plants and many specialist succulent growers maintain collections. Seeds and plants are widely available in shops and over the internet. They are relatively easy to grow and care for if given sufficient sun and kept in well-draining soil. Normal treatment in mild temperate climates is to keep them completely dry during winter, watering only when the old leaves have dried up and are replaced by a new leaf pair. Watering continues through autumn, when the plants flower, and then stops for winter.",
+        "Lithops thrive best in a coarse, well-drained substrate. Any soil that retains too much water will cause the plants to burst their skins as they over-expand. Plants grown in strong light will develop hard strongly coloured skins which are resistant to damage and rot, although persistent overwatering will still be fatal. Excessive heat will kill potted plants as they cannot cool themselves by transpiration and rely on staying buried in cool soil below the surface. Commercial growers mix a mild fungicide or weak strength horticultural sulfur into the plant's water to prevent rotting."
+      ],
+      "bullets": [
+        "In the United Kingdom the following species have gained the Royal Horticultural Society's Award of Garden Merit:",
+        "Propagation of Lithops is by seed or cuttings.",
+        "Cuttings can only be used to produce new plants after a plant has naturally divided to form multiple heads, so most propagation is by seed.",
+        "Lithops can readily be pollinated by hand if two separate clones of a species flower at the same time, and seed will be ripe about 9 months later.",
+        "Seed is easy to germinate, but the seedlings are small and vulnerable for the first year or two, and will not flower until at least two or three years old."
+      ],
+      "topicLink": {
+        "siteName": "Plantipedia Grow",
+        "buttonLabel": "Full Cultivation & Care guide for Lithops",
+        "url": "https://grow.plantipedia.org/species/lithops",
+        "live": false,
+        "summary": "Detailed watering cadence, soil recipes, fertilizer schedules, pruning calendars, and propagation methods for Lithops."
+      }
+    },
+    {
+      "id": "facts",
+      "heading": "Interesting facts",
+      "paragraphs": [],
+      "bullets": [
+        "Mr Keith Green was appointed International Cultivar Registration Authority for Lithops in 2013, and recognises over 100 registered cultivars.",
+        "Since Lithops is mostly propagated by seed, cultivars require to be stabilised as seed strains.",
+        "Most cultivars are either abnormally green or abnormally red plants, lacking most of the normal leaf pigments.",
+        "Some were initially found as isolated unusual plants in habitat, but increasingly have arisen from cultivation, sometimes by deliberately selecting mildly-coloured plants to achieve intense colours for a cultivar.",
+        "The term \"aberrant colour form\" (acf.) has been used for these unusually-coloured Lithops."
+      ]
+    }
+  ],
+  "relatedSlugs": [
+    "sedum-stonecrop",
+    "african-milk-tree",
+    "christmas-cactus"
+  ]
+}

@@ -1,0 +1,134 @@
+{
+  "schemaVersion": "2.0",
+  "slug": "sal-tree",
+  "legacyId": 342,
+  "status": "published",
+  "inMyGarden": false,
+  "updatedAt": "2027-01-01",
+  "names": {
+    "common": "Sal Tree",
+    "scientific": "Shorea robusta",
+    "synonyms": [
+      "shal",
+      "sal"
+    ]
+  },
+  "classification": {
+    "Kingdom": "Plantae",
+    "Clade": "Eudicots",
+    "Order": "Malvales",
+    "Family": "Dipterocarpaceae",
+    "Genus": "Shorea",
+    "Species": "Shorea robusta"
+  },
+  "category": "Tree",
+  "groups": [
+    "trees-palms"
+  ],
+  "featured": false,
+  "summary": "Shorea robusta, the sal tree (Devanagari: साल; IAST: sāla), shala, sakhua, or sarai, is a species of tree in the family Dipterocarpaceae. The tree is native to India, Bangladesh, Nepal, Tibet and across the Himalayan regions.",
+  "theme": {
+    "accent": "#166534",
+    "surface": "#edf7f0",
+    "ink": "#0c3b1e"
+  },
+  "heroImage": "https://upload.wikimedia.org/wikipedia/commons/a/a2/Sal_%28Shorea_robusta%29-_new_leaves_with_flower_buds_at_Jayanti%2C_Duars_W_Picture_120.jpg",
+  "images": [
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/4/4b/Sal_%28Shorea_robusta%29-_old_leaf_at_Jayanti%2C_Duars_W_Picture_122.jpg",
+      "alt": "Sal Tree (Shorea robusta) — Sal (Shorea robusta)- old leaf at Jayanti, Duars W Picture 122",
+      "caption": "Sal (Shorea robusta)- old leaf at Jayanti, Duars W Picture 122"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Sal_Tree_%28Shorea_robusta%29_lower_trunk.jpg/960px-Sal_Tree_%28Shorea_robusta%29_lower_trunk.jpg",
+      "alt": "Sal Tree (Shorea robusta) — Sal Tree (Shorea robusta) lower trunk",
+      "caption": "Sal Tree (Shorea robusta) lower trunk"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Shorea_robusta.jpg/960px-Shorea_robusta.jpg",
+      "alt": "Sal Tree (Shorea robusta) — Shorea robusta",
+      "caption": "Shorea robusta"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Birth_of_Buddha_at_Lumbini.jpg/960px-Birth_of_Buddha_at_Lumbini.jpg",
+      "alt": "Sal Tree (Shorea robusta) — Birth of Buddha at Lumbini",
+      "caption": "Birth of Buddha at Lumbini"
+    }
+  ],
+  "quickFacts": {
+    "Family": "Dipterocarpaceae",
+    "Plant type": "Woody tree",
+    "Native range": "Indian subcontinent, ranging south of the Himalaya",
+    "Genus": "Shorea",
+    "Scientific name": "Shorea robusta",
+    "Known aliases": "shal, sal"
+  },
+  "sections": [
+    {
+      "id": "introduction",
+      "heading": "Introduction",
+      "paragraphs": [
+        "Shorea robusta, the sal tree (Devanagari: साल; IAST: sāla), shala, sakhua, or sarai, is a species of tree in the family Dipterocarpaceae. The tree is native to India, Bangladesh, Nepal, Tibet and across the Himalayan regions."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "description",
+      "heading": "Botanical description",
+      "paragraphs": [
+        "Shorea robusta can grow up to 40 metres (130 feet) tall with a trunk diameter of 2 metres (6.6 feet). The leaves are 12–25 cm long and 5–15 cm broad. In wetter areas, sal is evergreen; in drier areas, it is dry-season deciduous, shedding most of the leaves from February to April, leafing out again in April and May.",
+        "The sal tree is known also as sakhua in northern India, including Madhya Pradesh, Odisha and Jharkhand. It is the state tree of two Indian states – Chhattisgarh and Jharkhand."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "classification",
+      "heading": "Scientific classification",
+      "paragraphs": [
+        "Sal Tree (Shorea robusta) belongs to the family Dipterocarpaceae in the order Malvales. Its scientific classification is listed below."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "habitat",
+      "heading": "Habitat and distribution",
+      "paragraphs": [
+        "This tree is native to the Indian subcontinent, ranging south of the Himalaya, from Myanmar in the east to Nepal, India and Bangladesh. In India, it extends from Chhattisgarh, Assam, Bengal, Odisha and Jharkhand west to the Shivalik Hills in Haryana, east of the Yamuna. The range also extends through the Eastern Ghats and to the eastern Vindhya and Satpura ranges of central India. It is often the dominant tree in the forests where it occurs. In Nepal, it is found mostly in the Terai region from east to west, especially, in the Sivalik Hills (Churia Range) in the subtropical climate zone."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Atlas",
+        "buttonLabel": "Full Habitat & Distribution guide for Sal Tree",
+        "url": "https://atlas.plantipedia.org/species/sal-tree",
+        "live": false,
+        "summary": "Native range maps, climate suitability zones, soil ecology, and global distribution history for Sal Tree."
+      }
+    },
+    {
+      "id": "uses",
+      "heading": "Uses and importance",
+      "paragraphs": [
+        "Sal is one of the most important sources of hardwood timber in India, with hard, coarse-grained wood that is light in colour when freshly cut, but becomes dark brown with exposure. The wood is resinous and durable, and is sought after for construction, although not well suited to planing and polishing. The wood is especially suitable for constructing frames for doors and windows.",
+        "The dry leaves of sal are a major source for the production of leaf plates and bowls called patravali in India and Nepal. The used leaves/plates are readily eaten by goats and cattle. In Nepal, its leaves are used to make local plates and vessels called \"tapari\", \"doona\" and \"bogata\" in which rice and curry is served. However, the use of such \"natural\" tools have sharply declined during the last decade."
+      ],
+      "bullets": [
+        "Sal tree resin is known as sal dammar or Indian dammar, ṛla in Sanskrit.",
+        "It is used as an astringent in Ayurvedic medicine, burned as incense in Hindu ceremonies, and used to caulk boats and ships.",
+        "Sal seeds and fruit are a source of lamp oil and vegetable fat.",
+        "The seed oil is extracted from the seeds and used as cooking oil after refining."
+      ],
+      "topicLink": {
+        "siteName": "Herbal & Uses",
+        "buttonLabel": "Full Uses & Ethnobotany article on Sal Tree",
+        "url": "https://uses.plantipedia.org/species/sal-tree",
+        "live": false,
+        "summary": "Cultural history, horticultural roles, documented traditional uses, and practical safety guidance for Sal Tree."
+      }
+    }
+  ],
+  "relatedSlugs": [
+    "monkey-puzzle-tree",
+    "plane-tree",
+    "scots-pine"
+  ]
+}

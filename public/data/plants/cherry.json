@@ -1,0 +1,150 @@
+{
+  "schemaVersion": "2.0",
+  "slug": "cherry",
+  "legacyId": 233,
+  "status": "published",
+  "inMyGarden": false,
+  "updatedAt": "2027-01-01",
+  "names": {
+    "common": "Cherry",
+    "scientific": "Prunus avium",
+    "synonyms": [
+      "sweet cherry",
+      "wild cherry"
+    ]
+  },
+  "classification": {
+    "Kingdom": "Plantae",
+    "Clade": "Eudicots",
+    "Order": "Rosales",
+    "Family": "Rosaceae",
+    "Genus": "Prunus",
+    "Species": "Prunus avium"
+  },
+  "category": "Fruit Tree",
+  "groups": [
+    "fruit-plants",
+    "trees-palms"
+  ],
+  "featured": false,
+  "summary": "A cherry is the fruit of many plants of the genus Prunus, and is a fleshy drupe (stone fruit).",
+  "theme": {
+    "accent": "#c26b0c",
+    "surface": "#fef5e8",
+    "ink": "#5c2f05"
+  },
+  "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Glandes_Prunus_avium.jpg/960px-Glandes_Prunus_avium.jpg",
+  "images": [
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Prunus_avium_burlat_coupe_MHNT.jpg/960px-Prunus_avium_burlat_coupe_MHNT.jpg",
+      "alt": "Cherry (Prunus avium) — Prunus avium burlat coupe MHNT",
+      "caption": "Prunus avium burlat coupe MHNT"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Prunus_avium_fruit.jpg/960px-Prunus_avium_fruit.jpg",
+      "alt": "Cherry (Prunus avium) — Prunus avium fruit",
+      "caption": "Prunus avium fruit"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Cherry_season_%2848216568192%29.jpg/960px-Cherry_season_%2848216568192%29.jpg",
+      "alt": "Cherry (Prunus avium) — Cherry season",
+      "caption": "Cherry season"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/Cherry_trees_in_Tehran..jpg/960px-Cherry_trees_in_Tehran..jpg",
+      "alt": "Cherry (Prunus avium) — Cherry trees in Tehran.",
+      "caption": "Cherry trees in Tehran."
+    }
+  ],
+  "quickFacts": {
+    "Family": "Rosaceae",
+    "Plant type": "Fruit-bearing tree",
+    "Genus": "Prunus",
+    "Scientific name": "Prunus avium",
+    "Known aliases": "sweet cherry, wild cherry"
+  },
+  "sections": [
+    {
+      "id": "introduction",
+      "heading": "Introduction",
+      "paragraphs": [
+        "A cherry is the fruit of many plants of the genus Prunus, and is a fleshy drupe (stone fruit).",
+        "Commercial cherries are obtained from cultivars of several species, such as the sweet Prunus avium and the sour Prunus cerasus. The tree, its flowers, and its wood are all called by the same name, as in \"ornamental cherry\" or \"cherry blossom\". Wild cherry can be any of the cherry species growing outside cultivation, although Prunus avium is often specifically called \"wild cherry\" in the British Isles."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "description",
+      "heading": "Botanical description",
+      "paragraphs": [
+        "Commercial cherries are obtained from cultivars of several species, such as the sweet Prunus avium and the sour Prunus cerasus. The tree, its flowers, and its wood are all called by the same name, as in \"ornamental cherry\" or \"cherry blossom\". Wild cherry can be any of the cherry species growing outside cultivation, although Prunus avium is often specifically called \"wild cherry\" in the British Isles."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "classification",
+      "heading": "Scientific classification",
+      "paragraphs": [
+        "Cherry (Prunus avium) belongs to the family Rosaceae in the order Rosales. Its scientific classification is listed below."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "uses",
+      "heading": "Uses and importance",
+      "paragraphs": [
+        "In 2020, world production of sweet cherries was 2.61 million tonnes, with Turkey producing 28% of this total. Other major producers of sweet cherries were the United States and Chile. World production of sour cherries in 2020 was 1.48 million tonnes, led by Russia, Turkey, Ukraine and Serbia.",
+        "Raw sweet cherries are 82% water, 16% carbohydrates, 1% protein, and negligible in fat (table). As raw fruit, sweet cherries provide little nutrient content per 100 g serving, as only dietary fiber and vitamin C are present in moderate content, while other vitamins and dietary minerals each supply less than 10% of the Daily Value (DV) per serving, respectively (table)."
+      ],
+      "bullets": [
+        "Compared to sweet cherries, raw sour cherries contain 50% more vitamin C per 100 g (12% DV) and about 20 times more vitamin A (8% DV), beta-Carotene in particular (table).",
+        "Cherry wood is valued for its rich color and straight grain in manufacturing fine furniture, particularly desks, tables and chairs."
+      ],
+      "topicLink": {
+        "siteName": "Herbal & Uses",
+        "buttonLabel": "Full Uses & Ethnobotany article on Cherry",
+        "url": "https://uses.plantipedia.org/species/cherry",
+        "live": false,
+        "summary": "Cultural history, horticultural roles, documented traditional uses, and practical safety guidance for Cherry."
+      }
+    },
+    {
+      "id": "cultivation",
+      "heading": "Cultivation and care",
+      "paragraphs": [
+        "The most common cherry species in cultivation is sweet cherry (P. avium) to which most cherry cultivars belong. The sour cherry (P. cerasus) is also cultivated, mainly for cooking. Both species originate in Europe and western Asia; they usually do not cross-pollinate. In East Asia, Chinese cherry (P. pseudocerasus) and downy cherry (P. tomentosa) have been cultivated for thousands of years for their sweet fruits.",
+        "Irrigation, spraying, labor, and their propensity to damage from rain and hail make cherries relatively expensive. Nonetheless, demand is high for the fruit. In commercial production, sour cherries, as well as sweet cherries sometimes, are harvested by using a mechanized \"shaker.\" Hand picking is also widely used for sweet as well as sour cherries to harvest the fruit to avoid damage to both fruit and trees."
+      ],
+      "bullets": [
+        "Common rootstocks include Mazzard, Mahaleb, Colt, and Gisela Series, a dwarfing rootstock that produces trees significantly smaller than others, only 8 to 10 feet (2.5 to 3 meters) tall.",
+        "Sour cherries require no pollenizer, while few sweet varieties are self-fertile.",
+        "A cherry tree will take three to four years once it is planted in the orchard to produce its first crop of fruit, and seven years to attain full maturity.",
+        "Like most temperate-latitude trees, cherry trees require a certain number of chilling hours each year to break dormancy and bloom and produce fruit.",
+        "The number of chilling hours required depends on the variety."
+      ],
+      "topicLink": {
+        "siteName": "Plantipedia Grow",
+        "buttonLabel": "Full Cultivation & Care guide for Cherry",
+        "url": "https://grow.plantipedia.org/species/cherry",
+        "live": false,
+        "summary": "Detailed watering cadence, soil recipes, fertilizer schedules, pruning calendars, and propagation methods for Cherry."
+      }
+    },
+    {
+      "id": "facts",
+      "heading": "Interesting facts",
+      "paragraphs": [],
+      "bullets": [
+        "The English word cherry derives from Old Northern French or Norman cherise from the Latin cerasum, referring to an ancient Greek region, Kerasous (Κερασοῦς) near Giresun, Turkey, from which cherries were first thought to be exported to Europe.",
+        "The word \"cherry\" is also used for some species that bear fruits with similar size and shape even though they are not in the same Prunus genus; some of these species include the \"Jamaican cherry\" (Muntingia calabura) and the \"Spanish cherry\" (Mimusops elengi).",
+        "The following cultivars have gained the Royal Horticultural Society's Award of Garden Merit:",
+        "See cherry blossom and Prunus for ornamental trees."
+      ]
+    }
+  ],
+  "relatedSlugs": [
+    "gooseberry",
+    "jackfruit",
+    "lime"
+  ]
+}

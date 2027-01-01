@@ -1,0 +1,152 @@
+{
+  "schemaVersion": "2.0",
+  "slug": "nutmeg",
+  "legacyId": 406,
+  "status": "published",
+  "inMyGarden": false,
+  "updatedAt": "2027-01-01",
+  "names": {
+    "common": "Nutmeg",
+    "scientific": "Myristica fragrans",
+    "synonyms": [
+      "jayphal",
+      "mace tree"
+    ]
+  },
+  "classification": {
+    "Kingdom": "Plantae",
+    "Clade": "Eudicots",
+    "Order": "Magnoliales",
+    "Family": "Myristicaceae",
+    "Genus": "Myristica",
+    "Species": "Myristica fragrans"
+  },
+  "category": "Medicinal Tree",
+  "groups": [
+    "herbs-shrubs",
+    "trees-palms"
+  ],
+  "featured": false,
+  "summary": "Nutmeg is the seed, or the ground spice derived from the seed, of several tree species of the genus Myristica; fragrant nutmeg or true nutmeg (M. fragrans) is a dark-leaved evergreen tree cultivated for two spices derived from its fruit: nutmeg, from its seed, and mace, from the seed covering.",
+  "theme": {
+    "accent": "#15803d",
+    "surface": "#eef9f1",
+    "ink": "#0b3d1e"
+  },
+  "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Fresh_nutmeg_in_Zanzibar_%28Tanzania%29.JPG/960px-Fresh_nutmeg_in_Zanzibar_%28Tanzania%29.JPG",
+  "images": [
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Nutmeg_fruit_seed_and_aril.jpg/960px-Nutmeg_fruit_seed_and_aril.jpg",
+      "alt": "Nutmeg (Myristica fragrans) — Nutmeg fruit seed and aril",
+      "caption": "Nutmeg fruit seed and aril"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Nutmeg_mace.JPG/960px-Nutmeg_mace.JPG",
+      "alt": "Nutmeg (Myristica fragrans) — Nutmeg mace",
+      "caption": "Nutmeg mace"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Nutmeg_on_Tree.jpg/960px-Nutmeg_on_Tree.jpg",
+      "alt": "Nutmeg (Myristica fragrans) — Nutmeg on Tree",
+      "caption": "Nutmeg on Tree"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Sweet_and_spicy_nutmeg.JPG/960px-Sweet_and_spicy_nutmeg.JPG",
+      "alt": "Nutmeg (Myristica fragrans) — Sweet and spicy nutmeg",
+      "caption": "Sweet and spicy nutmeg"
+    }
+  ],
+  "quickFacts": {
+    "Family": "Myristicaceae",
+    "Plant type": "Aromatic and medicinal tree",
+    "Native range": "Islands",
+    "Genus": "Myristica",
+    "Scientific name": "Myristica fragrans",
+    "Known aliases": "jayphal, mace tree"
+  },
+  "sections": [
+    {
+      "id": "introduction",
+      "heading": "Introduction",
+      "paragraphs": [
+        "Nutmeg is the seed, or the ground spice derived from the seed, of several tree species of the genus Myristica; fragrant nutmeg or true nutmeg (M. fragrans) is a dark-leaved evergreen tree cultivated for two spices derived from its fruit: nutmeg, from its seed, and mace, from the seed covering. It is also a commercial source of nutmeg essential oil and nutmeg butter. The Banda Islands, in Maluku, Indonesia, are the main producer of nutmeg and mace, and the true nutmeg tree is native to the islands.",
+        "Nutmeg and mace, commonly used as food spices, have been used in folk medicine for their psychoactive properties, while their supposed aphrodisiac effects are not supported by clinical evidence. High doses can cause serious toxic effects including acute psychosis, with risks heightened during pregnancy and with psychiatric conditions.",
+        "Conifers of the genus Torreya, commonly known as the nutmeg yews, have edible seeds of similar appearance, but are not closely related to M. fragrans, and are not used as a spice."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "description",
+      "heading": "Botanical description",
+      "paragraphs": [
+        "The pericarp (fruit covering) is used to make jam, or is finely sliced, cooked with sugar, and crystallised to make a fragrant candy. Sliced nutmeg fruit flesh is made as manisan (sweets), either wet, which is seasoned in sugary syrup liquid, or dry coated with sugar, a dessert called manisan pala in Indonesia. In Penang cuisine, dried, shredded nutmeg rind with sugar coating is used as toppings on the uniquely Penang ais kacang. The flesh of the nutmeg fruit is also blended, in the fresh state, into a type of smoothie (white in color and having a fresh, ‘green’, tangy taste); or boiled, resulting in a brown liquid, much sweeter in taste, which is used in the preparation of iced drinks."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "classification",
+      "heading": "Scientific classification",
+      "paragraphs": [
+        "Nutmeg (Myristica fragrans) belongs to the family Myristicaceae in the order Magnoliales. Its scientific classification is listed below."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "uses",
+      "heading": "Uses and importance",
+      "paragraphs": [
+        "The essential oil obtained by steam distillation of ground nutmeg is used in the perfumery and pharmaceutical industries. The volatile fraction contains dozens of terpenes and phenylpropanoids, including D-pinene, limonene, D-borneol, L-terpineol, geraniol, safrole, and myristicin. In its pure form, myristicin is a toxin, and consumption of excessive amounts of nutmeg can result in myristicin poisoning.",
+        "The oil is colorless or light yellow, and smells and tastes of nutmeg. It is used as a natural food flavoring in baked goods, syrups, beverages, and sweets. It is used to replace ground nutmeg, as it leaves no particles in the food. The essential oil is also used in the manufacturing of toothpaste and cough syrups."
+      ],
+      "bullets": [
+        "In 2024, world production of nutmeg (combined with cardamom) was 197,199 tonnes, led by Guatemala with 76,339 tonnes and India and Indonesia as secondary producers (94,477 tonnes combined); the three countries accounted for 87% of the world total.",
+        "Although used as a folk treatment for some ailments, nutmeg has no proven medicinal value.",
+        "Nutmeg was once considered an abortifacient, but may be safe during pregnancy if used only in flavoring amounts.",
+        "If consumed in large amounts, nutmeg could cause premature labor and miscarriage.",
+        "Nutmeg may also interact with pain relievers such as pethidine, so avoiding it during pregnancy is recommended."
+      ],
+      "topicLink": {
+        "siteName": "Herbal & Uses",
+        "buttonLabel": "Full Uses & Ethnobotany article on Nutmeg",
+        "url": "https://uses.plantipedia.org/species/nutmeg",
+        "live": false,
+        "summary": "Cultural history, horticultural roles, documented traditional uses, and practical safety guidance for Nutmeg."
+      }
+    },
+    {
+      "id": "cultivation",
+      "heading": "Cultivation and care",
+      "paragraphs": [
+        "The most important commercial species is the common, true or fragrant nutmeg, M. fragrans (Myristicaceae), native to the Moluccas (or Spice Islands) of Indonesia. It is also cultivated on Penang Island in Malaysia, in the Caribbean, especially in Grenada, and in Kerala, a state formerly known as Malabar in ancient writings as the hub of spice trading, in southern India. In the 17th-century work Hortus Botanicus Malabaricus, Hendrik van Rheede records that Indians learned the usage of nutmeg from the Indonesians through ancient trade routes.",
+        "Nutmeg trees are dioecious plants (individual plants are either male or female), which are propagated sexually from seeds and asexually from cuttings or grafting. Sexual propagation yields 50% male seedlings, which are unproductive. Because no reliable method has been found for determining plant sex before flowering in the sixth to eighth year, and asexual reproduction bears inconsistent yields, grafting is the preferred method of propagation. Epicotyl grafting (a variation of cleft grafting using seedlings), approach grafting, and patch budding have proved successful, with epicotyl grafting being the most widely adopted standard. Air layering is an alternative though not preferred method because of its low (35–40%) success rate."
+      ],
+      "bullets": [
+        "The first harvest of nutmeg trees takes place 7–9 years after planting, and the trees reach full production after 20 years."
+      ],
+      "topicLink": {
+        "siteName": "Plantipedia Grow",
+        "buttonLabel": "Full Cultivation & Care guide for Nutmeg",
+        "url": "https://grow.plantipedia.org/species/nutmeg",
+        "live": false,
+        "summary": "Detailed watering cadence, soil recipes, fertilizer schedules, pruning calendars, and propagation methods for Nutmeg."
+      }
+    },
+    {
+      "id": "facts",
+      "heading": "Interesting facts",
+      "paragraphs": [],
+      "bullets": [
+        "The earliest evidence of use of nutmeg comes in the form of 3,500-year-old potsherd residues from the island of Pulau Ai, one of the Banda Islands in eastern Indonesia.",
+        "The Banda Islands consist of eleven small volcanic islands, and are part of the larger Maluku Islands group.",
+        "These islands were the only source of nutmeg and mace production until the mid-19th century.",
+        "It was one of the spices traded over the Austronesian maritime spice trade network since at least 1500 BCE.",
+        "In the sixth century AD, nutmeg use spread to India, then further west to Constantinople."
+      ]
+    }
+  ],
+  "relatedSlugs": [
+    "potato",
+    "shatavari",
+    "thyme"
+  ]
+}

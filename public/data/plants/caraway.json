@@ -1,0 +1,146 @@
+{
+  "schemaVersion": "2.0",
+  "slug": "caraway",
+  "legacyId": 368,
+  "status": "published",
+  "inMyGarden": false,
+  "updatedAt": "2027-01-01",
+  "names": {
+    "common": "Caraway",
+    "scientific": "Carum carvi",
+    "synonyms": [
+      "meridian fennel",
+      "Persian cumin"
+    ]
+  },
+  "classification": {
+    "Kingdom": "Plantae",
+    "Clade": "Eudicots",
+    "Order": "Apiales",
+    "Family": "Apiaceae",
+    "Genus": "Carum",
+    "Species": "Carum carvi"
+  },
+  "category": "Herb",
+  "groups": [
+    "herbs-shrubs"
+  ],
+  "featured": false,
+  "summary": "Caraway (Carum carvi), also known as meridian fennel, is a biennial plant in the family Apiaceae, native to western Asia, Europe, and North Africa.",
+  "theme": {
+    "accent": "#15803d",
+    "surface": "#eef9f1",
+    "ink": "#0b3d1e"
+  },
+  "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/K%C3%BCmmel_2012-07-08-9523.jpg/960px-K%C3%BCmmel_2012-07-08-9523.jpg",
+  "images": [
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Kumina_Carum_carvi_H5207_VI08_C.jpg/960px-Kumina_Carum_carvi_H5207_VI08_C.jpg",
+      "alt": "Caraway (Carum carvi) — Kumina Carum carvi H5207 VI08",
+      "caption": "Kumina Carum carvi H5207 VI08"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Caraway_Carum_carvi_H5256_VI08_C.jpg/960px-Caraway_Carum_carvi_H5256_VI08_C.jpg",
+      "alt": "Caraway (Carum carvi) — Caraway Carum carvi H5256 VI08",
+      "caption": "Caraway Carum carvi H5256 VI08"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Carum_carvi_15-p.bot-carum.carvi-30.jpg/960px-Carum_carvi_15-p.bot-carum.carvi-30.jpg",
+      "alt": "Caraway (Carum carvi) — Carum carvi 15-p.bot-carum.carvi-30",
+      "caption": "Carum carvi 15-p.bot-carum.carvi-30"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/Carum_carvi_15-p.bot-carum.carvi-01.jpg/960px-Carum_carvi_15-p.bot-carum.carvi-01.jpg",
+      "alt": "Caraway (Carum carvi) — Carum carvi 15-p.bot-carum.carvi-01",
+      "caption": "Carum carvi 15-p.bot-carum.carvi-01"
+    }
+  ],
+  "quickFacts": {
+    "Family": "Apiaceae",
+    "Plant type": "Herbaceous plant",
+    "Native range": "Western Asia, Europe",
+    "Genus": "Carum",
+    "Scientific name": "Carum carvi",
+    "Known aliases": "meridian fennel, Persian cumin"
+  },
+  "sections": [
+    {
+      "id": "introduction",
+      "heading": "Introduction",
+      "paragraphs": [
+        "Caraway (Carum carvi), also known as meridian fennel, is a biennial plant in the family Apiaceae, native to western Asia, Europe, and North Africa."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "description",
+      "heading": "Botanical description",
+      "paragraphs": [
+        "The plant is similar in appearance to other members of the carrot family, with finely divided, feathery leaves with thread-like divisions, growing on 20–30 cm (8–12 in) stems. The main flower stem is 30–60 cm (12–24 in) tall, with small white or pink flowers in compound umbels composed of 5–16 unequal rays 1–6 cm (0.4–2.4 in) long. Caraway fruits, informally called seeds, are smooth, crescent-shaped, laterally compressed achenes, around 3 mm (1⁄8 in) long, with five pale ridges and a distinctive pleasant smell when crushed. It flowers in June and July."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "classification",
+      "heading": "Scientific classification",
+      "paragraphs": [
+        "Caraway (Carum carvi) belongs to the family Apiaceae in the order Apiales. Its scientific classification is listed below."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "uses",
+      "heading": "Uses and importance",
+      "paragraphs": [
+        "Caraway seeds are 10% water, 50% carbohydrates, 20% protein, and 15% fat (table). In a 100 grams (3.5 oz) reference amount, caraway seeds are a rich source (20% or more of the Daily Value, DV) of protein, B vitamins (24–33% DV), vitamin C (25% DV), and several dietary minerals, especially iron (125% DV), phosphorus (81% DV), and zinc (58% DV) (table).",
+        "When ground, caraway seeds yield up to 7.5% of volatile oil, mostly S-carvone, and 15% fixed oil of which the major fatty acids are oleic, linoleic, petroselinic, and palmitic acids."
+      ],
+      "bullets": [
+        "Phytochemicals identified in caraway seed oil include thymol, o-cymene, γ‑terpinene, trimethylene dichloride, β-pinene, 2-(1-cyclohexenyl), cyclohexanone, β-phellandrene, 3-carene, α-thujene, and linalool.",
+        "The fruits, usually used whole, have a pungent, anise-like flavor and aroma that comes from essential oils, mostly carvone, limonene, and anethole.",
+        "Caraway is used as a spice in breads, especially rye bread.",
+        "A common use of caraway is whole as an addition to rye bread, as in Jewish rye bread (see Borodinsky bread).",
+        "Caraway seeds are often used in Irish soda bread and other baked goods."
+      ],
+      "topicLink": {
+        "siteName": "Herbal & Uses",
+        "buttonLabel": "Full Uses & Ethnobotany article on Caraway",
+        "url": "https://uses.plantipedia.org/species/caraway",
+        "live": false,
+        "summary": "Cultural history, horticultural roles, documented traditional uses, and practical safety guidance for Caraway."
+      }
+    },
+    {
+      "id": "cultivation",
+      "heading": "Cultivation and care",
+      "paragraphs": [
+        "The plant prefers warm, sunny locations and well-drained soil rich in organic matter. In warmer regions, it is planted in the winter as an annual. In temperate climates, it is planted as a summer annual or biennial."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Grow",
+        "buttonLabel": "Full Cultivation & Care guide for Caraway",
+        "url": "https://grow.plantipedia.org/species/caraway",
+        "live": false,
+        "summary": "Detailed watering cadence, soil recipes, fertilizer schedules, pruning calendars, and propagation methods for Caraway."
+      }
+    },
+    {
+      "id": "facts",
+      "heading": "Interesting facts",
+      "paragraphs": [],
+      "bullets": [
+        "The etymology of \"caraway\" is unclear.",
+        "English use of the term caraway dates to at least 1440, possibly having Arabic origin.",
+        "Various etymologists trace the Arabic word to Ancient Greek; details are in Wiktionary at caraway § Etymology.",
+        "Caraway might have been mentioned by the early Greek botanist Pedanius Dioscorides in his De Materia Medica as a herb and tonic.",
+        "It was later mentioned in the Roman Apicius as an ingredient in recipes."
+      ]
+    }
+  ],
+  "relatedSlugs": [
+    "clove",
+    "curry-leaf",
+    "garlic"
+  ]
+}

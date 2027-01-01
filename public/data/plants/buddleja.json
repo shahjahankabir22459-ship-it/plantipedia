@@ -1,0 +1,139 @@
+{
+  "schemaVersion": "2.0",
+  "slug": "buddleja",
+  "legacyId": 128,
+  "status": "published",
+  "inMyGarden": false,
+  "updatedAt": "2027-01-01",
+  "names": {
+    "common": "Buddleja",
+    "scientific": "Buddleja davidii",
+    "synonyms": [
+      "butterfly bush",
+      "orange eye"
+    ]
+  },
+  "classification": {
+    "Kingdom": "Plantae",
+    "Clade": "Eudicots",
+    "Order": "Lamiales",
+    "Family": "Scrophulariaceae",
+    "Genus": "Buddleja",
+    "Species": "Buddleja davidii"
+  },
+  "category": "Flowering Shrub",
+  "groups": [
+    "flowering-plants",
+    "herbs-shrubs"
+  ],
+  "featured": false,
+  "summary": "Buddleja davidii (spelling variant Buddleia davidii), also called butterfly-bush, orange eye, or summer lilac, is a species of flowering plant in the family Scrophulariaceae, native to most of China except for the far northeast.",
+  "theme": {
+    "accent": "#be123c",
+    "surface": "#fff1f3",
+    "ink": "#59081d"
+  },
+  "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/BuddlejaDavidiiStrauch.jpg/960px-BuddlejaDavidiiStrauch.jpg",
+  "images": [
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Buddleja_davidii_next_to_rails_at_train_station_D%C3%BCsseldorf-Zoo.jpg/960px-Buddleja_davidii_next_to_rails_at_train_station_D%C3%BCsseldorf-Zoo.jpg",
+      "alt": "Buddleja (Buddleja davidii) — Buddleja davidii next to rails at train station Düsseldorf-Zoo",
+      "caption": "Buddleja davidii next to rails at train station Düsseldorf-Zoo"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Starr_060221-6021_Buddleja_davidii.jpg/960px-Starr_060221-6021_Buddleja_davidii.jpg",
+      "alt": "Buddleja (Buddleja davidii) — Buddleja davidii",
+      "caption": "Buddleja davidii"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Buddleja_asiatica.jpg/960px-Buddleja_asiatica.jpg",
+      "alt": "Buddleja (Buddleja davidii) — Buddleja asiatica",
+      "caption": "Buddleja asiatica"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Buddleja_officinalis_with_Red_Admiral.jpg/960px-Buddleja_officinalis_with_Red_Admiral.jpg",
+      "alt": "Buddleja (Buddleja davidii) — Buddleja officinalis with Red Admiral",
+      "caption": "Buddleja officinalis with Red Admiral"
+    }
+  ],
+  "quickFacts": {
+    "Family": "Scrophulariaceae",
+    "Plant type": "Flowering shrub",
+    "Native range": "Most of China except for the far northeast",
+    "Genus": "Buddleja",
+    "Scientific name": "Buddleja davidii",
+    "Known aliases": "butterfly bush, orange eye"
+  },
+  "sections": [
+    {
+      "id": "introduction",
+      "heading": "Introduction",
+      "paragraphs": [
+        "Buddleja davidii (spelling variant Buddleia davidii), also called butterfly-bush, orange eye, or summer lilac, is a species of flowering plant in the family Scrophulariaceae, native to most of China except for the far northeast. It is widely used as an ornamental plant, and many named cultivars are in cultivation. The genus was named Buddleja after the English botanist, Reverend Adam Buddle. The species name, davidii, is after the French missionary and explorer in China, Father Armand David, who was the first European to report the shrub. It was found near Yichang by Dr Augustine Henry about 1887 and sent to St Petersburg.",
+        "B. davidii was accorded the RHS Award of Merit (AM) in 1898, and the Award of Garden Merit (AGM) in 1941."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "description",
+      "heading": "Botanical description",
+      "paragraphs": [
+        "Buddleja davidii is a vigorous shrub with an arching habit, growing to 5 m (16 ft) in height. The pale grey-brown bark becomes flaky to deeply fissured with age. The branches are quadrangular in section, the younger shoots and leaves covered in a dense indumentum. The opposite lanceolate leaves are 7–20 cm (3–8 inches) long and 2–7 cm (1–3 inches) broad, grey-green to dark green above, greyish-white tomentose beneath when young and becoming grey-green with age. The flowers are honey-scented, lilac to purple or occasionally white, produced in terminal panicles, usually under 20 cm (8 inches) long but can be 30 cm (12 inches) or more long."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "classification",
+      "heading": "Scientific classification",
+      "paragraphs": [
+        "Buddleja (Buddleja davidii) belongs to the family Scrophulariaceae in the order Lamiales. Its scientific classification is listed below.",
+        "In a 1979 revision of the taxonomy of the African and Asian species of Buddleja, the Dutch botanist Anthonius Leeuwenberg sank the six varieties of the species as synonyms of the type, considering them to be within the natural variation of the species, and not worthy of separate varietal recognition. Leeuwenberg's taxonomy was adopted in the Flora of China published in 1996, and is also upheld by both the Plants of the World Online database and the International Dendrology Society's Trees and Shrubs Online website. However, as the distinctions of the former varieties are still accepted by some in horticulture, they are listed here:"
+      ],
+      "bullets": []
+    },
+    {
+      "id": "habitat",
+      "heading": "Habitat and distribution",
+      "paragraphs": [
+        "Buddleja davidii has been designated as an invasive species or a \"noxious weed\" in a number of countries in temperate regions, including the United Kingdom, the Republic of Ireland and New Zealand. It is naturalised in Australia and in many cities of central and southern Europe, where it can spread on open land, railway lines, urban areas and in gardens.",
+        "B. davidii was first documented as an invasive species in 1922, in the United Kingdom at Harlech in North Wales. It is now often seen there along railway lines and on the sites of derelict factories and other walls and buildings. The plant frequently grew on urban bomb sites during the aftermath of World War II, earning it the nickname of \"the bomb site plant\".",
+        "B. davidii is widely marketed throughout the United States, where it has reportedly become invasive in some, but not all, areas within which it has been planted. Although its flowers feed many native butterflies and other pollinators, plantings of the species are now controversial. To prevent seeding and to promote further flowering, its blossoms need to be removed (\"deadheaded\") as soon as they are spent.",
+        "A number of Buddleja cultivars have become available that have a variety of sizes and flower colours and that are either sterile or produce less than 2% viable seed. The northwestern U.S. state of Oregon, which designated B. davidii as a \"noxious weed\" and initially prohibited entry, transport, purchase, sale or propagation of all of its varieties, amended its quarantine in 2009 to permit those cultivars when approved or when proven to be interspecific hybrids. The adjacent state of Washington has taken actions that are similar to those of Oregon to bring parity to nursery sales between the two states."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Atlas",
+        "buttonLabel": "Full Habitat & Distribution guide for Buddleja",
+        "url": "https://atlas.plantipedia.org/species/buddleja",
+        "live": false,
+        "summary": "Native range maps, climate suitability zones, soil ecology, and global distribution history for Buddleja."
+      }
+    },
+    {
+      "id": "cultivation",
+      "heading": "Cultivation and care",
+      "paragraphs": [
+        "Buddleja davidii cultivars are widely cultivated worldwide as ornamental shrubs and for the value of their flowers as a nectar source for many species of butterfly. However, the plant does not provide food for butterfly larvae, and buddlejas might out-compete the host plants that caterpillars require.",
+        "The species and its cultivars are not able to survive the harsh winters of northern or montane climates, being killed by temperatures below about −15 to −20 °C (5 to −4 °F)."
+      ],
+      "bullets": [
+        "Younger wood is more floriferous, so even if frosts do not kill the previous year's growth, the shrub can be hard-pruned in spring once frosts have finished, to encourage new growth.",
+        "There are approximately 180 Buddleja davidii cultivars, as well as numerous hybrids, including with Buddleja globosa and Buddleja fallowiana grown in gardens.",
+        "Some cultivars are of a dwarf habit, growing to no more than 1.5 m (5 feet).",
+        "University studies have suggested that nectaring butterflies have greater preferences for some Buddleja cultivars than for others, with Lo & Behold 'Blue Chip' and 'Pink Delight' heading a list of eleven."
+      ],
+      "topicLink": {
+        "siteName": "Plantipedia Grow",
+        "buttonLabel": "Full Cultivation & Care guide for Buddleja",
+        "url": "https://grow.plantipedia.org/species/buddleja",
+        "live": false,
+        "summary": "Detailed watering cadence, soil recipes, fertilizer schedules, pruning calendars, and propagation methods for Buddleja."
+      }
+    }
+  ],
+  "relatedSlugs": [
+    "pansy",
+    "plumbago",
+    "ranunculus"
+  ]
+}

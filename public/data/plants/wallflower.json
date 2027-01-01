@@ -1,0 +1,159 @@
+{
+  "schemaVersion": "2.0",
+  "slug": "wallflower",
+  "legacyId": 213,
+  "status": "published",
+  "inMyGarden": false,
+  "updatedAt": "2027-01-01",
+  "names": {
+    "common": "Wallflower",
+    "scientific": "Erysimum cheiri",
+    "synonyms": [
+      "common wallflower"
+    ]
+  },
+  "classification": {
+    "Kingdom": "Plantae",
+    "Clade": "Eudicots",
+    "Order": "Brassicales",
+    "Family": "Brassicaceae",
+    "Genus": "Erysimum",
+    "Species": "Erysimum cheiri"
+  },
+  "category": "Flowering Plant",
+  "groups": [
+    "flowering-plants"
+  ],
+  "featured": false,
+  "summary": "Erysimum, or wallflower, is a genus of flowering plants in the cabbage family, Brassicaceae. It includes more than 150 species, both popular garden plants and many wild forms.",
+  "theme": {
+    "accent": "#be123c",
+    "surface": "#fff1f3",
+    "ink": "#59081d"
+  },
+  "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Erysimum_cheiri3.jpg/960px-Erysimum_cheiri3.jpg",
+  "images": [
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/ErysimumCheiranthoides.jpg/960px-ErysimumCheiranthoides.jpg",
+      "alt": "Wallflower (Erysimum cheiri) — Erysimum Cheiranthoides",
+      "caption": "Erysimum Cheiranthoides"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/ErysimumChelseaJacket.jpg/960px-ErysimumChelseaJacket.jpg",
+      "alt": "Wallflower (Erysimum cheiri) — Erysimum Chelsea Jacket",
+      "caption": "Erysimum Chelsea Jacket"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Erysimum_allionii.JPG/960px-Erysimum_allionii.JPG",
+      "alt": "Wallflower (Erysimum cheiri) — Erysimum allionii",
+      "caption": "Erysimum allionii"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Erysimum_cheiri_Wallflower_%E1%83%94%E1%83%A0%E1%83%98%E1%83%96%E1%83%98%E1%83%9B%E1%83%A3%E1%83%9B%E1%83%98.JPG/960px-Erysimum_cheiri_Wallflower_%E1%83%94%E1%83%A0%E1%83%98%E1%83%96%E1%83%98%E1%83%9B%E1%83%A3%E1%83%9B%E1%83%98.JPG",
+      "alt": "Wallflower (Erysimum cheiri) — Erysimum cheiri Wallflower ერიზიმუმი",
+      "caption": "Erysimum cheiri Wallflower ერიზიმუმი"
+    }
+  ],
+  "quickFacts": {
+    "Family": "Brassicaceae",
+    "Plant type": "Flowering perennial or annual herb",
+    "Native range": "Temperate Eurasia, North Africa and Macaronesia",
+    "Genus": "Erysimum",
+    "Scientific name": "Erysimum cheiri",
+    "Known aliases": "common wallflower"
+  },
+  "sections": [
+    {
+      "id": "introduction",
+      "heading": "Introduction",
+      "paragraphs": [
+        "Erysimum, or wallflower, is a genus of flowering plants in the cabbage family, Brassicaceae. It includes more than 150 species, both popular garden plants and many wild forms. Erysimum is characterised by star-shaped (and/or two-sided) trichomes growing from the stem, with yellow, red, pink or orange flowers and multiseeded seed pods."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "description",
+      "heading": "Botanical description",
+      "paragraphs": [
+        "Wallflowers are annuals, herbaceous perennials or sub-shrubs. The perennial species are short-lived and in cultivation treated as biennials. Most species have stems erect, with a covering of bifid hairs, usually 25 ± 53 cm × 2–3mm in size. The leaves are narrow and fixed. The lower leaves are broad and round with backwardly directed lobes, 50–80mm × 0.5–3mm."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "classification",
+      "heading": "Scientific classification",
+      "paragraphs": [
+        "Wallflower (Erysimum cheiri) belongs to the family Brassicaceae in the order Brassicales. Its scientific classification is listed below."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "habitat",
+      "heading": "Habitat and distribution",
+      "paragraphs": [
+        "Wallflowers are native to temperate Eurasia, North Africa and Macaronesia, and North America south to Costa Rica. Many wallflowers are endemic to small areas, such as:",
+        "E. teretifolium (endangered – inland sandhills of Santa Cruz County, California)"
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Atlas",
+        "buttonLabel": "Full Habitat & Distribution guide for Wallflower",
+        "url": "https://atlas.plantipedia.org/species/wallflower",
+        "live": false,
+        "summary": "Native range maps, climate suitability zones, soil ecology, and global distribution history for Wallflower."
+      }
+    },
+    {
+      "id": "ecology",
+      "heading": "Ecology and reproduction",
+      "paragraphs": [
+        "Erysimum is found in a range of habitats across the northern hemisphere, and has developed diverse morphology and growth habits (herbaceous annual or perennial, and woody perennial). Different Erysimum species are used as food plants by the larvae of some Lepidoptera (butterflies and moths) species including the garden carpet (Xanthorhoe fluctuata). In addition, some species of weevils, like Ceutorhynchus chlorophanus, live inside the fruits feeding on the developing seeds. Many species of beetles, bugs and grasshoppers eat the leaves and stalks.",
+        "Most wallflowers are pollinator-generalists, their flowers being visited by many different species of bees, bee flies, hoverflies, butterflies, beetles, and ants. However, there are some specialist species. For example, Erysimum scoparium is pollinated almost exclusively by Anthophora alluadii."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Origins",
+        "buttonLabel": "Explore Evolution & Ecology of Wallflower",
+        "url": "https://shahjahankabir22459-ship-it.github.io/plantipedia-origin/",
+        "live": true,
+        "summary": "Pollination relationships, ecological niches, and the deep evolutionary story connecting Wallflower to early plant lineages."
+      }
+    },
+    {
+      "id": "uses",
+      "heading": "Uses and importance",
+      "paragraphs": [
+        "Erysimum species have a long history of use in traditional medicine. In Naturalis Historia by Pliny the Elder (c. 77), Erysimum is classified as a medicinal rather than a food plant. Erysimum cheiri is described as a medicinal herb in De Materia Medica by Pedanius Dioscorides (c. 70), which was the predominant European medical pharmacopeia for more than 1,500 years. Other medieval descriptions of medicinal herbs and their uses, including the Dispensatorium des Cordus by Valerius Cordus (1542), Bocks Kräuterbuch by Hieronymus Bock (1577), and Tabernaemontanus' Neuw Kreuterbuch by Jacobus Theodorus Tabernaemontanus (1588), also discuss applications of E. cheiri."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Herbal & Uses",
+        "buttonLabel": "Full Uses & Ethnobotany article on Wallflower",
+        "url": "https://uses.plantipedia.org/species/wallflower",
+        "live": false,
+        "summary": "Cultural history, horticultural roles, documented traditional uses, and practical safety guidance for Wallflower."
+      }
+    },
+    {
+      "id": "cultivation",
+      "heading": "Cultivation and care",
+      "paragraphs": [
+        "Most wallflower garden cultivars (e.g. Erysimum 'Chelsea Jacket') are derived from E. cheiri (often placed in Cheiranthus), from southern Europe. They are often attacked by fungal and bacterial disease, so they are best grown as biennials and discarded after flowering. They are also susceptible to clubroot, a disease of Brassicaceae. Growth is best in dry soils with very good drainage, and they are often grown successfully in loose wall mortar. There is a wide range of flower color in the warm spectrum, including white, yellow, orange, red, pink, maroon, purple and russet. The flowers, appearing in spring, usually have a strong, pleasant fragrance. Wallflowers are often associated in spring bedding schemes with tulips and forget-me-nots.",
+        "The cultivar 'Bowles's Mauve' has gained the Royal Horticultural Society's Award of Garden Merit. It can become a bushy evergreen perennial in milder locations. It is strongly scented and attractive to bees."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Grow",
+        "buttonLabel": "Full Cultivation & Care guide for Wallflower",
+        "url": "https://grow.plantipedia.org/species/wallflower",
+        "live": false,
+        "summary": "Detailed watering cadence, soil recipes, fertilizer schedules, pruning calendars, and propagation methods for Wallflower."
+      }
+    }
+  ],
+  "relatedSlugs": [
+    "hibiscus",
+    "impatiens",
+    "lantana"
+  ]
+}

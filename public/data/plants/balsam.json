@@ -1,0 +1,145 @@
+{
+  "schemaVersion": "2.0",
+  "slug": "balsam",
+  "legacyId": 120,
+  "status": "published",
+  "inMyGarden": false,
+  "updatedAt": "2027-01-01",
+  "names": {
+    "common": "Balsam",
+    "scientific": "Impatiens balsamina",
+    "synonyms": [
+      "garden balsam",
+      "rose balsam"
+    ]
+  },
+  "classification": {
+    "Kingdom": "Plantae",
+    "Clade": "Eudicots",
+    "Order": "Ericales",
+    "Family": "Balsaminaceae",
+    "Genus": "Impatiens",
+    "Species": "Impatiens balsamina"
+  },
+  "category": "Flowering Plant",
+  "groups": [
+    "flowering-plants"
+  ],
+  "featured": false,
+  "summary": "Impatiens balsamina, commonly known as balsam, garden balsam, rose balsam, touch-me-not or spotted snapweed, is a species of plant native to India and Myanmar.",
+  "theme": {
+    "accent": "#be123c",
+    "surface": "#fff1f3",
+    "ink": "#59081d"
+  },
+  "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Balsam_%28Impatiens_balsamina%29_plant_in_West_Bengal%2C_India.jpg/960px-Balsam_%28Impatiens_balsamina%29_plant_in_West_Bengal%2C_India.jpg",
+  "images": [
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Balsamina_Impatiens.jpg/960px-Balsamina_Impatiens.jpg",
+      "alt": "Balsam (Impatiens balsamina) — Balsamina Impatiens",
+      "caption": "Balsamina Impatiens"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Impatiens_balsamina_%282%29.JPG/960px-Impatiens_balsamina_%282%29.JPG",
+      "alt": "Balsam (Impatiens balsamina) — Impatiens balsamina",
+      "caption": "Impatiens balsamina"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Impatiens_balsamina_28_08_2009.JPG/960px-Impatiens_balsamina_28_08_2009.JPG",
+      "alt": "Balsam (Impatiens balsamina) — Impatiens balsamina 28 08 2009",
+      "caption": "Impatiens balsamina 28 08 2009"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Impatiens_balsamina_Blackberry_Trifle_0zz.jpg/960px-Impatiens_balsamina_Blackberry_Trifle_0zz.jpg",
+      "alt": "Balsam (Impatiens balsamina) — Impatiens balsamina Blackberry Trifle 0zz",
+      "caption": "Impatiens balsamina Blackberry Trifle 0zz"
+    }
+  ],
+  "quickFacts": {
+    "Family": "Balsaminaceae",
+    "Plant type": "Flowering perennial or annual herb",
+    "Native range": "India and Myanmar",
+    "Genus": "Impatiens",
+    "Scientific name": "Impatiens balsamina",
+    "Known aliases": "garden balsam, rose balsam"
+  },
+  "sections": [
+    {
+      "id": "introduction",
+      "heading": "Introduction",
+      "paragraphs": [
+        "Impatiens balsamina, commonly known as balsam, garden balsam, rose balsam, touch-me-not or spotted snapweed, is a species of plant native to India and Myanmar.",
+        "It is an annual plant growing to 20–75 cm (7.9–29.5 in) tall, with a thick, but soft stem. The leaves are spirally-arranged, 2.5–9 cm (1.0–3.5 in) long and 1–2.5 cm broad, with a deeply toothed margin. The flowers are pink, red, mauve, purple, lilac, or white, and 2.5–5 cm diameter; they are pollinated by bees and other insects, and also by nectar-feeding birds. The ripe seed capsules undergo explosive dehiscence."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "description",
+      "heading": "Botanical description",
+      "paragraphs": [
+        "It is an annual plant growing to 20–75 cm (7.9–29.5 in) tall, with a thick, but soft stem. The leaves are spirally-arranged, 2.5–9 cm (1.0–3.5 in) long and 1–2.5 cm broad, with a deeply toothed margin. The flowers are pink, red, mauve, purple, lilac, or white, and 2.5–5 cm diameter; they are pollinated by bees and other insects, and also by nectar-feeding birds. The ripe seed capsules undergo explosive dehiscence."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "classification",
+      "heading": "Scientific classification",
+      "paragraphs": [
+        "Balsam (Impatiens balsamina) belongs to the family Balsaminaceae in the order Ericales. Its scientific classification is listed below."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "ecology",
+      "heading": "Ecology and reproduction",
+      "paragraphs": [
+        "It is widely cultivated as an ornamental plant, and has become naturalised and invasive on several Pacific Ocean islands."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Origins",
+        "buttonLabel": "Explore Evolution & Ecology of Balsam",
+        "url": "https://shahjahankabir22459-ship-it.github.io/plantipedia-origin/",
+        "live": true,
+        "summary": "Pollination relationships, ecological niches, and the deep evolutionary story connecting Balsam to early plant lineages."
+      }
+    },
+    {
+      "id": "uses",
+      "heading": "Uses and importance",
+      "paragraphs": [
+        "Different parts of the plant are used as traditional remedies for disease and skin afflictions. Juice from the leaves is used to treat warts and snakebite, and the flower is applied to burns. This species has been used as indigenous traditional medicine in Asia for rheumatism, fractures, and other ailments. In Korean folk medicine, this impatiens species is used as a medicine called bongseonhwa dae (봉선화대) for the treatment of constipation and gastritis. Chinese people used the plant to treat those bitten by snakes or who ingested poisonous fish.",
+        "In Nepal, the balsam leaves are crushed to dye fingernails on the day of Shrawan Sakranti (Shrawan 1). The day is also observed as Luto Faalne Deen (Go Away-Itch Day). Similarly, in China and Korea, the flowers are crushed and mixed with alum to produce an orange dye that can be used to dye fingernails. Unlike common nail varnish, the dye is semi-permanent, requiring dyed nails to grow off over time in order to remove any traces of color."
+      ],
+      "bullets": [
+        "The naphthoquinones lawsone, or hennotannic acid, and lawsone methyl ether and methylene-3,3'-bilawsone are some of the active compounds in I. balsamina leaves.",
+        "It also contains kaempferol and several derivatives.",
+        "Baccharane glycosides have been found in Chinese herbal remedies made from the seeds."
+      ],
+      "topicLink": {
+        "siteName": "Herbal & Uses",
+        "buttonLabel": "Full Uses & Ethnobotany article on Balsam",
+        "url": "https://uses.plantipedia.org/species/balsam",
+        "live": false,
+        "summary": "Cultural history, horticultural roles, documented traditional uses, and practical safety guidance for Balsam."
+      }
+    },
+    {
+      "id": "facts",
+      "heading": "Interesting facts",
+      "paragraphs": [],
+      "bullets": [
+        "Balsam flowers are referenced in the Okinawan folk song Tinsagu Nu Hana, where the way children use them to color their nails is compared to how parents color (teach and guide) the minds of their children.",
+        "The Japanese vocaloid song Housenka (鳳仙花, which translates to Impatiens balsamina) describes a person who doesn't fit in with a social group despite wanting to.",
+        "In the music video, the singer laments this fate and compares herself to the plant.",
+        "She references its \"touch-me-not\" nickname and the Hedgehog's Dilemma-esque explosive dehiscence of its seeds by saying: \"Don't touch me,\" the balsam [says], fallen silent.",
+        "And yet it can't leave seeds unless it breaks from its shell."
+      ]
+    }
+  ],
+  "relatedSlugs": [
+    "gerbera",
+    "heliconia",
+    "hyacinth"
+  ]
+}

@@ -1,0 +1,149 @@
+{
+  "schemaVersion": "2.0",
+  "slug": "macadamia",
+  "legacyId": 253,
+  "status": "published",
+  "inMyGarden": false,
+  "updatedAt": "2027-01-01",
+  "names": {
+    "common": "Macadamia",
+    "scientific": "Macadamia integrifolia",
+    "synonyms": [
+      "Queensland nut"
+    ]
+  },
+  "classification": {
+    "Kingdom": "Plantae",
+    "Clade": "Eudicots",
+    "Order": "Proteales",
+    "Family": "Proteaceae",
+    "Genus": "Macadamia",
+    "Species": "Macadamia integrifolia"
+  },
+  "category": "Fruit Tree",
+  "groups": [
+    "fruit-plants",
+    "trees-palms"
+  ],
+  "featured": false,
+  "summary": "Macadamia is a genus of four species of trees in the flowering plant family Proteaceae. They are indigenous to Australia—specifically, northeastern New South Wales and central and southeastern Queensland.",
+  "theme": {
+    "accent": "#c26b0c",
+    "surface": "#fef5e8",
+    "ink": "#5c2f05"
+  },
+  "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/Starr-081111-0455-Macadamia_integrifolia-different_stages-Makawao-Maui_%2824299912723%29.jpg/960px-Starr-081111-0455-Macadamia_integrifolia-different_stages-Makawao-Maui_%2824299912723%29.jpg",
+  "images": [
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Bolivia_Macadamia_%284370865469%29.jpg/960px-Bolivia_Macadamia_%284370865469%29.jpg",
+      "alt": "Macadamia (Macadamia integrifolia) — Bolivia Macadamia",
+      "caption": "Bolivia Macadamia"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Macadamia_Beaumont.JPG/960px-Macadamia_Beaumont.JPG",
+      "alt": "Macadamia (Macadamia integrifolia) — Macadamia Beaumont",
+      "caption": "Macadamia Beaumont"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/Macadamia_Maroochy.JPG/960px-Macadamia_Maroochy.JPG",
+      "alt": "Macadamia (Macadamia integrifolia) — Macadamia Maroochy",
+      "caption": "Macadamia Maroochy"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Macadamia_cracking_tool.jpg/960px-Macadamia_cracking_tool.jpg",
+      "alt": "Macadamia (Macadamia integrifolia) — Macadamia cracking tool",
+      "caption": "Macadamia cracking tool"
+    }
+  ],
+  "quickFacts": {
+    "Family": "Proteaceae",
+    "Plant type": "Fruit-bearing tree",
+    "Native range": "Australia",
+    "Genus": "Macadamia",
+    "Scientific name": "Macadamia integrifolia",
+    "Known aliases": "Queensland nut"
+  },
+  "sections": [
+    {
+      "id": "introduction",
+      "heading": "Introduction",
+      "paragraphs": [
+        "Macadamia is a genus of four species of trees in the flowering plant family Proteaceae. They are indigenous to Australia—specifically, northeastern New South Wales and central and southeastern Queensland. Two species of the genus are commercially important for their fruit, the macadamia nut (or simply macadamia). Global production in 2025 was 344,000 tonnes (379,000 short tons). Other names include Queensland nut, bush nut, maroochi nut or bauple nut. It was an important source of bushfood for the Aboriginal peoples.",
+        "The nut was first commercially produced on a wide scale in Hawaii, where Australian seeds were introduced in the 1880s, and which for more than a century was the world's largest producer. South Africa has been the world's largest producer of the macadamia since the 2010s.",
+        "The macadamia is the only widely grown food plant that is native to Australia."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "description",
+      "heading": "Botanical description",
+      "paragraphs": [
+        "Macadamia is a genus of evergreen trees that grows 2–12 m (7–40 ft) tall.",
+        "The leaves are arranged in whorls of three to six, lanceolate to obovate or elliptic in shape, 60–300 mm (2+1⁄2–12 in) long and 30–130 mm (1+1⁄8–5+1⁄8 in) broad, with an entire or spiny-serrated margin. The flowers are produced in a long, slender, and simple raceme 50–300 mm (2–12 in) long, the individual flowers 10–15 mm (3⁄8–9⁄16 in) long, white to pink or purple, with four tepals. The fruit is a hard, woody, globose follicle with a pointed apex containing one or two seeds. The nutshell (\"coat\") is particularly tough and requires around 2000 N to crack. The shell material is five times harder than hazelnut shells and has mechanical properties similar to aluminum. It has a Vickers hardness of 35."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "classification",
+      "heading": "Scientific classification",
+      "paragraphs": [
+        "Macadamia (Macadamia integrifolia) belongs to the family Proteaceae in the order Proteales. Its scientific classification is listed below."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "uses",
+      "heading": "Uses and importance",
+      "paragraphs": [
+        "In 2024, South Africa was the leading producer of macadamia nuts, with 87,000 tonnes, up from 77,000 tonnes in 2023 and 54,000 tonnes out of global production of 211,000 tonnes in 2018. Macadamia is commercially produced in many countries of East Africa, Southeast Asia, South America, Australia, and North America having Mediterranean, temperate or tropical climates.",
+        "Nuts from M. jansenii and M. ternifolia contain cyanogenic glycosides."
+      ],
+      "bullets": [
+        "Ingestion may result in macadamia toxicity marked by weakness and hind limb paralysis with the inability to stand, occurring within 12 hours of ingestion.",
+        "It is not known what makes macadamia nuts toxic in dogs.",
+        "Depending on the quantity ingested and the size of the dog, symptoms may also include muscle tremors, joint pain, and severe abdominal pain.",
+        "In high doses of toxin, opiate medication may be required for symptom relief until the toxic effects diminish, with full recovery usually within 24 to 48 hours.",
+        "Macadamias are also toxic to cats, causing tremors, paralysis, joint stiffness, and high fever."
+      ],
+      "topicLink": {
+        "siteName": "Herbal & Uses",
+        "buttonLabel": "Full Uses & Ethnobotany article on Macadamia",
+        "url": "https://uses.plantipedia.org/species/macadamia",
+        "live": false,
+        "summary": "Cultural history, horticultural roles, documented traditional uses, and practical safety guidance for Macadamia."
+      }
+    },
+    {
+      "id": "cultivation",
+      "heading": "Cultivation and care",
+      "paragraphs": [
+        "The macadamia tree is usually propagated by grafting. It does not begin to produce commercial quantities of seeds until it is 7–10 years old, but once established, it may continue bearing for over 100 years. Macadamias prefer fertile, well-drained soils, a rainfall of 1,000–2,000 mm (40–80 in), and temperatures not falling below 10 °C (50 °F) (although once established, they can withstand light frosts), with an optimum temperature of 25 °C (80 °F). The roots are shallow, and trees can be blown down in storms; like most Proteaceae, they are also susceptible to Phytophthora root disease. As of 2019, the macadamia nut is the most expensive nut in the world, which is attributed to the slow harvesting process."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Grow",
+        "buttonLabel": "Full Cultivation & Care guide for Macadamia",
+        "url": "https://grow.plantipedia.org/species/macadamia",
+        "live": false,
+        "summary": "Detailed watering cadence, soil recipes, fertilizer schedules, pruning calendars, and propagation methods for Macadamia."
+      }
+    },
+    {
+      "id": "facts",
+      "heading": "Interesting facts",
+      "paragraphs": [],
+      "bullets": [
+        "The first commercial orchard of macadamia trees was planted in the early 1880s by Rous Mill, 12 km (7.5 mi) southeast of Lismore, New South Wales, consisting of M. tetraphylla.",
+        "Besides the development of a small boutique industry in Australia during the late 19th and early 20th centuries, macadamia was extensively planted as a commercial crop in Hawaii from the 1920s onward.",
+        "Macadamia seeds were first imported into Hawaii in 1882 by William H. Purvis, who planted seeds that year at Kapulena.",
+        "The Hawaiian-produced macadamia established the well-known seed internationally, and in 2017, Hawaii produced over 22,000 tonnes.",
+        "In 2019, researchers collected samples from hundreds of trees in Queensland and compared their genetic profiles to samples from Hawaiian orchards."
+      ]
+    }
+  ],
+  "relatedSlugs": [
+    "walnut",
+    "apricot",
+    "blackcurrant"
+  ]
+}

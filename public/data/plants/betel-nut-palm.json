@@ -1,0 +1,144 @@
+{
+  "schemaVersion": "2.0",
+  "slug": "betel-nut-palm",
+  "legacyId": 291,
+  "status": "published",
+  "inMyGarden": false,
+  "updatedAt": "2027-01-01",
+  "names": {
+    "common": "Betel Nut Palm",
+    "scientific": "Areca catechu",
+    "synonyms": [
+      "supari",
+      "areca nut palm"
+    ]
+  },
+  "classification": {
+    "Kingdom": "Plantae",
+    "Clade": "Monocots",
+    "Order": "Arecales",
+    "Family": "Arecaceae",
+    "Genus": "Areca",
+    "Species": "Areca catechu"
+  },
+  "category": "Palm",
+  "groups": [
+    "trees-palms"
+  ],
+  "featured": false,
+  "summary": "Areca catechu is a species of palm native to the Philippines. It was later introduced to much of tropical South and Southeast Asia, South-central China and Taiwan, West Africa and Madagascar, some of the Pacific Islands, and the West Indies.",
+  "theme": {
+    "accent": "#166534",
+    "surface": "#edf7f0",
+    "ink": "#0c3b1e"
+  },
+  "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/A_closeup_shot_of_beetle_and_arecanut.JPG/960px-A_closeup_shot_of_beetle_and_arecanut.JPG",
+  "images": [
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Areca_Nuts_Palm_Balamuri_Coorg_Feb24_A7C_09503.jpg/960px-Areca_Nuts_Palm_Balamuri_Coorg_Feb24_A7C_09503.jpg",
+      "alt": "Betel Nut Palm (Areca catechu) — Areca Nuts Palm Balamuri Coorg Feb24 A7C 09503",
+      "caption": "Areca Nuts Palm Balamuri Coorg Feb24 A7C 09503"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Betel_nuts3.jpg/960px-Betel_nuts3.jpg",
+      "alt": "Betel Nut Palm (Areca catechu) — Betel nuts3",
+      "caption": "Betel nuts3"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Buds_of_Areca_catechu.jpg/960px-Buds_of_Areca_catechu.jpg",
+      "alt": "Betel Nut Palm (Areca catechu) — Buds of Areca catechu",
+      "caption": "Buds of Areca catechu"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Old_Bagan%2C_Myanmar%2C_Paan%2C_the_betel_leaf_and_areca_nut.jpg/960px-Old_Bagan%2C_Myanmar%2C_Paan%2C_the_betel_leaf_and_areca_nut.jpg",
+      "alt": "Betel Nut Palm (Areca catechu) — Old Bagan, Myanmar, Paan, the betel leaf and areca nut",
+      "caption": "Old Bagan, Myanmar, Paan, the betel leaf and areca nut"
+    }
+  ],
+  "quickFacts": {
+    "Family": "Arecaceae",
+    "Plant type": "Palm tree",
+    "Native range": "Philippines",
+    "Genus": "Areca",
+    "Scientific name": "Areca catechu",
+    "Known aliases": "supari, areca nut palm"
+  },
+  "sections": [
+    {
+      "id": "introduction",
+      "heading": "Introduction",
+      "paragraphs": [
+        "Areca catechu is a species of palm native to the Philippines. It was later introduced to much of tropical South and Southeast Asia, South-central China and Taiwan, West Africa and Madagascar, some of the Pacific Islands, and the West Indies. It is widely cultivated for its seeds, which are used in along with betel leaves and slaked lime for chewing."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "description",
+      "heading": "Botanical description",
+      "paragraphs": [
+        "Areca catechu is a medium-sized palm, growing straight to about 20 m (66 ft) tall. The trunk measures 10–20 cm (3.9–7.9 in) in diameter, and is wider at the base. The mature trunk is generally greyish brown and is greener towards the top. The leaves are up to 2 m (6 ft 7 in) long with short stalks measuring 15 m (49 ft). About 8 to 10 leaves are arranged like a crown.",
+        "The inflorescence consists of several branches that measure up to 25 cm (9.8 in) long and extend up to 60 cm (24 in) wide. Clusters of white flowers are borne on the yellowish white rachillae distributed on a peduncle measuring up to 20 cm (7.9 in) in length. The flowers consist of three petals and very small sepals. The female flowers have larger petals measuring 1.4 cm (0.55 in) long and 0.9 cm (0.35 in) wide compared to the male flowers whose petals measure 0.5 cm (0.20 in) in length and 0.2 cm (0.079 in) in width. The male flower consists of six stamens with each stamen consisting of a short filament and ovoid anthers measuring 4 mm (0.16 in) and 0.8 mm (0.031 in) along the axes.",
+        "The flowers mature to produce bunches of fruits, each of which measures up to 8 cm (3.1 in) in length and 6 cm (2.4 in) in width. The fruit is green earlier while turning yellow and later to red after maturation. Each berry consists of a single seed which is rounded and tapering towards one of the ends. The reddish brown seeds are hard and measure up to 2 cm (0.79 in) in diameter."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "classification",
+      "heading": "Scientific classification",
+      "paragraphs": [
+        "Betel Nut Palm (Areca catechu) belongs to the family Arecaceae in the order Arecales. Its scientific classification is listed below.",
+        "It is the type species and namesake of its genus Areca, derived from Neo-Latin, which came from Malayalam \"aṭaykka\" (\"areca nut\") via Portuguese. That genus itself is type to the true palm family Arecaceae, first described by Carl Linnaeus in his book Species Plantarum in 1753."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "habitat",
+      "heading": "Habitat and distribution",
+      "paragraphs": [
+        "Areca catechu is native to the Philippines. It has since been introduced South and Southeast Asia, South-central China and Taiwan, Western Africa, some of the Pacific Islands, and in the West Indies."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Atlas",
+        "buttonLabel": "Full Habitat & Distribution guide for Betel Nut Palm",
+        "url": "https://atlas.plantipedia.org/species/betel-nut-palm",
+        "live": false,
+        "summary": "Native range maps, climate suitability zones, soil ecology, and global distribution history for Betel Nut Palm."
+      }
+    },
+    {
+      "id": "uses",
+      "heading": "Uses and importance",
+      "paragraphs": [
+        "The areca palm is also used as an interior landscaping. Tannin obtained from the dried nuts are used as an adhesive, wall paint, food colour, and for dyeing clothes. The resin is also used for making oils used for coating wood. The edible fat obtained from the nuts is used in food products. The husk from the dried fruits are used for making cushions, ornaments, handicrafts, and fabrics. Dried leaves are pressed and moulded into disposable food wrappers, plates and bowls."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Herbal & Uses",
+        "buttonLabel": "Full Uses & Ethnobotany article on Betel Nut Palm",
+        "url": "https://uses.plantipedia.org/species/betel-nut-palm",
+        "live": false,
+        "summary": "Cultural history, horticultural roles, documented traditional uses, and practical safety guidance for Betel Nut Palm."
+      }
+    },
+    {
+      "id": "cultivation",
+      "heading": "Cultivation and care",
+      "paragraphs": [
+        "It is widely cultivated for its seed (areca nut). Though the tree grows in a variety of habitats and soils, it prefers moist, well drained soils. While it is grown in tropical areas with high annual average temperatures, they are generally planted with other trees to protect the young plants initially and the fruits from the sun later. The plants are usually sprouted directly from the seeds and are transplanted later. Other spices are often grown along with areca trees. Trees mature in about five years. The matured and ripe fruits are harvested and are dried in the sun for 40 to 45 days.",
+        "Various parts of the trees are affected by mites, nematodes and caterpillars. Plant diseases that may affect areca trees include Collar rot, Stem rot, and yellow leaf spot."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Grow",
+        "buttonLabel": "Full Cultivation & Care guide for Betel Nut Palm",
+        "url": "https://grow.plantipedia.org/species/betel-nut-palm",
+        "live": false,
+        "summary": "Detailed watering cadence, soil recipes, fertilizer schedules, pruning calendars, and propagation methods for Betel Nut Palm."
+      }
+    }
+  ],
+  "relatedSlugs": [
+    "douglas-fir"
+  ]
+}

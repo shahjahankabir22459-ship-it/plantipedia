@@ -1,0 +1,172 @@
+{
+  "schemaVersion": "2.0",
+  "slug": "vetiver",
+  "legacyId": 431,
+  "status": "published",
+  "inMyGarden": false,
+  "updatedAt": "2027-01-01",
+  "names": {
+    "common": "Vetiver",
+    "scientific": "Chrysopogon zizanioides",
+    "synonyms": [
+      "khus",
+      "vetiver grass"
+    ]
+  },
+  "classification": {
+    "Kingdom": "Plantae",
+    "Clade": "Monocots",
+    "Order": "Poales",
+    "Family": "Poaceae",
+    "Genus": "Chrysopogon",
+    "Species": "Chrysopogon zizanioides"
+  },
+  "category": "Grass",
+  "groups": [
+    "herbs-shrubs"
+  ],
+  "featured": false,
+  "summary": "Chrysopogon zizanioides, commonly known as vetiver and khus, is a perennial bunchgrass of the family Poaceae.",
+  "theme": {
+    "accent": "#15803d",
+    "surface": "#eef9f1",
+    "ink": "#0b3d1e"
+  },
+  "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Vetiver_grass.jpg/960px-Vetiver_grass.jpg",
+  "images": [
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Vetiveria_zizanoides_dsc07810.jpg/960px-Vetiveria_zizanoides_dsc07810.jpg",
+      "alt": "Vetiver (Chrysopogon zizanioides) — Vetiveria zizanoides",
+      "caption": "Vetiveria zizanoides"
+    },
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/f/f6/VetiverEssentialOil.png",
+      "alt": "Vetiver (Chrysopogon zizanioides) — Vetiver Essential Oil",
+      "caption": "Vetiver Essential Oil"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Chrysopogon_zizanioides_flower_in_Higashi_Village%2C_Okinawa.jpg/960px-Chrysopogon_zizanioides_flower_in_Higashi_Village%2C_Okinawa.jpg",
+      "alt": "Vetiver (Chrysopogon zizanioides) — Chrysopogon zizanioides flower in Higashi Village, Okinawa",
+      "caption": "Chrysopogon zizanioides flower in Higashi Village, Okinawa"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Chrysopogon_zizanioides-seeding_habit-Kokomo_Haiku.jpg/960px-Chrysopogon_zizanioides-seeding_habit-Kokomo_Haiku.jpg",
+      "alt": "Vetiver (Chrysopogon zizanioides) — Chrysopogon zizanioides-seeding habit-Kokomo Haiku",
+      "caption": "Chrysopogon zizanioides-seeding habit-Kokomo Haiku"
+    }
+  ],
+  "quickFacts": {
+    "Family": "Poaceae",
+    "Plant type": "Grass (Poaceae or fibre crop)",
+    "Genus": "Chrysopogon",
+    "Scientific name": "Chrysopogon zizanioides",
+    "Known aliases": "khus, vetiver grass"
+  },
+  "sections": [
+    {
+      "id": "introduction",
+      "heading": "Introduction",
+      "paragraphs": [
+        "Chrysopogon zizanioides, commonly known as vetiver and khus, is a perennial bunchgrass of the family Poaceae.",
+        "Vetiver is most closely related to sorghum while sharing many morphological characteristics with other fragrant grasses, such as lemongrass (Cymbopogon citratus), citronella (Cymbopogon nardus, C. winterianus), and palmarosa (Cymbopogon martinii)."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "description",
+      "heading": "Botanical description",
+      "paragraphs": [
+        "Vetiver grows to 150 centimetres (5 ft) high and forms clumps as wide, and under favorable conditions, the erect culms can reach 3 m (9.8 ft) in height. The stems are tall and the leaves are long, thin, and rather rigid. The flowers are brownish-purple. Unlike most grasses, which form horizontally, spreading mat-like root systems, vetiver's roots grow downward 2–4 m (7–13 ft) in depth.",
+        "The vetiver bunch grass has a gregarious habit and grows in tufts. Shoots growing from the underground crown make the plant frost and wildfire resistant, and allow it to survive heavy grazing pressure. The leaves can become up to 300 cm (10 ft) long and 8 mm (3⁄8 in) wide. The panicles are 15–30 cm (6–12 in) long and have whorled, 25–50 mm (1–2 in) long branches. The spikelets are in pairs, and there are three stamens.",
+        "The plant stems are erect and stiff. They can survive deep water flow. Under clear water, the plant can survive up to two months.",
+        "The root system of vetiver is finely structured and very strong. It can grow 3–4 m (10–13 ft) deep within the first year. Vetiver has neither stolons nor rhizomes. Because of all these characteristics, the vetiver plant is highly drought-tolerant and can help to protect soil against sheet erosion. In case of sediment deposition, new roots can grow out of buried nodes."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "classification",
+      "heading": "Scientific classification",
+      "paragraphs": [
+        "Vetiver (Chrysopogon zizanioides) belongs to the family Poaceae in the order Poales. Its scientific classification is listed below."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "habitat",
+      "heading": "Habitat and distribution",
+      "paragraphs": [
+        "The close-growing culms help to block surface water runoff. It slows the water flow and increases the amount absorbed by the soil (infiltration). It can withstand water velocity up to 5 metres per second (16 ft/s).",
+        "Vetiver mulch increases water infiltration and reduces evaporation, thus protecting soil moisture under hot and dry conditions. The mulch also protects against splash erosion.",
+        "In West African regions, such as Mali and Senegal, vetiver roots were traditionally used to reduce bacteria proliferation in water jugs and jars. In Indonesia, the roots of vetiver are widely used in the production of fragrant mats. In the Philippines and India, the roots are woven to make fragrant-smelling fans called \"sandal root fans\"."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Atlas",
+        "buttonLabel": "Full Habitat & Distribution guide for Vetiver",
+        "url": "https://atlas.plantipedia.org/species/vetiver",
+        "live": false,
+        "summary": "Native range maps, climate suitability zones, soil ecology, and global distribution history for Vetiver."
+      }
+    },
+    {
+      "id": "uses",
+      "heading": "Uses and importance",
+      "paragraphs": [
+        "Vetiver grass is grown for many purposes. The plant helps to stabilise soil and protects it against erosion, but it can also protect fields against pests and weeds. Vetiver has favourable qualities for animal feed. From the roots, oil is extracted and used for cosmetics, aromatherapy, herbal skincare and ayurvedic soap. Its fibrous properties make it useful for handicrafts, ropes and more.",
+        "Vetiver (khus) is also used as a flavoring agent, usually as khus syrup. Khus syrup is made by adding khus essence to sugar, water and citric acid syrup. Khus essence is a dark green thick syrup made from the roots. It has a woody taste and a scent characteristic of khus."
+      ],
+      "bullets": [
+        "The syrup is used to flavor milkshakes and yogurt drinks like lassi, but can also be used in ice creams, in mixed beverages such as Shirley Temples, and as a dessert topping.",
+        "Khus syrup does not need to be refrigerated, although khus flavored products may need to be.",
+        "Vetiver has been used in traditional medicine in South Asia (India, Pakistan, Sri Lanka), Southeast Asia (Malaysia, Indonesia, Thailand), and West Africa.",
+        "Old Tamil literature mentions the use of vetiver for medical purposes.",
+        "In the Indian Subcontinent, khus (vetiver roots) is often used to replace the straw or wood shaving pads in evaporative coolers."
+      ],
+      "topicLink": {
+        "siteName": "Herbal & Uses",
+        "buttonLabel": "Full Uses & Ethnobotany article on Vetiver",
+        "url": "https://uses.plantipedia.org/species/vetiver",
+        "live": false,
+        "summary": "Cultural history, horticultural roles, documented traditional uses, and practical safety guidance for Vetiver."
+      }
+    },
+    {
+      "id": "cultivation",
+      "heading": "Cultivation and care",
+      "paragraphs": [
+        "Originally from India, C. zizanioides is widely cultivated in tropical regions. The major vetiver producers include Haiti, India, Indonesia, and Réunion (part of the Mascarene Islands, east of Madagascar).",
+        "The most commonly used commercial genotypes of vetiver are sterile, and because vetiver propagates itself by small offsets instead of underground stolons, these genotypes are noninvasive and can easily be controlled by cultivation of the soil at the boundary of the hedge. However, care must be taken, because fertile genotypes of vetiver have become invasive."
+      ],
+      "bullets": [
+        "Almost all vetiver grown worldwide is vegetatively propagated; bioengineering has shown them as essentially the same nonfertile cultigen by DNA profiling.",
+        "In the United States the cultivar is named 'Sunshine,' after the town of Sunshine, Louisiana.",
+        "Vetiver has been used to produce perfumes, creams and soaps.",
+        "It is used for its antiseptic properties to treat acne and sores.",
+        "Vetiver can be used for crop protection."
+      ],
+      "topicLink": {
+        "siteName": "Plantipedia Grow",
+        "buttonLabel": "Full Cultivation & Care guide for Vetiver",
+        "url": "https://grow.plantipedia.org/species/vetiver",
+        "live": false,
+        "summary": "Detailed watering cadence, soil recipes, fertilizer schedules, pruning calendars, and propagation methods for Vetiver."
+      }
+    },
+    {
+      "id": "facts",
+      "heading": "Interesting facts",
+      "paragraphs": [],
+      "bullets": [
+        "Vetiver is derived from the Tamil வெட்டிவேர் (veṭṭivēr) meaning 'root that is dug up', via French vétyver.",
+        "In Northern India it is also called khus ('grass', not to be confused with khus khus, which refers to poppy seed).",
+        "During the reign of Harshavardhan, Kannauj became the biggest centre for aromatic trade and for the first time, a vetiver tax was introduced.",
+        "Starting in 1990, the World Bank promoted use of vetiver grass by farmers for soil and water management in countries like India, Nepal, Thailand, and Nigeria."
+      ]
+    }
+  ],
+  "relatedSlugs": [
+    "cardamom",
+    "chives",
+    "cumin"
+  ]
+}

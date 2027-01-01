@@ -1,0 +1,123 @@
+{
+  "schemaVersion": "2.0",
+  "slug": "lemon-verbena",
+  "legacyId": 399,
+  "status": "published",
+  "inMyGarden": false,
+  "updatedAt": "2027-01-01",
+  "names": {
+    "common": "Lemon Verbena",
+    "scientific": "Aloysia citrodora",
+    "synonyms": [
+      "lemon beebrush"
+    ]
+  },
+  "classification": {
+    "Kingdom": "Plantae",
+    "Clade": "Eudicots",
+    "Order": "Lamiales",
+    "Family": "Verbenaceae",
+    "Genus": "Aloysia",
+    "Species": "Aloysia citrodora"
+  },
+  "category": "Herb",
+  "groups": [
+    "herbs-shrubs"
+  ],
+  "featured": false,
+  "summary": "Aloysia citrodora, lemon verbena, is a species of flowering plant in the verbena family Verbenaceae, native to South America. Other common names include lemon beebrush.",
+  "theme": {
+    "accent": "#15803d",
+    "surface": "#eef9f1",
+    "ink": "#0b3d1e"
+  },
+  "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Aloysia_citriodora_002.jpg/960px-Aloysia_citriodora_002.jpg",
+  "images": [
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Aloysia_citrodora_%28Verbenaceae%29.jpg/960px-Aloysia_citrodora_%28Verbenaceae%29.jpg",
+      "alt": "Lemon Verbena (Aloysia citrodora) — Aloysia citrodora (Verbenaceae)",
+      "caption": "Aloysia citrodora (Verbenaceae)"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Aloysia_citrodora_%28Verbenaceae%29%2C_hojas.jpg/960px-Aloysia_citrodora_%28Verbenaceae%29%2C_hojas.jpg",
+      "alt": "Lemon Verbena (Aloysia citrodora) — Aloysia citrodora (Verbenaceae), hojas",
+      "caption": "Aloysia citrodora (Verbenaceae), hojas"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Aloysia_citrodora_%28Verbenaceae%29_0022.jpg/960px-Aloysia_citrodora_%28Verbenaceae%29_0022.jpg",
+      "alt": "Lemon Verbena (Aloysia citrodora) — Aloysia citrodora (Verbenaceae) 0022",
+      "caption": "Aloysia citrodora (Verbenaceae) 0022"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Leaves_of_Aloysia_citrodora.jpg/960px-Leaves_of_Aloysia_citrodora.jpg",
+      "alt": "Lemon Verbena (Aloysia citrodora) — Leaves of Aloysia citrodora",
+      "caption": "Leaves of Aloysia citrodora"
+    }
+  ],
+  "quickFacts": {
+    "Family": "Verbenaceae",
+    "Plant type": "Herbaceous plant",
+    "Native range": "South America",
+    "Genus": "Aloysia",
+    "Scientific name": "Aloysia citrodora",
+    "Known aliases": "lemon beebrush"
+  },
+  "sections": [
+    {
+      "id": "introduction",
+      "heading": "Introduction",
+      "paragraphs": [
+        "Aloysia citrodora, lemon verbena, is a species of flowering plant in the verbena family Verbenaceae, native to South America. Other common names include lemon beebrush. It was brought to Europe by the Spanish and the Portuguese in the 17th century and cultivated for its oil."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "description",
+      "heading": "Botanical description",
+      "paragraphs": [
+        "Lemon verbena is a perennial shrub or subshrub growing to 2–3 metres (7–10 ft) high. The 8-centimetre-long (3 in), glossy, pointed leaves are slightly rough to the touch and emit a strong lemon scent when bruised (hence the Latin specific epithet citrodora—lemon-scented).",
+        "Sprays of tiny purple or white flowers appear in late spring or early summer, although potted lemon verbenas may not flower. It is evergreen in tropical locations, but is sensitive to cold, losing leaves at temperatures below 0 °C (32 °F), although the wood is hardy to −10 °C (14 °F). Pruning is recommended in spring to encourage a bushy form. Due to its many culinary uses, it is widely listed and marketed as a plant for the herb garden. Researchers have identified anxiolytic effects in rat models."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "classification",
+      "heading": "Scientific classification",
+      "paragraphs": [
+        "Lemon Verbena (Aloysia citrodora) belongs to the family Verbenaceae in the order Lamiales. Its scientific classification is listed below."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "uses",
+      "heading": "Uses and importance",
+      "paragraphs": [
+        "Lemon verbena leaves are used to add a lemon flavor to fish and poultry dishes, vegetable marinades, salad dressings, jams, puddings, Greek yogurt, and beverages. The leaves are also used in potpourri. Lemon verbena is used to make herbal teas and as a liqueur flavoring. It is used in traditional medicine in Latin American countries. The oil was historically steam-distilled from the leaves for use in the perfume industry, but it has skin-sensitising and phototoxic properties. In the European Union, verbena essential oils (Lippia citriodora Kunth.) and derivatives other than absolute are prohibited when used as a fragrance ingredient (Regulation No. 1223/2009, Annex II).",
+        "The major isolates in lemon verbena oil are citral (30–35%), nerol, and geraniol. Extracts of lemon verbena also contain verbascoside, an antimicrobial. As the plant has several phytochemicals which may act as substrates for drug-metabolizing enzymes, lemon verbena may cause herb-drug interactions. However, lemon verbena oil is generally recognized as safe (GRAS) by the US Food and Drug Administration when used as a flavoring."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Herbal & Uses",
+        "buttonLabel": "Full Uses & Ethnobotany article on Lemon Verbena",
+        "url": "https://uses.plantipedia.org/species/lemon-verbena",
+        "live": false,
+        "summary": "Cultural history, horticultural roles, documented traditional uses, and practical safety guidance for Lemon Verbena."
+      }
+    },
+    {
+      "id": "facts",
+      "heading": "Interesting facts",
+      "paragraphs": [],
+      "bullets": [
+        "The first European botanist who publicly noticed this plant was the French Philibert Commerson, who collected it in Buenos Aires on his botanical circumnavigation with Bougainville, about 1767.",
+        "The name was later effectively published in the first volume of Palau's Parte Práctica de Botánica in 1784.",
+        "Among the bare handful of plants Dombey had assembled during eight years at Lima, lemon verbena survived.",
+        "Gómez Ortega sent seeds and specimens of the plant to Charles Louis L'Héritier de Brutelle in Paris; L'Héritier published it as Verbena triphylla in his Stirpes Novae, published in December 1785 or January 1786.",
+        "This plant has gained the Royal Horticultural Society's Award of Garden Merit."
+      ]
+    }
+  ],
+  "relatedSlugs": [
+    "thyme"
+  ]
+}

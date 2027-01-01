@@ -1,0 +1,128 @@
+{
+  "schemaVersion": "2.0",
+  "slug": "muscari",
+  "legacyId": 186,
+  "status": "published",
+  "inMyGarden": false,
+  "updatedAt": "2027-01-01",
+  "names": {
+    "common": "Muscari",
+    "scientific": "Muscari armeniacum",
+    "synonyms": [
+      "grape hyacinth"
+    ]
+  },
+  "classification": {
+    "Kingdom": "Plantae",
+    "Clade": "Monocots",
+    "Order": "Asparagales",
+    "Family": "Asparagaceae",
+    "Genus": "Muscari",
+    "Species": "Muscari armeniacum"
+  },
+  "category": "Flowering Plant",
+  "groups": [
+    "flowering-plants"
+  ],
+  "featured": false,
+  "summary": "Muscari is a genus of perennial bulbous plants native to Eurasia that produce spikes of dense, most commonly blue, urn-shaped flowers resembling bunches of grapes in the spring. The common name for the genus is grape hyacinth, but they should not be confused with hyacinths.",
+  "theme": {
+    "accent": "#be123c",
+    "surface": "#fff1f3",
+    "ink": "#59081d"
+  },
+  "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Muscari_armeniacum.jpg/960px-Muscari_armeniacum.jpg",
+  "images": [
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Muscari_armeniacum_4.jpg/960px-Muscari_armeniacum_4.jpg",
+      "alt": "Muscari (Muscari armeniacum) — Muscari armeniacum",
+      "caption": "Muscari armeniacum"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Grape_Hyacinth_-_Muscari_armeniacum_-_Traubenhyazinthe_-_01.jpg/960px-Grape_Hyacinth_-_Muscari_armeniacum_-_Traubenhyazinthe_-_01.jpg",
+      "alt": "Muscari (Muscari armeniacum) — Grape Hyacinth - Muscari armeniacum - Traubenhyazinthe -",
+      "caption": "Grape Hyacinth - Muscari armeniacum - Traubenhyazinthe -"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Muscari_armeniacum%2C_Jard%C3%ADn_Bot%C3%A1nico_de_M%C3%BAnich%2C_Alemania%2C_2013-05-04%2C_DD_01.jpg/960px-Muscari_armeniacum%2C_Jard%C3%ADn_Bot%C3%A1nico_de_M%C3%BAnich%2C_Alemania%2C_2013-05-04%2C_DD_01.jpg",
+      "alt": "Muscari (Muscari armeniacum) — Muscari armeniacum, Jardín Botánico de Múnich, Alemania, 2013-05-04, DD",
+      "caption": "Muscari armeniacum, Jardín Botánico de Múnich, Alemania, 2013-05-04, DD"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Muscari_armeniacum_%27Peppermint%27_fruits.jpg/960px-Muscari_armeniacum_%27Peppermint%27_fruits.jpg",
+      "alt": "Muscari (Muscari armeniacum) — Muscari armeniacum 'Peppermint' fruits",
+      "caption": "Muscari armeniacum 'Peppermint' fruits"
+    }
+  ],
+  "quickFacts": {
+    "Family": "Asparagaceae",
+    "Plant type": "Flowering perennial or annual herb",
+    "Native range": "Mediterranean basin, central and Southern Europe",
+    "Genus": "Muscari",
+    "Scientific name": "Muscari armeniacum",
+    "Known aliases": "grape hyacinth"
+  },
+  "sections": [
+    {
+      "id": "introduction",
+      "heading": "Introduction",
+      "paragraphs": [
+        "Muscari is a genus of perennial bulbous plants native to Eurasia that produce spikes of dense, most commonly blue, urn-shaped flowers resembling bunches of grapes in the spring. The common name for the genus is grape hyacinth, but they should not be confused with hyacinths. A number of species of Muscari are used as ornamental garden plants."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "description",
+      "heading": "Botanical description",
+      "paragraphs": [
+        "Brian Mathew says that many species of grape hyacinths are difficult to distinguish. They usually have one or more narrow leaves which arise from a bulb. The flowers appear in the spring and form a spike or raceme, being held in a close or loose spiral around a central stalk. The flowers often become less tightly spaced as the flower matures. The flower colour varies from pale blue to a very dark blue, almost black in some cases (albino forms are also known)."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "classification",
+      "heading": "Scientific classification",
+      "paragraphs": [
+        "Muscari (Muscari armeniacum) belongs to the family Asparagaceae in the order Asparagales. Its scientific classification is listed below.",
+        "The use of muscari as part of the name of at least some of the species included in the modern genus can be traced back to Carolus Clusius in 1601, long before the modern rules of botanical nomenclature were established. In 1753, Carl Linnaeus used the name Hyacinthus muscari for the plant now called Muscari racemosum. In 1754 Philip Miller formally established the genus Muscari according to modern rules of nomenclature. The name muscari comes from the Greek muschos, musk, referring to the scent. Miller did not designate a type species, although the etymology of the genus name points to the species Linnaeus called Hyacinthus muscari (a.k.a. Muscari racemosum)."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "habitat",
+      "heading": "Habitat and distribution",
+      "paragraphs": [
+        "The genus Muscari originated in the Old World, and is native to the Mediterranean basin, central and Southern Europe, Northern Africa, Western, Central and Southwest Asia. It has become naturalized elsewhere, including Northern Europe and the United States."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Atlas",
+        "buttonLabel": "Full Habitat & Distribution guide for Muscari",
+        "url": "https://atlas.plantipedia.org/species/muscari",
+        "live": false,
+        "summary": "Native range maps, climate suitability zones, soil ecology, and global distribution history for Muscari."
+      }
+    },
+    {
+      "id": "cultivation",
+      "heading": "Cultivation and care",
+      "paragraphs": [
+        "Some species are among the earliest garden flowers to bloom in the spring. They are planted as bulbs and tend to multiply quickly (naturalise) when planted in good soils. They prefer well drained sandy soil, that is acid to neutral and not too rich. Naturally found in woodlands or meadows, they are commonly cultivated in lawns, borders, rock gardens and containers. They require little feeding or watering in the summer, and sun or light shade.",
+        "The UK National Collection of Muscari is held by Richard Hobbs at his Witton Lane garden in Little Plumstead, Norfolk."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Grow",
+        "buttonLabel": "Full Cultivation & Care guide for Muscari",
+        "url": "https://grow.plantipedia.org/species/muscari",
+        "live": false,
+        "summary": "Detailed watering cadence, soil recipes, fertilizer schedules, pruning calendars, and propagation methods for Muscari."
+      }
+    }
+  ],
+  "relatedSlugs": [
+    "clematis",
+    "crape-myrtle",
+    "delphinium"
+  ]
+}

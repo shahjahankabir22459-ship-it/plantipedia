@@ -1,0 +1,124 @@
+{
+  "schemaVersion": "2.0",
+  "slug": "polka-dot-plant",
+  "legacyId": 489,
+  "status": "published",
+  "inMyGarden": false,
+  "updatedAt": "2027-01-01",
+  "names": {
+    "common": "Polka Dot Plant",
+    "scientific": "Hypoestes phyllostachya",
+    "synonyms": [
+      "freckle face"
+    ]
+  },
+  "classification": {
+    "Kingdom": "Plantae",
+    "Clade": "Eudicots",
+    "Order": "Lamiales",
+    "Family": "Acanthaceae",
+    "Genus": "Hypoestes",
+    "Species": "Hypoestes phyllostachya"
+  },
+  "category": "Indoor Plant",
+  "groups": [
+    "indoor-climbers"
+  ],
+  "featured": false,
+  "summary": "Hypoestes phyllostachya, the polka dot plant, is a species of flowering plant in the family Acanthaceae, native to South Africa, Madagascar, and south east Asia. The spots often merge into larger areas of colour.",
+  "theme": {
+    "accent": "#0f766e",
+    "surface": "#effaf8",
+    "ink": "#073c38"
+  },
+  "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Hypoestes_Phyllostachya.jpg/960px-Hypoestes_Phyllostachya.jpg",
+  "images": [
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Hypoestes_phyllostachya_03.jpg/960px-Hypoestes_phyllostachya_03.jpg",
+      "alt": "Polka Dot Plant (Hypoestes phyllostachya) — Hypoestes phyllostachya",
+      "caption": "Hypoestes phyllostachya"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Hypoestes_phyllostachya_Madagascar_01.jpg/960px-Hypoestes_phyllostachya_Madagascar_01.jpg",
+      "alt": "Polka Dot Plant (Hypoestes phyllostachya) — Hypoestes phyllostachya Madagascar",
+      "caption": "Hypoestes phyllostachya Madagascar"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Hypoestes_phyllostachya_Madagascar_03.jpg/960px-Hypoestes_phyllostachya_Madagascar_03.jpg",
+      "alt": "Polka Dot Plant (Hypoestes phyllostachya) — Hypoestes phyllostachya Madagascar",
+      "caption": "Hypoestes phyllostachya Madagascar"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/Starr_070906-8667_Hypoestes_phyllostachya.jpg/960px-Starr_070906-8667_Hypoestes_phyllostachya.jpg",
+      "alt": "Polka Dot Plant (Hypoestes phyllostachya) — Hypoestes phyllostachya",
+      "caption": "Hypoestes phyllostachya"
+    }
+  ],
+  "quickFacts": {
+    "Family": "Acanthaceae",
+    "Plant type": "Ornamental foliage plant",
+    "Native range": "South Africa, Madagascar",
+    "Genus": "Hypoestes",
+    "Scientific name": "Hypoestes phyllostachya",
+    "Known aliases": "freckle face"
+  },
+  "sections": [
+    {
+      "id": "introduction",
+      "heading": "Introduction",
+      "paragraphs": [
+        "Hypoestes phyllostachya, the polka dot plant, is a species of flowering plant in the family Acanthaceae, native to South Africa, Madagascar, and south east Asia. The spots often merge into larger areas of colour.",
+        "The genus name Hypoestes comes from the Greek hypo, meaning \"under\", and estia meaning \"a house\"; this refers to the calyxes being covered by bracts. The Latin specific epithet phyllostachya means \"with a leaf spike\"."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "description",
+      "heading": "Botanical description",
+      "paragraphs": [
+        "Growing to 30 cm (12 in) tall and broad, it is an evergreen shrub with leaves heavily-spotted pink or white, as if sprayed with paint. This small shrub with green foliage stained with pink-purple dots forms bushy and compact tufts. The leaves are opposite, oval and pointed. They are borne by petioles of 2 to 4 cm 1. The most common type has green leaves with pink spots, although it can range from white to any shade of pink to red. The spots on the undersides of the leaves are far lighter in color, often white.",
+        "It may produce small, solitary pink/purple flowers at the nodes that resemble honeysuckle. The small flowers form on the cob at the end of the stems and are pink/purple. The fruit is a many-seeded dehiscent capsule."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "classification",
+      "heading": "Scientific classification",
+      "paragraphs": [
+        "Polka Dot Plant (Hypoestes phyllostachya) belongs to the family Acanthaceae in the order Lamiales. Its scientific classification is listed below."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "cultivation",
+      "heading": "Cultivation and care",
+      "paragraphs": [
+        "Hypoestes phyllostachya is cultivated as an ornamental plant and is familiar as a houseplant, but can also be grown outside as an annual plant in cooler climates or a perennial in the subtropics and tropics. In the UK it has gained the Royal Horticultural Society's Award of Garden Merit. Many different cultivars have been created with different foliage colors.",
+        "This plant does best in partial sun. In the United States, it is winter hardy in zones 10 and 11. It has low drought tolerance, but is rarely damaged by deer. It spreads by cuttings and seedlings."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Grow",
+        "buttonLabel": "Full Cultivation & Care guide for Polka Dot Plant",
+        "url": "https://grow.plantipedia.org/species/polka-dot-plant",
+        "live": false,
+        "summary": "Detailed watering cadence, soil recipes, fertilizer schedules, pruning calendars, and propagation methods for Polka Dot Plant."
+      }
+    },
+    {
+      "id": "facts",
+      "heading": "Interesting facts",
+      "paragraphs": [],
+      "bullets": [
+        "Hypoestes phyllostachya has a multitude of cultivars whose leaves are green, white or red (from pink to carmine), punctuated, stained or streaked with green, white or red among which can be mentioned:",
+        "H. phyllostachya 'Camina' with dark green leaves and carmine red",
+        "H. phyllostachya 'Confetti Blush', white veined olive green",
+        "H. phyllostachya 'Pink Splash', green and pale pink",
+        "H. phyllostachya 'White Splash', green and white"
+      ]
+    }
+  ],
+  "relatedSlugs": [
+    "elephant-ear"
+  ]
+}

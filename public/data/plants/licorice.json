@@ -1,0 +1,130 @@
+{
+  "schemaVersion": "2.0",
+  "slug": "licorice",
+  "legacyId": 401,
+  "status": "published",
+  "inMyGarden": false,
+  "updatedAt": "2027-01-01",
+  "names": {
+    "common": "Licorice",
+    "scientific": "Glycyrrhiza glabra",
+    "synonyms": [
+      "liquorice",
+      "jashtimadhu"
+    ]
+  },
+  "classification": {
+    "Kingdom": "Plantae",
+    "Clade": "Eudicots",
+    "Order": "Fabales",
+    "Family": "Fabaceae",
+    "Genus": "Glycyrrhiza",
+    "Species": "Glycyrrhiza glabra"
+  },
+  "category": "Medicinal Herb",
+  "groups": [
+    "herbs-shrubs"
+  ],
+  "featured": false,
+  "summary": "Liquorice (Commonwealth English) or licorice is the common name of Glycyrrhiza glabra, a flowering plant of the bean family Fabaceae, from the root of which a sweet, aromatic flavouring is extracted.",
+  "theme": {
+    "accent": "#15803d",
+    "surface": "#eef9f1",
+    "ink": "#0b3d1e"
+  },
+  "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Glycyrrhiza_glabra_inflorescence.jpg/960px-Glycyrrhiza_glabra_inflorescence.jpg",
+  "images": [
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Gardenology.org-IMG_2804_rbgs11jan.jpg/960px-Gardenology.org-IMG_2804_rbgs11jan.jpg",
+      "alt": "Licorice (Glycyrrhiza glabra) — Gardenology.org- rbgs11jan",
+      "caption": "Gardenology.org- rbgs11jan"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Liquiritiae_radix_suessholzwurzel.jpg/960px-Liquiritiae_radix_suessholzwurzel.jpg",
+      "alt": "Licorice (Glycyrrhiza glabra) — Liquiritiae radix suessholzwurzel",
+      "caption": "Liquiritiae radix suessholzwurzel"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Liquorice4.jpg/960px-Liquorice4.jpg",
+      "alt": "Licorice (Glycyrrhiza glabra) — Liquorice4",
+      "caption": "Liquorice4"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Liquorice_wheels.jpg/960px-Liquorice_wheels.jpg",
+      "alt": "Licorice (Glycyrrhiza glabra) — Liquorice wheels",
+      "caption": "Liquorice wheels"
+    }
+  ],
+  "quickFacts": {
+    "Family": "Fabaceae",
+    "Plant type": "Medicinal herb",
+    "Native range": "West Asia, Tropical Asia",
+    "Genus": "Glycyrrhiza",
+    "Scientific name": "Glycyrrhiza glabra",
+    "Known aliases": "liquorice, jashtimadhu"
+  },
+  "sections": [
+    {
+      "id": "introduction",
+      "heading": "Introduction",
+      "paragraphs": [
+        "Liquorice (Commonwealth English) or licorice is the common name of Glycyrrhiza glabra, a flowering plant of the bean family Fabaceae, from the root of which a sweet, aromatic flavouring is extracted.",
+        "The liquorice plant is an herbaceous perennial legume native to West Asia, Tropical Asia, North Africa, and Southern Europe. Liquorice is used as a flavouring in confectionery, tobacco, beverages, and pharmaceuticals, and is marketed as a dietary supplement.",
+        "Liquorice extracts have been used in herbalism and traditional medicine. Excessive consumption of liquorice (more than 2 mg/kg [0.91 mg/lb] per day of pure glycyrrhizinic acid, a key component of liquorice) can lead to undesirable consequences. Clinically, it is suspected that overindulgence in liquorice may manifest as unexplained hypertension, low blood potassium levels (hypokalemia), and muscle weakness in individuals. Consuming liquorice root extract should be avoided during pregnancy."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "description",
+      "heading": "Botanical description",
+      "paragraphs": [
+        "Liquorice is a herbaceous perennial, growing to 1 metre (40 in) in height, with pinnate leaves about 7–15 cm (3–6 in) long, with 9–17 leaflets. The flowers are 8–12 mm (5⁄16–1⁄2 in) long, purple to pale whitish blue, produced in a loose inflorescence. The fruit is an oblong pod, 20–30 mm (3⁄4–1+1⁄8 in) long, containing several seeds. The roots are stoloniferous."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "classification",
+      "heading": "Scientific classification",
+      "paragraphs": [
+        "Licorice (Glycyrrhiza glabra) belongs to the family Fabaceae in the order Fabales. Its scientific classification is listed below."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "uses",
+      "heading": "Uses and importance",
+      "paragraphs": [
+        "Liquorice root contains triterpenoids, polyphenols, and polysaccharides. Flavonoids account for the yellow root colour. The principal glycoside, glycyrrhizin, exists in content of 7% to 10%, depending on cultivation practices. The isoflavene glabrene and the isoflavane glabridin, found in the roots of liquorice, are phytoestrogens.",
+        "The scent of liquorice root comes from a complex and variable combination of compounds, of which anethole is some 3% of total volatiles. Much of the sweetness in liquorice comes from glycyrrhizin, which has 30–50 times the sweetness of sugar. The sweetness is different from sugar, being less instant, tart, and lasting longer."
+      ],
+      "bullets": [
+        "Liquorice grows best in well-drained soils in deep valleys with full sun.",
+        "It is harvested in the autumn two to three years after planting.",
+        "Countries producing liquorice include Turkey, Greece, Iran, and Iraq.",
+        "Liquorice flavour is found in a wide variety of candies or sweets.",
+        "In most of these candies, the taste is reinforced by aniseed oil so the actual content of liquorice is low."
+      ],
+      "topicLink": {
+        "siteName": "Herbal & Uses",
+        "buttonLabel": "Full Uses & Ethnobotany article on Licorice",
+        "url": "https://uses.plantipedia.org/species/licorice",
+        "live": false,
+        "summary": "Cultural history, horticultural roles, documented traditional uses, and practical safety guidance for Licorice."
+      }
+    },
+    {
+      "id": "facts",
+      "heading": "Interesting facts",
+      "paragraphs": [],
+      "bullets": [
+        "The latter gives the plant binomial name with glabra meaning smooth and referring to the plant's smooth husks; the former came to being via the influence of liquere, 'to become fluid', reflecting the method of extracting the sweet component from the roots.",
+        "As of 2021, its English common name is spelled 'liquorice' in most of the Commonwealth, but 'licorice' is used in other countries."
+      ]
+    }
+  ],
+  "relatedSlugs": [
+    "dill",
+    "gotu-kola",
+    "indigo"
+  ]
+}

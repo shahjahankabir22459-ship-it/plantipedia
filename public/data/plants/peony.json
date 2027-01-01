@@ -1,0 +1,177 @@
+{
+  "schemaVersion": "2.0",
+  "slug": "peony",
+  "legacyId": 191,
+  "status": "published",
+  "inMyGarden": false,
+  "updatedAt": "2027-01-01",
+  "names": {
+    "common": "Peony",
+    "scientific": "Paeonia lactiflora",
+    "synonyms": [
+      "Chinese peony",
+      "garden peony"
+    ]
+  },
+  "classification": {
+    "Kingdom": "Plantae",
+    "Clade": "Eudicots",
+    "Order": "Saxifragales",
+    "Family": "Paeoniaceae",
+    "Genus": "Paeonia",
+    "Species": "Paeonia lactiflora"
+  },
+  "category": "Flowering Plant",
+  "groups": [
+    "flowering-plants"
+  ],
+  "featured": false,
+  "summary": "The peony or paeony is any flowering plant in the genus Paeonia, the only genus in the family Paeoniaceae. Peonies are native to Asia, Europe, and Western North America.",
+  "theme": {
+    "accent": "#be123c",
+    "surface": "#fff1f3",
+    "ink": "#59081d"
+  },
+  "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Paeonia_lactiflora_%27Sarah_Bernhardt.jpg/960px-Paeonia_lactiflora_%27Sarah_Bernhardt.jpg",
+  "images": [
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Paeonia_lactiflora_cv._Gold_Rush_Top.jpg/960px-Paeonia_lactiflora_cv._Gold_Rush_Top.jpg",
+      "alt": "Peony (Paeonia lactiflora) — Paeonia lactiflora cv. Gold Rush Top",
+      "caption": "Paeonia lactiflora cv. Gold Rush Top"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/PaeoniaSuffruticosa7.jpg/960px-PaeoniaSuffruticosa7.jpg",
+      "alt": "Peony (Paeonia lactiflora) — Paeonia Suffruticosa7",
+      "caption": "Paeonia Suffruticosa7"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/A_close-up_of_a_white_peony_flower_with_a_red_tint.jpg/960px-A_close-up_of_a_white_peony_flower_with_a_red_tint.jpg",
+      "alt": "Peony (Paeonia lactiflora) — A close-up of a white peony flower with a red tint",
+      "caption": "A close-up of a white peony flower with a red tint"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/Paeonia-suffruticosa-buds.jpg/960px-Paeonia-suffruticosa-buds.jpg",
+      "alt": "Peony (Paeonia lactiflora) — Paeonia-suffruticosa-buds",
+      "caption": "Paeonia-suffruticosa-buds"
+    }
+  ],
+  "quickFacts": {
+    "Family": "Paeoniaceae",
+    "Plant type": "Flowering perennial or annual herb",
+    "Native range": "Asia, Europe",
+    "Genus": "Paeonia",
+    "Scientific name": "Paeonia lactiflora",
+    "Known aliases": "Chinese peony, garden peony"
+  },
+  "sections": [
+    {
+      "id": "introduction",
+      "heading": "Introduction",
+      "paragraphs": [
+        "The peony or paeony is any flowering plant in the genus Paeonia, the only genus in the family Paeoniaceae. Peonies are native to Asia, Europe, and Western North America. Scientists differ on the number of species that can be distinguished, ranging from 25 to 40, although the current consensus describes 33 known species. The relationships between the species need to be further clarified.",
+        "Most are herbaceous perennial plants 0.25–1 metre (1–3 ft) tall, but some are woody shrubs 0.25–3.5 metres (1–11 ft) tall. They have compound, deeply lobed leaves and large, often fragrant flowers, in colors ranging from purple and pink to red, white or yellow, in late spring and early summer. The flowers have a short blooming season, usually lasting for only 7–10 days.",
+        "Peonies are popular garden plants in temperate regions. Herbaceous peonies are also sold as cut flowers on a large scale, although they generally are only available in late spring and early summer."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "description",
+      "heading": "Botanical description",
+      "paragraphs": [
+        "All Paeoniaceae are herbaceous perennials or deciduous shrubs, with thick storage roots and thin roots for gathering water and minerals. Some species are caespitose (tufted), because the crown produces adventitious buds, while others have stolons. They have rather large compound leaves without glands and stipules, and with anomocytic stomata (i.e. surrounded by irregularly shaped cells). In the woody species the new growth emerges from scaly buds on the previous flush or from the crown of the rootstock. The annual growth is predetermined: if the growing tip of a shoot is removed, no new buds will develop that season.",
+        "The large bisexual flowers are mostly single at the end of the stem. In P. emodi, P. lactiflora, P. veitchii and many of the cultivars these contributed to, few additional flowers develop in the axils of the leaves. Flowers close at night or when the sky is overcast. Each flower is subtended by a number of bracts, that may form a sort of involucre, has 3–7 tough free sepals and mostly 5–8, but occasionally up to 13 free petals. These categories however are intergrading, making it difficult to assign some of them, and the number of these parts may vary.",
+        "While the peony takes several years to re-establish itself when moved, it blooms annually for decades once it has done so.",
+        "Peonies tend to attract ants to the flower buds. This is due to the nectar that forms on the outside of the flower buds, and is not required for the plants' own pollination or other growth. The presence of ants is thought to provide some deterrence to other harmful insects though, so the production of ant-attracting nectar is plausibly a functional adaptation. Ants do not harm the plants."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "classification",
+      "heading": "Scientific classification",
+      "paragraphs": [
+        "Peony (Paeonia lactiflora) belongs to the family Paeoniaceae in the order Saxifragales. Its scientific classification is listed below.",
+        "The family name Paeoniaceae was first used by Friedrich K.L. Rudolphi in 1830, following a suggestion by Friedrich Gottlieb Bartling that same year. The family had been given other names a few years earlier. The composition of the family has varied, but it has always consisted of Paeonia and one or more genera that are now placed in Ranunculales. It has been widely believed that Paeonia is closest to Glaucidium, and this idea has been followed in some recent works. Molecular phylogenetic studies, however, have demonstrated conclusively that Glaucidium belongs in the family Ranunculaceae, order Ranunculales, but that Paeonia belongs in the unrelated order Saxifragales."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "habitat",
+      "heading": "Habitat and distribution",
+      "paragraphs": [
+        "The genus Paeonia naturally occurs in the temperate and cold areas of the Northern Hemisphere. The section Moutan, which includes all woody species, is restricted in the wild to Central and Southern China, including Tibet. The section Onaepia consist of two herbaceous species and is present in the West of North-America, P. brownii between southern British Columbia and the Sierra Nevada in California and eastward to Wyoming and Utah, while P. californica is limited to the coastal mountains of Southern and Central California.",
+        "The section Paeonia, which comprises all other herbaceous species, occurs in a band stretching roughly from Morocco and Spain to Japan. One species of the section Paeonia, P. anomala, has by far the largest distribution, which is also north of the distribution of the other species: from the Kola Peninsula in North-West Russia, to Lake Baikal in Siberia and South to the Tien Shan Mountains of Kazakhstan. The rest of the section concentrates around the Mediterranean, and in Asia.",
+        "The species around the Mediterranean include Paeonia algeriensis that is an endemic of the coastal mountains of Algeria, P. coriacea in the Rif Mountains and Andalusia, P. cambessedesii on Mallorca, P. russoi on Corsica, Sardinia and Sicily, P. corsica on Corsica, Sardinia, the Ionian islands and in western Greece, P. clusii subsp. clusii on Crete and Karpathos, and subsp. rhodia on Rhodes, P. kesrouanensis in the Western Taurus Mountains, P. arietina from the Middle Taurus Mountains, P. broteri in Andalucia, P. humilis from Andalucia to the Provence, P. officinalis from the South of France, through Switzerland to the Middle of Italy, P. banatica in western Romania, northern Serbia and Slovenia and in southern Hungary, P. peregrina in Albania,.",
+        "Between the two concentrations, the subspecies of Paeonia daurica occur, with subspecies velebitensis in Croatia, and daurica in the Balkans and Crimea, while the other subspecies coriifolia, macrophylla, mlokosewitschii, tomentosa and wittmanniana are known from the Caucasus, Kaçkar and Alborz Mountains."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Atlas",
+        "buttonLabel": "Full Habitat & Distribution guide for Peony",
+        "url": "https://atlas.plantipedia.org/species/peony",
+        "live": false,
+        "summary": "Native range maps, climate suitability zones, soil ecology, and global distribution history for Peony."
+      }
+    },
+    {
+      "id": "uses",
+      "heading": "Uses and importance",
+      "paragraphs": [
+        "Over 262 compounds have been obtained so far from the plants of Paeoniaceae. These include monoterpenoid glucosides, flavonoids, tannins, stilbenoids, triterpenoids, steroids, paeonols, and phenols. In vitro biological activities include antioxidant, antitumor, antipathogenic, immunomodulative, cardiovascular-system-protective activities and central-nervous-system activities.",
+        "Paeoniaceae are dependent on C3 carbon fixation. They contain ellagic acid, myricetin, ethereal oils and flavones, as well as crystals of calcium oxalate. The wax tubules that are formed primarily consist of palmitone (the ketone of palmitic acid)."
+      ],
+      "bullets": [
+        "The herb known as Paeonia, in particular the root of P. lactiflora (Bai Shao, Radix Paeoniae Lactiflorae), has been used frequently in traditional medicines of Korea, China and Japan.",
+        "In Japan, Paeonia lactiflora used to be called ebisugusuri (\"foreign medicine\").",
+        "Pronunciation of 牡丹 (peony) in Japan is botan.",
+        "In kampo, the Japanese adaptation of Chinese medicine, its root was used as a treatment for convulsions.",
+        "It is also cultivated as a garden plant."
+      ],
+      "topicLink": {
+        "siteName": "Herbal & Uses",
+        "buttonLabel": "Full Uses & Ethnobotany article on Peony",
+        "url": "https://uses.plantipedia.org/species/peony",
+        "live": false,
+        "summary": "Cultural history, horticultural roles, documented traditional uses, and practical safety guidance for Peony."
+      }
+    },
+    {
+      "id": "cultivation",
+      "heading": "Cultivation and care",
+      "paragraphs": [
+        "Ancient Chinese texts mention the peony was used for flavoring food. Peonies have been used and cultivated in China since early history. Ornamental cultivars were created from plants cultivated for medicine in China as of the sixth and seventh century. Peonies became particularly popular during the Tang dynasty, when they were grown in the imperial gardens. In the tenth century the cultivation of peonies spread through China, and the seat of the Song dynasty, Luoyang, was the centre for its cultivation, a position it still holds today.",
+        "A second centre for peony cultivation developed during the Qing dynasty in Cáozhōu, now known as He Ze. Both cities still host annual peony exhibitions and state-funded peony research facilities. Before the tenth century, P. lactiflora was introduced in Japan, and over time many varieties were developed both by self fertilisation and crossbreeding, particularly during the eighteenth to twentieth centuries (middle Edo to early Shōwa periods). During the 1940s Toichi Itoh succeeded in crossing tree peonies and herbaceous peonies and so created a new class of so-called intersectional hybrids."
+      ],
+      "bullets": [
+        "Herbaceous and Itoh peonies are propagated by root division, and sometimes by seed.",
+        "Tree peonies can be propagated by grafting, division, seed, and from cuttings, although root grafting is most common commercially.",
+        "Herbaceous peonies such as Paeonia lactiflora, will die back to ground level each autumn.",
+        "Their stems will reappear the following spring.",
+        "However tree peonies, such as Paeonia suffruticosa, are shrubbier."
+      ],
+      "topicLink": {
+        "siteName": "Plantipedia Grow",
+        "buttonLabel": "Full Cultivation & Care guide for Peony",
+        "url": "https://grow.plantipedia.org/species/peony",
+        "live": false,
+        "summary": "Detailed watering cadence, soil recipes, fertilizer schedules, pruning calendars, and propagation methods for Peony."
+      }
+    },
+    {
+      "id": "facts",
+      "heading": "Interesting facts",
+      "paragraphs": [],
+      "bullets": [
+        "The numerous peony hybrids and cultivars have gained the Royal Horticultural Society's Award of Garden Merit, including:",
+        "'Bartzella', a double yellow-flowered Itoh (intersectional) peony",
+        "'Coral Charm', a semi-double salmon-pink-flowered herbaceous peony",
+        "Paeonia × festiva 'Rubra Plena', a bomb red-flowered herbaceous peony",
+        "Paeonia × lemoinei 'High Noon', a semi-double yellow-flowered tree peony"
+      ]
+    }
+  ],
+  "relatedSlugs": [
+    "lantana",
+    "lotus",
+    "mimosa"
+  ]
+}

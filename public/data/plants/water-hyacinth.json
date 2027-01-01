@@ -1,0 +1,186 @@
+{
+  "schemaVersion": "2.0",
+  "slug": "water-hyacinth",
+  "legacyId": 214,
+  "status": "published",
+  "inMyGarden": false,
+  "updatedAt": "2027-01-01",
+  "names": {
+    "common": "Water Hyacinth",
+    "scientific": "Pontederia crassipes",
+    "synonyms": [
+      "common water hyacinth",
+      "kochuripana"
+    ]
+  },
+  "classification": {
+    "Kingdom": "Plantae",
+    "Clade": "Monocots",
+    "Order": "Commelinales",
+    "Family": "Pontederiaceae",
+    "Genus": "Pontederia",
+    "Species": "Pontederia crassipes"
+  },
+  "category": "Aquatic Plant",
+  "groups": [
+    "flowering-plants"
+  ],
+  "featured": false,
+  "summary": "Pontederia crassipes (formerly Eichhornia crassipes), commonly known as common water hyacinth, is an aquatic plant native to South America, naturalized throughout the world, and often invasive outside its native range.",
+  "theme": {
+    "accent": "#be123c",
+    "surface": "#fff1f3",
+    "ink": "#59081d"
+  },
+  "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Water_Hyacinth_choking_the_Haldia_Municipality_Pool_at_South_Bengal.jpg/960px-Water_Hyacinth_choking_the_Haldia_Municipality_Pool_at_South_Bengal.jpg",
+  "images": [
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/Water_hyacinth.jpg/960px-Water_hyacinth.jpg",
+      "alt": "Water Hyacinth (Pontederia crassipes) — Water hyacinth",
+      "caption": "Water hyacinth"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Water_hyacinth_in_a_field.jpg/960px-Water_hyacinth_in_a_field.jpg",
+      "alt": "Water Hyacinth (Pontederia crassipes) — Water hyacinth in a field",
+      "caption": "Water hyacinth in a field"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/Pontederia_crassipes_%28Pontederiaceae%29.jpg/960px-Pontederia_crassipes_%28Pontederiaceae%29.jpg",
+      "alt": "Water Hyacinth (Pontederia crassipes) — Pontederia crassipes (Pontederiaceae)",
+      "caption": "Pontederia crassipes (Pontederiaceae)"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Berky_M%C3%A4hsammelboot_Typ_6520.jpg/960px-Berky_M%C3%A4hsammelboot_Typ_6520.jpg",
+      "alt": "Water Hyacinth (Pontederia crassipes) — Berky Mähsammelboot Typ 6520",
+      "caption": "Berky Mähsammelboot Typ 6520"
+    }
+  ],
+  "quickFacts": {
+    "Family": "Pontederiaceae",
+    "Plant type": "Aquatic flowering plant",
+    "Native range": "South America, naturalized throughout the world",
+    "Genus": "Pontederia",
+    "Scientific name": "Pontederia crassipes",
+    "Known aliases": "common water hyacinth, kochuripana"
+  },
+  "sections": [
+    {
+      "id": "introduction",
+      "heading": "Introduction",
+      "paragraphs": [
+        "Pontederia crassipes (formerly Eichhornia crassipes), commonly known as common water hyacinth, is an aquatic plant native to South America, naturalized throughout the world, and often invasive outside its native range. It is the sole species of the subgenus Oshunae within the genus Pontederia. Anecdotally, it is known as the \"terror of Bengal\" due to its invasive growth tendencies."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "description",
+      "heading": "Botanical description",
+      "paragraphs": [
+        "Water hyacinth is a free-floating perennial aquatic plant (or hydrophyte) native to tropical and subtropical South America. With broad, thick, glossy, ovate leaves, water hyacinth may rise above the surface of the water as much as 1 m (3 ft) in height. The leaves are 10–20 cm (4–8 inches) across on a stem, which is floating by means of buoyant bulb-like nodules at its base above the water surface. They have long, spongy, bulbous stalks. The feathery, freely hanging roots are purple-black. An erect stalk supports a single spike of 8–15 conspicuously attractive flowers, mostly lavender to pink in colour with six petals. When not in bloom, water hyacinth may be mistaken for frogbit (Limnobium spongia) or Amazon frogbit (Limnobium laevigatum).",
+        "One of the fastest-growing plants known, water hyacinth reproduces primarily by way of runners or stolons, which eventually form daughter plants. Each plant additionally can produce thousands of seeds each year, and these seeds can remain viable for more than 28 years. Common water hyacinths are vigorous growers, and mats can double in size in one to two weeks. In terms of plant count rather than size, they are said to multiply by more than a hundredfold in number in a matter of 23 days.",
+        "In their native range, the flowers are pollinated by long-tongued bees. These plants can reproduce both sexually and clonally. The invasiveness of the hyacinth is related to its ability to clone itself, and large patches are likely to all be part of the same genetic form.",
+        "Water hyacinth has three flower morphs and is termed \"tristylous\". The flower morphs are named for the length of their pistils: long (L), medium (M), and short (S). Tristylous populations are, however, limited to the native lowland South American range of water hyacinth; in the introduced range, the M-morph prevails, with the L-morph occurring occasionally and the S-morph absent altogether. This geographical distribution of the floral morphs indicates that founder events have played a prominent role in the species' worldwide spread."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "classification",
+      "heading": "Scientific classification",
+      "paragraphs": [
+        "Water Hyacinth (Pontederia crassipes) belongs to the family Pontederiaceae in the order Commelinales. Its scientific classification is listed below.",
+        "Pontederia crassipes was scientifically described and named in 1823 by the botanist Carl Friedrich Philipp von Martius. It is classified in the genus Pontederia within the Pontederiaceae according to Plants of the World Online. The species has ten botanical synonyms."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "habitat",
+      "heading": "Habitat and distribution",
+      "paragraphs": [
+        "Its habitat ranges from tropical desert to subtropical or warm, temperate desert to rainforest zones. The temperature tolerance of the water hyacinth is:",
+        "Its minimum growth temperature is 12 °C (54 °F)",
+        "Its optimum growth temperature is 25–30 °C (77–86 °F)",
+        "Its maximum growth temperature is 33–35 °C (91–95 °F)"
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Atlas",
+        "buttonLabel": "Full Habitat & Distribution guide for Water Hyacinth",
+        "url": "https://atlas.plantipedia.org/species/water-hyacinth",
+        "live": false,
+        "summary": "Native range maps, climate suitability zones, soil ecology, and global distribution history for Water Hyacinth."
+      }
+    },
+    {
+      "id": "ecology",
+      "heading": "Ecology and reproduction",
+      "paragraphs": [
+        "As chemical and mechanical removals are often too expensive, polluting, and ineffective, researchers have turned to biological control agents to deal with water hyacinth. The effort began in the 1970s, when USDA researchers released into the United States three species of weevils known to feed on water hyacinth, Neochetina bruchi, N. eichhorniae, and the water hyacinth borer Sameodes albiguttalis. The weevil species were introduced into the Gulf Coast states, such as Louisiana, Texas, and Florida, where thousands of acres were infested by water hyacinth.",
+        "In May 2010, the USDA's Agricultural Research Service released Megamelus scutellaris as an additional biological control insect for the invasive water hyacinth species. M. scutellaris is a small planthopper insect native to Argentina. Researchers have been studying the effects of the biological control agent in extensive host-range studies since 2006 and concluded that the insect is highly host-specific and will not pose a threat to any other plant population other than the targeted water hyacinth. Researchers also hope that this biological control will be more resilient than existing biological controls and the herbicides that are already in place to combat the invasive water hyacinth.",
+        "The Rhodes University Centre for Biological Control is rearing M. scutellaris and the water hyacinth weevils N. eichhorniae and N. bruchi en masse for biological control at dams in South Africa, including the Hartbeespoort Dam. The moth Niphograpta albiguttalis (Warren) (Lepidoptera: Pyralidae) has been introduced to North America, Africa, and Australia. Larvae of this moth bore in the stems and flower buds of water hyacinth."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Origins",
+        "buttonLabel": "Explore Evolution & Ecology of Water Hyacinth",
+        "url": "https://shahjahankabir22459-ship-it.github.io/plantipedia-origin/",
+        "live": true,
+        "summary": "Pollination relationships, ecological niches, and the deep evolutionary story connecting Water Hyacinth to early plant lineages."
+      }
+    },
+    {
+      "id": "uses",
+      "heading": "Uses and importance",
+      "paragraphs": [
+        "In various places in the world, the plant is used for making furniture, handbags, baskets, rope, and household goods/interior products (lampshades, picture frames) by businesses launched by NGOs and entrepreneurs.",
+        "American-Nigerian Achenyo Idachaba has won an award for showing how this plant can be exploited for profit as woven products in Nigeria."
+      ],
+      "bullets": [
+        "The plant is used as a carotene-rich table vegetable in Taiwan.",
+        "Javanese sometimes cook and eat the green parts and inflorescence.",
+        "Vietnamese also cook the plant and sometimes add its young leaves and flower to their salads."
+      ],
+      "topicLink": {
+        "siteName": "Herbal & Uses",
+        "buttonLabel": "Full Uses & Ethnobotany article on Water Hyacinth",
+        "url": "https://uses.plantipedia.org/species/water-hyacinth",
+        "live": false,
+        "summary": "Cultural history, horticultural roles, documented traditional uses, and practical safety guidance for Water Hyacinth."
+      }
+    },
+    {
+      "id": "cultivation",
+      "heading": "Cultivation and care",
+      "paragraphs": [
+        "Water hyacinth could be used to remove arsenic from contaminated tube well water in Bangladesh.",
+        "Water hyacinth is observed to enhance nitrification in wastewater treatment cells. The root zones host bacterial communities."
+      ],
+      "bullets": [
+        "Water hyacinth is a common fodder plant in the third world especially Africa though excessive use can be toxic.",
+        "It is high in protein (nitrogen) and trace minerals.",
+        "Water hyacinth is reported for its efficiency to remove about 60–80% nitrogen. and about 69% of potassium from water.",
+        "The roots of water hyacinth were found to remove particulate matter and nitrogen in a natural shallow eutrophicated wetland."
+      ],
+      "topicLink": {
+        "siteName": "Plantipedia Grow",
+        "buttonLabel": "Full Cultivation & Care guide for Water Hyacinth",
+        "url": "https://grow.plantipedia.org/species/water-hyacinth",
+        "live": false,
+        "summary": "Detailed watering cadence, soil recipes, fertilizer schedules, pruning calendars, and propagation methods for Water Hyacinth."
+      }
+    },
+    {
+      "id": "facts",
+      "heading": "Interesting facts",
+      "paragraphs": [],
+      "bullets": [
+        "Water hyacinth is used as an organic fertilizer and as animal feed and silage for cattle, sheep, geese, pigs, and other livestock.",
+        "In Bengal, India the kachuri-pana has been used primarily for fertilizer, compost or mulch, and secondarily as fodder for livestock and fish.",
+        "This method is also known as dhap chash and vasoman chash.",
+        "In Kenya, East Africa, it has been used experimentally as organic fertilizer, although there is controversy stemming from the high alkaline pH value."
+      ]
+    }
+  ],
+  "relatedSlugs": [
+    "periwinkle"
+  ]
+}

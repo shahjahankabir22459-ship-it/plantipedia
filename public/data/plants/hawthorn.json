@@ -1,0 +1,167 @@
+{
+  "schemaVersion": "2.0",
+  "slug": "hawthorn",
+  "legacyId": 316,
+  "status": "published",
+  "inMyGarden": false,
+  "updatedAt": "2027-01-01",
+  "names": {
+    "common": "Hawthorn",
+    "scientific": "Crataegus monogyna",
+    "synonyms": [
+      "common hawthorn",
+      "may tree"
+    ]
+  },
+  "classification": {
+    "Kingdom": "Plantae",
+    "Clade": "Eudicots",
+    "Order": "Rosales",
+    "Family": "Rosaceae",
+    "Genus": "Crataegus",
+    "Species": "Crataegus monogyna"
+  },
+  "category": "Tree",
+  "groups": [
+    "trees-palms",
+    "herbs-shrubs"
+  ],
+  "featured": false,
+  "summary": "Crataegus monogyna, known as common hawthorn, may tree, whitethorn, one-seed hawthorn, or single-seeded hawthorn, is a species of flowering plant in the rose family, Rosaceae. It grows to about 10 metres (33 feet) tall, producing hermaphrodite flowers in late spring.",
+  "theme": {
+    "accent": "#166534",
+    "surface": "#edf7f0",
+    "ink": "#0c3b1e"
+  },
+  "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/%28MHNT%29_Crataegus_monogyna_-_flowers_and_buds.jpg/960px-%28MHNT%29_Crataegus_monogyna_-_flowers_and_buds.jpg",
+  "images": [
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/Bloemen_van_een_meidoorn_%28Crataegus%29_08-05-2022._%28d.j.b%29.jpg/960px-Bloemen_van_een_meidoorn_%28Crataegus%29_08-05-2022._%28d.j.b%29.jpg",
+      "alt": "Hawthorn (Crataegus monogyna) — Bloemen van een meidoorn (Crataegus) 08-05-2022. (d.j.b)",
+      "caption": "Bloemen van een meidoorn (Crataegus) 08-05-2022. (d.j.b)"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Crataegus_monogyna_%28subsp._monogyna%29_sl30.jpg/960px-Crataegus_monogyna_%28subsp._monogyna%29_sl30.jpg",
+      "alt": "Hawthorn (Crataegus monogyna) — Crataegus monogyna (subsp. monogyna) sl30",
+      "caption": "Crataegus monogyna (subsp. monogyna) sl30"
+    },
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/7/79/Crataegus_monogyna_-_Common_hawthorn.jpg",
+      "alt": "Hawthorn (Crataegus monogyna) — Crataegus monogyna - Common hawthorn",
+      "caption": "Crataegus monogyna - Common hawthorn"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Crataegus_monogyna_MHNT.BOT.2023.13.42.jpg/960px-Crataegus_monogyna_MHNT.BOT.2023.13.42.jpg",
+      "alt": "Hawthorn (Crataegus monogyna) — Crataegus monogyna MHNT.BOT.2023.13.42",
+      "caption": "Crataegus monogyna MHNT.BOT.2023.13.42"
+    }
+  ],
+  "quickFacts": {
+    "Family": "Rosaceae",
+    "Plant type": "Woody tree",
+    "Native range": "Europe, being found in Ireland and Britain",
+    "Genus": "Crataegus",
+    "Scientific name": "Crataegus monogyna",
+    "Known aliases": "common hawthorn, may tree"
+  },
+  "sections": [
+    {
+      "id": "introduction",
+      "heading": "Introduction",
+      "paragraphs": [
+        "Crataegus monogyna, known as common hawthorn, may tree, whitethorn, one-seed hawthorn, or single-seeded hawthorn, is a species of flowering plant in the rose family, Rosaceae. It grows to about 10 metres (33 feet) tall, producing hermaphrodite flowers in late spring. The berry-like pomes (known as haws) contain a stone-encased seed.",
+        "The plant is native to Europe, but has been introduced in many other parts of the world. The pome flesh is of little culinary interest due to its dryness, but is used to make jellies. The young leaves and petals are also edible."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "description",
+      "heading": "Botanical description",
+      "paragraphs": [
+        "The common hawthorn is a shrub or small tree up to about 10 metres (33 feet) tall, with a dense crown. The bark is dull brown with vertical orange cracks. The younger stems bear sharp thorns, about 12.5 millimetres (1⁄2 inch) long. The leaves are 20 to 40 mm (3⁄4 to 1+1⁄2 in) long, obovate, and deeply lobed, sometimes almost to the midrib, with the lobes spreading at a wide angle. The upper surface is dark green above and paler underneath.",
+        "The hermaphrodite flowers are produced in late spring (May to early June in its native area) in corymbs of 5–25 together; they have numerous red stamens and a single style and are moderately fragrant. The flowers are white, frequently pink. They are pollinated by midges, bees, and other insects, and later in the year bear numerous haws. The haw is a small, oval, dark red fruit about 10 mm (0.39 in) long, berry-like, but structurally a pome containing a single seed within a stone, the pyrene. The haws develop in groups of two or three along smaller branches. They are pulpy and delicate in taste.",
+        "Its fruit persists for an average of 107.3 days, and bears an average of 2.8 seeds per fruit. Fruits average 75.7% water, and their dry weight includes 9.0% carbohydrates and 1.0% lipids."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "classification",
+      "heading": "Scientific classification",
+      "paragraphs": [
+        "Hawthorn (Crataegus monogyna) belongs to the family Rosaceae in the order Rosales. Its scientific classification is listed below.",
+        "This species is one of several that have been referred to as Crataegus oxyacantha, a name that has been rejected by the botanical community as too ambiguous. In 1793, Medikus published the name C. apiifolia for a European hawthorn now included in C. monogyna, but that name is illegitimate under the rules of botanical nomenclature."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "habitat",
+      "heading": "Habitat and distribution",
+      "paragraphs": [
+        "The common hawthorn is native to Europe, being found in Ireland and Britain. It is also found in northwestern Africa and Western Asia, and has become naturalised in the Pacific Northwest in North America."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Atlas",
+        "buttonLabel": "Full Habitat & Distribution guide for Hawthorn",
+        "url": "https://atlas.plantipedia.org/species/hawthorn",
+        "live": false,
+        "summary": "Native range maps, climate suitability zones, soil ecology, and global distribution history for Hawthorn."
+      }
+    },
+    {
+      "id": "ecology",
+      "heading": "Ecology and reproduction",
+      "paragraphs": [
+        "Haws are important for wildlife in winter, particularly thrushes and waxwings; these birds eat the haws and disperse the seeds in their droppings.",
+        "Due to excessive animal grazing in the area, new shoots of vulnerable C. monogyna trees in the open field are eaten by animals. This does not allow them to grow and causes them to take a horizontally irregular shape on the ground.",
+        "A study in Wales indicated that current levels of overgrazing by sheep might extirpate the species in 60–70 years."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Origins",
+        "buttonLabel": "Explore Evolution & Ecology of Hawthorn",
+        "url": "https://shahjahankabir22459-ship-it.github.io/plantipedia-origin/",
+        "live": true,
+        "summary": "Pollination relationships, ecological niches, and the deep evolutionary story connecting Hawthorn to early plant lineages."
+      }
+    },
+    {
+      "id": "uses",
+      "heading": "Uses and importance",
+      "paragraphs": [
+        "The fruit of hawthorn, called haws, are sometimes said to be edible raw once the seed is removed, but are too dry to be of interest. They are commonly made into jellies, jams, syrups, or wine, or to add flavour to brandy.",
+        "The young leaves are tender enough to be used in salads. The petals are also edible. Hawthorn petals are used in the medieval English recipe for spinee, an almond milk-based pottage recorded in The Forme of Cury by the head chef of King Richard II, c. 1390."
+      ],
+      "bullets": [
+        "C. monogyna is one of the most common species used as the \"hawthorn\" of traditional herbalism.",
+        "The plant parts used are usually sprigs with both leaves and flowers, or alternatively the fruit (\"berries\").",
+        "Hawthorn has been investigated by evidence-based medicine for treating cardiac insufficiency.",
+        "C. monogyna is a source of antioxidant phytochemicals, especially extracts of hawthorn leaves with flowers."
+      ],
+      "topicLink": {
+        "siteName": "Herbal & Uses",
+        "buttonLabel": "Full Uses & Ethnobotany article on Hawthorn",
+        "url": "https://uses.plantipedia.org/species/hawthorn",
+        "live": false,
+        "summary": "Cultural history, horticultural roles, documented traditional uses, and practical safety guidance for Hawthorn."
+      }
+    },
+    {
+      "id": "facts",
+      "heading": "Interesting facts",
+      "paragraphs": [],
+      "bullets": [
+        "Common hawthorn is extensively planted as a hedge plant, especially for agricultural use.",
+        "Its spines and close branching habit render it effectively livestock- and human-proof, with some basic maintenance.",
+        "The traditional practice of hedgelaying is most commonly practised with this species.",
+        "It is a good firewood, which burns with a good heat and little smoke.",
+        "Numerous hybrids exist, some of which are used as garden shrubs."
+      ]
+    }
+  ],
+  "relatedSlugs": [
+    "tulip-tree",
+    "ash-tree",
+    "betel-nut-palm"
+  ]
+}

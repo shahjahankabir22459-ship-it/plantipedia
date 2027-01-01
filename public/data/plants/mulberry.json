@@ -1,0 +1,176 @@
+{
+  "schemaVersion": "2.0",
+  "slug": "mulberry",
+  "legacyId": 257,
+  "status": "published",
+  "inMyGarden": false,
+  "updatedAt": "2027-01-01",
+  "names": {
+    "common": "Mulberry",
+    "scientific": "Morus alba",
+    "synonyms": [
+      "white mulberry",
+      "toot"
+    ]
+  },
+  "classification": {
+    "Kingdom": "Plantae",
+    "Clade": "Eudicots",
+    "Order": "Rosales",
+    "Family": "Moraceae",
+    "Genus": "Morus",
+    "Species": "Morus alba"
+  },
+  "category": "Fruit Tree",
+  "groups": [
+    "fruit-plants",
+    "trees-palms"
+  ],
+  "featured": false,
+  "summary": "Morus is a genus of flowering plants in the family Moraceae, consisting of 17 species of deciduous trees commonly known as mulberries, growing wild and under cultivation in many warm-temperate world regions.",
+  "theme": {
+    "accent": "#c26b0c",
+    "surface": "#fef5e8",
+    "ink": "#5c2f05"
+  },
+  "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Morus-alba.jpg/960px-Morus-alba.jpg",
+  "images": [
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Morus_alba_-_Tehran.JPG/960px-Morus_alba_-_Tehran.JPG",
+      "alt": "Mulberry (Morus alba) — Morus alba - Tehran",
+      "caption": "Morus alba - Tehran"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Morus_alba_20190516a.jpg/960px-Morus_alba_20190516a.jpg",
+      "alt": "Mulberry (Morus alba) — Morus alba 20190516a",
+      "caption": "Morus alba 20190516a"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Morus_alba_MHNT.BOT.2006.0.1270.JPG/960px-Morus_alba_MHNT.BOT.2006.0.1270.JPG",
+      "alt": "Mulberry (Morus alba) — Morus alba MHNT.BOT.2006.0.1270",
+      "caption": "Morus alba MHNT.BOT.2006.0.1270"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/Morus_alba_flowers_in_India.jpg/960px-Morus_alba_flowers_in_India.jpg",
+      "alt": "Mulberry (Morus alba) — Morus alba flowers in India",
+      "caption": "Morus alba flowers in India"
+    }
+  ],
+  "quickFacts": {
+    "Family": "Moraceae",
+    "Plant type": "Fruit-bearing tree",
+    "Native range": "China",
+    "Genus": "Morus",
+    "Scientific name": "Morus alba",
+    "Known aliases": "white mulberry, toot"
+  },
+  "sections": [
+    {
+      "id": "introduction",
+      "heading": "Introduction",
+      "paragraphs": [
+        "Morus is a genus of flowering plants in the family Moraceae, consisting of 17 species of deciduous trees commonly known as mulberries, growing wild and under cultivation in many warm-temperate world regions. Generally, the genus has 64 subordinate taxa; although the three of most common are referred to as white, red, and black, originating from the colour of their dormant buds, and not necessarily the fruit colour (Morus alba, M. rubra, and M. nigra, respectively), with numerous cultivars and some taxa currently unchecked and awaiting taxonomic scrutiny. Morus alba is native to China, but is widely cultivated and often naturalised across Europe, Southern Africa, South America, and North America; it is also the species most preferred by the silkworm.",
+        "Species in the closely related genus Broussonetia are also commonly known as mulberries, notably the paper mulberry (Broussonetia papyrifera).",
+        "Despite their similar appearance, mulberries are not closely related to raspberries or blackberries. All three species belong to the order Rosales, but while the mulberry is a tree belonging to the family Moraceae (also including the fig, jackfruit, and other fruits), raspberries and blackberries are brambles and belong to the family Rosaceae."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "description",
+      "heading": "Botanical description",
+      "paragraphs": [
+        "Mulberries are fast-growing when young, and can grow to 24 metres (79 feet) tall. The leaves are alternately arranged, simple, and often lobed and serrated on the margin. Lobes are more common on juvenile shoots than on mature trees. The trees can be monoecious or dioecious.",
+        "The mulberry fruit is a multiple fruit, about 2–3 centimetres (3⁄4–1+1⁄4 inches) long. The immature fruit are white, green, or pale yellow. The fruit turns from pink to red while ripening, then dark purple or black, and has a sweet flavour when fully ripe.",
+        "Mulberry identification is complex, with leaf shape (heavily dependent on age and vigour) and fruit colour being of no value. Leaf texture of the upper surface is more significant; the two most commonly cultivated species across Europe, M. nigra and M. alba, are easily distinguished by the matt, rough-textured leaves of M. nigra, and the smooth, glossy leaves of M. alba. In North America, M. rubra also has rough leaves, but is distinguished by the leaves being downy on the undersides.",
+        "The wood of mulberry trees is used for barrel aging of Țuică, a traditional Romanian plum brandy."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "classification",
+      "heading": "Scientific classification",
+      "paragraphs": [
+        "Mulberry (Morus alba) belongs to the family Moraceae in the order Rosales. Its scientific classification is listed below.",
+        "The taxonomy of Morus is complex and disputed. Fossils of Morus appear in the Pliocene record of the Netherlands. Over 150 species names have been published, and although differing sources may cite different selections of accepted names, fewer than 20 are accepted by the vast majority of botanical authorities. Morus classification is further complicated by widespread hybridisation between some species, wherein the hybrids are fertile. Recent chromosome-level genome assemblies have been published for several Morus species, including Morus alba, Morus atropurpurea, Morus notabilis, and Morus macroura, providing comparative genomic resources for the genus."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "habitat",
+      "heading": "Habitat and distribution",
+      "paragraphs": [
+        "The genus is widespread in warm temperate to tropical regions of Asia, eastern and southern North America, and northwestern South America.",
+        "Black and white mulberries are widespread in cultivation in Southern Europe, the Middle East, Central Asia, Northern Africa, and the Indian subcontinent, where the tree and the fruit have names under regional dialects.",
+        "Black mulberry was imported to Britain in the 17th century in the hopes that it would be useful in the cultivation of silkworms. It was much used in folk medicine, especially in the treatment of tapeworms.",
+        "The United States has native red mulberries, as well as imported black and white mulberries. In North America, the white mulberry is considered an invasive exotic and has taken over extensive tracts from native plant species, including the red mulberry."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Atlas",
+        "buttonLabel": "Full Habitat & Distribution guide for Mulberry",
+        "url": "https://atlas.plantipedia.org/species/mulberry",
+        "live": false,
+        "summary": "Native range maps, climate suitability zones, soil ecology, and global distribution history for Mulberry."
+      }
+    },
+    {
+      "id": "uses",
+      "heading": "Uses and importance",
+      "paragraphs": [
+        "All parts of the plant besides the ripe fruit can exude a milky sap (latex) which is mildly toxic if ingested, causing digestive distress and, at larger doses, hallucinations. It is also an irritant and may cause a skin rash on contact. Unripe green fruit may cause nausea, cramps, and be hallucinogenic. The berries have a laxative effect; too many will cause diarrhea.",
+        "Some North American cities have banned the planting of mulberries because of the large amounts of pollen they produce, posing a potential health hazard for some pollen allergy sufferers. Only the male mulberry trees produce pollen; this lightweight pollen can be inhaled deeply into the lungs, sometimes triggering asthma. Conversely, female mulberry trees produce all-female flowers, which draw pollen and dust from the air. Because of this pollen-absorbing feature, all-female mulberry trees have an OPALS allergy scale rating of just 1 (lowest level of allergy potential), and some consider it \"allergy-free\"."
+      ],
+      "bullets": [
+        "Raw mulberries are 88% water, 10% carbohydrates, 1% protein, and less than 1% fat.",
+        "In a 100-gram (3.5-ounce) reference amount, raw mulberries provide 43 calories, 44% of the Daily Value (DV) for vitamin C, and 14% of the DV for iron; other micronutrients are insignificant in quantity.",
+        "As the fruit matures, mulberries change in texture and colour, becoming succulent, plump, and juicy, resembling a blackberry.",
+        "The colour of the fruit does not distinguish the mulberry species, as mulberries may be white, lavender or black.",
+        "The fruit of the black mulberry (native to southwest Asia) and the red mulberry (native to eastern North America) have distinct flavours."
+      ],
+      "topicLink": {
+        "siteName": "Herbal & Uses",
+        "buttonLabel": "Full Uses & Ethnobotany article on Mulberry",
+        "url": "https://uses.plantipedia.org/species/mulberry",
+        "live": false,
+        "summary": "Cultural history, horticultural roles, documented traditional uses, and practical safety guidance for Mulberry."
+      }
+    },
+    {
+      "id": "cultivation",
+      "heading": "Cultivation and care",
+      "paragraphs": [
+        "Mulberries can be grown from seed, and this is often advised, as seedling-grown trees are generally of better shape and health. Mulberry trees grown from seed can take up to ten years to bear fruit. Mulberries are most often planted from large cuttings, which root readily. The mulberry plants allowed to grow tall have a crown height of 1.5 to 1.8 m (5 to 6 ft) from ground level and a stem girth of 10–13 cm (4–5 in). They are specially raised with the help of well-grown saplings 8–10 months old of any of the varieties recommended for rainfed areas like S-13 (for red loamy soil) or S-34 (black cotton soil), which are tolerant to drought or soil-moisture stress conditions.",
+        "Mulberry tree scion wood can easily be grafted onto other mulberry trees during the winter, when the tree is dormant. One common scenario is converting a problematic male mulberry tree to an allergy-free female tree, by grafting all-female mulberry tree scions to a male mulberry that has been pruned back to the trunk. However, any new growth from below the graft(s) must be removed, as they would be from the original male mulberry tree."
+      ],
+      "bullets": [
+        "Many selections of Morus have been cultivated for their fruit.",
+        "These selections come from multiple species, mainly M. alba, M. macroura, M. nigra, M. rubra, and their various hybrids.",
+        "They are able to grow in a wide variety of conditions and climates."
+      ],
+      "topicLink": {
+        "siteName": "Plantipedia Grow",
+        "buttonLabel": "Full Cultivation & Care guide for Mulberry",
+        "url": "https://grow.plantipedia.org/species/mulberry",
+        "live": false,
+        "summary": "Detailed watering cadence, soil recipes, fertilizer schedules, pruning calendars, and propagation methods for Mulberry."
+      }
+    },
+    {
+      "id": "facts",
+      "heading": "Interesting facts",
+      "paragraphs": [],
+      "bullets": [
+        "The leaves are harvested three or four times a year by a leaf-picking method under rain-fed or semi-arid conditions, depending on the monsoon.",
+        "The leaves are useful as animal fodder.",
+        "The tree branches pruned in the fall (autumn; after the leaves have fallen) are cut and used to make durable baskets supporting agriculture and animal husbandry.",
+        "A Babylonian etiological myth, which Ovid incorporated into his Metamorphoses, attributes the reddish-purple colour of the mulberry fruits to the tragic deaths of the lovers Pyramus and Thisbe.",
+        "Meeting under a mulberry tree (probably the native Morus nigra), Thisbe dies by suicide by sword after Pyramus does the same, he having believed, on finding her bloodstained cloak, that she was killed by a lion."
+      ]
+    }
+  ],
+  "relatedSlugs": [
+    "raspberry",
+    "strawberry",
+    "ackee"
+  ]
+}

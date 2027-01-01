@@ -1,0 +1,158 @@
+{
+  "schemaVersion": "2.0",
+  "slug": "norfolk-island-pine",
+  "legacyId": 332,
+  "status": "published",
+  "inMyGarden": false,
+  "updatedAt": "2027-01-01",
+  "names": {
+    "common": "Norfolk Island Pine",
+    "scientific": "Araucaria heterophylla",
+    "synonyms": [
+      "star pine"
+    ]
+  },
+  "classification": {
+    "Kingdom": "Plantae",
+    "Clade": "Gymnosperms",
+    "Order": "Pinales",
+    "Family": "Araucariaceae",
+    "Genus": "Araucaria",
+    "Species": "Araucaria heterophylla"
+  },
+  "category": "Tree",
+  "groups": [
+    "trees-palms",
+    "indoor-climbers"
+  ],
+  "featured": false,
+  "summary": "Araucaria heterophylla (synonym A. excelsa) is a species of conifer. As its vernacular name Norfolk Island pine (or Norfolk pine) implies, the tree is endemic to Norfolk Island, an external territory of Australia located in the Pacific Ocean between New Zealand and New Caledonia.",
+  "theme": {
+    "accent": "#166534",
+    "surface": "#edf7f0",
+    "ink": "#0c3b1e"
+  },
+  "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Norfolk-Island-Pines.jpg/960px-Norfolk-Island-Pines.jpg",
+  "images": [
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/AraucariaHfoliage.jpg/960px-AraucariaHfoliage.jpg",
+      "alt": "Norfolk Island Pine (Araucaria heterophylla) — Araucaria Hfoliage",
+      "caption": "Araucaria Hfoliage"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Araucaria_heterophylla_Endeavour_Lodge_Norfolk_Island_1.jpg/960px-Araucaria_heterophylla_Endeavour_Lodge_Norfolk_Island_1.jpg",
+      "alt": "Norfolk Island Pine (Araucaria heterophylla) — Araucaria heterophylla Endeavour Lodge Norfolk Island",
+      "caption": "Araucaria heterophylla Endeavour Lodge Norfolk Island"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Araucaria_heterophylla_cones.jpg/960px-Araucaria_heterophylla_cones.jpg",
+      "alt": "Norfolk Island Pine (Araucaria heterophylla) — Araucaria heterophylla cones",
+      "caption": "Araucaria heterophylla cones"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Araucaria_heterophylla_leaves.jpg/960px-Araucaria_heterophylla_leaves.jpg",
+      "alt": "Norfolk Island Pine (Araucaria heterophylla) — Araucaria heterophylla leaves",
+      "caption": "Araucaria heterophylla leaves"
+    }
+  ],
+  "quickFacts": {
+    "Family": "Araucariaceae",
+    "Plant type": "Woody tree",
+    "Native range": "Norfolk Island",
+    "Genus": "Araucaria",
+    "Scientific name": "Araucaria heterophylla",
+    "Known aliases": "star pine"
+  },
+  "sections": [
+    {
+      "id": "introduction",
+      "heading": "Introduction",
+      "paragraphs": [
+        "Araucaria heterophylla (synonym A. excelsa) is a species of conifer. As its vernacular name Norfolk Island pine (or Norfolk pine) implies, the tree is endemic to Norfolk Island, an external territory of Australia located in the Pacific Ocean between New Zealand and New Caledonia. It is not a true pine, which belong to the genus Pinus in the family Pinaceae, but instead is a member of the genus Araucaria in the family Araucariaceae, which also contains the hoop pine and the monkey-puzzle tree. It is sometimes also called a star pine, Polynesian pine, triangle tree or living Christmas tree, due to its symmetrical shape as a sapling."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "description",
+      "heading": "Botanical description",
+      "paragraphs": [
+        "The tree is slow growing and can reach a height of 50–65 m (160–210 ft), with straight vertical trunks and symmetrical branches, even in the face of incessant onshore winds that can contort most other species. From the straight trunk, it emits five almost horizontal or slightly oblique branches, forming floors; the plane of each floor is a perfect pentagon. If kept indoors, the tree remains smaller. The grey-brown bark falls off in fine scales. The branchlets are four to seven in regular whorls.",
+        "The young leaves are soft and awl-shaped, 10–15 mm (0.4–0.6 in) long, about 1 mm (0.04 in) thick at the base on young trees, and incurved, 5–10 mm (0.2–0.4 in) long and variably 2–4 mm (0.1–0.2 in) broad on older trees. The thickest, scale-like leaves on coning branches are in the upper crown. The cones are squat globose, 10–12 cm (4–5 in) long and 12–14 cm (5–6 in) diameter, and take about 18 months to mature. They disintegrate at maturity to release the nut-like edible seeds. The seeds have a length of 2.5 to 3 cm (1.0 to 1.2 in) and a diameter of about 1.2 cm (0.5 in) with wide wings. There are four cotyledons present. It is a dioecious tree (male and female cones in different plants), although it can also be monoecious.",
+        "The scientific name heterophylla ('different leaves') derives from the variation in the leaves between young and adult plants."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "classification",
+      "heading": "Scientific classification",
+      "paragraphs": [
+        "Norfolk Island Pine (Araucaria heterophylla) belongs to the family Araucariaceae in the order Pinales. Its scientific classification is listed below."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "habitat",
+      "heading": "Habitat and distribution",
+      "paragraphs": [
+        "The species’ survival is not threatened by the houseplant trade, as it is commercially cultivated for ornamental use. However, its native distribution has always been restricted and has declined significantly since European settlement. The species was originally present on Norfolk, Phillip and Nepean Islands. It has since been extirpated from Nepean Island and was largely eliminated from Phillip Island following habitat destruction and the introduction of invasive species. The principal remaining natural stands occur on Norfolk Island, particularly within Norfolk Island National Park, where they receive some protection."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Atlas",
+        "buttonLabel": "Full Habitat & Distribution guide for Norfolk Island Pine",
+        "url": "https://atlas.plantipedia.org/species/norfolk-island-pine",
+        "live": false,
+        "summary": "Native range maps, climate suitability zones, soil ecology, and global distribution history for Norfolk Island Pine."
+      }
+    },
+    {
+      "id": "uses",
+      "heading": "Uses and importance",
+      "paragraphs": [
+        "Young trees are often grown as houseplants in areas where the winters are too cold for them to grow outside (they will not, for example, survive outdoors in most of North America or Europe), and are sometimes used as Christmas trees. It will not survive in areas subject to prolonged cold. However, there are a few specimens growing outdoors in the subtropical gardens of Tresco Abbey Gardens on the Isles of Scilly, in the United Kingdom. What is probably the most northerly specimen growing outdoors is a young tree on Valentia Island on the southwest coast of Ireland. The tendency for potted saplings to develop a barren appearance can be helped by growing them in clumps.",
+        "When planted outside, the trees should be provided with adequate space, as they can grow to a large size. The trees are widely planted in coastal Southern California, where they can grow to well over 30 m (100 feet). The trees are commonly confused with Araucaria columnaris."
+      ],
+      "bullets": [
+        "Araucaria heterophylla has gained the Royal Horticultural Society's Award of Garden Merit."
+      ],
+      "topicLink": {
+        "siteName": "Herbal & Uses",
+        "buttonLabel": "Full Uses & Ethnobotany article on Norfolk Island Pine",
+        "url": "https://uses.plantipedia.org/species/norfolk-island-pine",
+        "live": false,
+        "summary": "Cultural history, horticultural roles, documented traditional uses, and practical safety guidance for Norfolk Island Pine."
+      }
+    },
+    {
+      "id": "cultivation",
+      "heading": "Cultivation and care",
+      "paragraphs": [
+        "The distinctive appearance of this tree, with its widely spaced branches and symmetrical, triangular outline, has made it a popular cultivated species, either as a single tree or in avenues. When the tree reaches maturity, the shape may become less symmetrical. Despite the endemic implication of the species name Norfolk Island pine, the species is widely planted as an ornamental tree for its exotic, pleasing appearance and fairly broad climatic adaptability, and now occurs throughout the world in regions with suitable Mediterranean and humid subtropical climate. It grows well in deep sand, as long as it receives reliable water when young. This, and its tolerance of salt and wind, make it ideal for coastal situations.",
+        "Many of the \"Norfolk Island pines\" that grow in Hawaii, including their descendants used as potted ornamentals on the U.S. mainland, are actually the closely related Cook pines native to New Caledonia, the two species having been confused when introduced."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Grow",
+        "buttonLabel": "Full Cultivation & Care guide for Norfolk Island Pine",
+        "url": "https://grow.plantipedia.org/species/norfolk-island-pine",
+        "live": false,
+        "summary": "Detailed watering cadence, soil recipes, fertilizer schedules, pruning calendars, and propagation methods for Norfolk Island Pine."
+      }
+    },
+    {
+      "id": "facts",
+      "heading": "Interesting facts",
+      "paragraphs": [],
+      "bullets": [
+        "The first European known to have sighted Norfolk Island was Captain James Cook.",
+        "In 1774, on his second voyage to the South Pacific in HMS Resolution, Cook noted the presence of large forests of tall, straight trees that appeared to be suitable for use as masts and yards for sailing ships.",
+        "However, when the island was occupied in 1788 by convicts transported from Britain, it was found that Norfolk Island pine trees were not resilient enough for such use and the idea was abandoned.",
+        "In the late 1950s, a trial shipment of Norfolk pine logs was sent to plywood manufacturers in Sydney, New South Wales, with the hope of developing a timber export industry on Norfolk Island.",
+        "Although the plywood companies reported excellent results, the industry was deemed not sustainable by the Norfolk Island Advisory Council, which decided to reserve timber production for local use."
+      ]
+    }
+  ],
+  "relatedSlugs": [
+    "sandalwood"
+  ]
+}

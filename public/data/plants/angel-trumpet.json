@@ -1,0 +1,163 @@
+{
+  "schemaVersion": "2.0",
+  "slug": "angel-trumpet",
+  "legacyId": 115,
+  "status": "published",
+  "inMyGarden": false,
+  "updatedAt": "2027-01-01",
+  "names": {
+    "common": "Angel Trumpet",
+    "scientific": "Brugmansia suaveolens",
+    "synonyms": [
+      "angel tears",
+      "snowy angel trumpet"
+    ]
+  },
+  "classification": {
+    "Kingdom": "Plantae",
+    "Clade": "Eudicots",
+    "Order": "Solanales",
+    "Family": "Solanaceae",
+    "Genus": "Brugmansia",
+    "Species": "Brugmansia suaveolens"
+  },
+  "category": "Flowering Shrub",
+  "groups": [
+    "flowering-plants",
+    "herbs-shrubs"
+  ],
+  "featured": false,
+  "summary": "Brugmansia suaveolens, Brazil's white angel trumpet, also known as angel's tears and snowy angel's trumpet, is a species of flowering plant in the nightshade family Solanaceae, native to south eastern Brazil, but thought to be extinct in the wild.",
+  "theme": {
+    "accent": "#be123c",
+    "surface": "#fff1f3",
+    "ink": "#59081d"
+  },
+  "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Angel_Trumpets_--_Brugmansia_suaveolens.jpg/960px-Angel_Trumpets_--_Brugmansia_suaveolens.jpg",
+  "images": [
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Angel_Trumpets_shrub_--_Brugmansia_suaveolens.jpg/960px-Angel_Trumpets_shrub_--_Brugmansia_suaveolens.jpg",
+      "alt": "Angel Trumpet (Brugmansia suaveolens) — Angel Trumpets shrub -- Brugmansia suaveolens",
+      "caption": "Angel Trumpets shrub -- Brugmansia suaveolens"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Brugmansia_29.jpg/960px-Brugmansia_29.jpg",
+      "alt": "Angel Trumpet (Brugmansia suaveolens) — Brugmansia",
+      "caption": "Brugmansia"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/-2019-04-23_The_Palm_House%2C_Torre_Abbey%2C_Torquay%2C_Devon_%287%29.JPG/960px--2019-04-23_The_Palm_House%2C_Torre_Abbey%2C_Torquay%2C_Devon_%287%29.JPG",
+      "alt": "Angel Trumpet (Brugmansia suaveolens) — -2019-04-23 The Palm House, Torre Abbey, Torquay, Devon",
+      "caption": "-2019-04-23 The Palm House, Torre Abbey, Torquay, Devon"
+    }
+  ],
+  "quickFacts": {
+    "Family": "Solanaceae",
+    "Plant type": "Flowering shrub",
+    "Native range": "Coastal rainforests of south-east Brazil",
+    "Genus": "Brugmansia",
+    "Scientific name": "Brugmansia suaveolens",
+    "Known aliases": "angel tears, snowy angel trumpet"
+  },
+  "sections": [
+    {
+      "id": "introduction",
+      "heading": "Introduction",
+      "paragraphs": [
+        "Brugmansia suaveolens, Brazil's white angel trumpet, also known as angel's tears and snowy angel's trumpet, is a species of flowering plant in the nightshade family Solanaceae, native to south eastern Brazil, but thought to be extinct in the wild. Like several other species of Brugmansia, it exists as an introduced species in areas outside its native range. It is a tender shrub or small tree with large semi-evergreen leaves and fragrant yellow or white trumpet-shaped flowers."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "description",
+      "heading": "Botanical description",
+      "paragraphs": [
+        "Brugmansia suaveolens is a semi-woody shrub or small tree, growing up to 3–5 m (10–16 ft) tall, often with a many-branched trunk. The leaves are oval, to 25 cm (10 in) long by 15 cm (6 in) wide, and even larger when grown in the shade.",
+        "The flowers, which tend to be white in colour, are sweetly scented at night and early morning, about 24–32 cm (9–13 in) long and shaped like trumpets. The corolla body is slightly recurved to 5 main points, but the very peaks in the true species are always curved outwards, never rolled back, and these peaks are short, only 1–2.5 cm (0.4–1.0 in) long. The flowers are usually white but may be yellow or pink and hang downward from fully pendulous up to nearly horizontal."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "classification",
+      "heading": "Scientific classification",
+      "paragraphs": [
+        "Angel Trumpet (Brugmansia suaveolens) belongs to the family Solanaceae in the order Solanales. Its scientific classification is listed below.",
+        "First discovered by Alexander von Humboldt and Aimé Bonpland, Brugmansia suaveolens was first formally described and published by Carl Ludwig Willdenow in 1809 as Datura suaveolens. In 1823, Friedrich von Berchtold and Jan Presl transferred these to Brugmansia suaveolens. Local common names include Maikoa, Huanduc, Maikiua, Tompeta del jucio, Tsuaak, Toe, Wahashupa, Peji, Bikut, Ohuetagi, Ain-vai, Baikua, Canachiari, and Ishauna."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "habitat",
+      "heading": "Habitat and distribution",
+      "paragraphs": [
+        "B. suaveolens was originally endemic to the coastal rainforests of south-east Brazil, where it grows below 1,000 m (3,300 ft) along river banks and forest edges with warm temperatures, high humidity, and heavy rainfall. As a result of human interaction with this species, it can now be found growing in residential areas throughout much of South America; and occasionally in Central America, Mexico, California, Greece, Africa and even in parts of Florida."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Atlas",
+        "buttonLabel": "Full Habitat & Distribution guide for Angel Trumpet",
+        "url": "https://atlas.plantipedia.org/species/angel-trumpet",
+        "live": false,
+        "summary": "Native range maps, climate suitability zones, soil ecology, and global distribution history for Angel Trumpet."
+      }
+    },
+    {
+      "id": "ecology",
+      "heading": "Ecology and reproduction",
+      "paragraphs": [
+        "Fragrant in the evenings to attract pollinating moths, they hang half-closed during the day, but return to their peak again in the evenings.",
+        "Brugmansia have two main stages to their life cycle. In the initial vegetative stage the young seedling grows straight up on usually a single stalk, until it reaches its first main fork at 80–150 cm (2.6–4.9 ft) high. It will not flower until after it has reached this fork, and then only on new growth above the fork. Cuttings taken from lower vegetative region must also grow to a similar height before flowering, but cuttings from the upper flowering region will often flower at a very low height.",
+        "One interesting example of plant/animal interaction involves the butterfly Placidula euryanassa, who uses Brugmansia suaveolens as one of its main larval foods. It has been shown that these can sequester the plant's tropane alkaloids and store them through the pupal stage on to the adult butterfly, where they are then used as a defense mechanism, making themselves less palatable to vertebrate predators."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Origins",
+        "buttonLabel": "Explore Evolution & Ecology of Angel Trumpet",
+        "url": "https://shahjahankabir22459-ship-it.github.io/plantipedia-origin/",
+        "live": true,
+        "summary": "Pollination relationships, ecological niches, and the deep evolutionary story connecting Angel Trumpet to early plant lineages."
+      }
+    },
+    {
+      "id": "uses",
+      "heading": "Uses and importance",
+      "paragraphs": [
+        "Flower extracts of the plant have shown pain-killing (antinociceptive) activity in mice. This antinociceptive activity may be related in part to benzodiazepine receptors. B. suaveolens is included in the Tasmanian Fire Service's list of low flammability plants, indicating that it is suitable for growing within a building protection zone. The flowers and the seeds are also traditionally used in Rio Grande do Sul, southern Brazil, mixed",
+        "in water and ingested for its analgesic-like effect."
+      ],
+      "bullets": [
+        "Many South American cultures have been noted to use Brugmansia suaveolens ritually.",
+        "The Ingano and Siona in the Putumayo region both use it as an entheogen.",
+        "It is also used by some Amazonian tribes as an admixture to increase the potency of Ayahuasca.",
+        "In some South American countries, it is known to be occasionally added to ayahuasca brews by malevolent sorcerers or bad shamans who wish to take advantage of unsuspecting tourists.",
+        "Genuine shamans believe one of the purposes for this is to \"steal one's energy and/or power\", of which they believe every person has a limited stockpile."
+      ],
+      "topicLink": {
+        "siteName": "Herbal & Uses",
+        "buttonLabel": "Full Uses & Ethnobotany article on Angel Trumpet",
+        "url": "https://uses.plantipedia.org/species/angel-trumpet",
+        "live": false,
+        "summary": "Cultural history, horticultural roles, documented traditional uses, and practical safety guidance for Angel Trumpet."
+      }
+    },
+    {
+      "id": "cultivation",
+      "heading": "Cultivation and care",
+      "paragraphs": [
+        "Brugmansia are grown as ornamentals outdoors year-round in non-freezing climates around the world. They do not tolerate temperatures that fall significantly below 5 °C (41 °F) Like other large-leaved, fast-growing plants, they appreciate a little protection from the wind, as well as from the hottest afternoon sun. They like organically rich soil, frequent water, and heavy fertilizer when in full growth. Both woody and leafy tip cuttings are used to propagate Brugmansia, although thicker cuttings tolerate lower humidity. In northern climes they are often grown out in large containers and wintered over in non-freezing garages or basements.",
+        "In cultivation in the UK this plant has gained the Royal Horticultural Society's Award of Garden Merit."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Grow",
+        "buttonLabel": "Full Cultivation & Care guide for Angel Trumpet",
+        "url": "https://grow.plantipedia.org/species/angel-trumpet",
+        "live": false,
+        "summary": "Detailed watering cadence, soil recipes, fertilizer schedules, pruning calendars, and propagation methods for Angel Trumpet."
+      }
+    }
+  ],
+  "relatedSlugs": [
+    "geranium"
+  ]
+}

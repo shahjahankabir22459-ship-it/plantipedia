@@ -1,0 +1,191 @@
+{
+  "schemaVersion": "2.0",
+  "slug": "chives",
+  "legacyId": 375,
+  "status": "published",
+  "inMyGarden": false,
+  "updatedAt": "2027-01-01",
+  "names": {
+    "common": "Chives",
+    "scientific": "Allium schoenoprasum",
+    "synonyms": [
+      "garden chives"
+    ]
+  },
+  "classification": {
+    "Kingdom": "Plantae",
+    "Clade": "Monocots",
+    "Order": "Asparagales",
+    "Family": "Amaryllidaceae",
+    "Genus": "Allium",
+    "Species": "Allium schoenoprasum"
+  },
+  "category": "Herb",
+  "groups": [
+    "herbs-shrubs"
+  ],
+  "featured": false,
+  "summary": "Chives, scientific name Allium schoenoprasum, is a species of flowering plant in the family Amaryllidaceae.",
+  "theme": {
+    "accent": "#15803d",
+    "surface": "#eef9f1",
+    "ink": "#0b3d1e"
+  },
+  "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Allium.schoenoprasum.seeds.jpg/960px-Allium.schoenoprasum.seeds.jpg",
+  "images": [
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Allium_schoenoprasum_-_Bombus_lapidarius_-_Tootsi.jpg/960px-Allium_schoenoprasum_-_Bombus_lapidarius_-_Tootsi.jpg",
+      "alt": "Chives (Allium schoenoprasum) — Allium schoenoprasum - Bombus lapidarius - Tootsi",
+      "caption": "Allium schoenoprasum - Bombus lapidarius - Tootsi"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Allium_schoenoprasum_W.jpg/960px-Allium_schoenoprasum_W.jpg",
+      "alt": "Chives (Allium schoenoprasum) — Allium schoenoprasum",
+      "caption": "Allium schoenoprasum"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/386_Allium_schoenoprasum.jpg/960px-386_Allium_schoenoprasum.jpg",
+      "alt": "Chives (Allium schoenoprasum) — 386 Allium schoenoprasum",
+      "caption": "386 Allium schoenoprasum"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Chive_flower_close-up.jpg/960px-Chive_flower_close-up.jpg",
+      "alt": "Chives (Allium schoenoprasum) — Chive flower close-up",
+      "caption": "Chive flower close-up"
+    }
+  ],
+  "quickFacts": {
+    "Family": "Amaryllidaceae",
+    "Plant type": "Herbaceous plant",
+    "Native range": "Temperate areas of Europe, Asia and North America",
+    "Genus": "Allium",
+    "Scientific name": "Allium schoenoprasum",
+    "Known aliases": "garden chives"
+  },
+  "sections": [
+    {
+      "id": "introduction",
+      "heading": "Introduction",
+      "paragraphs": [
+        "Chives, scientific name Allium schoenoprasum, is a species of flowering plant in the family Amaryllidaceae.",
+        "A perennial plant, A. schoenoprasum is widespread in nature across much of Eurasia and North America. It is the only species of Allium native to both the New World and Old World.",
+        "The leaves and flowers are edible. Chives are a commonly used herb and vegetable with a variety of culinary uses. They are also used to repel insects."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "description",
+      "heading": "Botanical description",
+      "paragraphs": [
+        "Chives are a bulb-forming herbaceous perennial plant, growing to 25 centimetres (10 in) tall. The bulbs are slender, conical, 2–3 cm (3⁄4–1+1⁄4 in) long and 1 cm (1⁄2 in) broad, and grow in dense clusters from the roots. The scapes (or stems) are hollow and tubular, up to 50 cm (20 in) long and 2–3 mm (1⁄16–1⁄8 in) across, with a soft texture, although, prior to the emergence of a flower, they may appear stiffer than usual. The grass-like leaves, which are shorter than the scapes, are also hollow and tubular, or terete (round in cross-section).",
+        "The flowers are pale purple, and star-shaped with six petals, 1–2 cm (1⁄2–3⁄4 in) wide, and produced in a dense inflorescence of 10–30 together; before opening, the inflorescence is surrounded by a papery bract. The seeds are produced in a small, three-valved capsule, maturing in summer. The herb flowers from April to May in the southern parts of its habitat zones and in June in the northern parts.",
+        "Sometimes, the plants found in North America are classified as A. schoenoprasum var. sibiricum, although this is disputed. Differences between specimens are significant. One example was found in northern Maine growing solitary, instead of in clumps, also exhibiting dingy grey flowers."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "classification",
+      "heading": "Scientific classification",
+      "paragraphs": [
+        "Chives (Allium schoenoprasum) belongs to the family Amaryllidaceae in the order Asparagales. Its scientific classification is listed below.",
+        "It was formally described by the Swedish botanist Carl Linnaeus in his seminal publication Species Plantarum in 1753."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "habitat",
+      "heading": "Habitat and distribution",
+      "paragraphs": [
+        "Native to temperate areas of Europe, Asia and North America. chives are the only species of Allium native to both the New and the Old Worlds.",
+        "It has a wide natural range across much of the Northern Hemisphere.",
+        "In Asia it is native from the Ural Mountains in Russia to Kamchatka in the far east. It grows natively in the Korean peninsula, but only the islands of Hokkaido and Honshu in Japan. Likewise its natural range in China only extends to Xinjiang and Inner Mongolia, though it is also found in adjacent Mongolia. It is native to all the nations of the Caucasus. However, in Central Asia it is only found in Kazakhstan and Kyrgyzstan. To the south its range also extends to Afghanistan, Iran, Iraq, Pakistan, and the Western Himalayas in India.",
+        "It is native to all parts of Europe with the exception of Sicily, Sardinia, the island of Cyprus, Iceland, Crimea, and Hungary and other offshore islands. It also is not native to Belgium and Ireland, but it grows there as an introduced plant."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Atlas",
+        "buttonLabel": "Full Habitat & Distribution guide for Chives",
+        "url": "https://atlas.plantipedia.org/species/chives",
+        "live": false,
+        "summary": "Native range maps, climate suitability zones, soil ecology, and global distribution history for Chives."
+      }
+    },
+    {
+      "id": "ecology",
+      "heading": "Ecology and reproduction",
+      "paragraphs": [
+        "Chives are repulsive to most insects due to their sulfur compounds, but their flowers attract bees, and they are at times kept to increase desired insect life.",
+        "The plant provides a great deal of nectar for pollinators. It was rated in the top 10 for most nectar production (nectar per unit cover per year) in a United Kingdom plants survey conducted by the AgriLand project which is supported by the UK Insect Pollinators Initiative."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Origins",
+        "buttonLabel": "Explore Evolution & Ecology of Chives",
+        "url": "https://shahjahankabir22459-ship-it.github.io/plantipedia-origin/",
+        "live": true,
+        "summary": "Pollination relationships, ecological niches, and the deep evolutionary story connecting Chives to early plant lineages."
+      }
+    },
+    {
+      "id": "uses",
+      "heading": "Uses and importance",
+      "paragraphs": [
+        "Chives are grown for their scapes and leaves, which are used for culinary purposes as a flavoring herb, and provide a somewhat milder onion-like flavor than those of other Allium species. The edible flowers are used in salads, or used to make blossom vinegars. Both the scapes and the unopened, immature flower buds are diced and used as an ingredient for omelettes, fish, potatoes, soups, and many other dishes. The scapes are often paired with cream cheese.",
+        "Chives have a wide variety of culinary uses, such as in traditional dishes in France, Sweden, and elsewhere. In his 1806 book Attempt at a Flora (Försök til en flora), Anders Jahan Retzius describes how chives are used with pancakes, soups, fish, and sandwiches. They are also an ingredient of the gräddfil sauce with the traditional herring dish served at Swedish midsummer celebrations. The flowers and scapes may also be used to garnish dishes."
+      ],
+      "bullets": [
+        "In Poland and Germany, chives are served with quark.",
+        "Chives are one of the fines herbes of French cuisine, the others being tarragon, chervil and parsley.",
+        "Chives can be found fresh at most markets year-round, making them readily available; they can also be dry-frozen without much impairment to the taste, giving home growers the opportunity to store large quantities harvested from their own gardens.",
+        "Retzius also describes how farmers would plant chives between the rocks making up the borders of their flowerbeds, to keep the plants free from pests (such as Japanese beetles).",
+        "The growing plant repels unwanted insect life, and the juice of the leaves can be used for the same purpose, as well as fighting fungal infections, mildew, and scab."
+      ],
+      "topicLink": {
+        "siteName": "Herbal & Uses",
+        "buttonLabel": "Full Uses & Ethnobotany article on Chives",
+        "url": "https://uses.plantipedia.org/species/chives",
+        "live": false,
+        "summary": "Cultural history, horticultural roles, documented traditional uses, and practical safety guidance for Chives."
+      }
+    },
+    {
+      "id": "cultivation",
+      "heading": "Cultivation and care",
+      "paragraphs": [
+        "Chives have been cultivated in Europe since the Middle Ages (from the fifth until the 15th centuries), although their usage dates back 5,000 years.",
+        "Chives are cultivated both for their culinary uses and for their ornamental value; the violet flowers are often used in ornamental dry bouquets."
+      ],
+      "bullets": [
+        "Chives thrive in well-drained soil, rich in organic matter, with a pH of 6–7 and full sun.",
+        "They can be grown from seed and mature in summer, or early the following spring.",
+        "Typically, chives need to be germinated at a temperature of 15 to 20 °C (59 to 68 °F) and kept moist.",
+        "They can also be planted under a cloche or germinated indoors in cooler climates, then planted out later.",
+        "After at least four weeks, the young shoots should be ready to be planted out."
+      ],
+      "topicLink": {
+        "siteName": "Plantipedia Grow",
+        "buttonLabel": "Full Cultivation & Care guide for Chives",
+        "url": "https://grow.plantipedia.org/species/chives",
+        "live": false,
+        "summary": "Detailed watering cadence, soil recipes, fertilizer schedules, pruning calendars, and propagation methods for Chives."
+      }
+    },
+    {
+      "id": "facts",
+      "heading": "Interesting facts",
+      "paragraphs": [],
+      "bullets": [
+        "In Europe, chives were sometimes referred to as \"rush leeks\".",
+        "It was mentioned in 80 A.D. by Marcus Valerius Martialis in his \"Epigrams\" (13.18 porri sectivi):",
+        "Fila Tarentini graviter redolentia porriEdisti quoties, oscula clausa dato.(After eating the heavily scented threads of Tarentine leek, give your kisses closed.)",
+        "The Romans believed chives could relieve the pain from sunburn or a sore throat.",
+        "They believed eating chives could increase blood pressure and act as a diuretic."
+      ]
+    }
+  ],
+  "relatedSlugs": [
+    "carrot",
+    "comfrey",
+    "dandelion"
+  ]
+}

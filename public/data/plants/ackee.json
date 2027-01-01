@@ -1,0 +1,133 @@
+{
+  "schemaVersion": "2.0",
+  "slug": "ackee",
+  "legacyId": 218,
+  "status": "published",
+  "inMyGarden": false,
+  "updatedAt": "2027-01-01",
+  "names": {
+    "common": "Ackee",
+    "scientific": "Blighia sapida",
+    "synonyms": [
+      "achee",
+      "ackee apple"
+    ]
+  },
+  "classification": {
+    "Kingdom": "Plantae",
+    "Clade": "Eudicots",
+    "Order": "Sapindales",
+    "Family": "Sapindaceae",
+    "Genus": "Blighia",
+    "Species": "Blighia sapida"
+  },
+  "category": "Fruit Tree",
+  "groups": [
+    "fruit-plants",
+    "trees-palms"
+  ],
+  "featured": false,
+  "summary": "The ackee (Blighia sapida), also known as ackee apple, is a fruit of the Sapindaceae (soapberry) family, as are the lychee and the longan. It is native to tropical West Africa.",
+  "theme": {
+    "accent": "#c26b0c",
+    "surface": "#fef5e8",
+    "ink": "#5c2f05"
+  },
+  "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Ackee_001.jpg/960px-Ackee_001.jpg",
+  "images": [
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Ackee_Flower_001.JPG/960px-Ackee_Flower_001.JPG",
+      "alt": "Ackee (Blighia sapida) — Ackee Flower 001",
+      "caption": "Ackee Flower 001"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Ackee_and_Saltfish.jpg/960px-Ackee_and_Saltfish.jpg",
+      "alt": "Ackee (Blighia sapida) — Ackee and Saltfish",
+      "caption": "Ackee and Saltfish"
+    },
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/0/05/2013.11-411-155_Akee%2Cfruit%28e-s%29%2Cseed%26aril_Bobo-Dioulasso%2CBF_sun10nov2013-1740h.jpg",
+      "alt": "Ackee (Blighia sapida) — 2013.11-411-155 Akee,fruit(e-s),seed&aril Bobo-Dioulasso,BF sun10nov2013-1740h",
+      "caption": "2013.11-411-155 Akee,fruit(e-s),seed&aril Bobo-Dioulasso,BF sun10nov2013-1740h"
+    },
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/9/94/2013.11-411-169_Akee%2Cfruit%28part%29%2Cseed%26aril%28i-s%29_Bobo-Dioulasso%2CBF_thu14nov2013-0953h.jpg",
+      "alt": "Ackee (Blighia sapida) — 2013.11-411-169 Akee,fruit(part),seed&aril(i-s) Bobo-Dioulasso,BF thu14nov2…",
+      "caption": "2013.11-411-169 Akee,fruit(part),seed&aril(i-s) Bobo-Dioulasso,BF thu14nov2…"
+    }
+  ],
+  "quickFacts": {
+    "Family": "Sapindaceae",
+    "Plant type": "Fruit-bearing tree",
+    "Native range": "Tropical West Africa",
+    "Genus": "Blighia",
+    "Scientific name": "Blighia sapida",
+    "Known aliases": "achee, ackee apple"
+  },
+  "sections": [
+    {
+      "id": "introduction",
+      "heading": "Introduction",
+      "paragraphs": [
+        "The ackee (Blighia sapida), also known as ackee apple, is a fruit of the Sapindaceae (soapberry) family, as are the lychee and the longan. It is native to tropical West Africa. The scientific name honours Captain William Bligh who took the fruit from Jamaica to the Royal Botanic Gardens in Kew, England, in 1793. The English common name is derived from the West African Akan-language name akye fufo.",
+        "Although having a long-held reputation as being poisonous with potential fatalities, the fruit arils are renowned as delicious when ripe, prepared properly, and cooked and are a feature of various Caribbean cuisines. Ackee is the national fruit of Jamaica and is considered a delicacy."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "description",
+      "heading": "Botanical description",
+      "paragraphs": [
+        "Although having a long-held reputation as being poisonous with potential fatalities, the fruit arils are renowned as delicious when ripe, prepared properly, and cooked and are a feature of various Caribbean cuisines. Ackee is the national fruit of Jamaica and is considered a delicacy."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "classification",
+      "heading": "Scientific classification",
+      "paragraphs": [
+        "Ackee (Blighia sapida) belongs to the family Sapindaceae in the order Sapindales. Its scientific classification is listed below."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "uses",
+      "heading": "Uses and importance",
+      "paragraphs": [
+        "Imported to Jamaica from West Africa before 1773, the use of ackee in Jamaican cuisine is prominent. Ackee is the national fruit of Jamaica, while ackee and saltfish is the official national dish of Jamaica.",
+        "The ackee is allowed to open fully before picking in order to eliminate toxicity. When it has \"yawned\" or \"smiled\", the seeds are discarded and the fresh, firm arils are parboiled in salted water or milk, and may be fried in butter to create a dish. In Caribbean cooking, they may be cooked with codfish and vegetables, or may be added to stew, curry, soup or rice with seasonings."
+      ],
+      "bullets": [
+        "Ackee contains a moderate amount of carbohydrates, protein, and fat, providing 51–58% of the dry weight of the arils as composed of fatty acids – linoleic, palmitic, and stearic acids.",
+        "The raw fruit is a rich source of vitamin C.",
+        "The unripened aril and the inedible portions of the fruit contain hypoglycin toxins including hypoglycin A and hypoglycin B, known as \"soapberry toxins\".",
+        "Hypoglycin A is found in both the seeds and the arils, while hypoglycin B is found only in the seeds.",
+        "Minimal quantities of the toxin are found in the ripe arils."
+      ],
+      "topicLink": {
+        "siteName": "Herbal & Uses",
+        "buttonLabel": "Full Uses & Ethnobotany article on Ackee",
+        "url": "https://uses.plantipedia.org/species/ackee",
+        "live": false,
+        "summary": "Cultural history, horticultural roles, documented traditional uses, and practical safety guidance for Ackee."
+      }
+    },
+    {
+      "id": "facts",
+      "heading": "Interesting facts",
+      "paragraphs": [],
+      "bullets": [
+        "There are up to as many as forty-eight cultivars of ackee, which are grouped into either \"butter\" or \"cheese\" types.",
+        "The cheese type is pale yellow in colour and is more robust and finds use in the canning industry.",
+        "The butter type is deeper yellow colour, and is more delicate and better suited for certain cuisine.",
+        "The ackee is prominently featured in the Jamaican mento-style folk song \"Linstead Market\".",
+        "In the song, a market seller laments, \"Carry mi ackee go a Linstead market."
+      ]
+    }
+  ],
+  "relatedSlugs": [
+    "papaya",
+    "plantain",
+    "raspberry"
+  ]
+}

@@ -1,0 +1,134 @@
+{
+  "schemaVersion": "2.0",
+  "slug": "golden-barrel-cactus",
+  "legacyId": 445,
+  "status": "published",
+  "inMyGarden": false,
+  "updatedAt": "2027-01-01",
+  "names": {
+    "common": "Golden Barrel Cactus",
+    "scientific": "Echinocactus grusonii",
+    "synonyms": [
+      "mother-in-law cushion"
+    ]
+  },
+  "classification": {
+    "Kingdom": "Plantae",
+    "Clade": "Eudicots",
+    "Order": "Caryophyllales",
+    "Family": "Cactaceae",
+    "Genus": "Kroenleinia",
+    "Species": "Echinocactus grusonii"
+  },
+  "category": "Succulent Plant",
+  "groups": [
+    "succulents-cacti"
+  ],
+  "featured": false,
+  "summary": "Kroenleinia grusonii, popularly known as the golden barrel cactus, golden ball, \"mother-in-law's cushion\" or \"mother-in-law's chair\", is a species of barrel cactus which is endemic to east-central Mexico.",
+  "theme": {
+    "accent": "#b45309",
+    "surface": "#fdf4eb",
+    "ink": "#572804"
+  },
+  "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Asiento_de_suegra_%28Echinocactus_grusonii%29%2C_Jard%C3%ADn_Bot%C3%A1nico%2C_M%C3%BAnich%2C_Alemania%2C_2013-09-08%2C_DD_02.JPG/960px-Asiento_de_suegra_%28Echinocactus_grusonii%29%2C_Jard%C3%ADn_Bot%C3%A1nico%2C_M%C3%BAnich%2C_Alemania%2C_2013-09-08%2C_DD_02.JPG",
+  "images": [
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Echinocactus_grusonii_%28aka%29.jpg/960px-Echinocactus_grusonii_%28aka%29.jpg",
+      "alt": "Golden Barrel Cactus (Echinocactus grusonii) — Echinocactus grusonii (aka)",
+      "caption": "Echinocactus grusonii (aka)"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/Echinocactus_grusonii_12.JPG/960px-Echinocactus_grusonii_12.JPG",
+      "alt": "Golden Barrel Cactus (Echinocactus grusonii) — Echinocactus grusonii",
+      "caption": "Echinocactus grusonii"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Echinocactus_grusonii_24.JPG/960px-Echinocactus_grusonii_24.JPG",
+      "alt": "Golden Barrel Cactus (Echinocactus grusonii) — Echinocactus grusonii",
+      "caption": "Echinocactus grusonii"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Echinocactus_grusonii_spineless_form.jpg/960px-Echinocactus_grusonii_spineless_form.jpg",
+      "alt": "Golden Barrel Cactus (Echinocactus grusonii) — Echinocactus grusonii spineless form",
+      "caption": "Echinocactus grusonii spineless form"
+    }
+  ],
+  "quickFacts": {
+    "Family": "Cactaceae",
+    "Plant type": "Succulent plant",
+    "Native range": "Mexican states of Querétaro and Hidalgo, particularly near Mesa de León",
+    "Genus": "Kroenleinia",
+    "Scientific name": "Echinocactus grusonii",
+    "Known aliases": "mother-in-law cushion"
+  },
+  "sections": [
+    {
+      "id": "introduction",
+      "heading": "Introduction",
+      "paragraphs": [
+        "Kroenleinia grusonii, popularly known as the golden barrel cactus, golden ball, \"mother-in-law's cushion\" or \"mother-in-law's chair\", is a species of barrel cactus which is endemic to east-central Mexico."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "description",
+      "heading": "Botanical description",
+      "paragraphs": [
+        "Growing as a large, roughly spherical-globular and generally solitary (although basal shoots may sprout from adult specimens), K. grusonii may eventually reach over 1 metre (3.3 ft) in height, after many years, with a diameter of 40 to 80 centimeters (around 2–3 feet across). The lifespan of a single generation is estimated at 10–30 years. Younger plants do not look similar to mature specimens, with more green tissue visible and lighter-colored spines.",
+        "There may be up to 21–35 pronounced ribs on mature plants, though they are not evident in young plants, which may have a knobbly appearance. The areoles are yellow and somewhat woolly when the plant is young, then whitish, and finally, greyish. The sharp spines are long, straight or slightly recurved, and various shades of yellow or, occasionally, white or beige. Spines are quite large, somewhat textured (though not serrated) and are 1 or 2 cm (up to 1\") apart from each other. The radial spines are arranged evenly, numbering between 8 and 10, and measure more than 3 cm (1.2 in) in length.",
+        "Puffy yellow flowers appear in summer at the top, around the crown, of the plant, but only after many years. They are 4 to 6 centimeters (up to 2.5\") long and 3 to 5 centimeters (1.2 to 2.0 in) in diameter. The flowers only appear on older specimens and last for three days. The spherical, somewhat elongated, edible yellowish-greenish fruits are covered with white wool. They are 1.2 to 2 centimeters long and contain smooth, shiny brown seeds. If left undisturbed, flowers eventually become pollinated by nectivorous bats, bees and lepidopterans, and dry into seed pods to be wind- or animal-dispersed."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "classification",
+      "heading": "Scientific classification",
+      "paragraphs": [
+        "Golden Barrel Cactus (Echinocactus grusonii) belongs to the family Cactaceae in the order Caryophyllales. Its scientific classification is listed below.",
+        "Kroenleinia grusonii was originally placed in the small genus Echinocactus, which, together with the related genus Ferocactus, are collectively referred to as ball or barrel cacti, and occasionally as fish-hook cacti. The species was first described by German plantsman Heinrich Hildmann in 1891, and was named for German industrialist and cacti-collector Hermann Gruson. While sometimes referred to as 'golden ball', this species is not to be confused with the \"other\" golden ball, Parodia leninghausii, which has fuzzy, harmless spines and is native to Brazil and Paraguay."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "habitat",
+      "heading": "Habitat and distribution",
+      "paragraphs": [
+        "The golden barrel cactus is rare and endangered—potentially regionally extinct—in nature. It is native to the Mexican states of Querétaro and Hidalgo, particularly near Mesa de León. Wild populations of K. grusonii were adversely affected in the 1990s as a result of wild specimens being poached as well as the creation of the Zimapán Dam and reservoir (in Hidalgo). The golden barrel cactus is a fairly adaptable species, but naturally prefers growing in rich, volcanic (but well-aerated) soil on sunny slopes, where water quickly flees from its roots. The species may be found growing at altitudes as high as 1,400 metres (4,600 ft) above sea level."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Atlas",
+        "buttonLabel": "Full Habitat & Distribution guide for Golden Barrel Cactus",
+        "url": "https://atlas.plantipedia.org/species/golden-barrel-cactus",
+        "live": false,
+        "summary": "Native range maps, climate suitability zones, soil ecology, and global distribution history for Golden Barrel Cactus."
+      }
+    },
+    {
+      "id": "cultivation",
+      "heading": "Cultivation and care",
+      "paragraphs": [
+        "Kroenleinia grusonii is widely cultivated by specialty plant nurseries as an ornamental plant, for planting in containers, desert habitat gardens, rock gardens, and in conservatories. A white-spined and a short-spined form, as well as a teal-blue cultivar ('Blue barrel'), are also in-cultivation.",
+        "The golden barrel is among the most popular cacti in collections and in landscaping, and has increasingly become popular as an architectural accent plant in contemporary garden designs."
+      ],
+      "bullets": [
+        "The golden barrel cactus is considered one of the easiest to care for, and is a relatively fast grower in warmer climates, around the world.",
+        "The plants do have some basic requirements: an average minimum winter temperature of 12 °C (54 °F) (though they can tolerate brief periods of lower temperatures if provided with adequate cover and frost protection), with good drainage being the key factor.",
+        "Despite being endangered and locally-extinct in its native Central Mexico, K. grusonii may be found in many countries, on several continents, in both non-native wild populations and private and public gardens.",
+        "It is particularly popular in the collections of desert plants within botanical gardens, where it is often successfully bred and propagated.",
+        "In the UK, the golden barrel cactus has gained the Royal Horticultural Society's Award of Garden Merit."
+      ],
+      "topicLink": {
+        "siteName": "Plantipedia Grow",
+        "buttonLabel": "Full Cultivation & Care guide for Golden Barrel Cactus",
+        "url": "https://grow.plantipedia.org/species/golden-barrel-cactus",
+        "live": false,
+        "summary": "Detailed watering cadence, soil recipes, fertilizer schedules, pruning calendars, and propagation methods for Golden Barrel Cactus."
+      }
+    }
+  ],
+  "relatedSlugs": [
+    "aeonium"
+  ]
+}

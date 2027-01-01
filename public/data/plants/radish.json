@@ -1,0 +1,157 @@
+{
+  "schemaVersion": "2.0",
+  "slug": "radish",
+  "legacyId": 415,
+  "status": "published",
+  "inMyGarden": false,
+  "updatedAt": "2027-01-01",
+  "names": {
+    "common": "Radish",
+    "scientific": "Raphanus sativus",
+    "synonyms": [
+      "mula",
+      "garden radish"
+    ]
+  },
+  "classification": {
+    "Kingdom": "Plantae",
+    "Clade": "Eudicots",
+    "Order": "Brassicales",
+    "Family": "Brassicaceae",
+    "Genus": "Raphanus",
+    "Species": "Raphanus sativus"
+  },
+  "category": "Vegetable Plant",
+  "groups": [
+    "herbs-shrubs"
+  ],
+  "featured": false,
+  "summary": "The radish (Raphanus sativus or Raphanus raphanistrum subsp. sativus) is a flowering plant in the mustard family, Brassicaceae. Its large taproot is commonly used as a root vegetable, although the entire plant is edible and its leaves are sometimes used as a leaf vegetable.",
+  "theme": {
+    "accent": "#15803d",
+    "surface": "#eef9f1",
+    "ink": "#0b3d1e"
+  },
+  "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Radijs_planten_%28Raphanus_sativus_subsp._sativus%29.jpg/960px-Radijs_planten_%28Raphanus_sativus_subsp._sativus%29.jpg",
+  "images": [
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Radijs_voos_%28Raphanus_sativus_subsp._sativus%29.jpg/960px-Radijs_voos_%28Raphanus_sativus_subsp._sativus%29.jpg",
+      "alt": "Radish (Raphanus sativus) — Radijs voos (Raphanus sativus subsp. sativus)",
+      "caption": "Radijs voos (Raphanus sativus subsp. sativus)"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Raphanus_sativus_subsp._oleiferus_inflorescense%2C_Bladrammenas_bloeiwijze_%284%29.jpg/960px-Raphanus_sativus_subsp._oleiferus_inflorescense%2C_Bladrammenas_bloeiwijze_%284%29.jpg",
+      "alt": "Radish (Raphanus sativus) — Raphanus sativus subsp. oleiferus inflorescense, Bladrammenas bloeiwijze",
+      "caption": "Raphanus sativus subsp. oleiferus inflorescense, Bladrammenas bloeiwijze"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Raphanus_sativus_var_raphanistroides2.jpg/960px-Raphanus_sativus_var_raphanistroides2.jpg",
+      "alt": "Radish (Raphanus sativus) — Raphanus sativus var raphanistroides2",
+      "caption": "Raphanus sativus var raphanistroides2"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Raphanus_sativus_var._longipinnatus_%2811729226275%29.jpg/960px-Raphanus_sativus_var._longipinnatus_%2811729226275%29.jpg",
+      "alt": "Radish (Raphanus sativus) — Raphanus sativus var. longipinnatus",
+      "caption": "Raphanus sativus var. longipinnatus"
+    }
+  ],
+  "quickFacts": {
+    "Family": "Brassicaceae",
+    "Plant type": "Cultivated vegetable plant",
+    "Genus": "Raphanus",
+    "Scientific name": "Raphanus sativus",
+    "Known aliases": "mula, garden radish"
+  },
+  "sections": [
+    {
+      "id": "introduction",
+      "heading": "Introduction",
+      "paragraphs": [
+        "The radish (Raphanus sativus or Raphanus raphanistrum subsp. sativus) is a flowering plant in the mustard family, Brassicaceae. Its large taproot is commonly used as a root vegetable, although the entire plant is edible and its leaves are sometimes used as a leaf vegetable. Domesticated in Asia, radishes are grown and consumed globally. The radish is sometimes considered to form a species complex with the wild radish and instead treated as the subspecies Raphanus raphanistrum subsp. sativus.",
+        "Radishes are often used raw as a crunchy salad vegetable with a pungent, slightly spicy flavor, varying in intensity depending on its growing environment. There are numerous varieties varying in size, flavor, color and length of time they take to mature. Radishes owe their sharp flavor to the various chemical compounds produced by the plants, including glucosinolate, myrosinase, and isothiocyanate. They are sometimes grown as companion plants and suffer from few pests and diseases. They germinate quickly and grow rapidly, common smaller varieties being ready for consumption within a month, while larger daikon varieties take several weeks."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "description",
+      "heading": "Botanical description",
+      "paragraphs": [
+        "Radishes are annual or biennial brassicaceous crops grown for their swollen tap roots which can be globular, tapering, or cylindrical. The root skin colour ranges from white through pink, red, purple, yellow, and green to black, but the flesh is usually white. The roots obtain their color from anthocyanins. Red varieties use the anthocyanin pelargonidin as a pigment, and purple cultivars obtain their color from cyanidin. Smaller types have a few leaves about 13 centimetres (5 inches) long with round roots up to 2.5 cm (1 in) in diameter or more slender, long roots up to 7 cm (3 in) long.",
+        "Radishes harvested at the proper time are crisp and mild but become bitter and tough if left in the ground too long. Leaves are arranged in a rosette. They have a lyrate shape, meaning they are divided pinnately with an enlarged terminal lobe and smaller lateral lobes. The white flowers are borne on a racemose inflorescence. The fruits are small pods which can be eaten when young.",
+        "The radish is a diploid species, and has 18 chromosomes (2n=18). It is estimated that the radish genome contains between 526 and 574 Mb.",
+        "The seeds of radishes grow in siliques (widely referred to as \"pods\"), following flowering that happens when left to grow past their normal harvesting period. The seeds are edible and are sometimes used as a crunchy, sharp addition to salads. Some varieties are grown specifically for their seeds or seed pods, rather than their roots. The rat-tailed radish, an old European variety thought to have originated from East Asia centuries ago, has long, thin, curly pods that can exceed 20 cm (8 in) in length. In the 17th century, the pods were often pickled and served with meat. The 'München Bier' variety supplies seed pods that are sometimes served raw as an accompaniment to beer in Germany."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "classification",
+      "heading": "Scientific classification",
+      "paragraphs": [
+        "Radish (Raphanus sativus) belongs to the family Brassicaceae in the order Brassicales. Its scientific classification is listed below.",
+        "Varieties of radish are now broadly distributed globally, but almost no archaeological records are available to help determine their early history and domestication. However, scientists have tentatively located the origin of Raphanus sativus in Southeast Asia, as this is the only region where truly wild forms have been discovered. South Asia, Central China, and Central Asia appear to have been secondary centers where differing forms were developed. Radishes enter the historical record in third century BC."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "uses",
+      "heading": "Uses and importance",
+      "paragraphs": [
+        "Using 2003–2004 data, several sources report annual world production of radishes to be about 7 million tonnes, produced mainly by China, Japan, and South Korea, and representing roughly 2% of global vegetable production.",
+        "In a 100-gram (3+1⁄2-ounce) reference serving, raw radishes provide 66 kilojoules (16 kilocalories) of food energy and have a moderate amount of vitamin C (18% of Daily Value), with other essential nutrients in low content. A raw radish is 95% water, 3% carbohydrates, 1% protein, and has negligible fat."
+      ],
+      "bullets": [
+        "The most commonly eaten portion is the napiform or fusiform taproot, although the entire plant is edible and the tops can be used as a leaf vegetable.",
+        "The seed can also be sprouted and eaten raw in a similar way to a mung bean.",
+        "The root of the radish is usually eaten raw, although tougher specimens can be steamed or roasted.",
+        "The raw flesh has a crisp texture and a pungent, peppery flavor, caused by glucosinolates and the enzyme myrosinase, which combine when chewed to form allyl isothiocyanates, also present in mustard, horseradish, and wasabi.",
+        "Radishes are mostly used in salads but also appear in many European dishes."
+      ],
+      "topicLink": {
+        "siteName": "Herbal & Uses",
+        "buttonLabel": "Full Uses & Ethnobotany article on Radish",
+        "url": "https://uses.plantipedia.org/species/radish",
+        "live": false,
+        "summary": "Cultural history, horticultural roles, documented traditional uses, and practical safety guidance for Radish."
+      }
+    },
+    {
+      "id": "cultivation",
+      "heading": "Cultivation and care",
+      "paragraphs": [
+        "Radishes are a fast-growing, annual, cool-season crop. The seed germinates in three to four days in moist conditions with soil temperatures between 18 and 29 °C (65 and 85 °F). Best quality roots are obtained under moderate day lengths with air temperatures in the range 10 to 18 °C (50 to 65 °F). Under average conditions, the crop matures in 3–4 weeks, but in colder weather, 6–7 weeks may be required. Homegrown varieties can be significantly sharper.",
+        "Radishes grow best in full sun in light, sandy loams, with a soil pH 6.5 to 7.0, but for late-season crops, a clayey-loam is ideal. Soils that bake dry and form a crust in dry weather are unsuitable and can impair germination. Harvesting periods can be extended by making repeat plantings, spaced a week or two apart. In warmer climates, radishes are normally planted in the autumn. The depth at which seeds are planted affects the size of the root, from 1 cm (1⁄2 in) deep recommended for small radishes to 4 cm (1+1⁄2 in) for large radishes. During the growing period, the crop needs to be thinned and weeds controlled, and irrigation may be required."
+      ],
+      "bullets": [
+        "Radishes are a common garden crop in many parts of the world, and the fast harvest cycle makes them particularly suitable for children's gardens.",
+        "After harvesting, radishes can be stored without loss of quality for two or three days at room temperature, and about two months at 0 °C (32 °F) with a relative humidity of 90–95%.",
+        "Radishes can be useful as companion plants for many other crops, probably because their pungent odour deters such insect pests as aphids, cucumber beetles, tomato hornworms, squash bugs, and ants.",
+        "They can also function as a trap crop, luring insect pests away from the main crop.",
+        "Cucumbers and radishes seem to thrive when grown in close association with each other, and radishes also grow well with chervil, lettuce, peas, and nasturtiums."
+      ],
+      "topicLink": {
+        "siteName": "Plantipedia Grow",
+        "buttonLabel": "Full Cultivation & Care guide for Radish",
+        "url": "https://grow.plantipedia.org/species/radish",
+        "live": false,
+        "summary": "Detailed watering cadence, soil recipes, fertilizer schedules, pruning calendars, and propagation methods for Radish."
+      }
+    },
+    {
+      "id": "facts",
+      "heading": "Interesting facts",
+      "paragraphs": [],
+      "bullets": [
+        "It dates in Europe to 1548, and was a common garden variety in England and France during the early 19th century.",
+        "It has a rough, black skin with hot-flavored, white flesh, is round or irregularly pear shaped, and grows to around 10 cm (4 in) in diameter.",
+        "Daikon refers to a wide variety of winter oilseed radishes from Asia.",
+        "One well-known variety is 'April Cross', with smooth white roots.",
+        "The New York Times describes 'Masato Red' and 'Masato Green' varieties as extremely long, well-suited for fall planting and winter storage."
+      ]
+    }
+  ],
+  "relatedSlugs": [
+    "fenugreek",
+    "holy-basil",
+    "lemon-balm"
+  ]
+}

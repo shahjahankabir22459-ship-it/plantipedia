@@ -1,0 +1,164 @@
+{
+  "schemaVersion": "2.0",
+  "slug": "panda-plant",
+  "legacyId": 450,
+  "status": "published",
+  "inMyGarden": false,
+  "updatedAt": "2027-01-01",
+  "names": {
+    "common": "Panda Plant",
+    "scientific": "Kalanchoe tomentosa",
+    "synonyms": [
+      "pussy ears",
+      "chocolate soldier"
+    ]
+  },
+  "classification": {
+    "Kingdom": "Plantae",
+    "Clade": "Eudicots",
+    "Order": "Saxifragales",
+    "Family": "Crassulaceae",
+    "Genus": "Kalanchoe",
+    "Species": "Kalanchoe tomentosa"
+  },
+  "category": "Succulent Plant",
+  "groups": [
+    "succulents-cacti"
+  ],
+  "featured": false,
+  "summary": "Kalanchoe tomentosa, also known as the panda plant, pussy ears, or chocolate soldier, is a species of succulent plant in the family Crassulaceae.",
+  "theme": {
+    "accent": "#b45309",
+    "surface": "#fdf4eb",
+    "ink": "#572804"
+  },
+  "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Kalanchoe_tomentosa_01.jpg/960px-Kalanchoe_tomentosa_01.jpg",
+  "images": [
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/%28MHNT%29_Kalanchoe_tomentosa_-_Leaves.jpg/960px-%28MHNT%29_Kalanchoe_tomentosa_-_Leaves.jpg",
+      "alt": "Panda Plant (Kalanchoe tomentosa) — (MHNT) Kalanchoe tomentosa - Leaves",
+      "caption": "(MHNT) Kalanchoe tomentosa - Leaves"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Kalanchoe_tomentosa_-_%D0%91%D0%BE%D1%82%D0%B0%D0%BD%D0%B8%D1%87%D0%BA%D0%B0_%D0%B3%D1%80%D0%B0%D0%B4%D0%B8%D0%BD%D0%B0_%D0%A1%D0%BA%D0%BE%D0%BF%D1%98%D0%B5_%283%29.jpg/960px-Kalanchoe_tomentosa_-_%D0%91%D0%BE%D1%82%D0%B0%D0%BD%D0%B8%D1%87%D0%BA%D0%B0_%D0%B3%D1%80%D0%B0%D0%B4%D0%B8%D0%BD%D0%B0_%D0%A1%D0%BA%D0%BE%D0%BF%D1%98%D0%B5_%283%29.jpg",
+      "alt": "Panda Plant (Kalanchoe tomentosa) — Kalanchoe tomentosa - Ботаничка градина Скопје",
+      "caption": "Kalanchoe tomentosa - Ботаничка градина Скопје"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Kalanchoe_tomentosa-Jardin_botanique_de_Berlin_%281%29.jpg/960px-Kalanchoe_tomentosa-Jardin_botanique_de_Berlin_%281%29.jpg",
+      "alt": "Panda Plant (Kalanchoe tomentosa) — Kalanchoe tomentosa-Jardin botanique de Berlin",
+      "caption": "Kalanchoe tomentosa-Jardin botanique de Berlin"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Kalanchoe_tomentosa_BYN.jpg/960px-Kalanchoe_tomentosa_BYN.jpg",
+      "alt": "Panda Plant (Kalanchoe tomentosa) — Kalanchoe tomentosa BYN",
+      "caption": "Kalanchoe tomentosa BYN"
+    }
+  ],
+  "quickFacts": {
+    "Family": "Crassulaceae",
+    "Plant type": "Succulent plant",
+    "Native range": "East-central Madagascar",
+    "Genus": "Kalanchoe",
+    "Scientific name": "Kalanchoe tomentosa",
+    "Known aliases": "pussy ears, chocolate soldier"
+  },
+  "sections": [
+    {
+      "id": "introduction",
+      "heading": "Introduction",
+      "paragraphs": [
+        "Kalanchoe tomentosa, also known as the panda plant, pussy ears, or chocolate soldier, is a species of succulent plant in the family Crassulaceae. A native of Madagascar, it is widely cultivated as an ornamental plant due to its distinctive velvety, silver-green leaves with chocolate-brown markings. It has received the Royal Horticultural Society's Award of Garden Merit."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "description",
+      "heading": "Botanical description",
+      "paragraphs": [
+        "Kalanchoe tomentosa is a slow-growing, evergreen, semi-woody perennial succulent subshrub with an erect growth form. It can reach a height of 0.4 to 1 m (1.3 to 3.3 ft) and a spread of up to 0.9 m (3.0 ft), though it typically remains smaller in cultivation, around 30 to 50 cm (12 to 20 in). Young roots are red with white tips.",
+        "The most distinctive feature of the plant is its leaves, which are thick, fleshy, and oval-shaped, typically measuring up to 9 cm (3.5 in) in length. The leaves are arranged opposite or in a loose rosette and are densely covered with fine, silvery-white to grayish hairs (trichomes), giving them a velvety or felt-like texture. The leaf margins are scalloped and tipped with a series of dark brown to rusty-red spots or a continuous chocolate-brown rim, a characteristic that inspired the common name \"chocolate soldier.\" In mature plants, young leaves appear whitish and erect, while older leaves become lighter green, less fuzzy, and more horizontal.",
+        "The flowers are small, tubular, and bell-shaped, measuring about 1 cm (0.39 in) in length, and are borne in panicles atop erect stalks that can reach up to 45 cm (18 in) in height. Flower colors range from greenish-white to yellow-green, sometimes with brown or purple petal tips. In their natural habitat, they bloom between March and June; however, indoor plants rarely flower. The fruit is a dry capsule containing numerous small seeds."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "classification",
+      "heading": "Scientific classification",
+      "paragraphs": [
+        "Panda Plant (Kalanchoe tomentosa) belongs to the family Crassulaceae in the order Saxifragales. Its scientific classification is listed below.",
+        "The species was first described by the British botanist John Gilbert Baker in 1882 in the Journal of Botany, British and Foreign, based on collections made from east-central Madagascar. The specific epithet tomentosa is derived from the Latin tomentosus, meaning \"covered with dense, matted hairs,\" in reference to the plant's velvety foliage. A heterotypic synonym, Bryophyllum triangulare Blanco (1845), has been rejected as a name to be rejected."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "habitat",
+      "heading": "Habitat and distribution",
+      "paragraphs": [
+        "Kalanchoe tomentosa is endemic to east-central Madagascar, where it grows primarily in the seasonally dry tropical biome. Its natural habitat consists of rocky, well-drained soils, often on granite outcrops, in arid and semi-arid regions.",
+        "As of 2026, Kalanchoe tomentosa has not been formally assessed for the IUCN Red List. However, it is listed as a species of \"least concern\" by the Angiosperm Extinction Risk Predictions project, though with low confidence. The species is widely cultivated and not considered threatened in the wild, though habitat loss in Madagascar could impact wild populations."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Atlas",
+        "buttonLabel": "Full Habitat & Distribution guide for Panda Plant",
+        "url": "https://atlas.plantipedia.org/species/panda-plant",
+        "live": false,
+        "summary": "Native range maps, climate suitability zones, soil ecology, and global distribution history for Panda Plant."
+      }
+    },
+    {
+      "id": "uses",
+      "heading": "Uses and importance",
+      "paragraphs": [
+        "Like many species in the genus Kalanchoe, K. tomentosa is toxic to cats and dogs, and mildly toxic to humans if ingested. It is recommended to keep the plant out of reach of pets and small children.",
+        "The plant is primarily grown as an ornamental for its striking foliage. It is suitable for indoor containers, hanging baskets, rooftop gardens, and rockeries. In its native Madagascar, there is a popular belief that when a panda plant flowers for someone, it is an indication of richness and prosperity for their household."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Herbal & Uses",
+        "buttonLabel": "Full Uses & Ethnobotany article on Panda Plant",
+        "url": "https://uses.plantipedia.org/species/panda-plant",
+        "live": false,
+        "summary": "Cultural history, horticultural roles, documented traditional uses, and practical safety guidance for Panda Plant."
+      }
+    },
+    {
+      "id": "cultivation",
+      "heading": "Cultivation and care",
+      "paragraphs": [
+        "Kalanchoe tomentosa is widely cultivated as a houseplant and in rock gardens, container gardens, and succulent gardens in warm climates. It is prized for its attractive, tactile foliage and low-maintenance requirements.",
+        "The plant thrives in bright, indirect sunlight, though it can tolerate some direct sun; however, intense afternoon sun may cause leaf burn. Insufficient light results in leggy, elongated growth."
+      ],
+      "bullets": [
+        "A well-draining potting mix, such as a cactus or succulent mix, is essential to prevent root rot.",
+        "The plant prefers temperatures between 15 and 23 °C (59 and 73 °F) and is not frost-hardy; it should be grown in USDA hardiness zones 9–11 or brought indoors during winter.",
+        "Water should be applied thoroughly but infrequently, allowing the top 2.5 cm (0.98 in) of soil to dry out completely between waterings.",
+        "Overwatering is a common cause of plant failure, leading to root rot and mushy leaves.",
+        "During the winter dormancy period, watering should be reduced significantly."
+      ],
+      "topicLink": {
+        "siteName": "Plantipedia Grow",
+        "buttonLabel": "Full Cultivation & Care guide for Panda Plant",
+        "url": "https://grow.plantipedia.org/species/panda-plant",
+        "live": false,
+        "summary": "Detailed watering cadence, soil recipes, fertilizer schedules, pruning calendars, and propagation methods for Panda Plant."
+      }
+    },
+    {
+      "id": "facts",
+      "heading": "Interesting facts",
+      "paragraphs": [],
+      "bullets": [
+        "Numerous cultivars have been developed, selected for variations in leaf size, shape, and coloration:",
+        "'Chocolate Soldier' – The most common cultivar, featuring narrower, pale-colored leaves with a more uniform and thicker dark chocolate-brown margin.",
+        "It is reportedly faster-growing and has a clumping habit.",
+        "'Golden Girl' – Characterized by golden-yellow, fuzzy leaves that become more vibrant with increased sunlight exposure.",
+        "It produces clusters of golden trumpet-shaped flowers."
+      ]
+    }
+  ],
+  "relatedSlugs": [
+    "aeonium"
+  ]
+}

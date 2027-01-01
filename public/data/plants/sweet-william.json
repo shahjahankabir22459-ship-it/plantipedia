@@ -1,0 +1,130 @@
+{
+  "schemaVersion": "2.0",
+  "slug": "sweet-william",
+  "legacyId": 208,
+  "status": "published",
+  "inMyGarden": false,
+  "updatedAt": "2027-01-01",
+  "names": {
+    "common": "Sweet William",
+    "scientific": "Dianthus barbatus",
+    "synonyms": [
+      "sweet William"
+    ]
+  },
+  "classification": {
+    "Kingdom": "Plantae",
+    "Clade": "Eudicots",
+    "Order": "Caryophyllales",
+    "Family": "Caryophyllaceae",
+    "Genus": "Dianthus",
+    "Species": "Dianthus barbatus"
+  },
+  "category": "Flowering Plant",
+  "groups": [
+    "flowering-plants"
+  ],
+  "featured": false,
+  "summary": "Dianthus barbatus, the sweet William, is a species of flowering plant in the family Caryophyllaceae, native to southern Europe and parts of Asia. It has become a popular ornamental garden plant.",
+  "theme": {
+    "accent": "#be123c",
+    "surface": "#fff1f3",
+    "ink": "#59081d"
+  },
+  "heroImage": "https://upload.wikimedia.org/wikipedia/commons/0/06/Dianthus_barbatus1.jpg",
+  "images": [
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Dianthus_barbatus_flowers_01.jpg/960px-Dianthus_barbatus_flowers_01.jpg",
+      "alt": "Sweet William (Dianthus barbatus) — Dianthus barbatus flowers",
+      "caption": "Dianthus barbatus flowers"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Dianthus_barbatus_flowers_03.jpg/960px-Dianthus_barbatus_flowers_03.jpg",
+      "alt": "Sweet William (Dianthus barbatus) — Dianthus barbatus flowers",
+      "caption": "Dianthus barbatus flowers"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Pink_Sweet_William_flowers.jpg/960px-Pink_Sweet_William_flowers.jpg",
+      "alt": "Sweet William (Dianthus barbatus) — Pink Sweet William flowers",
+      "caption": "Pink Sweet William flowers"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Sweet_William-Dianthus_barbatus_%286%29.JPG/960px-Sweet_William-Dianthus_barbatus_%286%29.JPG",
+      "alt": "Sweet William (Dianthus barbatus) — Sweet William-Dianthus barbatus",
+      "caption": "Sweet William-Dianthus barbatus"
+    }
+  ],
+  "quickFacts": {
+    "Family": "Caryophyllaceae",
+    "Plant type": "Flowering perennial or annual herb",
+    "Native range": "Southern Europe and parts of Asia",
+    "Genus": "Dianthus",
+    "Scientific name": "Dianthus barbatus",
+    "Known aliases": "sweet William"
+  },
+  "sections": [
+    {
+      "id": "introduction",
+      "heading": "Introduction",
+      "paragraphs": [
+        "Dianthus barbatus, the sweet William, is a species of flowering plant in the family Caryophyllaceae, native to southern Europe and parts of Asia. It has become a popular ornamental garden plant. It is a herbaceous biennial or short-lived perennial plant growing to 13–92 cm tall, with flowers in a dense cluster of up to 30 at the top of the stems. Each flower is 2–3 cm diameter with five petals displaying serrated edges. Wild plants produce red flowers with a white base, but colours in cultivars range from white, pink, red, and purple to variegated patterns."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "description",
+      "heading": "Botanical description",
+      "paragraphs": [
+        "Sweet William grows in the mountains of southern Europe from the Pyrenees east to the Carpathians and the Balkans, with a variety disjunct in northeastern China, Korea, and southeasternmost Russia. It grows to 13–92 cm tall (depending on the variety), with green to glaucous blue-green tapered leaves 4–10 cm long and 1–2 cm broad. The flowers are produced in a dense cluster of up to 30 at the top of the stems (known as an umbel) and have a spicy, clove-like scent; Each flower is 2–3 cm in diameter, with five petals with serrated edges.",
+        "Dianthus barbatus var. barbatus. Southern Europe. Leaves broader, up to 2 cm broad.",
+        "Dianthus barbatus var. asiaticus Nakai. Northeastern Asia. Leaves slenderer, not over 1 cm broad."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "classification",
+      "heading": "Scientific classification",
+      "paragraphs": [
+        "Sweet William (Dianthus barbatus) belongs to the family Caryophyllaceae in the order Caryophyllales. Its scientific classification is listed below."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "uses",
+      "heading": "Uses and importance",
+      "paragraphs": [
+        "Sweet William is a popular ornamental plant in gardens, with numerous cultivars and hybrids selected for differing flower colour, ranging from white, pink, red, and purple to variegated patterns.",
+        "The plant was introduced to northern Europe in the 16th century, and later to North America and elsewhere, and has become locally to widely naturalised in these areas."
+      ],
+      "bullets": [
+        "John Gerard praises its beauty but omits any reference to medicinal uses.",
+        "Its height makes it convenient for flower arrangements.",
+        "In the Victorian language of flowers, sweet william symbolizes gallantry.",
+        "The plant is widely used in borders, rock gardens and informal country cottage style gardens.",
+        "Sweet William is a good candidate for a naturalistic garden because its nectar attracts birds, bees, and butterflies."
+      ],
+      "topicLink": {
+        "siteName": "Herbal & Uses",
+        "buttonLabel": "Full Uses & Ethnobotany article on Sweet William",
+        "url": "https://uses.plantipedia.org/species/sweet-william",
+        "live": false,
+        "summary": "Cultural history, horticultural roles, documented traditional uses, and practical safety guidance for Sweet William."
+      }
+    },
+    {
+      "id": "facts",
+      "heading": "Interesting facts",
+      "paragraphs": [],
+      "bullets": [
+        "Many legends purport to explain how sweet William acquired its English common name, but none is verified.",
+        "It is often said to honour the 18th century Prince William, Duke of Cumberland.",
+        "As a result of the Duke's victory at the Battle of Culloden and his generally brutal treatment of the king's enemies, it is also claimed that the Scots sometimes call the flower \"stinking Billy\".",
+        "Though this makes a nice story, it is entirely untrue.",
+        "The Scots sometimes refer to the noxious ragwort as stinking willy in memory of the infamous Duke."
+      ]
+    }
+  ],
+  "relatedSlugs": [
+    "globe-amaranth"
+  ]
+}

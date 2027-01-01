@@ -1,0 +1,156 @@
+{
+  "schemaVersion": "2.0",
+  "slug": "hazelnut",
+  "legacyId": 244,
+  "status": "published",
+  "inMyGarden": false,
+  "updatedAt": "2027-01-01",
+  "names": {
+    "common": "Hazelnut",
+    "scientific": "Corylus avellana",
+    "synonyms": [
+      "cobnut",
+      "filbert"
+    ]
+  },
+  "classification": {
+    "Kingdom": "Plantae",
+    "Clade": "Eudicots",
+    "Order": "Fagales",
+    "Family": "Betulaceae",
+    "Genus": "Corylus",
+    "Species": "Corylus avellana"
+  },
+  "category": "Fruit Shrub",
+  "groups": [
+    "fruit-plants",
+    "trees-palms"
+  ],
+  "featured": false,
+  "summary": "The hazelnut is the fruit of the hazel tree and therefore includes any of the nuts deriving from species of the genus Corylus, especially the nuts of the species Corylus avellana. They are also known as cobnuts or filberts according to species.",
+  "theme": {
+    "accent": "#c26b0c",
+    "surface": "#fef5e8",
+    "ink": "#5c2f05"
+  },
+  "heroImage": "https://upload.wikimedia.org/wikipedia/commons/6/60/Corylus_avellana.jpg",
+  "images": [
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Corylus_avellana_%27heterophylla%27.jpg/960px-Corylus_avellana_%27heterophylla%27.jpg",
+      "alt": "Hazelnut (Corylus avellana) — Corylus avellana 'heterophylla'",
+      "caption": "Corylus avellana 'heterophylla'"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Hazelnut_in_blossom.jpg/960px-Hazelnut_in_blossom.jpg",
+      "alt": "Hazelnut (Corylus avellana) — Hazelnut in blossom",
+      "caption": "Hazelnut in blossom"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/Hazelnuts_%28Corylus_avellana%29_-_whole_with_kernels.jpg/960px-Hazelnuts_%28Corylus_avellana%29_-_whole_with_kernels.jpg",
+      "alt": "Hazelnut (Corylus avellana) — Hazelnuts (Corylus avellana) - whole with kernels",
+      "caption": "Hazelnuts (Corylus avellana) - whole with kernels"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Hazelnuts_%28Corylus_avellana%29_-_whole_with_kernels_%28cropped2%29.jpg/960px-Hazelnuts_%28Corylus_avellana%29_-_whole_with_kernels_%28cropped2%29.jpg",
+      "alt": "Hazelnut (Corylus avellana) — Hazelnuts (Corylus avellana) - whole with kernels (cropped2)",
+      "caption": "Hazelnuts (Corylus avellana) - whole with kernels (cropped2)"
+    }
+  ],
+  "quickFacts": {
+    "Family": "Betulaceae",
+    "Plant type": "Fruit-bearing shrub",
+    "Genus": "Corylus",
+    "Scientific name": "Corylus avellana",
+    "Known aliases": "cobnut, filbert"
+  },
+  "sections": [
+    {
+      "id": "introduction",
+      "heading": "Introduction",
+      "paragraphs": [
+        "The hazelnut is the fruit of the hazel tree and therefore includes any of the nuts deriving from species of the genus Corylus, especially the nuts of the species Corylus avellana. They are also known as cobnuts or filberts according to species.",
+        "Hazelnuts are used as a snack food, in baking and desserts, and in breakfast cereals such as muesli. In confectionery, they are used to make praline, and also used in combination with chocolate for chocolate truffles and products such as chocolate bars and hazelnut cocoa spreads such as Nutella. They are also used in Frangelico liqueur. Hazelnut oil, pressed from hazelnuts, is strongly flavored and high in monounsaturated fat. It is used as a cooking oil and as a salad or vegetable dressing.",
+        "In 2023, Turkey was the world's largest producer of hazelnuts, accounting for 57.7% of total production."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "description",
+      "heading": "Botanical description",
+      "paragraphs": [
+        "A hazelnut cob is roughly spherical to oval, about 15–25 millimetres (5⁄8–1 inch) long and 10–15 mm (3⁄8–5⁄8 in) in diameter, with an outer fibrous husk surrounding a smooth shell, while a filbert is more elongated, being about twice as long as its diameter. The nut falls out of the husk when ripe, about seven to eight months after pollination. The seed is edible and consumed raw, roasted, or ground into a paste. The seed has a thin, dark brown skin, which is sometimes removed before cooking.",
+        "Nuts make up between 33.2% to 49.5% of the fruit, depending on the cultivar grown. Cultivars close to the Mediterranean Sea have the largest nut to fruit ratio."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "classification",
+      "heading": "Scientific classification",
+      "paragraphs": [
+        "Hazelnut (Corylus avellana) belongs to the family Betulaceae in the order Fagales. Its scientific classification is listed below."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "uses",
+      "heading": "Uses and importance",
+      "paragraphs": [
+        "In 2023, world production of hazelnuts (in shells) was 1.13 million tonnes led by Turkey with 57.7% of the total, and Italy and the United States as other major producers (table).",
+        "Production in the United States is centered almost entirely within the Willamette Valley of Oregon."
+      ],
+      "bullets": [
+        "Hazelnuts are used in confections to make pralines, chocolate truffles, and hazelnut paste products including nougat.",
+        "The combination of ground hazelnuts with chocolate developed around Turin, Italy, is called gianduja; with finer pulverization of the hazelnuts, this subsequently developed into gianduiotto and Nutella.",
+        "In Austria, hazelnut paste is an ingredient for making tortes, such as Viennese hazelnut torte.",
+        "In Kyiv cake, hazelnut flour is used to flavor its meringue body, and crushed hazelnuts are sprinkled over its sides.",
+        "Dacquoise, a French dessert cake, often contains a layer of hazelnut meringue."
+      ],
+      "topicLink": {
+        "siteName": "Herbal & Uses",
+        "buttonLabel": "Full Uses & Ethnobotany article on Hazelnut",
+        "url": "https://uses.plantipedia.org/species/hazelnut",
+        "live": false,
+        "summary": "Cultural history, horticultural roles, documented traditional uses, and practical safety guidance for Hazelnut."
+      }
+    },
+    {
+      "id": "cultivation",
+      "heading": "Cultivation and care",
+      "paragraphs": [
+        "Hazelnuts are harvested annually in mid-autumn. As autumn comes to a close, the trees drop their nuts and leaves. Most commercial growers wait for the nuts to drop rather than using equipment to shake them from the tree. The harvesting of hazelnuts is performed either by hand or by manual or mechanical raking of fallen nuts.",
+        "Four primary pieces of equipment are used in commercial harvesting: the sweeper, the harvester, the nut cart, and the forklift. The sweeper moves the nuts into the center of the rows, the harvester lifts and separates the nuts from any debris (i.e., twigs and leaves), the nut cart holds the nuts picked up by the harvester, and the forklift brings a tote to offload the nuts from the nut cart and then stacks the totes to be shipped to the processor (nut dryer)."
+      ],
+      "bullets": [
+        "The sweeper is a low-to-the-ground machine that makes two passes in each tree row.",
+        "It has a 2 m (6 ft 7 in) belt attached to the front that rotates to sweep leaves, nuts, and small twigs from left to right, depositing the material in the center of the row as it drives forward.",
+        "On the rear of the sweeper is a powerful blower to blow material left into the adjacent row with air speeds up to 90 m/s (300 ft/s).",
+        "Careful grooming during the year and patient blowing at harvest may eliminate the need for hand raking around the tree trunk, where nuts may accumulate.",
+        "The sweeper prepares a single center row of nuts, narrow enough for the harvesting tractor to drive over without driving on the center row."
+      ],
+      "topicLink": {
+        "siteName": "Plantipedia Grow",
+        "buttonLabel": "Full Cultivation & Care guide for Hazelnut",
+        "url": "https://grow.plantipedia.org/species/hazelnut",
+        "live": false,
+        "summary": "Detailed watering cadence, soil recipes, fertilizer schedules, pruning calendars, and propagation methods for Hazelnut."
+      }
+    },
+    {
+      "id": "facts",
+      "heading": "Interesting facts",
+      "paragraphs": [],
+      "bullets": [
+        "In 1995, evidence of large-scale Mesolithic nut processing, some 8,000 years old, was found in a midden pit on the island of Colonsay in Scotland.",
+        "The evidence consists of a large, shallow pit full of the remains of hundreds of thousands of burned hazelnut shells.",
+        "Hazelnuts have been found on other Mesolithic sites, but rarely in such quantities or concentrated in one pit.",
+        "The nuts were radiocarbon dated to 7720±110 BP, which calibrates to c. 6000 BCE.",
+        "Similar sites in Britain are known only at Farnham in Surrey and Cass ny Hawin on the Isle of Man."
+      ]
+    }
+  ],
+  "relatedSlugs": [
+    "jabuticaba",
+    "lemon",
+    "mango"
+  ]
+}

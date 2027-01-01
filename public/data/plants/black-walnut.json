@@ -1,0 +1,185 @@
+{
+  "schemaVersion": "2.0",
+  "slug": "black-walnut",
+  "legacyId": 294,
+  "status": "published",
+  "inMyGarden": false,
+  "updatedAt": "2027-01-01",
+  "names": {
+    "common": "Black Walnut",
+    "scientific": "Juglans nigra",
+    "synonyms": [
+      "eastern black walnut"
+    ]
+  },
+  "classification": {
+    "Kingdom": "Plantae",
+    "Clade": "Eudicots",
+    "Order": "Fagales",
+    "Family": "Juglandaceae",
+    "Genus": "Juglans",
+    "Species": "Juglans nigra"
+  },
+  "category": "Tree",
+  "groups": [
+    "trees-palms"
+  ],
+  "featured": false,
+  "summary": "Juglans nigra, the eastern American black walnut, is a species of deciduous tree in the walnut family, Juglandaceae, native to central and eastern North America, growing mostly in riparian zones.",
+  "theme": {
+    "accent": "#166534",
+    "surface": "#edf7f0",
+    "ink": "#0c3b1e"
+  },
+  "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/2014-10-30_10_16_45_Black_Walnut_foliage_during_autumn_along_Fireside_Avenue_in_Ewing%2C_New_Jersey.JPG/960px-2014-10-30_10_16_45_Black_Walnut_foliage_during_autumn_along_Fireside_Avenue_in_Ewing%2C_New_Jersey.JPG",
+  "images": [
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Black_Walnut_Juglans_nigra_Nut_2400px.jpg/960px-Black_Walnut_Juglans_nigra_Nut_2400px.jpg",
+      "alt": "Black Walnut (Juglans nigra) — Black Walnut Juglans nigra Nut 2400px",
+      "caption": "Black Walnut Juglans nigra Nut 2400px"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Black_Walnut_nut_and_leave_detail.JPG/960px-Black_Walnut_nut_and_leave_detail.JPG",
+      "alt": "Black Walnut (Juglans nigra) — Black Walnut nut and leave detail",
+      "caption": "Black Walnut nut and leave detail"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Black_Walnuts_%28Juglans_nigra%29_hulled_and_shelled%2C_meat_only.jpg/960px-Black_Walnuts_%28Juglans_nigra%29_hulled_and_shelled%2C_meat_only.jpg",
+      "alt": "Black Walnut (Juglans nigra) — Black Walnuts (Juglans nigra) hulled and shelled, meat only",
+      "caption": "Black Walnuts (Juglans nigra) hulled and shelled, meat only"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Black_walnut_caterpillars.jpg/960px-Black_walnut_caterpillars.jpg",
+      "alt": "Black Walnut (Juglans nigra) — Black walnut caterpillars",
+      "caption": "Black walnut caterpillars"
+    }
+  ],
+  "quickFacts": {
+    "Family": "Juglandaceae",
+    "Plant type": "Woody tree",
+    "Native range": "North America",
+    "Genus": "Juglans",
+    "Scientific name": "Juglans nigra",
+    "Known aliases": "eastern black walnut"
+  },
+  "sections": [
+    {
+      "id": "introduction",
+      "heading": "Introduction",
+      "paragraphs": [
+        "Juglans nigra, the eastern American black walnut, is a species of deciduous tree in the walnut family, Juglandaceae, native to central and eastern North America, growing mostly in riparian zones.",
+        "Black walnut is an important tree commercially, as the wood is a deep brown color and easily worked. Walnut seeds (nuts) are cultivated for their distinctive and desirable taste. Walnut trees are grown for lumber and food, and processors have found additional markets for even the tough outer hulls by finely grinding them for use in products such as abrasive cleansers. Many cultivars have been developed for improved quality wood or nuts. In 2017, the United States Department of Agriculture valued U.S. walnut timber at $530 billion. A significant amount is grown in Missouri.",
+        "Black walnut is allelopathic, releasing chemicals from its roots and other tissues that may harm other organisms and give the tree a competitive advantage, but there is no scientific consensus that this is a primary competitive factor."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "description",
+      "heading": "Botanical description",
+      "paragraphs": [
+        "The tree grows to 30–40 m (100–130 ft) tall. Under forest competition, it develops a tall and straight trunk. When grown in an open area it has a short trunk and broad crown. The bark is typically grey-black and deeply furrowed into thin ridges that gives the bark a diamond-shaped pattern.",
+        "The pith of the twigs is chambered and light brown. The buds are pale silky and covered in downy hairs. The terminal buds are ovate, and 8 mm (5⁄16 in) long, and slightly longer than broad, the lateral buds are smaller and superposed.",
+        "The leaves are pinnately compound and alternately arranged on the stem. They are 30–60 cm (1–2 ft) long, typically even-pinnate but there is heavy variation among leaves. The stems have 15–23 leaflets, when terminal leaf is included, with the largest leaflets located in the center, 7–10 cm (2+3⁄4–4 in) long and 2–3 cm (3⁄4–1+1⁄4 in) broad. The leaflets have a rounded base and a long pointed (acuminate) tip as well as having a serrated edge. The leaves are overall dark green in color and are typically hairy on the underside.",
+        "The leaf scar has three prominent bundle scars and has a notch on the side that points toward the tip of the branch (distal side)."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "classification",
+      "heading": "Scientific classification",
+      "paragraphs": [
+        "Black Walnut (Juglans nigra) belongs to the family Juglandaceae in the order Fagales. Its scientific classification is listed below."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "habitat",
+      "heading": "Habitat and distribution",
+      "paragraphs": [
+        "The species is native to North America. It grows mostly in riparian zones, from southern Ontario, west to southeast South Dakota, south to Georgia, northern Florida and southwest to central Texas. Wild trees in the upper Ottawa Valley may be an isolated native population or may have derived from planted trees. The range of the black walnut is strongly correlated with low maximum vapour-pressure deficit."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Atlas",
+        "buttonLabel": "Full Habitat & Distribution guide for Black Walnut",
+        "url": "https://atlas.plantipedia.org/species/black-walnut",
+        "live": false,
+        "summary": "Native range maps, climate suitability zones, soil ecology, and global distribution history for Black Walnut."
+      }
+    },
+    {
+      "id": "ecology",
+      "heading": "Ecology and reproduction",
+      "paragraphs": [
+        "Black walnut is primarily a pioneer species (fast growing, sun loving trees that grow well in unobstructed ground) similar to red and silver maple and black cherry. Because of this, black walnut is a common weed tree found along roadsides, fields, and forest edges in the eastern US. It will grow in closed forests, but is classified as shade intolerant; this means it requires full sun for optimal growth and nut production.",
+        "Black walnut's native range extends across much of the eastern US. It is absent from the coastal plain south of North Carolina as well as the Mississippi Valley, and does not occur in the northern tier of the eastern US, where the frost-free season is too short for the nuts to develop. Its western range extends all the way to the eastern Great Plains, beyond which climate conditions become too dry for it.",
+        "Black walnut is one of the most abundant trees in the eastern US, particularly the Northeast, and its numbers are increasing due to epidemics that have affected other tree species, including emerald ash borer, chestnut blight, butternut canker, wooly hemlock adelgid, dogwood anthracnose, Dutch elm disease, and spongy moth infestations. Widespread clear-cutting of oaks due to spongy moth damage in the 1970s–1980s particularly aided in the tree's spread. The aggressive competitive strategy of black walnut such as its fast growth, alleopathic chemicals, and rodent-dispersed seeds, have also contributed."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Origins",
+        "buttonLabel": "Explore Evolution & Ecology of Black Walnut",
+        "url": "https://shahjahankabir22459-ship-it.github.io/plantipedia-origin/",
+        "live": true,
+        "summary": "Pollination relationships, ecological niches, and the deep evolutionary story connecting Black Walnut to early plant lineages."
+      }
+    },
+    {
+      "id": "uses",
+      "heading": "Uses and importance",
+      "paragraphs": [
+        "Black walnuts are shelled commercially in the United States. With about 65% of the U.S.'s annual wild harvest, the U.S. state of Missouri is home to the world's largest processor and distributor of black walnuts, which the Missouri Department of Conservation considers to be the state's most valuable timber. In 1990, Missouri named the \"Eastern Black Walnut\" as its official tree nut. Missouri's largest processing plant is operated by Hammons Products in Stockton, Missouri.",
+        "Black walnut kernels are edible. The nut provides a robust, distinctive, natural flavor and crunch as a food ingredient. Common uses include ice cream, bakery goods and confections. Consumers include black walnuts in traditional treats, such as cakes, cookies, fudge, and pies, during the fall holiday season. The nuts are versatile for uses in other foods, such as salads, fish, pork, chicken, vegetables and pasta dishes."
+      ],
+      "bullets": [
+        "Tapped in spring, the tree yields a sweet sap that can be drunk or concentrated into syrup or sugar not unlike that of sugar maple.",
+        "Black walnut kernels are 5% water, 59% fat, 24% protein, and 10% carbohydrates.",
+        "Black walnut kernels are a moderate source (10–19% DV) of vitamin E and riboflavin.",
+        "Analysis of black walnut fat content showed the most prevalent fatty acids are linoleic acid (33.8%), followed by oleic acid (15.3%), alpha-linolenic acid (2.7%), palmitic acid (1.9%), and stearic acid (1.5%).",
+        "Black walnut drupes contain juglone (5-hydroxy-1,4-naphthoquinone), plumbagin (yellow quinone pigments), and tannin."
+      ],
+      "topicLink": {
+        "siteName": "Herbal & Uses",
+        "buttonLabel": "Full Uses & Ethnobotany article on Black Walnut",
+        "url": "https://uses.plantipedia.org/species/black-walnut",
+        "live": false,
+        "summary": "Cultural history, horticultural roles, documented traditional uses, and practical safety guidance for Black Walnut."
+      }
+    },
+    {
+      "id": "cultivation",
+      "heading": "Cultivation and care",
+      "paragraphs": [
+        "Maggots (larvae of Rhagoletis completa and Rhagoletis suavis) in the husk are common, though more a nuisance than a serious problem for amateurs, who may simply remove the affected husk as soon as infestation is noticed. The maggots develop entirely within the husk, thus the quality of the nutmeat is not affected. However, infestations of maggots are undesirable because they make the husk difficult to remove and are unsightly. Maggots can be serious for commercial walnut growers, who tend to use chemical treatments to prevent damage to the crop. Some non-chemical controls also exist, such as removing and disposing of infested nuts.",
+        "The walnut weevil (Conotrachelus retentus) grows to 5 millimetres (3⁄16 in) long as an adult. The adult sucks plant juices through a snout. The eggs are laid in fruits in the spring and summer. Many nuts are lost due to damage from the larvae, which burrow through the nut shell."
+      ],
+      "bullets": [
+        "Black walnut is affected by European canker (Neonectria galligena).",
+        "The infection spreads slowly but infected trees eventually die.",
+        "The walnut caterpillar (Datana integerrima) and fall webworm (Hyphantria cunea) are two of the most serious pests, they commonly eat the foliage in midsummer and continue into autumn.",
+        "Codling moth (Cydia pomonella) larvae eat walnut kernels, as well as apple and pear seeds.",
+        "The fruit production tends to occur irregularly with some years producing larger crops than others (see mast year)."
+      ],
+      "topicLink": {
+        "siteName": "Plantipedia Grow",
+        "buttonLabel": "Full Cultivation & Care guide for Black Walnut",
+        "url": "https://grow.plantipedia.org/species/black-walnut",
+        "live": false,
+        "summary": "Detailed watering cadence, soil recipes, fertilizer schedules, pruning calendars, and propagation methods for Black Walnut."
+      }
+    },
+    {
+      "id": "facts",
+      "heading": "Interesting facts",
+      "paragraphs": [],
+      "bullets": [
+        "J. nigra is also grown as a specimen ornamental tree in parks and large gardens, growing to 30 m (100 ft) tall by 20 m (65 ft) broad.",
+        "It has gained the Royal Horticultural Society's Award of Garden Merit."
+      ]
+    }
+  ],
+  "relatedSlugs": [
+    "mahogany",
+    "cypress"
+  ]
+}

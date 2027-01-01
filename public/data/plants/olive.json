@@ -1,0 +1,173 @@
+{
+  "schemaVersion": "2.0",
+  "slug": "olive",
+  "legacyId": 258,
+  "status": "published",
+  "inMyGarden": false,
+  "updatedAt": "2027-01-01",
+  "names": {
+    "common": "Olive",
+    "scientific": "Olea europaea",
+    "synonyms": [
+      "common olive",
+      "zaitun"
+    ]
+  },
+  "classification": {
+    "Kingdom": "Plantae",
+    "Clade": "Eudicots",
+    "Order": "Lamiales",
+    "Family": "Oleaceae",
+    "Genus": "Olea",
+    "Species": "Olea europaea"
+  },
+  "category": "Fruit Tree",
+  "groups": [
+    "fruit-plants",
+    "trees-palms"
+  ],
+  "featured": false,
+  "summary": "The cultivated olive (botanical name Olea europaea subsp. europaea) is a subspecies of subtropical evergreen tree in the family Oleaceae. Modern cultivars are traced primarily to the Near East, Aegean Sea, and Strait of Gibraltar.",
+  "theme": {
+    "accent": "#c26b0c",
+    "surface": "#fef5e8",
+    "ink": "#5c2f05"
+  },
+  "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Olea_europaea_cuspidata-africana_Cape_Town.JPG/960px-Olea_europaea_cuspidata-africana_Cape_Town.JPG",
+  "images": [
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/9/98/Bactrocera_oleae_g2_%28cropped%29.jpg",
+      "alt": "Olive (Olea europaea) — Bactrocera oleae g2 (cropped)",
+      "caption": "Bactrocera oleae g2 (cropped)"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Gr%C3%BCne_Oliven.jpg/960px-Gr%C3%BCne_Oliven.jpg",
+      "alt": "Olive (Olea europaea) — Grüne Oliven",
+      "caption": "Grüne Oliven"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Mallorca_Wild_Olive.jpg/960px-Mallorca_Wild_Olive.jpg",
+      "alt": "Olive (Olea europaea) — Mallorca Wild Olive",
+      "caption": "Mallorca Wild Olive"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Olive_Grove_prunings_in_neat_rows._Ostuni%2C_Puglia.jpg/960px-Olive_Grove_prunings_in_neat_rows._Ostuni%2C_Puglia.jpg",
+      "alt": "Olive (Olea europaea) — Olive Grove prunings in neat rows. Ostuni, Puglia",
+      "caption": "Olive Grove prunings in neat rows. Ostuni, Puglia"
+    }
+  ],
+  "quickFacts": {
+    "Family": "Oleaceae",
+    "Plant type": "Fruit-bearing tree",
+    "Genus": "Olea",
+    "Scientific name": "Olea europaea",
+    "Known aliases": "common olive, zaitun"
+  },
+  "sections": [
+    {
+      "id": "introduction",
+      "heading": "Introduction",
+      "paragraphs": [
+        "The cultivated olive (botanical name Olea europaea subsp. europaea) is a subspecies of subtropical evergreen tree in the family Oleaceae. Modern cultivars are traced primarily to the Near East, Aegean Sea, and Strait of Gibraltar. Olea europaea is the type species for its genus, Olea, which lends its name to the Oleaceae plant family. The olive fruit is classed botanically as a drupe, similar in structure and function to the cherry or peach. The term oil was originally synonymous with olive oil.",
+        "The olive has deep historical, economic, and cultural significance in the Mediterranean. It was one of the first fruit trees to be domesticated, being first cultivated in the Eastern Mediterranean between 6,000 and 4,000 BC. It gradually spread around the Mediterranean Basin via trade and human migration. Olive cultivation was vital to the growth and prosperity of several Mediterranean civilisations.",
+        "The fruit is eaten as table olives; the oil extracted from the fruit is used in food and formerly for lamp fuel; and the wood is used for decorative objects. The olive branch is a symbol of peace. The olive is a core ingredient in Middle Eastern and Mediterranean cuisines, particularly in the form of olive oil, and a defining feature of local landscapes, commerce, and folk traditions."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "description",
+      "heading": "Botanical description",
+      "paragraphs": [
+        "The olive tree, Olea europaea, is an evergreen tree that grows in a Mediterranean climate. Its trunk is typically gnarled and twisted. It grows to some 10 m (35 ft) in height, with grey bark. The leaves are oblong, grey-green above and whitish below.",
+        "Small, white flowers are borne generally on the previous year's wood, in erect racemes springing from leaf axils. Each flower has four yellowish white petals fused at the bottom and joined to a base of four fused green sepals. The flower buds grow slowly for 4 to 6 weeks until they reach a length of about 2 cm and bloom; blooming lasts 5–6 days in hot weather and 2 weeks in colder areas.",
+        "The fruit is a small drupe, 1–2.5 cm (3⁄8–1 in) long when ripe. Wild olive trees have thinner-fleshed and smaller fruits than cultivated trees. O. europaea contains a pyrena called in British English a stone and in American English a pit."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "classification",
+      "heading": "Scientific classification",
+      "paragraphs": [
+        "Olive (Olea europaea) belongs to the family Oleaceae in the order Lamiales. Its scientific classification is listed below."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "habitat",
+      "heading": "Habitat and distribution",
+      "paragraphs": [
+        "Since its domestication the olive has repeatedly escaped to the wild, with feral plants swamping the original wild populations of southern Europe.",
+        "In South Australia the olive is a serious invasive species affecting native vegetation. In that region its seeds are spread by the introduced red fox and by birds including the European starling and the emu. They germinate in woodlands, growing to form a dense canopy that crowds out native tree seedlings. As the climate there is dry and prone to bushfires, the oil-rich feral olive tree substantially increases the fire hazard of native sclerophyll woodlands."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Atlas",
+        "buttonLabel": "Full Habitat & Distribution guide for Olive",
+        "url": "https://atlas.plantipedia.org/species/olive",
+        "live": false,
+        "summary": "Native range maps, climate suitability zones, soil ecology, and global distribution history for Olive."
+      }
+    },
+    {
+      "id": "uses",
+      "heading": "Uses and importance",
+      "paragraphs": [
+        "Olives are among the most extensively cultivated fruit crops in the world. As of 2024, 58 countries across five continents maintained commercial olive groves, which occupied roughly 11.6 million hectares (28.6 million acres), a quarter of the world's permanent cultivated area. By comparison, in 2011 about 9.6 million hectares (24 million acres) were planted with olive trees, which was more than twice the amount of land devoted to apples, bananas or mangoes; only coconut trees and oil palms commanded more space.",
+        "According to the Food and Agriculture Organization the 10 leading producers are all in the Mediterranean region and responsible for 89% of the world's olives. Spain is the world's leading producer and devotes the largest land area to olive cultivation, with more than 180 million trees spanning more than 2,651,110 hectares, followed by Tunisia (1,934,669 ha) and Morocco (1,160,032 ha). In Italy, olive tree cultivation is widespread in the south, accounting for three quarters of its production; it is less abundant in the colder north of Italy, although production there has increased, particularly in the more temperate microclimates of Liguria and the hills around Lake Garda. Approximately 170 million plants are distributed over one million farms."
+      ],
+      "bullets": [
+        "Global production of olive oil has more than doubled from 1.4 million tons in the late 1980s, to an estimated 3.4 million tons in 2026.",
+        "Spain is by far the largest producer, making up 32% of the global supply, followed by Italy, Turkey and Greece.",
+        "The European Union (including Spain, Italy and Greece) is responsible for just over 62% of the world's olive oil.",
+        "Green olives are 75% water, 15% fat, 4% carbohydrates and 1% protein (table).",
+        "The polyphenol composition of olives varies during ripening and during fermentation for table olives or crushing for oil."
+      ],
+      "topicLink": {
+        "siteName": "Herbal & Uses",
+        "buttonLabel": "Full Uses & Ethnobotany article on Olive",
+        "url": "https://uses.plantipedia.org/species/olive",
+        "live": false,
+        "summary": "Cultural history, horticultural roles, documented traditional uses, and practical safety guidance for Olive."
+      }
+    },
+    {
+      "id": "cultivation",
+      "heading": "Cultivation and care",
+      "paragraphs": [
+        "Olives are cultivated in the Mediterranean basin and some countries with non-Mediterranean climates such as Argentina, Australia, Chile and Peru.",
+        "Olive trees prefer calcareous soils; they grow best on limestone slopes and crags and in coastal climates. They can grow in any light soil, even on well-drained clay, but in rich soils they are predisposed to disease and produce poor-quality oil, as noted by Pliny the Elder. Olives like hot weather and sunny positions without any shade. Temperatures below −10 °C (14 °F) may injure even a mature tree. They tolerate drought well because of their sturdy and extensive root systems. Olive trees can remain productive for centuries as long as they are pruned correctly and regularly."
+      ],
+      "bullets": [
+        "Olives are propagated by various methods, especially by cuttings and layering; the trees root easily in favourable soil and throw up suckers from the stump when cut down.",
+        "However yields from trees grown from suckers or seeds are poor; they have to be budded or grafted to do well.",
+        "To facilitate germination, the oily pericarp is softened by slight rotting,or soaked in hot water or in an alkaline solution.",
+        "When extreme cold has damaged or killed the above-ground parts of the tree, the rootstock can survive and produce new shoots, which in turn become new trees.",
+        "In this way olive trees can regenerate."
+      ],
+      "topicLink": {
+        "siteName": "Plantipedia Grow",
+        "buttonLabel": "Full Cultivation & Care guide for Olive",
+        "url": "https://grow.plantipedia.org/species/olive",
+        "live": false,
+        "summary": "Detailed watering cadence, soil recipes, fertilizer schedules, pruning calendars, and propagation methods for Olive."
+      }
+    },
+    {
+      "id": "facts",
+      "heading": "Interesting facts",
+      "paragraphs": [],
+      "bullets": [
+        "The word olive derives from Latin ŏlīva 'olive fruit; olive tree', from the archaic Proto-Greek form *ἐλαίϝα (*elaíwa) (Classic Greek ἐλαία elaía 'olive fruit; olive tree').",
+        "The word oil originally meant 'olive oil', from ŏlĕum, ἔλαιον (élaion 'olive oil').",
+        "The word for 'oil' in many other languages ultimately derives from the name of this tree and its fruit.",
+        "The oldest attested forms of the Greek words are Mycenaean 𐀁𐀨𐀷, e-ra-wa, and 𐀁𐀨𐀺, e-ra-wo or 𐀁𐁉𐀺, e-rai-wo, written in the Linear B syllabic script.",
+        "Owing to this relationship with humans the olive has been disseminated well beyond its native range, spanning 28.6 million acres across 66 countries."
+      ]
+    }
+  ],
+  "relatedSlugs": [
+    "jujube",
+    "longan",
+    "mulberry"
+  ]
+}

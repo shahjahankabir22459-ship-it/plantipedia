@@ -1,0 +1,165 @@
+{
+  "schemaVersion": "2.0",
+  "slug": "scots-pine",
+  "legacyId": 344,
+  "status": "published",
+  "inMyGarden": false,
+  "updatedAt": "2027-01-01",
+  "names": {
+    "common": "Scots Pine",
+    "scientific": "Pinus sylvestris",
+    "synonyms": [
+      "Scotch pine"
+    ]
+  },
+  "classification": {
+    "Kingdom": "Plantae",
+    "Clade": "Gymnosperms",
+    "Order": "Pinales",
+    "Family": "Pinaceae",
+    "Genus": "Pinus",
+    "Species": "Pinus sylvestris"
+  },
+  "category": "Tree",
+  "groups": [
+    "trees-palms"
+  ],
+  "featured": false,
+  "summary": "Pinus sylvestris is a species of conifer, a pine, in the family Pinaceae. It is native to Eurasia.",
+  "theme": {
+    "accent": "#166534",
+    "surface": "#edf7f0",
+    "ink": "#0c3b1e"
+  },
+  "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Pinus_Sylvestris_8407.jpg/960px-Pinus_Sylvestris_8407.jpg",
+  "images": [
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Pinus_sylvestris_2020_G2.jpg/960px-Pinus_sylvestris_2020_G2.jpg",
+      "alt": "Scots Pine (Pinus sylvestris) — Pinus sylvestris 2020 G2",
+      "caption": "Pinus sylvestris 2020 G2"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Pinus_sylvestris_cones_pl.jpg/960px-Pinus_sylvestris_cones_pl.jpg",
+      "alt": "Scots Pine (Pinus sylvestris) — Pinus sylvestris cones pl",
+      "caption": "Pinus sylvestris cones pl"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Pinus_sylvestris_hamata_Babugan.jpg/960px-Pinus_sylvestris_hamata_Babugan.jpg",
+      "alt": "Scots Pine (Pinus sylvestris) — Pinus sylvestris hamata Babugan",
+      "caption": "Pinus sylvestris hamata Babugan"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Pinus_sylvestris_var_mongolica_kz01.jpg/960px-Pinus_sylvestris_var_mongolica_kz01.jpg",
+      "alt": "Scots Pine (Pinus sylvestris) — Pinus sylvestris var mongolica kz01",
+      "caption": "Pinus sylvestris var mongolica kz01"
+    }
+  ],
+  "quickFacts": {
+    "Family": "Pinaceae",
+    "Plant type": "Woody tree",
+    "Native range": "Central and Northern Europe, it is the only pine native to Britain",
+    "Genus": "Pinus",
+    "Scientific name": "Pinus sylvestris",
+    "Known aliases": "Scotch pine"
+  },
+  "sections": [
+    {
+      "id": "introduction",
+      "heading": "Introduction",
+      "paragraphs": [
+        "Pinus sylvestris is a species of conifer, a pine, in the family Pinaceae. It is native to Eurasia. It is known as the Scots pine in English, alternatively as the Scotch pine in the United States, and occasionally the Baltic pine or European red pine. It can readily be identified by its combination of fairly short, blue-green leaves and orange-red bark. It can be found from Western Europe to the far east of Siberia. The tree is a historically important source of timber."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "description",
+      "heading": "Botanical description",
+      "paragraphs": [
+        "Pinus sylvestris is an ancient species of coniferous tree. A fossil seed cone of Pinus montana fossilis sent by the Naturmuseum Senckenberg to the Swedish Museum of Natural History was dated to the late Pliocene epoch (Reuverian stage ~ 2.6 million years ago). Its longevity might be due to its genetics. Genes of Scots Pine during the haploid stage of its life cycle are subject to stronger negative selection. Selective removal of alleles that contain potentially unhelpful mutations has the efficacy of efficient natural selection.",
+        "Modern trees can grow up to 35 metres (115 feet) in height and 1 m (3 ft 3 in) in trunk diameter when mature, exceptionally over 45 m (148 ft) tall and 1.7 m (5+1⁄2 ft) in trunk diameter on very productive sites. The tallest on record is a tree over 210 years old growing in Estonia which stands at 46.6 m (153 ft). The lifespan is normally 150–300 years, with the oldest recorded specimens in Lapland, Northern Finland over 760 years.",
+        "The bark is thick, flaky and orange-red when young to scaly and gray-brown in maturity, sometimes retaining the former on the upper portion. The habit of the mature tree is distinctive due to its long, bare and straight trunk topped by a rounded or flat-topped mass of foliage.",
+        "The shoots are light brown, with a spirally arranged scale-like pattern. On mature trees the leaves ('needles') are a glaucous blue-green, often darker green to dark yellow-green in winter, 2.5–5 centimetres (1–2 inches) long and 1–2 millimetres (1⁄32–3⁄32 in) broad, produced in fascicles of two with a persistent gray 5–10 mm (1⁄4–3⁄8 in) basal sheath. On vigorous young trees the leaves can be twice as long, and occasionally occur in fascicles of three or four on the tips of strong shoots. Leaf persistence varies from two to four years in warmer climates, and up to nine years in subarctic regions. Seedlings up to one year old bear juvenile leaves; these are single (not in pairs), 2–3 cm (3⁄4–1+1⁄4 in) long, flattened, with a serrated margin."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "classification",
+      "heading": "Scientific classification",
+      "paragraphs": [
+        "Scots Pine (Pinus sylvestris) belongs to the family Pinaceae in the order Pinales. Its scientific classification is listed below."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "habitat",
+      "heading": "Habitat and distribution",
+      "paragraphs": [
+        "Pinus sylvestris is native to Central and Northern Europe, it is the only pine native to Britain, ranging from Western Europe to Eastern Siberia, south to the Caucasus Mountains and Anatolia, and north to well inside the Arctic Circle in Fennoscandia. In the north of its range, it occurs from sea level to 1,000 m (3,300 ft), while in the south of its range it is a mountain tree, growing at 1,200–2,600 m (3,900–8,500 ft) altitude. Its distribution intersects with T. piniperda's habitat, making the beetle a primary pest of the tree.",
+        "The species is mainly found on poorer, sandy soils, rocky outcrops, peat bogs or close to the forest limit. On fertile sites, the pine is out-competed by other tree species, usually spruce or broad-leaved trees."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Atlas",
+        "buttonLabel": "Full Habitat & Distribution guide for Scots Pine",
+        "url": "https://atlas.plantipedia.org/species/scots-pine",
+        "live": false,
+        "summary": "Native range maps, climate suitability zones, soil ecology, and global distribution history for Scots Pine."
+      }
+    },
+    {
+      "id": "ecology",
+      "heading": "Ecology and reproduction",
+      "paragraphs": [
+        "It forms either pure forests or mixes with Norway spruce, common juniper, silver birch, European rowan, Eurasian aspen and other hardwood species. In central and southern Europe, it occurs with numerous additional species, including European black pine, mountain pine, Macedonian pine, and Swiss pine. In the eastern part of its range, it occurs with Siberian pine, among others.",
+        "In 2020, black spot needle blight was found on hundreds of Pinus sylvestris var. mongolica trees in four forest farms in northeastern China. It first appeared on the upper part of the needles, and then the needles became withered and gradually showed light black spots, although they still remained green. As the fungal disease progressed, the needles eventually died and turned gray with many dark black spots. The fungus was identified as Heterotruncatella spartii (within the family Sporocadaceae) based on morphology and molecular methods."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Origins",
+        "buttonLabel": "Explore Evolution & Ecology of Scots Pine",
+        "url": "https://shahjahankabir22459-ship-it.github.io/plantipedia-origin/",
+        "live": true,
+        "summary": "Pollination relationships, ecological niches, and the deep evolutionary story connecting Scots Pine to early plant lineages."
+      }
+    },
+    {
+      "id": "uses",
+      "heading": "Uses and importance",
+      "paragraphs": [
+        "Pinus sylvestris is an important tree in forestry. The wood is used for pulp and sawn timber products. A seedling stand can be created by planting, sowing, or natural regeneration. Commercial plantation rotations vary between 50 and 120 years, with longer rotations in northeastern areas where growth is slower.",
+        "In Scandinavian countries, the pine was used for making tar in the preindustrial age. Some active tar producers still exist, but that industry has almost ceased. The pine has also been used as a source of rosin and turpentine."
+      ],
+      "bullets": [
+        "The wood is pale brown to red-brown, and used for general construction work.",
+        "It has a dry density around 470 kg/m3 (varying with growth conditions), an open porosity of 60%, a fibre saturation point of 0.25 kg/kg, and a saturation moisture content of 1.60 kg/kg.",
+        "The pine fibres are used to make the textile known as vegetable flannel, which has a hemp-like appearance, but with a tighter, softer texture.",
+        "The pine has also been widely planted in New Zealand and much of the colder regions of North America; it was one of the first trees introduced to North America, in about 1600.",
+        "It is listed as an invasive species in some areas there, including Ontario, Michigan."
+      ],
+      "topicLink": {
+        "siteName": "Herbal & Uses",
+        "buttonLabel": "Full Uses & Ethnobotany article on Scots Pine",
+        "url": "https://uses.plantipedia.org/species/scots-pine",
+        "live": false,
+        "summary": "Cultural history, horticultural roles, documented traditional uses, and practical safety guidance for Scots Pine."
+      }
+    },
+    {
+      "id": "facts",
+      "heading": "Interesting facts",
+      "paragraphs": [],
+      "bullets": [
+        "Before the 18th century, the species was more often known as Scots fir or Scotch fir.",
+        "Another, less common name is European redwood.",
+        "The timber from it is also called red deal or yellow deal.",
+        "It is named after the deal, an obsolete unit of measurement for wood.",
+        "More than 100 Pinus sylvestris varieties have been described in the botanical literature, but only three or four are now accepted."
+      ]
+    }
+  ],
+  "relatedSlugs": [
+    "boxwood",
+    "coconut",
+    "drumstick-tree"
+  ]
+}

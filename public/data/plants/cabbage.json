@@ -1,0 +1,157 @@
+{
+  "schemaVersion": "2.0",
+  "slug": "cabbage",
+  "legacyId": 367,
+  "status": "published",
+  "inMyGarden": false,
+  "updatedAt": "2027-01-01",
+  "names": {
+    "common": "Cabbage",
+    "scientific": "Brassica oleracea",
+    "synonyms": [
+      "badhakopi"
+    ]
+  },
+  "classification": {
+    "Kingdom": "Plantae",
+    "Clade": "Eudicots",
+    "Order": "Brassicales",
+    "Family": "Brassicaceae",
+    "Genus": "Brassica",
+    "Species": "Brassica oleracea"
+  },
+  "category": "Vegetable Plant",
+  "groups": [
+    "herbs-shrubs"
+  ],
+  "featured": false,
+  "summary": "Cabbage, comprising several cultivars of Brassica oleracea, is a leafy green, red (purple), or white (pale green) biennial plant grown as an annual vegetable crop for its dense-leaved heads.",
+  "theme": {
+    "accent": "#15803d",
+    "surface": "#eef9f1",
+    "ink": "#0b3d1e"
+  },
+  "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Brassica_oleracea0.jpg/960px-Brassica_oleracea0.jpg",
+  "images": [
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/c/c9/Brassica_oleracea2.jpg",
+      "alt": "Cabbage (Brassica oleracea) — Brassica oleracea2",
+      "caption": "Brassica oleracea2"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Brassica_oleracea_convar._capitata_var._alba%2C_spitskool_%281%29.jpg/960px-Brassica_oleracea_convar._capitata_var._alba%2C_spitskool_%281%29.jpg",
+      "alt": "Cabbage (Brassica oleracea) — Brassica oleracea convar. capitata var. alba, spitskool",
+      "caption": "Brassica oleracea convar. capitata var. alba, spitskool"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Romanesco_broccoli_%28Brassica_oleracea%29.jpg/960px-Romanesco_broccoli_%28Brassica_oleracea%29.jpg",
+      "alt": "Cabbage (Brassica oleracea) — Romanesco broccoli (Brassica oleracea)",
+      "caption": "Romanesco broccoli (Brassica oleracea)"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Brassica_oleracea_wild.jpg/960px-Brassica_oleracea_wild.jpg",
+      "alt": "Cabbage (Brassica oleracea) — Brassica oleracea wild",
+      "caption": "Brassica oleracea wild"
+    }
+  ],
+  "quickFacts": {
+    "Family": "Brassicaceae",
+    "Plant type": "Cultivated vegetable plant",
+    "Genus": "Brassica",
+    "Scientific name": "Brassica oleracea",
+    "Known aliases": "badhakopi"
+  },
+  "sections": [
+    {
+      "id": "introduction",
+      "heading": "Introduction",
+      "paragraphs": [
+        "Cabbage, comprising several cultivars of Brassica oleracea, is a leafy green, red (purple), or white (pale green) biennial plant grown as an annual vegetable crop for its dense-leaved heads. It is descended from the wild cabbage (B. oleracea var. oleracea), and belongs to the \"cole crops\" or brassicas, meaning it is closely related to broccoli and cauliflower (var. botrytis); Brussels sprouts (var. gemmifera); and Savoy cabbage (var. sabauda).",
+        "A cabbage generally weighs between 500 and 1,000 grams (1 and 2 lb). Smooth-leafed, firm-headed green cabbages are the most common, with smooth-leafed purple cabbages and crinkle-leafed savoy cabbages of both colours being rarer. Under conditions of long sunny days, such as those found at high northern latitudes in summer, cabbages can grow quite large. As of 2012, the heaviest cabbage was 62.71 kilograms (138 lb 4 oz). Cabbage heads are generally picked during the first year of the plant's life cycle, but plants intended for seed are allowed to grow a second year and must be kept separate from other cole crops to prevent cross-pollination.",
+        "Cabbage was most likely domesticated somewhere in Europe in ancient history before 1000 BC. Cabbage use in cuisine has been documented since antiquity. It was described as a table luxury in the Roman Empire. By the Middle Ages, cabbage had become a prominent part of European cuisine, as indicated by manuscript illuminations. New variants were introduced from the Renaissance on, mostly by Germanic-speaking peoples."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "description",
+      "heading": "Botanical description",
+      "paragraphs": [
+        "Cabbage seedlings have a thin taproot and cordate, or heart-shaped cotyledons. The first leaves produced are ovate (egg-shaped) with a lobed petiole. Plants are 40–60 centimetres (15+1⁄2–23+1⁄2 inches) tall in their first year at the mature vegetative stage, and 1.5–2 metres (5–6+1⁄2 feet) tall when flowering in the second year. Heads average between 0.5 and 4 kilograms (1 and 8 pounds), with fast-growing, earlier-maturing varieties producing smaller heads. Most cabbages have thick, alternating leaves, with margins that range from wavy or lobed to highly dissected; some varieties have a waxy bloom on the leaves.",
+        "The inflorescence is an unbranched and indeterminate terminal raceme measuring 50–100 cm (20–40 in) tall, with flowers that are yellow or white. Each flower has four petals set in a perpendicular pattern, as well as four sepals, six stamens, and a superior ovary that is two-celled and contains a single stigma and style. Two of the six stamens have shorter filaments. The fruit is a silique that opens at maturity through dehiscence to reveal brown or black seeds that are small and round in shape. Self-pollination is impossible, and plants are cross-pollinated by insects.",
+        "Many shapes, colors and leaf textures are found in various cultivated varieties of cabbage. Leaf types are generally divided between crinkled-leaf, loose-head savoys and smooth-leaf firm-head cabbages, while the color spectrum includes white and a range of greens and purples. Oblate, round and pointed shapes are found.",
+        "Cabbage has been selectively bred for head weight and morphological characteristics, frost hardiness, fast growth and storage ability. The appearance of the cabbage head has been given importance in selective breeding, with varieties being chosen for shape, color, firmness and other physical characteristics. Breeding objectives are now focused on increasing resistance to various insects and diseases and improving the nutritional content of cabbage. Scientific research into the genetic modification of B. oleracea crops, including cabbage, has included European Union and United States explorations of greater insect and herbicide resistance."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "classification",
+      "heading": "Scientific classification",
+      "paragraphs": [
+        "Cabbage (Brassica oleracea) belongs to the family Brassicaceae in the order Brassicales. Its scientific classification is listed below.",
+        "Cabbage (Brassica oleracea or B. oleracea var. capitata, var. tuba, var. sabauda or var. acephala) is a member of the genus Brassica and the mustard family Brassicaceae. Several other cruciferous vegetables (sometimes known as cole crops) are cultivars of B. oleracea, including broccoli, collard greens, brussels sprouts, kohlrabi and sprouting broccoli. All of these developed from the wild cabbage B. oleracea var. oleracea, also called colewort or field cabbage. This original species evolved over thousands of years into those seen today, as selection resulted in cultivars having different characteristics, such as large heads for cabbage, large leaves for kale and thick stems with flower buds for broccoli."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "uses",
+      "heading": "Uses and importance",
+      "paragraphs": [
+        "In 2023, world production of cabbages was 74 million tonnes, led by China with 48% of the total (table). Other substantial producers were India, Russia, and South Korea.",
+        "When overcooked, toxic hydrogen sulfide gas is produced."
+      ],
+      "bullets": [
+        "Excessive consumption of cabbage may lead to increased intestinal gas (which causes bloating and flatulence) due to the trisaccharide raffinose, which the human small intestine cannot digest, but is digested by bacteria in the large intestine.",
+        "Cabbage has been linked to outbreaks of some food-borne illnesses, including Listeria monocytogenes and Clostridium botulinum.",
+        "The latter toxin has been traced to pre-made, packaged coleslaw mixes, while the spores were found on whole cabbages that were otherwise acceptable in appearance.",
+        "Shigella species are able to survive in shredded cabbage.",
+        "Two outbreaks of E. coli in the United States have been linked to cabbage consumption."
+      ],
+      "topicLink": {
+        "siteName": "Herbal & Uses",
+        "buttonLabel": "Full Uses & Ethnobotany article on Cabbage",
+        "url": "https://uses.plantipedia.org/species/cabbage",
+        "live": false,
+        "summary": "Cultural history, horticultural roles, documented traditional uses, and practical safety guidance for Cabbage."
+      }
+    },
+    {
+      "id": "cultivation",
+      "heading": "Cultivation and care",
+      "paragraphs": [
+        "Cabbage is generally grown for its densely leaved heads, produced during the first year of its biennial cycle. Plants perform best when grown in well-drained soil in a location that receives full sun. Different varieties prefer different soil types, ranging from lighter sand to heavier clay, but all prefer fertile ground with a pH between 6.0 and 6.8. For optimal growth, there must be adequate levels of nitrogen in the soil, especially during the early head formation stage, and sufficient phosphorus and potassium during the early stages of expansion of the outer leaves.",
+        "Temperatures between 4 and 24 °C (39 and 75 °F) prompt the best growth, and extended periods of higher or lower temperatures may result in premature bolting (flowering). Flowering induced by periods of low temperatures (a process called vernalization) only occurs if the plant is past the juvenile period. The transition from a juvenile to adult state happens when the stem diameter is about 6 mm (1⁄4 in). Vernalization allows the plant to grow to an adequate size before flowering. In certain climates, cabbage can be planted at the beginning of the cold period and survive until a later warm period without being induced to flower, a practice that was common in the eastern US."
+      ],
+      "bullets": [
+        "Plants are generally started in protected locations early in the growing season before being transplanted outside, although some are seeded directly into the ground from which they will be harvested.",
+        "Seedlings typically emerge in about 4–6 days from seeds planted 13 mm (1⁄2 in) deep at a soil temperature between 20 and 30 °C (68 and 86 °F).",
+        "Growers normally place plants 30 to 61 cm (12 to 24 in) apart.",
+        "Closer spacing reduces the resources available to each plant (especially the amount of light) and increases the time taken to reach maturity.",
+        "Some varieties of cabbage have been developed for ornamental use; these are generally called \"flowering cabbage\"."
+      ],
+      "topicLink": {
+        "siteName": "Plantipedia Grow",
+        "buttonLabel": "Full Cultivation & Care guide for Cabbage",
+        "url": "https://grow.plantipedia.org/species/cabbage",
+        "live": false,
+        "summary": "Detailed watering cadence, soil recipes, fertilizer schedules, pruning calendars, and propagation methods for Cabbage."
+      }
+    },
+    {
+      "id": "facts",
+      "heading": "Interesting facts",
+      "paragraphs": [],
+      "bullets": [
+        "The original family name of brassicas was Cruciferae, which derived from the flower petal pattern thought by medieval Europeans to resemble a crucifix.",
+        "The word brassica derives from bresic, a Celtic word for cabbage.",
+        "The varietal epithet capitata is derived from the Latin word for 'having a head'.",
+        "Many European and Asiatic names for cabbage are derived from the Celto-Slavic root cap or kap, meaning \"head\".",
+        "The late Middle English word cabbage derives from the word caboche (\"head\"), from the Picard dialect of Old French."
+      ]
+    }
+  ],
+  "relatedSlugs": [
+    "parsley",
+    "rosemary",
+    "sweet-potato"
+  ]
+}

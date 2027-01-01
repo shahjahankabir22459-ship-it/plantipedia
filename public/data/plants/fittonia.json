@@ -1,0 +1,99 @@
+{
+  "schemaVersion": "2.0",
+  "slug": "fittonia",
+  "legacyId": 478,
+  "status": "published",
+  "inMyGarden": false,
+  "updatedAt": "2027-01-01",
+  "names": {
+    "common": "Fittonia",
+    "scientific": "Fittonia albivenis",
+    "synonyms": [
+      "nerve plant",
+      "mosaic plant"
+    ]
+  },
+  "classification": {
+    "Kingdom": "Plantae",
+    "Clade": "Eudicots",
+    "Order": "Lamiales",
+    "Family": "Acanthaceae",
+    "Genus": "Fittonia",
+    "Species": "Fittonia albivenis"
+  },
+  "category": "Indoor Plant",
+  "groups": [
+    "indoor-climbers"
+  ],
+  "featured": false,
+  "summary": "Fittonia (or nerve plant or mosaic plant) is a genus of evergreen perennial flowering plants in the acanthus ('bear’s britches') family, Acanthaceae. The genus is native to tropical and subtropical forested areas in northern and western South America, mainly Peru.",
+  "theme": {
+    "accent": "#0f766e",
+    "surface": "#effaf8",
+    "ink": "#073c38"
+  },
+  "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/FittoniaAlbivenisFainted.jpg/960px-FittoniaAlbivenisFainted.jpg",
+  "images": [
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Fittonia_verschaffeltii_%27Argyroneura_minima%22_MUN.jpg/960px-Fittonia_verschaffeltii_%27Argyroneura_minima%22_MUN.jpg",
+      "alt": "Fittonia (Fittonia albivenis) — Fittonia verschaffeltii 'Argyroneura minima\" MUN",
+      "caption": "Fittonia verschaffeltii 'Argyroneura minima\" MUN"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Fittonia_albivenis_002.JPG/960px-Fittonia_albivenis_002.JPG",
+      "alt": "Fittonia (Fittonia albivenis) — Fittonia albivenis 002",
+      "caption": "Fittonia albivenis 002"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Fittonia_albivenis_leaf_detail.jpg/960px-Fittonia_albivenis_leaf_detail.jpg",
+      "alt": "Fittonia (Fittonia albivenis) — Fittonia albivenis leaf detail",
+      "caption": "Fittonia albivenis leaf detail"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Fittonia_is_dying_must_water_immediately_aug_21.jpg/960px-Fittonia_is_dying_must_water_immediately_aug_21.jpg",
+      "alt": "Fittonia (Fittonia albivenis) — Fittonia is dying must water immediately aug",
+      "caption": "Fittonia is dying must water immediately aug"
+    }
+  ],
+  "quickFacts": {
+    "Family": "Acanthaceae",
+    "Plant type": "Ornamental foliage plant",
+    "Native range": "Tropical and subtropical forested areas in northern and western S",
+    "Genus": "Fittonia",
+    "Scientific name": "Fittonia albivenis",
+    "Known aliases": "nerve plant, mosaic plant"
+  },
+  "sections": [
+    {
+      "id": "introduction",
+      "heading": "Introduction",
+      "paragraphs": [
+        "Fittonia (or nerve plant or mosaic plant) is a genus of evergreen perennial flowering plants in the acanthus ('bear’s britches') family, Acanthaceae. The genus is native to tropical and subtropical forested areas in northern and western South America, mainly Peru.",
+        "The most commonly cultivated species is F. albivenis and its range of cultivars. They are low-lying, forest floor plants, typically only growing between 10–15 cm (4–6 in) tall, without the 5-10 cm (1-4 in) tall flower stalks. The main feature of the species is its lush, green foliage, streaked with veins of white to deep pink, depending on cultivar; this veining earns the plant its common name of 'Nerve-Plant', as the \"network\" of vessels appears to resemble the layout of a nervous system. The plants also possess a short fuzz on their stems, like other acanthus family genera. Small buds may appear after a time where the stem splits into leaves.",
+        "With a spreading growth habit making it ideal as a shaded garden groundcover, Fittonia can easily be propagated by taking cuttings or by pruning the growing tips. These fresh clippings will regrow roots simply by placing the cut ends in a vessel of water in a bright, albeit indirectly-lit, location. Optionally, this method of \"water-propagation\" may be avoided altogether, as most cuttings may be placed directly into moist substrate, such as sphagnum moss, perlite, coconut (coco) fiber, well-aerated soil, or even LECA (hydroton clay balls). As most plant species will do after being pruned, the trimmed section(s) of the mother plant will be triggered to grow new leaves in a matter of weeks."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "description",
+      "heading": "Botanical description",
+      "paragraphs": [
+        "The most commonly cultivated species is F. albivenis and its range of cultivars. They are low-lying, forest floor plants, typically only growing between 10–15 cm (4–6 in) tall, without the 5-10 cm (1-4 in) tall flower stalks. The main feature of the species is its lush, green foliage, streaked with veins of white to deep pink, depending on cultivar; this veining earns the plant its common name of 'Nerve-Plant', as the \"network\" of vessels appears to resemble the layout of a nervous system. The plants also possess a short fuzz on their stems, like other acanthus family genera. Small buds may appear after a time where the stem splits into leaves."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "classification",
+      "heading": "Scientific classification",
+      "paragraphs": [
+        "Fittonia (Fittonia albivenis) belongs to the family Acanthaceae in the order Lamiales. Its scientific classification is listed below."
+      ],
+      "bullets": []
+    }
+  ],
+  "relatedSlugs": [
+    "staghorn-fern",
+    "zz-plant",
+    "calathea-orbifolia"
+  ]
+}

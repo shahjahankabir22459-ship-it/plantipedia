@@ -1,0 +1,188 @@
+{
+  "schemaVersion": "2.0",
+  "slug": "beetroot",
+  "legacyId": 361,
+  "status": "published",
+  "inMyGarden": false,
+  "updatedAt": "2027-01-01",
+  "names": {
+    "common": "Beetroot",
+    "scientific": "Beta vulgaris",
+    "synonyms": [
+      "garden beet",
+      "red beet"
+    ]
+  },
+  "classification": {
+    "Kingdom": "Plantae",
+    "Clade": "Eudicots",
+    "Order": "Caryophyllales",
+    "Family": "Amaranthaceae",
+    "Genus": "Beta",
+    "Species": "Beta vulgaris"
+  },
+  "category": "Vegetable Plant",
+  "groups": [
+    "herbs-shrubs"
+  ],
+  "featured": false,
+  "summary": "Beta vulgaris (beet) is a species of flowering plant in the subfamily Betoideae of the family Amaranthaceae. It is a perennial plant usually growing up to 120 centimetres (4 ft) tall.",
+  "theme": {
+    "accent": "#15803d",
+    "surface": "#eef9f1",
+    "ink": "#0b3d1e"
+  },
+  "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Beta_vulgaris_maritima_001.JPG/960px-Beta_vulgaris_maritima_001.JPG",
+  "images": [
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Beta_vulgaris_subsp_maritima_89-08.JPG/960px-Beta_vulgaris_subsp_maritima_89-08.JPG",
+      "alt": "Beetroot (Beta vulgaris) — Beta vulgaris subsp maritima 89-08",
+      "caption": "Beta vulgaris subsp maritima 89-08"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Uncommon_beetroot_colours.jpg/960px-Uncommon_beetroot_colours.jpg",
+      "alt": "Beetroot (Beta vulgaris) — Uncommon beetroot colours",
+      "caption": "Uncommon beetroot colours"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/Beetroot_jm27942.jpg/960px-Beetroot_jm27942.jpg",
+      "alt": "Beetroot (Beta vulgaris) — Beetroot jm27942",
+      "caption": "Beetroot jm27942"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Beetroot_jm27944.jpg/960px-Beetroot_jm27944.jpg",
+      "alt": "Beetroot (Beta vulgaris) — Beetroot jm27944",
+      "caption": "Beetroot jm27944"
+    }
+  ],
+  "quickFacts": {
+    "Family": "Amaranthaceae",
+    "Plant type": "Cultivated vegetable plant",
+    "Genus": "Beta",
+    "Scientific name": "Beta vulgaris",
+    "Known aliases": "garden beet, red beet"
+  },
+  "sections": [
+    {
+      "id": "introduction",
+      "heading": "Introduction",
+      "paragraphs": [
+        "Beta vulgaris (beet) is a species of flowering plant in the subfamily Betoideae of the family Amaranthaceae. It is a perennial plant usually growing up to 120 centimetres (4 ft) tall.",
+        "Three subspecies are typically recognised. The wild ancestor of all the cultivated beets is the sea beet (Beta vulgaris subsp. maritima), with several modern cultivars all belonging to B. vulgaris subsp. vulgaris.",
+        "Some of the most popular cultivar groups include: the sugar beet (used to produce table sugar), the root vegetable known as the beetroot or garden beet, the leaf vegetable known as chard or spinach beet or silverbeet, and mangelwurzel (a fodder crop)."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "description",
+      "heading": "Botanical description",
+      "paragraphs": [
+        "Beta vulgaris is a herbaceous biennial or, rarely, perennial plant up to 120 centimetres (4 ft) in height, rarely 200 cm; cultivated forms are mostly biennial. The roots of cultivated forms are dark red, white, or yellow and moderately to strongly swollen and fleshy (subsp. vulgaris); they are brown, fibrous, sometimes swollen, and woody in the wild subspecies. The stems grow erect or, in the wild forms, often procumbent; they are simple or branched in the upper part, and their surface is ribbed and striate. The basal leaves have a long petiole (which may be thickened and red, white, or yellow in some cultivars).",
+        "The flowers are produced in dense spike-like, basally interrupted inflorescences. Very small flowers sit in one- to three- (rarely eight-) flowered glomerules in the axils of short bracts or in the upper half of the inflorescence without bracts. The hermaphrodite flowers are urn-shaped, green or tinged reddish, and consist of five basally connate perianth segments (tepals), 3–5 × 2–3 mm, 5 stamens, and a semi-inferior ovary with 2–3 stigmas. The perianths of neighbouring flowers are often fused. Flowers are wind-pollinated or insect-pollinated, the former method being more important.",
+        "In fruit, the glomerules of flowers form connate hard clusters. The fruit (utricle) is enclosed by the leathery and incurved perianth, and is immersed in the swollen, hardened perianth base. The horizontal seed is lenticular, 2–3 mm, with a red-brown, shiny seed coat. The seed contains an annular embryo and copious perisperm (feeding tissue).",
+        "There are 18 chromosomes found in 2 sets, which makes beets diploid. Using chromosome number notation, 2n = 18."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "classification",
+      "heading": "Scientific classification",
+      "paragraphs": [
+        "Beetroot (Beta vulgaris) belongs to the family Amaranthaceae in the order Caryophyllales. Its scientific classification is listed below.",
+        "The species description of Beta vulgaris was made in 1753 by Carl Linnaeus in Species Plantarum, at the same time creating the genus Beta. Linnaeus regarded sea beet, chard and red beet as varieties (at that time, sugar beet and mangelwurzel had not been selected yet). In the second edition of Species Plantarum (1762), Linnaeus separated the sea beet as its own species, Beta maritima, and left only the cultivated beets in Beta vulgaris. Today sea beet and cultivated beets are considered as belonging to the same species, because they may hybridize and form fertile offspring. The taxonomy of the various cultivated races has a long and complicated history, they were treated at the rank of either subspecies, or convarieties or varieties."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "habitat",
+      "heading": "Habitat and distribution",
+      "paragraphs": [
+        "The wild forms of Beta vulgaris are distributed in southwestern, northern and Southeast Europe along the Atlantic coasts and the Mediterranean Sea, in North Africa, Macaronesia, to Western Asia. Naturalized they occur in other continents. The plants grow at coastal cliffs, on stony and sandy beaches, in salt marshes or coastal grasslands, and in ruderal or disturbed places.",
+        "Cultivated beets are grown worldwide in regions without severe frosts. They prefer relatively cool temperatures between 15 and 19 °C. Leaf beets can thrive in warmer temperatures than beetroot. As descendants of coastal plants, they tolerate salty soils and drought. They grow best on pH-neutral to slightly alkaline soils containing plant nutrients and additionally sodium and boron."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Atlas",
+        "buttonLabel": "Full Habitat & Distribution guide for Beetroot",
+        "url": "https://atlas.plantipedia.org/species/beetroot",
+        "live": false,
+        "summary": "Native range maps, climate suitability zones, soil ecology, and global distribution history for Beetroot."
+      }
+    },
+    {
+      "id": "ecology",
+      "heading": "Ecology and reproduction",
+      "paragraphs": [
+        "Beets are a food plant for the larvae of a number of Lepidoptera species."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Origins",
+        "buttonLabel": "Explore Evolution & Ecology of Beetroot",
+        "url": "https://shahjahankabir22459-ship-it.github.io/plantipedia-origin/",
+        "live": true,
+        "summary": "Pollination relationships, ecological niches, and the deep evolutionary story connecting Beetroot to early plant lineages."
+      }
+    },
+    {
+      "id": "uses",
+      "heading": "Uses and importance",
+      "paragraphs": [
+        "In a 100 gram amount, beets supply 43 calories, contain 88% water, 10% carbohydrates, about 2% protein and have a minute amount of fat (table). The only micronutrients of significant content are folate (27% of the Daily Value, DV) and manganese (16% DV).",
+        "Spinach beet leaves are eaten as a pot herb. Young leaves of the garden beet are sometimes used similarly. The midribs of Swiss chard are eaten boiled while the whole leaf blades are eaten as spinach beet."
+      ],
+      "bullets": [
+        "In some parts of Africa, the whole leaf blades are usually prepared with the midribs as one dish.",
+        "The leaves and stems of young plants are steamed briefly and eaten as a vegetable; older leaves and stems are stir-fried and have a flavour resembling taro leaves.",
+        "The usually deep-red roots of garden beet can be baked, boiled, or steamed, and often served hot as a cooked vegetable or cold as a salad vegetable.",
+        "A large proportion of the commercial production is processed into boiled and sterilised beets or into pickles.",
+        "In Eastern Europe beet soup, such as cold borsch, is a popular dish."
+      ],
+      "topicLink": {
+        "siteName": "Herbal & Uses",
+        "buttonLabel": "Full Uses & Ethnobotany article on Beetroot",
+        "url": "https://uses.plantipedia.org/species/beetroot",
+        "live": false,
+        "summary": "Cultural history, horticultural roles, documented traditional uses, and practical safety guidance for Beetroot."
+      }
+    },
+    {
+      "id": "cultivation",
+      "heading": "Cultivation and care",
+      "paragraphs": [
+        "Beets are cultivated for fodder (e.g. mangelwurzel), for sugar (the sugar beet), as a leaf vegetable (chard or \"Bull's Blood\"), or as a root vegetable (\"beetroot\", \"table beet\", or \"garden beet\"). It is the most important crop of the large order Caryophyllales.",
+        "\"Blood Turnip\" was once a common name for beet root cultivars for the garden. Examples include: Bastian's Blood Turnip, Dewing's Early Blood Turnip, Edmand Blood Turnip, and Will's Improved Blood Turnip."
+      ],
+      "bullets": [
+        "The \"earthy\" taste of some beetroot cultivars comes from the presence of geosmin.",
+        "Researchers have not yet answered whether beets produce geosmin themselves or whether it is produced by symbiotic soil microbes living in the plant.",
+        "Breeding programs can produce cultivars with low geosmin levels yielding flavours more acceptable to consumers.",
+        "A lack of boron causes the meristem and the shoot to languish, eventually leading to heart rot."
+      ],
+      "topicLink": {
+        "siteName": "Plantipedia Grow",
+        "buttonLabel": "Full Cultivation & Care guide for Beetroot",
+        "url": "https://grow.plantipedia.org/species/beetroot",
+        "live": false,
+        "summary": "Detailed watering cadence, soil recipes, fertilizer schedules, pruning calendars, and propagation methods for Beetroot."
+      }
+    },
+    {
+      "id": "facts",
+      "heading": "Interesting facts",
+      "paragraphs": [],
+      "bullets": [
+        "The sea beet, the ancestor of modern cultivated beets, prospered along the coast of the Mediterranean Sea.",
+        "Zohary and Hopf note that beetroot is \"linguistically well identified\".",
+        "They state the earliest written mention of the beet comes from 8th century BC Mesopotamia.",
+        "The Greek Peripatetic Theophrastus later describes the beet as similar to the radish, while Aristotle also mentions the plant.",
+        "Roman and Jewish literary sources suggest that in the 1st century BC the domestic beet was represented in the Mediterranean basin primarily by leafy forms like chard and spinach beet."
+      ]
+    }
+  ],
+  "relatedSlugs": [
+    "celery",
+    "coriander",
+    "desert-rose"
+  ]
+}

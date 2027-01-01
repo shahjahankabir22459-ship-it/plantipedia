@@ -1,0 +1,96 @@
+{
+  "schemaVersion": "2.0",
+  "slug": "flamingo-flower",
+  "legacyId": 152,
+  "status": "published",
+  "inMyGarden": false,
+  "updatedAt": "2027-01-01",
+  "names": {
+    "common": "Flamingo Flower",
+    "scientific": "Anthurium scherzerianum",
+    "synonyms": [
+      "pigtail anthurium"
+    ]
+  },
+  "classification": {
+    "Kingdom": "Plantae",
+    "Clade": "Monocots",
+    "Order": "Alismatales",
+    "Family": "Araceae",
+    "Genus": "Anthurium",
+    "Species": "Anthurium scherzerianum"
+  },
+  "category": "Flowering Plant",
+  "groups": [
+    "flowering-plants",
+    "indoor-climbers"
+  ],
+  "featured": false,
+  "summary": "Anthurium scherzerianum, the flamingo flower or pigtail plant, is a species of Anthurium (family Araceae) native to Costa Rica. It has gained the Royal Horticultural Society's Award of Garden Merit as an ornamental houseplant, kept at 15 °C (60 °F) or higher.",
+  "theme": {
+    "accent": "#be123c",
+    "surface": "#fff1f3",
+    "ink": "#59081d"
+  },
+  "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Anthurium_scherzerianum_2.jpg/960px-Anthurium_scherzerianum_2.jpg",
+  "images": [
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Flamingo_flowers_%28Anthurium_scherzerianum%29%3B_flowers_and_leav_Wellcome_V0044755.jpg/960px-Flamingo_flowers_%28Anthurium_scherzerianum%29%3B_flowers_and_leav_Wellcome_V0044755.jpg",
+      "alt": "Flamingo Flower (Anthurium scherzerianum) — Flamingo flowers (Anthurium scherzerianum); flowers and leav Wellcome V0044",
+      "caption": "Flamingo flowers (Anthurium scherzerianum); flowers and leav Wellcome V0044"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Anthurium_scherzerianum_%2822595494637%29.jpg/960px-Anthurium_scherzerianum_%2822595494637%29.jpg",
+      "alt": "Flamingo Flower (Anthurium scherzerianum) — Anthurium scherzerianum (22595494637)",
+      "caption": "Anthurium scherzerianum (22595494637)"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Anthurium_scherzerianum_%2822392643673%29.jpg/960px-Anthurium_scherzerianum_%2822392643673%29.jpg",
+      "alt": "Flamingo Flower (Anthurium scherzerianum) — Anthurium scherzerianum (22392643673)",
+      "caption": "Anthurium scherzerianum (22392643673)"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Anthurium_scherzerianum_%2823013840405%29.jpg/960px-Anthurium_scherzerianum_%2823013840405%29.jpg",
+      "alt": "Flamingo Flower (Anthurium scherzerianum) — Anthurium scherzerianum (23013840405)",
+      "caption": "Anthurium scherzerianum (23013840405)"
+    }
+  ],
+  "quickFacts": {
+    "Family": "Araceae",
+    "Plant type": "Flowering perennial or annual herb",
+    "Native range": "Costa Rica",
+    "Genus": "Anthurium",
+    "Scientific name": "Anthurium scherzerianum",
+    "Known aliases": "pigtail anthurium"
+  },
+  "sections": [
+    {
+      "id": "introduction",
+      "heading": "Introduction",
+      "paragraphs": [
+        "Anthurium scherzerianum, the flamingo flower or pigtail plant, is a species of Anthurium (family Araceae) native to Costa Rica. It has gained the Royal Horticultural Society's Award of Garden Merit as an ornamental houseplant, kept at 15 °C (60 °F) or higher. It is naturally an epiphyte, growing on trees in the rainforest.",
+        "Anthurium scherzerianum typically reaches 30–45 cm (12–18 in) tall. Its most striking feature is its orange-red curly spadix. It produces shiny, lance-shaped leaves about 20 cm (8 in) long. Common pests include mealybugs, aphids, and soft scale. When growing indoors, it needs bright indirect sunlight for 10 to 12 hours a day depending on the season. If the light is not bright enough, the number of flowers (flower density) will be diminished greatly. While often grown as a houseplant, it may be grown outdoors in the US in USDA hardiness zones 11 and 12."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "description",
+      "heading": "Botanical description",
+      "paragraphs": [
+        "Anthurium scherzerianum typically reaches 30–45 cm (12–18 in) tall. Its most striking feature is its orange-red curly spadix. It produces shiny, lance-shaped leaves about 20 cm (8 in) long. Common pests include mealybugs, aphids, and soft scale. When growing indoors, it needs bright indirect sunlight for 10 to 12 hours a day depending on the season. If the light is not bright enough, the number of flowers (flower density) will be diminished greatly. While often grown as a houseplant, it may be grown outdoors in the US in USDA hardiness zones 11 and 12."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "classification",
+      "heading": "Scientific classification",
+      "paragraphs": [
+        "Flamingo Flower (Anthurium scherzerianum) belongs to the family Araceae in the order Alismatales. Its scientific classification is listed below."
+      ],
+      "bullets": []
+    }
+  ],
+  "relatedSlugs": [
+    "ashoka-tree"
+  ]
+}

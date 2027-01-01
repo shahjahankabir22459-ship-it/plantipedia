@@ -1,0 +1,154 @@
+{
+  "schemaVersion": "2.0",
+  "slug": "hops",
+  "legacyId": 393,
+  "status": "published",
+  "inMyGarden": false,
+  "updatedAt": "2027-01-01",
+  "names": {
+    "common": "Hops",
+    "scientific": "Humulus lupulus",
+    "synonyms": [
+      "common hop"
+    ]
+  },
+  "classification": {
+    "Kingdom": "Plantae",
+    "Clade": "Eudicots",
+    "Order": "Rosales",
+    "Family": "Cannabaceae",
+    "Genus": "Humulus",
+    "Species": "Humulus lupulus"
+  },
+  "category": "Flowering Climber",
+  "groups": [
+    "herbs-shrubs",
+    "indoor-climbers"
+  ],
+  "featured": false,
+  "summary": "Hops are the green flowers (also called seed cones or strobiles) of the hop plant Humulus lupulus, a member of the Cannabaceae family of flowering plants.",
+  "theme": {
+    "accent": "#15803d",
+    "surface": "#eef9f1",
+    "ink": "#0b3d1e"
+  },
+  "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Humle_%28Humulus_lupulus%29-2017-Ystad.jpg/960px-Humle_%28Humulus_lupulus%29-2017-Ystad.jpg",
+  "images": [
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Hops_20250512_113921.jpg/960px-Hops_20250512_113921.jpg",
+      "alt": "Hops (Humulus lupulus) — Hops 113921",
+      "caption": "Hops 113921"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Hops_on_the_Yakima_Reservation.jpg/960px-Hops_on_the_Yakima_Reservation.jpg",
+      "alt": "Hops (Humulus lupulus) — Hops on the Yakima Reservation",
+      "caption": "Hops on the Yakima Reservation"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Humulus_Lupulus_Hopfendolde-mit-hopfengarten.jpg/960px-Humulus_Lupulus_Hopfendolde-mit-hopfengarten.jpg",
+      "alt": "Hops (Humulus lupulus) — Humulus Lupulus Hopfendolde-mit-hopfengarten",
+      "caption": "Humulus Lupulus Hopfendolde-mit-hopfengarten"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Humulus_lupulus_male_flowers_RF.jpg/960px-Humulus_lupulus_male_flowers_RF.jpg",
+      "alt": "Hops (Humulus lupulus) — Humulus lupulus male flowers RF",
+      "caption": "Humulus lupulus male flowers RF"
+    }
+  ],
+  "quickFacts": {
+    "Family": "Cannabaceae",
+    "Plant type": "Flowering climbing vine",
+    "Genus": "Humulus",
+    "Scientific name": "Humulus lupulus",
+    "Known aliases": "common hop"
+  },
+  "sections": [
+    {
+      "id": "introduction",
+      "heading": "Introduction",
+      "paragraphs": [
+        "Hops are the green flowers (also called seed cones or strobiles) of the hop plant Humulus lupulus, a member of the Cannabaceae family of flowering plants. They are used primarily as a bittering, flavouring, and stability agent in beer, to which, in addition to bitterness, they impart floral, fruity, or citrus flavours and aromas. Hops are also used in other beverages and herbal medicine. The hops plants have separate female and male plants, and only female plants are used for commercial production. The hop plant is a vigorous climbing herbaceous perennial, usually trained to grow up strings in a field called a hopfield, hop garden (in the South of England), or hop yard (in the West Country and United States) when grown commercially.",
+        "The first documented use of hops in beer is from the 9th century, though Hildegard of Bingen, 300 years later, is often cited as the earliest documented source. Before this period, brewers used a \"gruit\", composed of a wide variety of bitter herbs and flowers, including dandelion, burdock root, marigold, horehound (the old German name for horehound, Berghopfen, means 'mountain hops'), ground ivy, and heather. Early documents include mention of a hop garden in the will of Charlemagne's father, Pepin the Short.",
+        "Hops are also used in brewing for their antibacterial effect over less desirable microorganisms and for purported benefits including balancing the sweetness of the malt with bitterness and a variety of flavours and aromas. It is believed that traditional herb combinations for beers were abandoned after it was noticed that beers made with hops were less prone to spoilage."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "description",
+      "heading": "Botanical description",
+      "paragraphs": [
+        "The first documented use of hops in beer is from the 9th century, though Hildegard of Bingen, 300 years later, is often cited as the earliest documented source. Before this period, brewers used a \"gruit\", composed of a wide variety of bitter herbs and flowers, including dandelion, burdock root, marigold, horehound (the old German name for horehound, Berghopfen, means 'mountain hops'), ground ivy, and heather. Early documents include mention of a hop garden in the will of Charlemagne's father, Pepin the Short."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "classification",
+      "heading": "Scientific classification",
+      "paragraphs": [
+        "Hops (Humulus lupulus) belongs to the family Cannabaceae in the order Rosales. Its scientific classification is listed below."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "uses",
+      "heading": "Uses and importance",
+      "paragraphs": [
+        "Hops production is concentrated in moist temperate climates due to the plant's needs, with much of the world's production occurring near the 48th parallel north. Climate change may impact future commercial production. Germany and the United States account for three-quarters of hop production with two-thirds of the total surface area used for hop-growing worldwide. Hop plants prefer the same soils as potatoes; the leading potato-growing states in the United States are also major hops-producing areas. Not all potato-growing areas can produce good hops naturally, however: for example, soils in the Maritime Provinces of Canada lack the boron that hops prefer.",
+        "Important production centres today are the Hallertau in Germany, the Žatec (Saaz) in the Czech Republic, the Yakima (Washington) and Willamette (Oregon) valleys, and western Canyon County, Idaho (including the communities of Parma, Wilder, Greenleaf, and Notus). The principal production centres in the UK are in Kent (which produces Kent Goldings hops), Herefordshire, and Worcestershire. As essentially all harvested hops are used in beer-making, the notable worldwide producers are orientated towards this market."
+      ],
+      "bullets": [
+        "Myrcene contributes a pungent smell of fresh hops, together with humulene and caryophyllene, all representing 80-90% of the essential oil in hops.",
+        "Hops are used in herbal teas, as well as soft drinks including julmust (a carbonated beverage similar to soda that is popular in Sweden during December), Malta (a Latin American soft drink), kvass and hop water.",
+        "A dietary supplement extracted from hops, amarasate is marketed to suppress appetite.",
+        "Additionally, both the young shoots and young flowers are edible and can be cooked like asparagus.",
+        "Hops may be used in herbal medicine in a way similar to valerian, as a treatment for anxiety, restlessness, and insomnia."
+      ],
+      "topicLink": {
+        "siteName": "Herbal & Uses",
+        "buttonLabel": "Full Uses & Ethnobotany article on Hops",
+        "url": "https://uses.plantipedia.org/species/hops",
+        "live": false,
+        "summary": "Cultural history, horticultural roles, documented traditional uses, and practical safety guidance for Hops."
+      }
+    },
+    {
+      "id": "cultivation",
+      "heading": "Cultivation and care",
+      "paragraphs": [
+        "Although hops are grown in most of the continental United States and Canada, cultivation of hops for commercial production requires a particular environment. As hops are a climbing plant, they are trained to grow up trellises made from strings or wires that support the plants and allow them significantly greater growth with the same sunlight profile. In this way, energy that would have been required to build structural cells is also freed for crop growth.",
+        "The hop plant's reproduction method is that male and female flowers develop on separate plants, although occasionally a fertile individual will develop which contains both male and female flowers. Because pollinated seeds are undesirable for brewing beer, only female plants are grown in hop fields, thus preventing pollination. Female plants are propagated vegetatively, and male plants are culled if plants are grown from seeds."
+      ],
+      "bullets": [
+        "Hop plants are planted in rows about 2 to 2.5 metres (7 to 8 ft) apart.",
+        "Each spring, the roots send forth new bines that are started up strings from the ground to an overhead trellis.",
+        "The cones grow high on the bine, and in the past, these cones were picked by hand.",
+        "Harvesting of hops became much more efficient with the invention of the mechanical hops separator, patented by Emil Clemens Horst in 1909.",
+        "Hops are harvested at the end of summer."
+      ],
+      "topicLink": {
+        "siteName": "Plantipedia Grow",
+        "buttonLabel": "Full Cultivation & Care guide for Hops",
+        "url": "https://grow.plantipedia.org/species/hops",
+        "live": false,
+        "summary": "Detailed watering cadence, soil recipes, fertilizer schedules, pruning calendars, and propagation methods for Hops."
+      }
+    },
+    {
+      "id": "facts",
+      "heading": "Interesting facts",
+      "paragraphs": [],
+      "bullets": [
+        "The first documented hop cultivation was in 736, in the Hallertau region of present-day Germany.",
+        "In 768, hop gardens were left to the Cloister of Saint-Denis in a will of Pepin the Short, the father of Charlemagne.",
+        "The first mention of hops being used in German brewing was in 1079.",
+        "Not until the 13th century did hops begin to start threatening the use of gruit for flavouring.",
+        "Gruit was used when the nobility levied taxes on hops."
+      ]
+    }
+  ],
+  "relatedSlugs": [
+    "jute",
+    "lovage",
+    "onion"
+  ]
+}

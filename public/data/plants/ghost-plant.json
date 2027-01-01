@@ -1,0 +1,111 @@
+{
+  "schemaVersion": "2.0",
+  "slug": "ghost-plant",
+  "legacyId": 444,
+  "status": "published",
+  "inMyGarden": false,
+  "updatedAt": "2027-01-01",
+  "names": {
+    "common": "Ghost Plant",
+    "scientific": "Graptopetalum paraguayense",
+    "synonyms": [
+      "mother-of-pearl plant"
+    ]
+  },
+  "classification": {
+    "Kingdom": "Plantae",
+    "Clade": "Eudicots",
+    "Order": "Saxifragales",
+    "Family": "Crassulaceae",
+    "Genus": "Graptopetalum",
+    "Species": "Graptopetalum paraguayense"
+  },
+  "category": "Succulent Plant",
+  "groups": [
+    "succulents-cacti"
+  ],
+  "featured": false,
+  "summary": "Graptopetalum paraguayense is a species of succulent plant in the jade plant family, Crassulaceae, that is native to Tamaulipas, Mexico. Common names include mother-of-pearl-plant and ghost plant (a name it shares with Monotropa uniflora).",
+  "theme": {
+    "accent": "#b45309",
+    "surface": "#fdf4eb",
+    "ink": "#572804"
+  },
+  "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/%28MHNT%29_Graptopetalum_paraguayense_-_leaves.jpg/960px-%28MHNT%29_Graptopetalum_paraguayense_-_leaves.jpg",
+  "images": [
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/%28MHNT%29_Graptopetalum_paraguayense_Flower.jpg/960px-%28MHNT%29_Graptopetalum_paraguayense_Flower.jpg",
+      "alt": "Ghost Plant (Graptopetalum paraguayense) — (MHNT) Graptopetalum paraguayense Flower",
+      "caption": "(MHNT) Graptopetalum paraguayense Flower"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Graptopetalum_paraguayense_-_Serres_d%27Auteuil.JPG/960px-Graptopetalum_paraguayense_-_Serres_d%27Auteuil.JPG",
+      "alt": "Ghost Plant (Graptopetalum paraguayense) — Graptopetalum paraguayense - Serres d'Auteuil",
+      "caption": "Graptopetalum paraguayense - Serres d'Auteuil"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Graptopetalum_paraguayense_3.jpg/960px-Graptopetalum_paraguayense_3.jpg",
+      "alt": "Ghost Plant (Graptopetalum paraguayense) — Graptopetalum paraguayense",
+      "caption": "Graptopetalum paraguayense"
+    },
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/1/15/Graptopetalum_paraguayense_20151011-2.JPG",
+      "alt": "Ghost Plant (Graptopetalum paraguayense) — Graptopetalum paraguayense-2",
+      "caption": "Graptopetalum paraguayense-2"
+    }
+  ],
+  "quickFacts": {
+    "Family": "Crassulaceae",
+    "Plant type": "Succulent plant",
+    "Native range": "Tamaulipas, Mexico",
+    "Genus": "Graptopetalum",
+    "Scientific name": "Graptopetalum paraguayense",
+    "Known aliases": "mother-of-pearl plant"
+  },
+  "sections": [
+    {
+      "id": "introduction",
+      "heading": "Introduction",
+      "paragraphs": [
+        "Graptopetalum paraguayense is a species of succulent plant in the jade plant family, Crassulaceae, that is native to Tamaulipas, Mexico. Common names include mother-of-pearl-plant and ghost plant (a name it shares with Monotropa uniflora).",
+        "G. paraguayense has white flowers which have a form of a star. They appear in spring and the five white petals are spotted with red. It is called the ghost plant because of the residue on the leaves making it look pale."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "description",
+      "heading": "Botanical description",
+      "paragraphs": [
+        "The plant has a spreading and creeping habit that reaches 20 cm high by 60 cm wide. Its appearance may vary depending on the soil and the exposure. The hanging rod can reach up to 2 m in length and a thickness of 2 cm. Green to light grey leaves can be up to 7 cm long and 3 cm wide. Thick and fleshy, they are arranged in a spiral around the stem and are very easily detached from the rosette, that is why this plant has been nicknamed \"porcelain succulent\"."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "classification",
+      "heading": "Scientific classification",
+      "paragraphs": [
+        "Ghost Plant (Graptopetalum paraguayense) belongs to the family Crassulaceae in the order Saxifragales. Its scientific classification is listed below."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "uses",
+      "heading": "Uses and importance",
+      "paragraphs": [
+        "This hardy plant stands temperatures down to −10 °C. If it is sheltered from rain and too much humidity, it is easy to grow in temperate climates. It is readily propagated by cutting leaves or stems. It supports both full sun and partial shade. Watering should be avoided in the event of excessive heat. It is often used as an ornamental plant in gardens.",
+        "Plants of this species are a functional food, being used as edible vegetables. This plant is also sold to people suffering from hypertension and liver disease in traditional Taiwanese and Chinese medicine."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Herbal & Uses",
+        "buttonLabel": "Full Uses & Ethnobotany article on Ghost Plant",
+        "url": "https://uses.plantipedia.org/species/ghost-plant",
+        "live": false,
+        "summary": "Cultural history, horticultural roles, documented traditional uses, and practical safety guidance for Ghost Plant."
+      }
+    }
+  ],
+  "relatedSlugs": [
+    "aeonium"
+  ]
+}

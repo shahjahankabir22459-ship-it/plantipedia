@@ -1,0 +1,177 @@
+{
+  "schemaVersion": "2.0",
+  "slug": "nasturtium",
+  "legacyId": 188,
+  "status": "published",
+  "inMyGarden": false,
+  "updatedAt": "2027-01-01",
+  "names": {
+    "common": "Nasturtium",
+    "scientific": "Tropaeolum majus",
+    "synonyms": [
+      "garden nasturtium",
+      "Indian cress"
+    ]
+  },
+  "classification": {
+    "Kingdom": "Plantae",
+    "Clade": "Eudicots",
+    "Order": "Brassicales",
+    "Family": "Tropaeolaceae",
+    "Genus": "Tropaeolum",
+    "Species": "Tropaeolum majus"
+  },
+  "category": "Flowering Plant",
+  "groups": [
+    "flowering-plants",
+    "herbs-shrubs"
+  ],
+  "featured": false,
+  "summary": "Tropaeolum majus, the garden nasturtium, nasturtium, Indian cress or monk's cress, is a species of flowering plant in the family Tropaeolaceae.",
+  "theme": {
+    "accent": "#be123c",
+    "surface": "#fff1f3",
+    "ink": "#59081d"
+  },
+  "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Nasturtium_%40_Cass_House_Garden%2C_Cayucos.jpg/960px-Nasturtium_%40_Cass_House_Garden%2C_Cayucos.jpg",
+  "images": [
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Nasturtium_Seeds.jpg/960px-Nasturtium_Seeds.jpg",
+      "alt": "Nasturtium (Tropaeolum majus) — Nasturtium Seeds",
+      "caption": "Nasturtium Seeds"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/TropaeolumMajusVariety.jpg/960px-TropaeolumMajusVariety.jpg",
+      "alt": "Nasturtium (Tropaeolum majus) — Tropaeolum Majus Variety",
+      "caption": "Tropaeolum Majus Variety"
+    },
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/6/60/Tropaeolum_majus0.jpg",
+      "alt": "Nasturtium (Tropaeolum majus) — Tropaeolum majus0",
+      "caption": "Tropaeolum majus0"
+    },
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/c/c6/Tropaeolum_majus_02_ies.jpg",
+      "alt": "Nasturtium (Tropaeolum majus) — Tropaeolum majus 02 ies",
+      "caption": "Tropaeolum majus 02 ies"
+    }
+  ],
+  "quickFacts": {
+    "Family": "Tropaeolaceae",
+    "Plant type": "Flowering perennial or annual herb",
+    "Native range": "Andes from Bolivia north to Colombia",
+    "Genus": "Tropaeolum",
+    "Scientific name": "Tropaeolum majus",
+    "Known aliases": "garden nasturtium, Indian cress"
+  },
+  "sections": [
+    {
+      "id": "introduction",
+      "heading": "Introduction",
+      "paragraphs": [
+        "Tropaeolum majus, the garden nasturtium, nasturtium, Indian cress or monk's cress, is a species of flowering plant in the family Tropaeolaceae. An annual or a short-lived perennial with disc-shaped leaves and brilliant yellow, orange or red flowers, it is of cultivated, probably hybrid origin. It is not closely related to the genus Nasturtium (which includes watercress)."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "description",
+      "heading": "Botanical description",
+      "paragraphs": [
+        "It is a fast-growing plant, either annual or perennial, with trailing stems growing to 0.9–1.8 m (3–6 ft). The leaves are large, nearly circular, 3 to 15 cm (1 to 6 in) in diameter, green to glaucous green above, paler below; they are peltate, with the 5–30-cm-long petiole near the middle of the leaf, with several veins radiating to the smoothly rounded or slightly lobed margin.",
+        "The flowers are 2.5–6 cm in diameter, mildly scented, with five petals, eight stamens, and a 2.5–3-cm-long nectar spur at the rear. The petals vary from yellow to orange to red, frilled and often darker at the base. The fruit is 2 cm broad, three-segmented, each segment with a single large seed 1–1.5 cm long."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "classification",
+      "heading": "Scientific classification",
+      "paragraphs": [
+        "Nasturtium (Tropaeolum majus) belongs to the family Tropaeolaceae in the order Brassicales. Its scientific classification is listed below."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "habitat",
+      "heading": "Habitat and distribution",
+      "paragraphs": [
+        "The species is of cultivated, probably hybrid origin. It originated in the Andes from Bolivia north to Colombia.",
+        "The species has become naturalized in parts of the United States (California, New York, Pennsylvania, New Hampshire, Massachusetts, Connecticut and Virginia), as well as parts of Europe and Asia, Africa and Australia. It is listed as invasive in Hawaii and Lord Howe Island, Australia."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Atlas",
+        "buttonLabel": "Full Habitat & Distribution guide for Nasturtium",
+        "url": "https://atlas.plantipedia.org/species/nasturtium",
+        "live": false,
+        "summary": "Native range maps, climate suitability zones, soil ecology, and global distribution history for Nasturtium."
+      }
+    },
+    {
+      "id": "ecology",
+      "heading": "Ecology and reproduction",
+      "paragraphs": [
+        "The garden nasturtium is used as a food plant by the larvae of some lepidopteran species including the dot moth, the garden carpet moth and the large white or cabbage white butterfly."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Origins",
+        "buttonLabel": "Explore Evolution & Ecology of Nasturtium",
+        "url": "https://shahjahankabir22459-ship-it.github.io/plantipedia-origin/",
+        "live": true,
+        "summary": "Pollination relationships, ecological niches, and the deep evolutionary story connecting Nasturtium to early plant lineages."
+      }
+    },
+    {
+      "id": "uses",
+      "heading": "Uses and importance",
+      "paragraphs": [
+        "All of the above-ground parts of the plants are edible. The flower has most often been consumed, making for an especially ornamental salad ingredient; it has a slightly peppery taste reminiscent of watercress, and is also used in stir fry. The flowers contain about 130 milligrams (0.0046 oz) vitamin C per 100 g (3+1⁄2 oz), about the same amount as is contained in parsley. Moreover, they contain up to 45 milligrams (0.0016 oz) of lutein per 100 grams (3.5 oz). The unripe seed pods can be harvested and dropped into spiced vinegar to become a condiment and garnish, sometimes used in place of capers.",
+        "Some native South Americans used the plant medicinally, apparently due to its antibiotic (including antibacterial) properties. Some Europeans ate it to treat urinary and genital infections."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Herbal & Uses",
+        "buttonLabel": "Full Uses & Ethnobotany article on Nasturtium",
+        "url": "https://uses.plantipedia.org/species/nasturtium",
+        "live": false,
+        "summary": "Cultural history, horticultural roles, documented traditional uses, and practical safety guidance for Nasturtium."
+      }
+    },
+    {
+      "id": "cultivation",
+      "heading": "Cultivation and care",
+      "paragraphs": [
+        "Tropaeolum majus cultivars are widely grown as easy annual plants, and will grow in poor, damp soil in full sun. The large seeds are easy to handle individually.",
+        "As they do not tolerate heavy frost, in cooler climates they are best sown under glass in heat, and planted out after all danger of frost has passed. Alternatively, as they are fast-growing, they may be sown in situ after that time."
+      ],
+      "bullets": [
+        "Many flower colours are available, in the warm spectrum from cream through yellow, orange, red and maroon.",
+        "Some have highly decorative marbling on the leaves.",
+        "The groups Whirlybird Series and Alaska Series have gained the Royal Horticultural Society's Award of Garden Merit."
+      ],
+      "topicLink": {
+        "siteName": "Plantipedia Grow",
+        "buttonLabel": "Full Cultivation & Care guide for Nasturtium",
+        "url": "https://grow.plantipedia.org/species/nasturtium",
+        "live": false,
+        "summary": "Detailed watering cadence, soil recipes, fertilizer schedules, pruning calendars, and propagation methods for Nasturtium."
+      }
+    },
+    {
+      "id": "facts",
+      "heading": "Interesting facts",
+      "paragraphs": [],
+      "bullets": [
+        "The species was originally called Nasturtium indicum (\"Indian nasturtium\") but the plant is not related to the true Nasturtium genus.",
+        "The current genus name Tropaeolum, coined by Linnaeus, means \"little trophy\".",
+        "Tropaeolum is the diminutive form of the Latin tropaeum, itself borrowed from Ancient Greek τρόπαιον (trópaion, \"trophy\").",
+        "The Latin specific epithet majus means \"larger\" (the neuter form of major)."
+      ]
+    }
+  ],
+  "relatedSlugs": [
+    "yarrow",
+    "alstroemeria",
+    "aster"
+  ]
+}

@@ -1,0 +1,159 @@
+{
+  "schemaVersion": "2.0",
+  "slug": "pear",
+  "legacyId": 260,
+  "status": "published",
+  "inMyGarden": false,
+  "updatedAt": "2027-01-01",
+  "names": {
+    "common": "Pear",
+    "scientific": "Pyrus communis",
+    "synonyms": [
+      "European pear",
+      "common pear"
+    ]
+  },
+  "classification": {
+    "Kingdom": "Plantae",
+    "Clade": "Eudicots",
+    "Order": "Rosales",
+    "Family": "Rosaceae",
+    "Genus": "Pyrus",
+    "Species": "Pyrus communis"
+  },
+  "category": "Fruit Tree",
+  "groups": [
+    "fruit-plants",
+    "trees-palms"
+  ],
+  "featured": false,
+  "summary": "Pears are a genus of trees, Pyrus, in the family Rosaceae, that bear an edible apple-like fruit of the same name. Several species of pears are cultivated for their fruit and juices, while others are grown as ornamental flowering trees.",
+  "theme": {
+    "accent": "#c26b0c",
+    "surface": "#fef5e8",
+    "ink": "#5c2f05"
+  },
+  "heroImage": "https://upload.wikimedia.org/wikipedia/commons/9/92/Blake%27s_Pride_pears.jpg",
+  "images": [
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Pear_Packham_78.jpg/960px-Pear_Packham_78.jpg",
+      "alt": "Pear (Pyrus communis) — Pear Packham",
+      "caption": "Pear Packham"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Pear_pie.jpg/960px-Pear_pie.jpg",
+      "alt": "Pear (Pyrus communis) — Pear pie",
+      "caption": "Pear pie"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/Assortment_of_pears.jpg/960px-Assortment_of_pears.jpg",
+      "alt": "Pear (Pyrus communis) — Assortment of pears",
+      "caption": "Assortment of pears"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/PearBlossomsCalifornia.jpg/960px-PearBlossomsCalifornia.jpg",
+      "alt": "Pear (Pyrus communis) — Pear Blossoms California",
+      "caption": "Pear Blossoms California"
+    }
+  ],
+  "quickFacts": {
+    "Family": "Rosaceae",
+    "Plant type": "Fruit-bearing tree",
+    "Native range": "Asia and distributed across Europe and the mountains of North Afr",
+    "Genus": "Pyrus",
+    "Scientific name": "Pyrus communis",
+    "Known aliases": "European pear, common pear"
+  },
+  "sections": [
+    {
+      "id": "introduction",
+      "heading": "Introduction",
+      "paragraphs": [
+        "Pears are a genus of trees, Pyrus, in the family Rosaceae, that bear an edible apple-like fruit of the same name. Several species of pears are cultivated for their fruit and juices, while others are grown as ornamental flowering trees.",
+        "Pear trees are mostly medium to small-sized, though some grow as shrubs. They grow in temperate regions, being native to Asia and distributed across Europe and the mountains of North Africa. The wood of pear trees is a preferred material in the manufacture of high-quality woodwind instruments and furniture.",
+        "About 3,000 varieties of pears are grown worldwide, varying in both shape and taste. In 2024, world production of the fruit was about 28 million tonnes, led by China with 76% of the total. The fruit is consumed fresh, canned, as juice, dried, or fermented as perry."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "description",
+      "heading": "Botanical description",
+      "paragraphs": [
+        "Pears are mostly small or medium-sized trees; a few of the species are shrubby, and some are thorny. The leaves are alternately arranged, simple, 2–12 cm (1–4+1⁄2 in) long, glossy green on some species, densely silvery-hairy in some others; leaf shape varies from broad oval to narrow lanceolate. Most pears are deciduous, but one or two species in Southeast Asia are evergreen. Some pears are cold-hardy, withstanding temperatures as low as −25 to −40 °C (−13 to −40 °F) in winter, but many grown for agriculture are vulnerable to cold damage. Evergreen species only tolerate temperatures down to about −12 °C (10 °F).",
+        "The flowers are white, rarely tinted yellow or pink, 2–4 centimetres (1–1+1⁄2 in) diameter, and have five petals, five sepals, and numerous stamens. Like that of the related apple, the pear fruit is a pome, in most wild species 1–4 cm (1⁄2–1+1⁄2 in) diameter, but in some cultivated forms up to 18 cm (7 in) long and 9 cm (3+1⁄2 in) broad. The shape varies in most species from oblate or globose, to the classic pyriform 'pear shape' of the European pear with an elongated basal portion and a bulbous end.",
+        "The fruit is a pseudofruit composed of the greatly swollen receptacle or upper end of the flower stalk (the so-called calyx tube). Enclosed within its cellular flesh is the true fruit: 2–5 'cartilaginous' carpels, known colloquially as the \"core\". Pears and apples cannot always be distinguished by the form of the fruit; some cultivated pears look very much like some apples, e.g. the nashi pear."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "classification",
+      "heading": "Scientific classification",
+      "paragraphs": [
+        "Pear (Pyrus communis) belongs to the family Rosaceae in the order Rosales. Its scientific classification is listed below.",
+        "The genus is generally thought to have originated in Central Asia. More specifically, it is thought to have originated in the foothills of the Tian Shan, a mountain range in present-day Western China, and to have spread to the north and south along mountain chains, evolving into a diverse group of over 20 widely recognized primary species. There are two domestication centres for pear, one being in China and the other being located in Asia Minor near the Caucasus Mountains."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "uses",
+      "heading": "Uses and importance",
+      "paragraphs": [
+        "In 2024, world production of pears was 27.6 million tonnes, led by China with 76% of the total (table). About 48% of the Southern Hemisphere's pears are produced in the Patagonian valley of Río Negro in Argentina.",
+        "Raw pear is 84% water, 15% carbohydrates and contains negligible protein and fat (table). In a 100 g (3+1⁄2 oz) reference amount, raw pear supplies 239 kilojoules (57 kilocalories) of food energy, a moderate amount of dietary fiber, and no micronutrients in significant amounts (table)."
+      ],
+      "bullets": [
+        "A 2019 review found preliminary evidence for the potential of pear consumption to favorably affect cardiovascular health.",
+        "Pears are eaten fresh, canned, as juice, and dried.",
+        "The juice can also be used in jellies and jams, usually in combination with other fruits, including berries.",
+        "Fermented pear juice is called perry or pear cider and is made in a way that is similar to how cider is made from apples.",
+        "Perry can be distilled to produce an eau de vie de poire, a colourless, unsweetened fruit brandy."
+      ],
+      "topicLink": {
+        "siteName": "Herbal & Uses",
+        "buttonLabel": "Full Uses & Ethnobotany article on Pear",
+        "url": "https://uses.plantipedia.org/species/pear",
+        "live": false,
+        "summary": "Cultural history, horticultural roles, documented traditional uses, and practical safety guidance for Pear."
+      }
+    },
+    {
+      "id": "cultivation",
+      "heading": "Cultivation and care",
+      "paragraphs": [
+        "Pear cultivation in temperate climates extends to the remotest antiquity, with evidence of its use as a food since prehistoric times. Many traces have been found in prehistoric pile dwellings around Lake Zurich. Pears were cultivated in China as early as 2000 BC. An article on pear tree cultivation in Spain is included in Ibn al-'Awwam's 12th-century agricultural work, Book on Agriculture.",
+        "The enormous number of varieties of the cultivated European pear (Pyrus communis subsp. communis), are likely derived from one or two wild subspecies (P. c. subsp. pyraster and P. c. subsp. caucasica), widely distributed throughout Europe, and sometimes forming part of the natural vegetation of the forests. Court accounts of Henry III of England record pears shipped from La Rochelle-Normande and presented to the king by the sheriffs of the City of London. The French names of pears grown in English medieval gardens suggest that their reputation, at the least, was French; a favoured variety in the accounts was named for Saint Rieul of Senlis, Bishop of Senlis in northern France."
+      ],
+      "bullets": [
+        "Asian species with medium to large edible fruit include P. pyrifolia, P. ussuriensis, P. × bretschneideri, and P. × sinkiangensis.",
+        "Small-fruited species, such as Pyrus calleryana, may be used as rootstocks for the cultivated forms.",
+        "The pear was cultivated by the Romans, who ate the fruits raw or cooked, just like apples.",
+        "They introduced the fruit to Britain.",
+        "Pliny's Natural History recommended stewing the fruit with honey and noted three dozen varieties."
+      ],
+      "topicLink": {
+        "siteName": "Plantipedia Grow",
+        "buttonLabel": "Full Cultivation & Care guide for Pear",
+        "url": "https://grow.plantipedia.org/species/pear",
+        "live": false,
+        "summary": "Detailed watering cadence, soil recipes, fertilizer schedules, pruning calendars, and propagation methods for Pear."
+      }
+    },
+    {
+      "id": "facts",
+      "heading": "Interesting facts",
+      "paragraphs": [],
+      "bullets": [
+        "The word pear comes from Old English pere or peru, from Vulgar Latin pera, from Latin pirum, probably akin to Greek άπιον apion with the same meaning.",
+        "The source is most likely an ancient Mediterranean language, perhaps Semitic.",
+        "The classical Latin word for a pear tree is pirus; pyrus is an alternate form of this word sometimes used in medieval Latin.",
+        "The following cultivars have gained the Royal Horticultural Society's Award of Garden Merit:",
+        "The purely decorative cultivar P. salicifolia 'Pendula', with pendulous branches and silvery leaves, has also won the award."
+      ]
+    }
+  ],
+  "relatedSlugs": [
+    "pomegranate",
+    "rose-apple",
+    "tamarind"
+  ]
+}

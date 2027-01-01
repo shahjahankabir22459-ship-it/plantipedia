@@ -1,0 +1,110 @@
+{
+  "schemaVersion": "2.0",
+  "slug": "blue-chalksticks",
+  "legacyId": 438,
+  "status": "published",
+  "inMyGarden": false,
+  "updatedAt": "2027-01-01",
+  "names": {
+    "common": "Blue Chalksticks",
+    "scientific": "Curio repens",
+    "synonyms": [
+      "dwarf blue chalksticks"
+    ]
+  },
+  "classification": {
+    "Kingdom": "Plantae",
+    "Clade": "Eudicots",
+    "Order": "Asterales",
+    "Family": "Asteraceae",
+    "Genus": "Curio",
+    "Species": "Curio repens"
+  },
+  "category": "Succulent Plant",
+  "groups": [
+    "succulents-cacti"
+  ],
+  "featured": false,
+  "summary": "Curio repens (syn. Senecio serpens) is a species of succulent groundcover plant in the genus Curio, in the Asteraceae family.",
+  "theme": {
+    "accent": "#b45309",
+    "surface": "#fdf4eb",
+    "ink": "#572804"
+  },
+  "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Senecio_serpens_02.jpg/960px-Senecio_serpens_02.jpg",
+  "images": [
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Senecio_serpens_03.jpg/960px-Senecio_serpens_03.jpg",
+      "alt": "Blue Chalksticks (Curio repens) — Senecio serpens",
+      "caption": "Senecio serpens"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Senecio_serpens_04.jpg/960px-Senecio_serpens_04.jpg",
+      "alt": "Blue Chalksticks (Curio repens) — Senecio serpens",
+      "caption": "Senecio serpens"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Senecio_serpens_06.jpg/960px-Senecio_serpens_06.jpg",
+      "alt": "Blue Chalksticks (Curio repens) — Senecio serpens",
+      "caption": "Senecio serpens"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Senecio_serpens_3c.JPG/960px-Senecio_serpens_3c.JPG",
+      "alt": "Blue Chalksticks (Curio repens) — Senecio serpens 3c",
+      "caption": "Senecio serpens 3c"
+    }
+  ],
+  "quickFacts": {
+    "Family": "Asteraceae",
+    "Plant type": "Succulent plant",
+    "Genus": "Curio",
+    "Scientific name": "Curio repens",
+    "Known aliases": "dwarf blue chalksticks"
+  },
+  "sections": [
+    {
+      "id": "introduction",
+      "heading": "Introduction",
+      "paragraphs": [
+        "Curio repens (syn. Senecio serpens) is a species of succulent groundcover plant in the genus Curio, in the Asteraceae family. Commonly named blue chalksticks, blue chalk fingers and also snake ragwort, it is frequently used in Mediterranean climate landscaping and as an ornamental plant. Its native range is the Cape Province of South Africa."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "description",
+      "heading": "Botanical description",
+      "paragraphs": [
+        "It is a semi-trailing, low-growing dwarf shrub that forms a dense mat that reaches only about 20 cm (8 in) in height and features silvery-blueish, finger-like fleshy leaves. It produces small and round, pompom-like flowers that may superficially resemble a virus. The flowers appear as off-white from distance, but would have yellow and pink tinges on the stamen up-close. Flowering season is usually between spring and autumn. It was first formally described as Cacalia repens by Carl Linnaeus in 1767.",
+        "It should be distinguished from Curio talinoides by its shorter, broader and often boat-shaped leaves."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "classification",
+      "heading": "Scientific classification",
+      "paragraphs": [
+        "Blue Chalksticks (Curio repens) belongs to the family Asteraceae in the order Asterales. Its scientific classification is listed below."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "cultivation",
+      "heading": "Cultivation and care",
+      "paragraphs": [
+        "Drought tolerant, the plant is used as a ground cover, border plant or in a rock garden. It is grown in sandy, dry to slightly moist soils in sun or some partial shade. It is easily propagated by cuttings. Visually-similar to the ice plants of Mesembryanthemum, C. repens is typically found growing in and among rocky crevices and exposed ledges on dry, rubble-strewn sandstone slopes, where drainage is swift and sun exposure and airflow is high.",
+        "There is a hybrid of this and Curio talinoides that is known as 'Trident Blue'."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Grow",
+        "buttonLabel": "Full Cultivation & Care guide for Blue Chalksticks",
+        "url": "https://grow.plantipedia.org/species/blue-chalksticks",
+        "live": false,
+        "summary": "Detailed watering cadence, soil recipes, fertilizer schedules, pruning calendars, and propagation methods for Blue Chalksticks."
+      }
+    }
+  ],
+  "relatedSlugs": [
+    "aeonium"
+  ]
+}

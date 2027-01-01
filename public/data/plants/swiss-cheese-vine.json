@@ -1,0 +1,96 @@
+{
+  "schemaVersion": "2.0",
+  "slug": "swiss-cheese-vine",
+  "legacyId": 497,
+  "status": "published",
+  "inMyGarden": false,
+  "updatedAt": "2027-01-01",
+  "names": {
+    "common": "Swiss Cheese Vine",
+    "scientific": "Monstera adansonii",
+    "synonyms": [
+      "Adanson monstera"
+    ]
+  },
+  "classification": {
+    "Kingdom": "Plantae",
+    "Clade": "Monocots",
+    "Order": "Alismatales",
+    "Family": "Araceae",
+    "Genus": "Monstera",
+    "Species": "Monstera adansonii"
+  },
+  "category": "Indoor Plant",
+  "groups": [
+    "indoor-climbers"
+  ],
+  "featured": false,
+  "summary": "Monstera adansonii, the Adanson's monstera, Swiss cheese plant, five holes plant or monkey mask plant, is a species of flowering plant from family Araceae, which is widespread across much of South America and Central America.",
+  "theme": {
+    "accent": "#0f766e",
+    "surface": "#effaf8",
+    "ink": "#073c38"
+  },
+  "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/Monstera_adansonii_79319231.jpg/960px-Monstera_adansonii_79319231.jpg",
+  "images": [
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Monstera_Adansonii.jpg/960px-Monstera_Adansonii.jpg",
+      "alt": "Swiss Cheese Vine (Monstera adansonii) — Monstera Adansonii",
+      "caption": "Monstera Adansonii"
+    }
+  ],
+  "quickFacts": {
+    "Family": "Araceae",
+    "Plant type": "Ornamental foliage plant",
+    "Genus": "Monstera",
+    "Scientific name": "Monstera adansonii",
+    "Known aliases": "Adanson monstera"
+  },
+  "sections": [
+    {
+      "id": "introduction",
+      "heading": "Introduction",
+      "paragraphs": [
+        "Monstera adansonii, the Adanson's monstera, Swiss cheese plant, five holes plant or monkey mask plant, is a species of flowering plant from family Araceae, which is widespread across much of South America and Central America. Monstera adansonii is classified as a hemiepiphyte vine and can be found in tropical forests with hot and high humidity conditions.",
+        "The common name \"Swiss cheese plant\" is also used for the also very often cultivated species Monstera deliciosa."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "description",
+      "heading": "Botanical description",
+      "paragraphs": [
+        "Monstera adansonii is known for its heart-shaped leaves. The leaves have a somewhat thick, waxy texture, and contain large, oval-shaped perforations, which led to its common name of \"Swiss cheese plant\". It grows to be 3–5 feet (0.9–2 m) tall as a houseplant, and up to 13 feet (4.0 m) as a vine. The Adanson's monstera is an easy to care for houseplant that likes bright, indirect sunlight, and well draining soil.",
+        "There are some cultivars with variegated leaves, including 'Archipelago'.",
+        "Currently, there are four recognized subspecies: Monstera adansonii subsp. adansonii, M. adansonii subsp. blanchetii, M. adansonii subsp. klotzschiana and M. adansonii subsp. laniata."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "classification",
+      "heading": "Scientific classification",
+      "paragraphs": [
+        "Swiss Cheese Vine (Monstera adansonii) belongs to the family Araceae in the order Alismatales. Its scientific classification is listed below."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "habitat",
+      "heading": "Habitat and distribution",
+      "paragraphs": [
+        "Other regions this plant may be found in are the West Indies, Antigua, Grenada, Saba, St. Kitts, Guadeloupe, Marie Galante, Dominica, Martinique, St. Lucia, St. Vincent, Tobago, and Trinidad. The species are quite common near river valleys at lower elevations."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Atlas",
+        "buttonLabel": "Full Habitat & Distribution guide for Swiss Cheese Vine",
+        "url": "https://atlas.plantipedia.org/species/swiss-cheese-vine",
+        "live": false,
+        "summary": "Native range maps, climate suitability zones, soil ecology, and global distribution history for Swiss Cheese Vine."
+      }
+    }
+  ],
+  "relatedSlugs": [
+    "fiddle-leaf-fig"
+  ]
+}

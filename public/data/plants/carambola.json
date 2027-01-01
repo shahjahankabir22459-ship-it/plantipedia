@@ -1,0 +1,156 @@
+{
+  "schemaVersion": "2.0",
+  "slug": "carambola",
+  "legacyId": 230,
+  "status": "published",
+  "inMyGarden": false,
+  "updatedAt": "2027-01-01",
+  "names": {
+    "common": "Carambola",
+    "scientific": "Averrhoa carambola",
+    "synonyms": [
+      "starfruit",
+      "kamranga"
+    ]
+  },
+  "classification": {
+    "Kingdom": "Plantae",
+    "Clade": "Eudicots",
+    "Order": "Oxalidales",
+    "Family": "Oxalidaceae",
+    "Genus": "Averrhoa",
+    "Species": "Averrhoa carambola"
+  },
+  "category": "Fruit Tree",
+  "groups": [
+    "fruit-plants",
+    "trees-palms"
+  ],
+  "featured": false,
+  "summary": "Averrhoa carambola is a species of tree in the family Oxalidaceae native to tropical Southeast Asia; it has a number of common names, including carambola, star fruit and five-corner.",
+  "theme": {
+    "accent": "#c26b0c",
+    "surface": "#fef5e8",
+    "ink": "#5c2f05"
+  },
+  "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/Averrhoa_carambola_Fruit.JPG/960px-Averrhoa_carambola_Fruit.JPG",
+  "images": [
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Averrhoa_carambola_flowers.jpg/960px-Averrhoa_carambola_flowers.jpg",
+      "alt": "Carambola (Averrhoa carambola) — Averrhoa carambola flowers",
+      "caption": "Averrhoa carambola flowers"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Carambola_Seedling.jpg/960px-Carambola_Seedling.jpg",
+      "alt": "Carambola (Averrhoa carambola) — Carambola Seedling",
+      "caption": "Carambola Seedling"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Carambolas765pt.jpg/960px-Carambolas765pt.jpg",
+      "alt": "Carambola (Averrhoa carambola) — Carambolas765pt",
+      "caption": "Carambolas765pt"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Carambola_1z_.jpg/960px-Carambola_1z_.jpg",
+      "alt": "Carambola (Averrhoa carambola) — Carambola 1z",
+      "caption": "Carambola 1z"
+    }
+  ],
+  "quickFacts": {
+    "Family": "Oxalidaceae",
+    "Plant type": "Fruit-bearing tree",
+    "Native range": "Southeast Asia, however",
+    "Genus": "Averrhoa",
+    "Scientific name": "Averrhoa carambola",
+    "Known aliases": "starfruit, kamranga"
+  },
+  "sections": [
+    {
+      "id": "introduction",
+      "heading": "Introduction",
+      "paragraphs": [
+        "Averrhoa carambola is a species of tree in the family Oxalidaceae native to tropical Southeast Asia; it has a number of common names, including carambola, star fruit and five-corner. It is a small tree or shrub that grows 5 to 12 m (16 to 39 ft) tall, with rose to red-purple flowers. The flowers are small and bell-shaped, with five petals that have whitish edges. The flowers are often produced year round under tropical conditions. The tree is cultivated in tropical and semitropical regions for its edible fruits."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "description",
+      "heading": "Botanical description",
+      "paragraphs": [
+        "Averrhoa carambola is a small, slow-growing evergreen tree with a short-trunk or a shrub. The branches are drooping and the wood is white and turns reddish. It has a bushy shape with many branches producing a broad, rounded crown. The compound leaves are soft, medium-green, they are spirally arranged around the branches in an alternate fashion. The pinnate leaves have a single terminal leaflet and 5 to 11 nearly opposite leaflets, each leaf is 15–20 cm long, and the 3.8–9 cm long leaflets are ovate or ovate-oblong in shape."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "classification",
+      "heading": "Scientific classification",
+      "paragraphs": [
+        "Carambola (Averrhoa carambola) belongs to the family Oxalidaceae in the order Oxalidales. Its scientific classification is listed below.",
+        "The species in the genus Averrhoa along with the species in genus Sarcotheca are the only woody, tree-like plants belonging to the Oxalis family Oxalidaceae. The Oxalis family has nearly 900 species; most are herbaceous perennials or annuals native from tropical and semitropical locations, although a number also grow in other parts of the world. Averrhoa has sometimes been placed in the family Averrhoaceae. Averrhoa carambola is one of two species in the genus Averrhoa, both have edible fruit; the other species A. bilimbi, which is sometimes called the bilimbi or the cucumber tree, is limited to tropical regions. The fruits of A. bilimbi are too sour to be eaten raw, while the sweet forms of A. carambola are eaten raw."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "habitat",
+      "heading": "Habitat and distribution",
+      "paragraphs": [
+        "The center of diversity and the original range of Averrhoa carambola is tropical Southeast Asia, where it is cultivated since ancient times. It might have been introduced to the Indian subcontinent and Sri Lanka by Austronesian traders, along with ancient Austronesian cultigens like langsat, and santol. It is native to Southeast Asia, however, because this plant is not found in the wild it is difficult to pinpoint where exactly it originated."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Atlas",
+        "buttonLabel": "Full Habitat & Distribution guide for Carambola",
+        "url": "https://atlas.plantipedia.org/species/carambola",
+        "live": false,
+        "summary": "Native range maps, climate suitability zones, soil ecology, and global distribution history for Carambola."
+      }
+    },
+    {
+      "id": "uses",
+      "heading": "Uses and importance",
+      "paragraphs": [
+        "Averrhoa carambola is best known as the star fruit, as it is best known for the star-like shape it has when cut. In addition to being eaten, the fruit is used in traditional Asian medicine to treat chickenpox, intestinal parasites, headaches, and other illnesses. Star fruit contains oxalate, too much of which can be dangerous.",
+        "Starfruit juice can be used to remove stains from linen."
+      ],
+      "bullets": [
+        "Like several other plants of the family Oxalidaceae, its fruits are rich in oxalic acid, which is toxic in high concentrations.",
+        "There have been reports of intoxication in dialysis and uremic patients caused by a neurotoxin called caramboxin present in the fruit.",
+        "Such toxin is normally filtered by the kidneys, but patients in dialysis or suffering from kidney deficiencies may show severe symptoms, in a few cases fatal, after drinking the fruit juice."
+      ],
+      "topicLink": {
+        "siteName": "Herbal & Uses",
+        "buttonLabel": "Full Uses & Ethnobotany article on Carambola",
+        "url": "https://uses.plantipedia.org/species/carambola",
+        "live": false,
+        "summary": "Cultural history, horticultural roles, documented traditional uses, and practical safety guidance for Carambola."
+      }
+    },
+    {
+      "id": "cultivation",
+      "heading": "Cultivation and care",
+      "paragraphs": [
+        "Rapid plant movement is seen in many plants and there are different mechanisms based on the speed of the movement and the situation the plant is in. Some plants may make movements within 2 seconds while some may take 20 seconds to complete a motion. Additionally, for some plants the movement can involve action potentials being activated, or it can involve changes in water pressure and fluctuation of ions moving in and out of cells. In the case of the Averrhoa carambola plant it takes about 20 seconds for the leaves to move from their horizontal position to vertical. This mechanism involves the flux of ions and water.",
+        "There are a few benefits of the drooping of the leaves: one is that it has been hypothesized that when the leaves droop it makes the plant look malnourished and unappealing, so herbivores are compelled to eat a different plant. Additionally, the movement helps the plant with reducing water loss as well as avoid damages."
+      ],
+      "bullets": [
+        "The mechanism and reasoning for how this movement reduces water loss for plants is not fully known.",
+        "However, one known mechanism is the closing of the stomatal pores which are the mouths of the plant in which gas exchange occurs.",
+        "It takes in carbon dioxide which is important for photosynthesis.",
+        "This movement of the stomatal pores is done by the guard cells that surround the pores.",
+        "When there is not enough water in the air, the guard cells well release K+ ions into surrounding cells, and this causes water to move out of the guard cells."
+      ],
+      "topicLink": {
+        "siteName": "Plantipedia Grow",
+        "buttonLabel": "Full Cultivation & Care guide for Carambola",
+        "url": "https://grow.plantipedia.org/species/carambola",
+        "live": false,
+        "summary": "Detailed watering cadence, soil recipes, fertilizer schedules, pruning calendars, and propagation methods for Carambola."
+      }
+    }
+  ],
+  "relatedSlugs": [
+    "avocado",
+    "blueberry",
+    "cloudberry"
+  ]
+}

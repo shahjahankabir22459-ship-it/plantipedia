@@ -1,0 +1,110 @@
+{
+  "schemaVersion": "2.0",
+  "slug": "indigo",
+  "legacyId": 396,
+  "status": "published",
+  "inMyGarden": false,
+  "updatedAt": "2027-01-01",
+  "names": {
+    "common": "Indigo",
+    "scientific": "Indigofera tinctoria",
+    "synonyms": [
+      "true indigo",
+      "neel"
+    ]
+  },
+  "classification": {
+    "Kingdom": "Plantae",
+    "Clade": "Eudicots",
+    "Order": "Fabales",
+    "Family": "Fabaceae",
+    "Genus": "Indigofera",
+    "Species": "Indigofera tinctoria"
+  },
+  "category": "Flowering Shrub",
+  "groups": [
+    "herbs-shrubs"
+  ],
+  "featured": false,
+  "summary": "Indigo (color), a color between blue and violet",
+  "theme": {
+    "accent": "#15803d",
+    "surface": "#eef9f1",
+    "ink": "#0b3d1e"
+  },
+  "heroImage": "https://upload.wikimedia.org/wikipedia/commons/3/3a/Indigofera_tinctoria1.jpg",
+  "images": [
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/c/c3/Crotalaria.jpg",
+      "alt": "Indigo (Indigofera tinctoria) — Crotalaria",
+      "caption": "Crotalaria"
+    }
+  ],
+  "quickFacts": {
+    "Family": "Fabaceae",
+    "Plant type": "Flowering shrub",
+    "Genus": "Indigofera",
+    "Scientific name": "Indigofera tinctoria",
+    "Known aliases": "true indigo, neel"
+  },
+  "sections": [
+    {
+      "id": "introduction",
+      "heading": "Introduction",
+      "paragraphs": [
+        "Indigo (color), a color between blue and violet",
+        "Indigo dye, an organic compound with a distinctive blue color"
+      ],
+      "bullets": []
+    },
+    {
+      "id": "description",
+      "heading": "Botanical description",
+      "paragraphs": [
+        "Indigo dye, an organic compound with a distinctive blue color"
+      ],
+      "bullets": []
+    },
+    {
+      "id": "classification",
+      "heading": "Scientific classification",
+      "paragraphs": [
+        "Indigo (Indigofera tinctoria) belongs to the family Fabaceae in the order Fabales. Its scientific classification is listed below."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "uses",
+      "heading": "Uses and importance",
+      "paragraphs": [
+        "Indigo (actress) (born 1984), American television and voice actress",
+        "Indigo children, a New Age concept, children who are believed to possess special traits or abilities"
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Herbal & Uses",
+        "buttonLabel": "Full Uses & Ethnobotany article on Indigo",
+        "url": "https://uses.plantipedia.org/species/indigo",
+        "live": false,
+        "summary": "Cultural history, horticultural roles, documented traditional uses, and practical safety guidance for Indigo."
+      }
+    },
+    {
+      "id": "facts",
+      "heading": "Interesting facts",
+      "paragraphs": [],
+      "bullets": [
+        "Indigo (Hoffman novel), a 2002 novel by Alice Hoffman",
+        "Indigo (Warner novel), a 1992 novel by Marina Warner",
+        "Indigo Digital Press, a series of printing presses",
+        "Indigo Publications, publishes websites and newsletters",
+        "Indigo, series of fantasy novels by Louise Cooper"
+      ]
+    }
+  ],
+  "relatedSlugs": [
+    "spinach",
+    "tomato",
+    "allspice"
+  ]
+}

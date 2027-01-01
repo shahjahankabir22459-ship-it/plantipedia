@@ -1,0 +1,140 @@
+{
+  "schemaVersion": "2.0",
+  "slug": "clematis",
+  "legacyId": 136,
+  "status": "published",
+  "inMyGarden": false,
+  "updatedAt": "2027-01-01",
+  "names": {
+    "common": "Clematis",
+    "scientific": "Clematis vitalba",
+    "synonyms": [
+      "old man beard",
+      "traveller joy"
+    ]
+  },
+  "classification": {
+    "Kingdom": "Plantae",
+    "Clade": "Eudicots",
+    "Order": "Ranunculales",
+    "Family": "Ranunculaceae",
+    "Genus": "Clematis",
+    "Species": "Clematis vitalba"
+  },
+  "category": "Flowering Climber",
+  "groups": [
+    "flowering-plants",
+    "indoor-climbers"
+  ],
+  "featured": false,
+  "summary": "Clematis is a genus of about 380 species within the buttercup family, Ranunculaceae. Their garden hybrids and cultivars have been popular among gardeners, beginning with Clematis 'Jackmanii', a garden staple since 1862.",
+  "theme": {
+    "accent": "#be123c",
+    "surface": "#fff1f3",
+    "ink": "#59081d"
+  },
+  "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Clematis-vitalba-Waldrebe%28Samenstand%29.jpg/960px-Clematis-vitalba-Waldrebe%28Samenstand%29.jpg",
+  "images": [
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Clematis_vitalba_MHNT.BOT.2006.70.1.jpg/960px-Clematis_vitalba_MHNT.BOT.2006.70.1.jpg",
+      "alt": "Clematis (Clematis vitalba) — Clematis vitalba MHNT.BOT.2006.70.1",
+      "caption": "Clematis vitalba MHNT.BOT.2006.70.1"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Clematis_vitalba_MHNT.BOT.2023.13.46.jpg/960px-Clematis_vitalba_MHNT.BOT.2023.13.46.jpg",
+      "alt": "Clematis (Clematis vitalba) — Clematis vitalba MHNT.BOT.2023.13.46",
+      "caption": "Clematis vitalba MHNT.BOT.2023.13.46"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Ranuncolaceae_-_Clematis_vitalba-1.JPG/960px-Ranuncolaceae_-_Clematis_vitalba-1.JPG",
+      "alt": "Clematis (Clematis vitalba) — Ranuncolaceae - Clematis vitalba-1",
+      "caption": "Ranuncolaceae - Clematis vitalba-1"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/Ranuncolaceae_-_Clematis_vitalba-3.JPG/960px-Ranuncolaceae_-_Clematis_vitalba-3.JPG",
+      "alt": "Clematis (Clematis vitalba) — Ranuncolaceae - Clematis vitalba-3",
+      "caption": "Ranuncolaceae - Clematis vitalba-3"
+    }
+  ],
+  "quickFacts": {
+    "Family": "Ranunculaceae",
+    "Plant type": "Flowering climbing vine",
+    "Genus": "Clematis",
+    "Scientific name": "Clematis vitalba",
+    "Known aliases": "old man beard, traveller joy"
+  },
+  "sections": [
+    {
+      "id": "introduction",
+      "heading": "Introduction",
+      "paragraphs": [
+        "Clematis is a genus of about 380 species within the buttercup family, Ranunculaceae. Their garden hybrids and cultivars have been popular among gardeners, beginning with Clematis 'Jackmanii', a garden staple since 1862. More cultivars are being produced constantly, mainly of Chinese and Japanese origin."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "classification",
+      "heading": "Scientific classification",
+      "paragraphs": [
+        "Clematis (Clematis vitalba) belongs to the family Ranunculaceae in the order Ranunculales. Its scientific classification is listed below.",
+        "The genus Clematis was first published by Carl Linnaeus in Species Plantarum in 1753, the first species listed being Clematis viticella. The genus name long pre-dates Linnaeus. It was used in Classical Greek for various climbing plants, and is based on κλήμα (klēma), meaning vine or tendril."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "uses",
+      "heading": "Uses and importance",
+      "paragraphs": [
+        "The European species did not enter into the herbalists' pharmacopeia. In the American Old West, the Western white clematis, Clematis ligusticifolia, was called pepper vine by early travelers and pioneers, who took a tip from Spanish colonials and used seeds and the acrid leaves of yerba de chivato as a pepper substitute. The entire genus contains essential oils and compounds which are extremely irritating to the skin and mucous membranes. Unlike black pepper or Capsicum, however, the compounds in clematis cause internal bleeding of the digestive tract if ingested in large amounts. C. ligusticifolia is essentially toxic.",
+        "Clematis has been listed as one of the 38 plants used to prepare Bach flower remedies, a kind of alternative medicine promoted for its effect on health. However, according to Cancer Research UK, \"there is no scientific evidence to prove that flower remedies can control, cure or prevent any type of disease, including cancer\"."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Herbal & Uses",
+        "buttonLabel": "Full Uses & Ethnobotany article on Clematis",
+        "url": "https://uses.plantipedia.org/species/clematis",
+        "live": false,
+        "summary": "Cultural history, horticultural roles, documented traditional uses, and practical safety guidance for Clematis."
+      }
+    },
+    {
+      "id": "cultivation",
+      "heading": "Cultivation and care",
+      "paragraphs": [
+        "The climbing varieties are valued for their ability to scramble up walls, fences, and other structures, and also to grow through other plants, such as shrubs and trees. Some can be trained along the ground to provide cover. Because of their adaptability and masses of spectacular flowers, clematis are among the most popular of all garden plants. Many choice and rare cultivars are to be had from mail order and online catalogues. Specialists regularly put on displays in national flower shows such as the Chelsea Flower Show. In theory, it is possible to have a clematis in flower at any time throughout the year. Many varieties provide a second period of interest with a flush of flowers, or decorative seed heads.",
+        "They will grow in any good garden soil. The roots usually require a moist, cool substrate, while the herbage can take full sun. Some more delicate cultivars such as 'Nelly Moser' do better in light shade. Many clematis can be grown successfully in containers."
+      ],
+      "bullets": [
+        "Different varieties and cultivars require varied pruning regimes from no pruning to heavy pruning annually.",
+        "The pruning regime for a cultivated clematis falls into three categories:",
+        "Vigorous species and early-flowering hybrids do not require pruning, other than to occasionally remove tangled growth (as in C. armandii, C. montana, and C. tangutica)",
+        "Large-flowered hybrids blooming in early summer on the previous season's growth can be pruned lightly in the dormant season for structure",
+        "Late-flowering hybrids which bloom on the current season's growth can be pruned back to a pair of buds in the dormant season"
+      ],
+      "topicLink": {
+        "siteName": "Plantipedia Grow",
+        "buttonLabel": "Full Cultivation & Care guide for Clematis",
+        "url": "https://grow.plantipedia.org/species/clematis",
+        "live": false,
+        "summary": "Detailed watering cadence, soil recipes, fertilizer schedules, pruning calendars, and propagation methods for Clematis."
+      }
+    },
+    {
+      "id": "facts",
+      "heading": "Interesting facts",
+      "paragraphs": [],
+      "bullets": [
+        "Most species are known as clematis in English, while some are also known as:",
+        "traveller's joy, a name invented for the sole British native, C. vitalba, by the herbalist John Gerard (1545–1612);",
+        "virgin's bower for C. terniflora, C. virginiana, and C. viticella;",
+        "old man's beard, applied to several with prominent seedheads;",
+        "leather flower for those with fleshy petals; or vase vine for the North American Clematis viorna."
+      ]
+    }
+  ],
+  "relatedSlugs": [
+    "dendrobium-orchid",
+    "forsythia",
+    "gentian"
+  ]
+}

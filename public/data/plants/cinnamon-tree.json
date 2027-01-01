@@ -1,0 +1,118 @@
+{
+  "schemaVersion": "2.0",
+  "slug": "cinnamon-tree",
+  "legacyId": 302,
+  "status": "published",
+  "inMyGarden": false,
+  "updatedAt": "2027-01-01",
+  "names": {
+    "common": "Cinnamon Tree",
+    "scientific": "Cinnamomum verum",
+    "synonyms": [
+      "true cinnamon",
+      "dalchini"
+    ]
+  },
+  "classification": {
+    "Kingdom": "Plantae",
+    "Clade": "Eudicots",
+    "Order": "Laurales",
+    "Family": "Lauraceae",
+    "Genus": "Cinnamomum",
+    "Species": "Cinnamomum verum"
+  },
+  "category": "Medicinal Tree",
+  "groups": [
+    "trees-palms",
+    "herbs-shrubs"
+  ],
+  "featured": false,
+  "summary": "Cinnamomum verum (synonym Cinnamomum zeylanicum), also known as true cinnamon or Ceylon cinnamon, is a small evergreen tree belonging to the family Lauraceae, native to Sri Lanka.",
+  "theme": {
+    "accent": "#166534",
+    "surface": "#edf7f0",
+    "ink": "#0c3b1e"
+  },
+  "heroImage": "https://upload.wikimedia.org/wikipedia/commons/a/a3/Cinnamomum_verum_leaves.JPG",
+  "images": [
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Cinnamomum_verum_spices.jpg/960px-Cinnamomum_verum_spices.jpg",
+      "alt": "Cinnamon Tree (Cinnamomum verum) — Cinnamomum verum spices",
+      "caption": "Cinnamomum verum spices"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Cinnamomum_verum_002.JPG/960px-Cinnamomum_verum_002.JPG",
+      "alt": "Cinnamon Tree (Cinnamomum verum) — Cinnamomum verum 002",
+      "caption": "Cinnamomum verum 002"
+    }
+  ],
+  "quickFacts": {
+    "Family": "Lauraceae",
+    "Plant type": "Aromatic and medicinal tree",
+    "Native range": "Sri Lanka",
+    "Genus": "Cinnamomum",
+    "Scientific name": "Cinnamomum verum",
+    "Known aliases": "true cinnamon, dalchini"
+  },
+  "sections": [
+    {
+      "id": "introduction",
+      "heading": "Introduction",
+      "paragraphs": [
+        "Cinnamomum verum (synonym Cinnamomum zeylanicum), also known as true cinnamon or Ceylon cinnamon, is a small evergreen tree belonging to the family Lauraceae, native to Sri Lanka. The inner bark of the tree is historically regarded as the spice cinnamon, though this name has also been used for C. cassia (cassia) as well."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "description",
+      "heading": "Botanical description",
+      "paragraphs": [
+        "Cinnamomum verum is an evergreen tree growing to 10–15 m (30–50 ft) tall. The leaves are ovate-oblong in shape and 7–18 cm (3–7 in) long. The flowers, which are arranged in panicles, are greenish and have a distinct scent. The fruit is a purple 1 cm (0.5 in) drupe containing a single seed."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "classification",
+      "heading": "Scientific classification",
+      "paragraphs": [
+        "Cinnamon Tree (Cinnamomum verum) belongs to the family Lauraceae in the order Laurales. Its scientific classification is listed below."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "uses",
+      "heading": "Uses and importance",
+      "paragraphs": [
+        "Cinnamon has a long history of use in traditional medicine as a digestive aid.",
+        "Preliminary studies show that cinnamon could slow symptoms of Alzheimer's disease through the reduction of the oligomerisation of beta-amyloid."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Herbal & Uses",
+        "buttonLabel": "Full Uses & Ethnobotany article on Cinnamon Tree",
+        "url": "https://uses.plantipedia.org/species/cinnamon-tree",
+        "live": false,
+        "summary": "Cultural history, horticultural roles, documented traditional uses, and practical safety guidance for Cinnamon Tree."
+      }
+    },
+    {
+      "id": "cultivation",
+      "heading": "Cultivation and care",
+      "paragraphs": [
+        "The old botanical synonym for the tree, Cinnamomum zeylanicum, is derived from Sri Lanka's former name, Ceylon. Sri Lanka still produces 80–90% of the world's supply of C. verum; it is also cultivated on a commercial scale in the Seychelles, Madagascar and Tanzania.",
+        "On Borneo, Cinnamomum verum is cultivated at low elevations in Sarawak (Kuching District), Sabah (Keningau and Sandakan districts), and Kalimantan."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Grow",
+        "buttonLabel": "Full Cultivation & Care guide for Cinnamon Tree",
+        "url": "https://grow.plantipedia.org/species/cinnamon-tree",
+        "live": false,
+        "summary": "Detailed watering cadence, soil recipes, fertilizer schedules, pruning calendars, and propagation methods for Cinnamon Tree."
+      }
+    }
+  ],
+  "relatedSlugs": [
+    "indian-gooseberry"
+  ]
+}

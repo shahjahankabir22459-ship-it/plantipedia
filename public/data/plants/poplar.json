@@ -1,0 +1,166 @@
+{
+  "schemaVersion": "2.0",
+  "slug": "poplar",
+  "legacyId": 337,
+  "status": "published",
+  "inMyGarden": false,
+  "updatedAt": "2027-01-01",
+  "names": {
+    "common": "Poplar",
+    "scientific": "Populus nigra",
+    "synonyms": [
+      "black poplar",
+      "Lombardy poplar"
+    ]
+  },
+  "classification": {
+    "Kingdom": "Plantae",
+    "Clade": "Eudicots",
+    "Order": "Malpighiales",
+    "Family": "Salicaceae",
+    "Genus": "Populus",
+    "Species": "Populus nigra"
+  },
+  "category": "Tree",
+  "groups": [
+    "trees-palms"
+  ],
+  "featured": false,
+  "summary": "Populus is a genus of over 60 species of deciduous flowering plants in the family Salicaceae, native to temperate, subarctic, and montane regions of Eurasia, North America, and North Africa, and to the tropical highlands of East Africa.",
+  "theme": {
+    "accent": "#166534",
+    "surface": "#edf7f0",
+    "ink": "#0c3b1e"
+  },
+  "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Poplar_seed_tufts_2009_G1.jpg/960px-Poplar_seed_tufts_2009_G1.jpg",
+  "images": [
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Zwarte_populier_%28Populus_nigra%29%2C_06-02-2026._%28d.j.b.%29.jpg_04.jpg/960px-Zwarte_populier_%28Populus_nigra%29%2C_06-02-2026._%28d.j.b.%29.jpg_04.jpg",
+      "alt": "Poplar (Populus nigra) — Zwarte populier (Populus nigra), 06-02-2026. (d.j.b.).jpg",
+      "caption": "Zwarte populier (Populus nigra), 06-02-2026. (d.j.b.).jpg"
+    },
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/8/86/Four_Poplars_in_four_seasons.JPG",
+      "alt": "Poplar (Populus nigra) — Four Poplars in four seasons",
+      "caption": "Four Poplars in four seasons"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Poplars_of_Khorog_City_Park.JPG/960px-Poplars_of_Khorog_City_Park.JPG",
+      "alt": "Poplar (Populus nigra) — Poplars of Khorog City Park",
+      "caption": "Poplars of Khorog City Park"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Populus_%28Populier_zaadpluis_en_zaden%291.jpg/960px-Populus_%28Populier_zaadpluis_en_zaden%291.jpg",
+      "alt": "Poplar (Populus nigra) — Populus (Populier zaadpluis en zaden)1",
+      "caption": "Populus (Populier zaadpluis en zaden)1"
+    }
+  ],
+  "quickFacts": {
+    "Family": "Salicaceae",
+    "Plant type": "Woody tree",
+    "Native range": "Temperate, subarctic",
+    "Genus": "Populus",
+    "Scientific name": "Populus nigra",
+    "Known aliases": "black poplar, Lombardy poplar"
+  },
+  "sections": [
+    {
+      "id": "introduction",
+      "heading": "Introduction",
+      "paragraphs": [
+        "Populus is a genus of over 60 species of deciduous flowering plants in the family Salicaceae, native to temperate, subarctic, and montane regions of Eurasia, North America, and North Africa, and to the tropical highlands of East Africa. English names variously applied to different species include poplar, aspen, and cottonwood.",
+        "The western balsam poplar (P. trichocarpa) was the first tree to have its full DNA code determined by DNA sequencing, in 2006."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "description",
+      "heading": "Botanical description",
+      "paragraphs": [
+        "The genus has a large genetic diversity, and can grow from 15 to 50 m (49 to 164 ft) tall, with trunks up to 2.5 m (8 ft) in diameter.",
+        "The bark on young trees is smooth and white to greenish or dark grey, and often has conspicuous lenticels; on old trees, it remains smooth in some species, but becomes rough and deeply fissured in others. The shoots are stout, with (unlike in the related willows) the terminal bud present. The leaves are spirally arranged, and vary in shape from triangular to circular or (rarely) lobed, and with a long petiole; in species in the sections Populus and Aigeiros, the petioles are laterally flattened, so that breezes easily cause the leaves to wobble back and forth, giving the whole tree a \"twinkling\" appearance in a breeze.",
+        "The flowers are mostly dioecious (rarely monoecious) and appear in early spring before the leaves. They are borne in long, drooping, sessile or pedunculate catkins produced from buds formed in the axils of the leaves from the previous year. The flowers are each seated in a cup-shaped disk which is borne on the base of a scale which is itself attached to the rachis of the catkin. The scales are obovate, lobed, and fringed, membranous, hairy or smooth, and usually caducous. The male flowers are without calyx or corolla, and comprise a group of four to 60 stamens inserted on a disk; filaments are short and pale yellow; anthers are oblong, purple or red, introrse, and two-celled; the cells open longitudinally."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "classification",
+      "heading": "Scientific classification",
+      "paragraphs": [
+        "Poplar (Populus nigra) belongs to the family Salicaceae in the order Malpighiales. Its scientific classification is listed below.",
+        "The genus Populus has traditionally been divided into six sections on the basis of leaf and flower characters; this classification is followed below. Recent genetic studies have largely supported this, confirming some previously suspected reticulate evolution due to past hybridisation and introgression events between the groups. Some species (noted below) had differing relationships indicated by their nuclear DNA and chloroplast DNA sequences (maternally inherited), a clear indication of likely hybrid origin. Hybridisation continues to be common in the genus, with several hybrids between species in different sections known. There are currently 61 accepted species in the genus."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "ecology",
+      "heading": "Ecology and reproduction",
+      "paragraphs": [
+        "Poplars of the cottonwood section are often wetlands or riparian trees. The aspens are among the most important boreal broadleaf trees.",
+        "Poplars and aspens are important food plants for the larvae of a large number of Lepidoptera species. Pleurotus populinus, the aspen oyster mushroom, is found exclusively on dead wood of Populus trees in North America.",
+        "Several species of Populus in the United Kingdom and other parts of Europe have experienced heavy dieback; this is thought in part to be due to Sesia apiformis which bores into the trunk of the tree during its larval stage."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Origins",
+        "buttonLabel": "Explore Evolution & Ecology of Poplar",
+        "url": "https://shahjahankabir22459-ship-it.github.io/plantipedia-origin/",
+        "live": true,
+        "summary": "Pollination relationships, ecological niches, and the deep evolutionary story connecting Poplar to early plant lineages."
+      }
+    },
+    {
+      "id": "uses",
+      "heading": "Uses and importance",
+      "paragraphs": [
+        "Although the wood from Populus is known as poplar wood, a common high-quality hardwood \"poplar\" with a greenish colour is actually from an unrelated genus Liriodendron. Populus wood is a lighter, more porous material.",
+        "Its flexibility and close grain make it suitable for a number of applications, similar to those of willow. The Greeks and Etruscans made shields of poplar, and Pliny the Elder also recommended poplar for this purpose. Poplar continued to be used for shield construction through the Middle Ages and was renowned for a durability similar to that of oak, but with a substantial reduction in weight."
+      ],
+      "bullets": [
+        "In addition to the foliage and other parts of Populus species being consumed by animals, the starchy sap layer (underneath the outer bark) is edible to humans, both raw and cooked."
+      ],
+      "topicLink": {
+        "siteName": "Herbal & Uses",
+        "buttonLabel": "Full Uses & Ethnobotany article on Poplar",
+        "url": "https://uses.plantipedia.org/species/poplar",
+        "live": false,
+        "summary": "Cultural history, horticultural roles, documented traditional uses, and practical safety guidance for Poplar."
+      }
+    },
+    {
+      "id": "cultivation",
+      "heading": "Cultivation and care",
+      "paragraphs": [
+        "Many poplars are grown as ornamental trees, with numerous cultivars used. They have the advantage of growing to a very large size at a rapid pace. Almost all poplars take root readily from cuttings or where broken branches lie on the ground (they also often have remarkable suckering abilities, and can form huge colonies from a single original tree, such as the famous Pando forest made of thousands of Populus tremuloides clones).",
+        "Trees with fastigiate (erect, columnar) branching are particularly popular, and are widely grown across Europe and southwest Asia. However, like willows, poplars have very vigorous and invasive root systems stretching up to 40 metres (130 ft) from the trees; planting close to houses or ceramic water pipes may result in damaged foundations and cracked walls and pipes due to their search for moisture."
+      ],
+      "bullets": [
+        "A simple, reproducible, high-frequency micropropagation protocol in eastern cottonwood Populus deltoides has been reported by Yadav et al."
+      ],
+      "topicLink": {
+        "siteName": "Plantipedia Grow",
+        "buttonLabel": "Full Cultivation & Care guide for Poplar",
+        "url": "https://grow.plantipedia.org/species/poplar",
+        "live": false,
+        "summary": "Detailed watering cadence, soil recipes, fertilizer schedules, pruning calendars, and propagation methods for Poplar."
+      }
+    },
+    {
+      "id": "facts",
+      "heading": "Interesting facts",
+      "paragraphs": [],
+      "bullets": [
+        "Poplar was the most common wood used in Italy for panel paintings; the Mona Lisa and most famous early Italian Renaissance paintings are on poplar.",
+        "The wood is generally white, often with a slightly yellowish colour.",
+        "Some stringed instruments are made with one-piece poplar backs; violas made in this fashion are said to have a particularly resonant tone.",
+        "Logs from the poplar provide a growing medium for shiitake mushrooms.",
+        "Two notable poems in English lament the cutting down of poplars, William Cowper's \"The Poplar Field\" and Gerard Manley Hopkins' \"Binsey Poplars felled 1879\"."
+      ]
+    }
+  ],
+  "relatedSlugs": [
+    "plane-tree",
+    "scots-pine",
+    "acacia"
+  ]
+}

@@ -1,0 +1,126 @@
+{
+  "schemaVersion": "2.0",
+  "slug": "dendrobium-orchid",
+  "legacyId": 148,
+  "status": "published",
+  "inMyGarden": false,
+  "updatedAt": "2027-01-01",
+  "names": {
+    "common": "Dendrobium Orchid",
+    "scientific": "Dendrobium nobile",
+    "synonyms": [
+      "noble dendrobium"
+    ]
+  },
+  "classification": {
+    "Kingdom": "Plantae",
+    "Clade": "Monocots",
+    "Order": "Asparagales",
+    "Family": "Orchidaceae",
+    "Genus": "Dendrobium",
+    "Species": "Dendrobium nobile"
+  },
+  "category": "Flowering Plant",
+  "groups": [
+    "flowering-plants",
+    "indoor-climbers"
+  ],
+  "featured": false,
+  "summary": "Dendrobium nobile, also known as the noble dendrobium, is a member of the family Orchidaceae. It is one of the most widespread ornamental members of the orchid family.",
+  "theme": {
+    "accent": "#be123c",
+    "surface": "#fff1f3",
+    "ink": "#59081d"
+  },
+  "heroImage": "https://upload.wikimedia.org/wikipedia/commons/b/bb/Dendrobium_nobile_-_flower_view_01.jpg",
+  "images": [
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/DendrobiumMargaretThatcher-NationalOrchidGarden-Singapore-20041025.jpg/960px-DendrobiumMargaretThatcher-NationalOrchidGarden-Singapore-20041025.jpg",
+      "alt": "Dendrobium Orchid (Dendrobium nobile) — DendrobiumMargaretThatcher-NationalOrchidGarden-Singapore-20041025",
+      "caption": "DendrobiumMargaretThatcher-NationalOrchidGarden-Singapore-20041025"
+    },
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/3/3e/Dendrobium-Mini-Brown.jpg",
+      "alt": "Dendrobium Orchid (Dendrobium nobile) — Dendrobium-Mini-Brown",
+      "caption": "Dendrobium-Mini-Brown"
+    },
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/0/09/Dendrobium-kingianum.jpg",
+      "alt": "Dendrobium Orchid (Dendrobium nobile) — Dendrobium-kingianum",
+      "caption": "Dendrobium-kingianum"
+    },
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/a/ac/Dendrobium_03-_%281%29_1200.jpg",
+      "alt": "Dendrobium Orchid (Dendrobium nobile) — Dendrobium 03- (1) 1200",
+      "caption": "Dendrobium 03- (1) 1200"
+    }
+  ],
+  "quickFacts": {
+    "Family": "Orchidaceae",
+    "Plant type": "Flowering perennial or annual herb",
+    "Native range": "Southern China (",
+    "Genus": "Dendrobium",
+    "Scientific name": "Dendrobium nobile",
+    "Known aliases": "noble dendrobium"
+  },
+  "sections": [
+    {
+      "id": "introduction",
+      "heading": "Introduction",
+      "paragraphs": [
+        "Dendrobium nobile, also known as the noble dendrobium, is a member of the family Orchidaceae. It is one of the most widespread ornamental members of the orchid family. It is the state flower of the Indian state of Sikkim."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "description",
+      "heading": "Botanical description",
+      "paragraphs": [
+        "Dendrobium nobile is a sympodial orchid that forms pseudobulbs. When one stem ceases growing, new shoots arise from the base. This cycle continues, forming a clump of stems. Its inflorescence is erect, with blooms forming along the length of the flowering stem. It has strap-shaped, persistent leaves and blooms mostly in winter and spring, producing short, 2 to 4-flowered racemes. The flowers are fragrant, waxy, and highly variable in color, ranging from white to pink and purple. The many different cultivated varieties produce blooms of different sizes and colors."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "classification",
+      "heading": "Scientific classification",
+      "paragraphs": [
+        "Dendrobium Orchid (Dendrobium nobile) belongs to the family Orchidaceae in the order Asparagales. Its scientific classification is listed below."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "habitat",
+      "heading": "Habitat and distribution",
+      "paragraphs": [
+        "Dendrobium nobile is an epiphytic or lithophytic plant native to southern China (including Tibet), the Himalayas (India, Bangladesh, Assam, Nepal, Bhutan), and Indochina (Myanmar, Thailand, Laos, Vietnam). The species is also reportedly naturalized in Hawaii. Dendrobium nobile occurs in lowland and mountain forests, often on mossy limestone rocks."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Atlas",
+        "buttonLabel": "Full Habitat & Distribution guide for Dendrobium Orchid",
+        "url": "https://atlas.plantipedia.org/species/dendrobium-orchid",
+        "live": false,
+        "summary": "Native range maps, climate suitability zones, soil ecology, and global distribution history for Dendrobium Orchid."
+      }
+    },
+    {
+      "id": "cultivation",
+      "heading": "Cultivation and care",
+      "paragraphs": [
+        "It has become a popular cultivated decorative house plant, because it produces colourful blooms in winter and spring, at a time when little else is in flower. It is a tender plant that only survives winters in USDA hardiness zones 11 and above.",
+        "Examples of the species are grown in Kew Gardens Tropical Nursery in London and seeds are stored in the Millennium Seed Bank there."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Grow",
+        "buttonLabel": "Full Cultivation & Care guide for Dendrobium Orchid",
+        "url": "https://grow.plantipedia.org/species/dendrobium-orchid",
+        "live": false,
+        "summary": "Detailed watering cadence, soil recipes, fertilizer schedules, pruning calendars, and propagation methods for Dendrobium Orchid."
+      }
+    }
+  ],
+  "relatedSlugs": [
+    "crape-myrtle"
+  ]
+}

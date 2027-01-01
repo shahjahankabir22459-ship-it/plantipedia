@@ -1,0 +1,111 @@
+{
+  "schemaVersion": "2.0",
+  "slug": "broom",
+  "legacyId": 127,
+  "status": "published",
+  "inMyGarden": false,
+  "updatedAt": "2027-01-01",
+  "names": {
+    "common": "Broom",
+    "scientific": "Cytisus scoparius",
+    "synonyms": [
+      "Scotch broom",
+      "common broom"
+    ]
+  },
+  "classification": {
+    "Kingdom": "Plantae",
+    "Clade": "Eudicots",
+    "Order": "Fabales",
+    "Family": "Fabaceae",
+    "Genus": "Cytisus",
+    "Species": "Cytisus scoparius"
+  },
+  "category": "Flowering Shrub",
+  "groups": [
+    "flowering-plants",
+    "herbs-shrubs"
+  ],
+  "featured": false,
+  "summary": "A broom, also known as a broomstick, is a cleaning tool, consisting of usually stiff fibers (often made of materials such as plastic, glued hair, or corn husks) attached to, and roughly parallel to, a cylindrical handle, the broomstick.",
+  "theme": {
+    "accent": "#be123c",
+    "surface": "#fff1f3",
+    "ink": "#59081d"
+  },
+  "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Cytisus_scoparius_%2855025686647%29.jpg/960px-Cytisus_scoparius_%2855025686647%29.jpg",
+  "images": [
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Cytisus_scoparius_USGS.jpg/960px-Cytisus_scoparius_USGS.jpg",
+      "alt": "Broom (Cytisus scoparius) — Cytisus scoparius USGS",
+      "caption": "Cytisus scoparius USGS"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Cytisus_scoparius_by_Danny_S._-_001.JPG/960px-Cytisus_scoparius_by_Danny_S._-_001.JPG",
+      "alt": "Broom (Cytisus scoparius) — Cytisus scoparius by Danny S. - 001",
+      "caption": "Cytisus scoparius by Danny S. - 001"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/A_broom_made_of_twigs_from_Rwanda.jpg/960px-A_broom_made_of_twigs_from_Rwanda.jpg",
+      "alt": "Broom (Cytisus scoparius) — A broom made of twigs from Rwanda",
+      "caption": "A broom made of twigs from Rwanda"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Banaue_Philippines_Handmade-brooms-01.jpg/960px-Banaue_Philippines_Handmade-brooms-01.jpg",
+      "alt": "Broom (Cytisus scoparius) — Banaue Philippines Handmade-brooms-01",
+      "caption": "Banaue Philippines Handmade-brooms-01"
+    }
+  ],
+  "quickFacts": {
+    "Family": "Fabaceae",
+    "Plant type": "Flowering shrub",
+    "Genus": "Cytisus",
+    "Scientific name": "Cytisus scoparius",
+    "Known aliases": "Scotch broom, common broom"
+  },
+  "sections": [
+    {
+      "id": "introduction",
+      "heading": "Introduction",
+      "paragraphs": [
+        "A broom, also known as a broomstick, is a cleaning tool, consisting of usually stiff fibers (often made of materials such as plastic, glued hair, or corn husks) attached to, and roughly parallel to, a cylindrical handle, the broomstick. It is thus a variety of brush with a long handle. It is commonly used in combination with a dustpan.",
+        "A distinction is made between a \"hard broom\" and a \"soft broom\" and a spectrum in between. Soft brooms are used in some cultures chiefly for sweeping walls of cobwebs, like a \"feather duster\", while hard brooms are for rougher tasks like sweeping dirt off sidewalks or concrete floors, or even smoothing and texturing wet concrete. The majority of brooms are somewhere in between, suitable for sweeping the floors of homes and businesses, soft enough to be flexible and to move even light dust, but stiff enough to achieve a firm sweeping action.",
+        "The broom is also a symbolic object associated with witchcraft and ceremonial magic."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "description",
+      "heading": "Botanical description",
+      "paragraphs": [
+        "A distinction is made between a \"hard broom\" and a \"soft broom\" and a spectrum in between. Soft brooms are used in some cultures chiefly for sweeping walls of cobwebs, like a \"feather duster\", while hard brooms are for rougher tasks like sweeping dirt off sidewalks or concrete floors, or even smoothing and texturing wet concrete. The majority of brooms are somewhere in between, suitable for sweeping the floors of homes and businesses, soft enough to be flexible and to move even light dust, but stiff enough to achieve a firm sweeping action."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "classification",
+      "heading": "Scientific classification",
+      "paragraphs": [
+        "Broom (Cytisus scoparius) belongs to the family Fabaceae in the order Fabales. Its scientific classification is listed below."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "facts",
+      "heading": "Interesting facts",
+      "paragraphs": [],
+      "bullets": [
+        "The word broom derives from types of shrubs referred to as brooms.",
+        "Common broom typically refers to whatever shrub is most commonly used to make the bristles for a broomstick in a given region.",
+        "The song Buy Broom Buzzems (by William Purvis, 1752–1832) still refers to the \"broom besom\" as one type of besom (i.e. \"a besom made from broom\").",
+        "Flat brooms, made of broom corn, were invented by Shakers in the 19th century with the invention of the broom vice.",
+        "A smaller whisk broom or brush is sometimes called a duster."
+      ]
+    }
+  ],
+  "relatedSlugs": [
+    "gazania",
+    "goldenrod",
+    "hollyhock"
+  ]
+}

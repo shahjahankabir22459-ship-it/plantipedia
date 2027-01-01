@@ -1,0 +1,119 @@
+{
+  "schemaVersion": "2.0",
+  "slug": "string-of-bananas",
+  "legacyId": 456,
+  "status": "published",
+  "inMyGarden": false,
+  "updatedAt": "2027-01-01",
+  "names": {
+    "common": "String of Bananas",
+    "scientific": "Curio radicans",
+    "synonyms": [
+      "fishhooks senecio"
+    ]
+  },
+  "classification": {
+    "Kingdom": "Plantae",
+    "Clade": "Eudicots",
+    "Order": "Asterales",
+    "Family": "Asteraceae",
+    "Genus": "Curio",
+    "Species": "Curio radicans"
+  },
+  "category": "Succulent Plant",
+  "groups": [
+    "succulents-cacti",
+    "indoor-climbers"
+  ],
+  "featured": false,
+  "summary": "Curio radicans, syn. Senecio radicans, is a succulent plant native to Southern Africa. A member of the family Asteraceae, the asters, this species is closely related to the common string of pearls and Curio hallianus.",
+  "theme": {
+    "accent": "#b45309",
+    "surface": "#fdf4eb",
+    "ink": "#572804"
+  },
+  "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Curio_radicans_1DS-II_5329.jpg/960px-Curio_radicans_1DS-II_5329.jpg",
+  "images": [
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/String_of_Bananas.JPG/960px-String_of_Bananas.JPG",
+      "alt": "String of Bananas (Curio radicans) — String of Bananas",
+      "caption": "String of Bananas"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Senecio_radicans_in_CapeTown_rockery_1.jpg/960px-Senecio_radicans_in_CapeTown_rockery_1.jpg",
+      "alt": "String of Bananas (Curio radicans) — Senecio radicans in Cape Town rockery",
+      "caption": "Senecio radicans in Cape Town rockery"
+    }
+  ],
+  "quickFacts": {
+    "Family": "Asteraceae",
+    "Plant type": "Succulent plant",
+    "Native range": "South Africa, Namibia",
+    "Genus": "Curio",
+    "Scientific name": "Curio radicans",
+    "Known aliases": "fishhooks senecio"
+  },
+  "sections": [
+    {
+      "id": "introduction",
+      "heading": "Introduction",
+      "paragraphs": [
+        "Curio radicans, syn. Senecio radicans, is a succulent plant native to Southern Africa. A member of the family Asteraceae, the asters, this species is closely related to the common string of pearls and Curio hallianus. It has multiple tendrils of glossy, banana-shaped leaves. It is commonly known as string of bananas or fishhook senecio."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "description",
+      "heading": "Botanical description",
+      "paragraphs": [
+        "Curio radicans has a prostrate growth habit with mat-forming stems 15–30 cm long. The succulent leaves are arranged alternately on the stem. They are 2-3cm long, with 2 translucent lines on either side, and their shape is a tapering curved cylinder which resembles a banana.",
+        "Like other species in the genus Curio, the inflorescences are pseudanthia, clusters of many small flowers on a common receptacle. The pseudanthia are small, cinnamon-scented, and white or off-white. They are usually produced in the late winter or early spring, but may sometimes be produced multiple times through the year."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "classification",
+      "heading": "Scientific classification",
+      "paragraphs": [
+        "String of Bananas (Curio radicans) belongs to the family Asteraceae in the order Asterales. Its scientific classification is listed below."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "habitat",
+      "heading": "Habitat and distribution",
+      "paragraphs": [
+        "Curio radicans is native to South Africa, Namibia, and Lesotho.",
+        "In the arid desert areas of South Africa, including the Karroid central region, the dominant vegetation consists of xerophytic dwarf shrubs and succulents, including many members of the tribe Senecioneae. In these areas of very low moisture, the grasslands typical of other areas of Africa give way to areas in which grass is subdominant to these drought-tolerant plants, which are frequently spaced far apart with wide expanses of sandy or rocky stretches in between.",
+        "C. radicans is frost-tender and cannot withstand freezing temperatures (below 0 °C (32 °F)), restricting it to areas where the annual temperatures do not drop below this point."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Atlas",
+        "buttonLabel": "Full Habitat & Distribution guide for String of Bananas",
+        "url": "https://atlas.plantipedia.org/species/string-of-bananas",
+        "live": false,
+        "summary": "Native range maps, climate suitability zones, soil ecology, and global distribution history for String of Bananas."
+      }
+    },
+    {
+      "id": "cultivation",
+      "heading": "Cultivation and care",
+      "paragraphs": [
+        "Like most members of the Curio genus, C. radicans is relatively hardy and easy to grow, making it a popular ornamental plant. It may be grown as a groundcover in warm climates, or as a houseplant in pots and hanging baskets.",
+        "This species is grown more for the color, shape, or texture of its foliage than for its blooms, which are small, white, and not very showy."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Grow",
+        "buttonLabel": "Full Cultivation & Care guide for String of Bananas",
+        "url": "https://grow.plantipedia.org/species/string-of-bananas",
+        "live": false,
+        "summary": "Detailed watering cadence, soil recipes, fertilizer schedules, pruning calendars, and propagation methods for String of Bananas."
+      }
+    }
+  ],
+  "relatedSlugs": [
+    "aeonium"
+  ]
+}

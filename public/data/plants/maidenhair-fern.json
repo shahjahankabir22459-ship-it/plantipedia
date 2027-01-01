@@ -1,0 +1,111 @@
+{
+  "schemaVersion": "2.0",
+  "slug": "maidenhair-fern",
+  "legacyId": 483,
+  "status": "published",
+  "inMyGarden": false,
+  "updatedAt": "2027-01-01",
+  "names": {
+    "common": "Maidenhair Fern",
+    "scientific": "Adiantum raddianum",
+    "synonyms": [
+      "delta maidenhair"
+    ]
+  },
+  "classification": {
+    "Kingdom": "Plantae",
+    "Clade": "Ferns (Monilophytes)",
+    "Order": "Polypodiales",
+    "Family": "Pteridaceae",
+    "Genus": "Adiantum",
+    "Species": "Adiantum raddianum"
+  },
+  "category": "Indoor Plant",
+  "groups": [
+    "indoor-climbers"
+  ],
+  "featured": false,
+  "summary": "Adiantum, the maidenhair fern (not to be confused with the similar-looking maidenhair spleenwort fern), is a genus of about 250 species of ferns in the subfamily Vittarioideae of the family Pteridaceae, though some researchers place it in its own family, Adiantaceae.",
+  "theme": {
+    "accent": "#0f766e",
+    "surface": "#effaf8",
+    "ink": "#073c38"
+  },
+  "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Adiantum_fragrans_%28aka%29.jpg/960px-Adiantum_fragrans_%28aka%29.jpg",
+  "images": [
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Starr_030807-0142_Adiantum_raddianum.jpg/960px-Starr_030807-0142_Adiantum_raddianum.jpg",
+      "alt": "Maidenhair Fern (Adiantum raddianum) — Adiantum raddianum",
+      "caption": "Adiantum raddianum"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Starr_030807-0143_Adiantum_raddianum.jpg/960px-Starr_030807-0143_Adiantum_raddianum.jpg",
+      "alt": "Maidenhair Fern (Adiantum raddianum) — Adiantum raddianum",
+      "caption": "Adiantum raddianum"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Starr_041229-2751_Adiantum_raddianum.jpg/960px-Starr_041229-2751_Adiantum_raddianum.jpg",
+      "alt": "Maidenhair Fern (Adiantum raddianum) — Adiantum raddianum",
+      "caption": "Adiantum raddianum"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Adiantum_cunninghamii.jpg/960px-Adiantum_cunninghamii.jpg",
+      "alt": "Maidenhair Fern (Adiantum raddianum) — Adiantum cunninghamii",
+      "caption": "Adiantum cunninghamii"
+    }
+  ],
+  "quickFacts": {
+    "Family": "Pteridaceae",
+    "Plant type": "Ornamental foliage plant",
+    "Genus": "Adiantum",
+    "Scientific name": "Adiantum raddianum",
+    "Known aliases": "delta maidenhair"
+  },
+  "sections": [
+    {
+      "id": "introduction",
+      "heading": "Introduction",
+      "paragraphs": [
+        "Adiantum, the maidenhair fern (not to be confused with the similar-looking maidenhair spleenwort fern), is a genus of about 250 species of ferns in the subfamily Vittarioideae of the family Pteridaceae, though some researchers place it in its own family, Adiantaceae. The genus name comes from Greek, meaning \"unwetted\", referring to the fronds' ability to shed water without becoming wet."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "description",
+      "heading": "Botanical description",
+      "paragraphs": [
+        "They are distinctive in appearance, with dark, often black stipes and rachises, and bright green, often delicately cut leaf tissue. The sori are borne submarginally, and are covered by reflexed flaps of leaf tissue which resemble indusia. Dimorphism between sterile and fertile fronds is generally subtle.",
+        "They generally prefer humus-rich, moist, well-drained sites, ranging from bottomland soils to vertical rock walls. Many species are especially known for growing on rock walls around waterfalls and water seepage areas.",
+        "The highest species diversity is in the Andes. Fairly high diversity also occurs in eastern Asia, with nearly 40 species in China.",
+        "Species native to North America include A. pedatum (five-fingered fern) and the closely related A. aleuticum, which are distinctive in having a bifurcating frond that radiates pinnae on one side only. The cosmopolitan A. capillus-veneris (Venus-hair fern) has a native distribution that extends into the eastern continent. A. jordanii (California Maidenhair) is native to the west coast."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "classification",
+      "heading": "Scientific classification",
+      "paragraphs": [
+        "Maidenhair Fern (Adiantum raddianum) belongs to the family Pteridaceae in the order Polypodiales. Its scientific classification is listed below."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "cultivation",
+      "heading": "Cultivation and care",
+      "paragraphs": [
+        "Many species are grown in the horticultural trade. There are a number of tropical species, including A. raddianum and A. peruvianum. Both A. pedatum and A. aleuticum are hardy to zone 3, and are by far the most cold-hardy members of the genus. A. venustum is also cold-hardy to zone 5. A. capillus-veneris is hardy to zone 7. Hybrids, such as Adiantum × mairisii, are also popular."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Grow",
+        "buttonLabel": "Full Cultivation & Care guide for Maidenhair Fern",
+        "url": "https://grow.plantipedia.org/species/maidenhair-fern",
+        "live": false,
+        "summary": "Detailed watering cadence, soil recipes, fertilizer schedules, pruning calendars, and propagation methods for Maidenhair Fern."
+      }
+    }
+  ],
+  "relatedSlugs": [
+    "satin-pothos"
+  ]
+}

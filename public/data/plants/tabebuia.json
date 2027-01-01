@@ -1,0 +1,165 @@
+{
+  "schemaVersion": "2.0",
+  "slug": "tabebuia",
+  "legacyId": 209,
+  "status": "published",
+  "inMyGarden": false,
+  "updatedAt": "2027-01-01",
+  "names": {
+    "common": "Tabebuia",
+    "scientific": "Handroanthus impetiginosus",
+    "synonyms": [
+      "pink trumpet tree",
+      "ipe roxo"
+    ]
+  },
+  "classification": {
+    "Kingdom": "Plantae",
+    "Clade": "Eudicots",
+    "Order": "Lamiales",
+    "Family": "Bignoniaceae",
+    "Genus": "Handroanthus",
+    "Species": "Handroanthus impetiginosus"
+  },
+  "category": "Flowering Tree",
+  "groups": [
+    "flowering-plants",
+    "trees-palms"
+  ],
+  "featured": false,
+  "summary": "Tabebuia is a genus of flowering plants in the family Bignoniaceae. Tabebuia consists almost entirely of trees, but a few are often large shrubs.",
+  "theme": {
+    "accent": "#be123c",
+    "surface": "#fff1f3",
+    "ink": "#59081d"
+  },
+  "heroImage": "https://upload.wikimedia.org/wikipedia/commons/4/4c/Handroanthus_impetiginosus_in_Hyderabad%2C_AP_W_IMG_2608.jpg",
+  "images": [
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/f/f1/Handroanthus_impetiginosus_in_Hyderabad%2C_AP_W_IMG_2609.jpg",
+      "alt": "Tabebuia (Handroanthus impetiginosus) — Handroanthus impetiginosus in Hyderabad, AP W",
+      "caption": "Handroanthus impetiginosus in Hyderabad, AP W"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Tabebuia_impetiginosa.jpg/960px-Tabebuia_impetiginosa.jpg",
+      "alt": "Tabebuia (Handroanthus impetiginosus) — Tabebuia impetiginosa",
+      "caption": "Tabebuia impetiginosa"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Tabebuia_impetiginosa_flower.jpg/960px-Tabebuia_impetiginosa_flower.jpg",
+      "alt": "Tabebuia (Handroanthus impetiginosus) — Tabebuia impetiginosa flower",
+      "caption": "Tabebuia impetiginosa flower"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Tabebuia_impetiginosa_inflorescencia.jpeg/960px-Tabebuia_impetiginosa_inflorescencia.jpeg",
+      "alt": "Tabebuia (Handroanthus impetiginosus) — Tabebuia impetiginosa inflorescencia",
+      "caption": "Tabebuia impetiginosa inflorescencia"
+    }
+  ],
+  "quickFacts": {
+    "Family": "Bignoniaceae",
+    "Plant type": "Flowering tree",
+    "Native range": "American tropics and subtropics from Mexico and the Caribbean",
+    "Genus": "Handroanthus",
+    "Scientific name": "Handroanthus impetiginosus",
+    "Known aliases": "pink trumpet tree, ipe roxo"
+  },
+  "sections": [
+    {
+      "id": "introduction",
+      "heading": "Introduction",
+      "paragraphs": [
+        "Tabebuia is a genus of flowering plants in the family Bignoniaceae. Tabebuia consists almost entirely of trees, but a few are often large shrubs. A few species produce timber, but the genus is mostly known for those that are cultivated as flowering trees."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "description",
+      "heading": "Botanical description",
+      "paragraphs": [
+        "The description below is excerpted from Grose and Olmstead (2007).",
+        "Trees or shrubs. Evergreen or dry season deciduous.",
+        "Wood lacking lapachol; not especially dense or hard. Heartwood light brown to reddish brown, not distinct from sapwood.",
+        "Leaves sometimes simple; usually palmately 3 to 7(9)-foliate; with stalked or sessile lepidote scales."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "classification",
+      "heading": "Scientific classification",
+      "paragraphs": [
+        "Tabebuia (Handroanthus impetiginosus) belongs to the family Bignoniaceae in the order Lamiales. Its scientific classification is listed below.",
+        "In 1992, a revision of Tabebuia described 99 species and one hybrid. Phylogenetic studies of DNA sequences later showed that Tabebuia, as then circumscribed, was polyphyletic. In 2007, it was divided into three separate genera. Primavera (Roseodendron donnell-smithii) and a related species with no unique common name (Roseodendron chryseum) were transferred to Roseodendron. Those species known as ipê and pau d'arco (in Portuguese) or poui were transferred to Handroanthus. Sixty-seven species remained in Tabebuia. The former genus and polyphyletic group of 99 species described by Gentry in 1992 is now usually referred to as \"Tabebuia sensu lato\"."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "habitat",
+      "heading": "Habitat and distribution",
+      "paragraphs": [
+        "Tabebuia is native to the American tropics and subtropics from Mexico and the Caribbean to Argentina. Most of the species known are from the islands of Cuba and Hispaniola. It is commonly cultivated and often naturalized or adventive beyond its natural range. It easily escapes cultivation because of its numerous, air-borne seeds."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Atlas",
+        "buttonLabel": "Full Habitat & Distribution guide for Tabebuia",
+        "url": "https://atlas.plantipedia.org/species/tabebuia",
+        "live": false,
+        "summary": "Native range maps, climate suitability zones, soil ecology, and global distribution history for Tabebuia."
+      }
+    },
+    {
+      "id": "ecology",
+      "heading": "Ecology and reproduction",
+      "paragraphs": [
+        "The nectar of Tabebuia flowers is an important food source for several species of bees and hummingbirds."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Origins",
+        "buttonLabel": "Explore Evolution & Ecology of Tabebuia",
+        "url": "https://shahjahankabir22459-ship-it.github.io/plantipedia-origin/",
+        "live": true,
+        "summary": "Pollination relationships, ecological niches, and the deep evolutionary story connecting Tabebuia to early plant lineages."
+      }
+    },
+    {
+      "id": "uses",
+      "heading": "Uses and importance",
+      "paragraphs": [
+        "The wood of Tabebuia is light to medium in weight. Tabebuia rosea (including T. pentaphylla) is an important timber tree of tropical America. Tabebuia heterophylla and Tabebuia angustata are the most important timber trees of some of the Caribbean islands. Their wood is of medium weight and is exceptionally durable in contact with salt water.",
+        "The swamp species of Tabebuia have wood that is unusually light in weight. The most prominent example of these is Tabebuia cassinoides. Its roots produce a soft and spongy wood that is used for floats, razor strops, and the inner soles of shoes."
+      ],
+      "bullets": [
+        "In spite of its use for lumber, Tabebuia is best known as an ornamental flowering tree.",
+        "Tabebuia aurea, Tabebuia rosea, Tabebuia pallida, Tabebuia berteroi, and Tabebuia heterophylla are cultivated throughout the tropics for their showy flowers.",
+        "Tabebuia dubia, Tabebuia haemantha, Tabebuia obtusifolia, Tabebuia nodosa, and Tabebuia roseo-alba are also known in cultivation and are sometimes locally abundant.",
+        "Some species of Tabebuia have been grown as honey plants by beekeepers."
+      ],
+      "topicLink": {
+        "siteName": "Herbal & Uses",
+        "buttonLabel": "Full Uses & Ethnobotany article on Tabebuia",
+        "url": "https://uses.plantipedia.org/species/tabebuia",
+        "live": false,
+        "summary": "Cultural history, horticultural roles, documented traditional uses, and practical safety guidance for Tabebuia."
+      }
+    },
+    {
+      "id": "facts",
+      "heading": "Interesting facts",
+      "paragraphs": [],
+      "bullets": [
+        "The genus name is derived from the Tupi words for \"ant\" and \"wood\", referring to the fact that many Tabebuia species have twigs with soft pith which forms hollows within which ants live, defending the trees from other herbivores.",
+        "The ants are attracted to the plants by special extra-floral nectar glands on at the apex of the petioles.",
+        "The common name \"roble\" is sometimes found in English.",
+        "Tabebuias have been called \"trumpet trees\", but this name is usually applied to other trees and has become a source of confusion and misidentification.",
+        "Tabebuia rosea is the national tree of El Salvador and the state tree of Cojedes, Venezuela."
+      ]
+    }
+  ],
+  "relatedSlugs": [
+    "angel-trumpet",
+    "balloon-flower",
+    "bleeding-heart"
+  ]
+}

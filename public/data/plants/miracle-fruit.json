@@ -1,0 +1,134 @@
+{
+  "schemaVersion": "2.0",
+  "slug": "miracle-fruit",
+  "legacyId": 256,
+  "status": "published",
+  "inMyGarden": false,
+  "updatedAt": "2027-01-01",
+  "names": {
+    "common": "Miracle Fruit",
+    "scientific": "Synsepalum dulcificum",
+    "synonyms": [
+      "miracle berry"
+    ]
+  },
+  "classification": {
+    "Kingdom": "Plantae",
+    "Clade": "Eudicots",
+    "Order": "Ericales",
+    "Family": "Sapotaceae",
+    "Genus": "Synsepalum",
+    "Species": "Synsepalum dulcificum"
+  },
+  "category": "Fruit Shrub",
+  "groups": [
+    "fruit-plants",
+    "herbs-shrubs"
+  ],
+  "featured": false,
+  "summary": "Synsepalum dulcificum is a plant in the Sapotaceae family, native to tropical Africa. It is known for its berry that, when eaten, causes sour foods (such as lemons and limes) subsequently consumed to taste sweet.",
+  "theme": {
+    "accent": "#c26b0c",
+    "surface": "#fef5e8",
+    "ink": "#5c2f05"
+  },
+  "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/MiracleBerry.jpg/960px-MiracleBerry.jpg",
+  "images": [
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Starr_980529-4175_Synsepalum_dulcificum.jpg/960px-Starr_980529-4175_Synsepalum_dulcificum.jpg",
+      "alt": "Miracle Fruit (Synsepalum dulcificum) — Synsepalum dulcificum",
+      "caption": "Synsepalum dulcificum"
+    }
+  ],
+  "quickFacts": {
+    "Family": "Sapotaceae",
+    "Plant type": "Fruit-bearing shrub",
+    "Native range": "Tropical Africa",
+    "Genus": "Synsepalum",
+    "Scientific name": "Synsepalum dulcificum",
+    "Known aliases": "miracle berry"
+  },
+  "sections": [
+    {
+      "id": "introduction",
+      "heading": "Introduction",
+      "paragraphs": [
+        "Synsepalum dulcificum is a plant in the Sapotaceae family, native to tropical Africa. It is known for its berry that, when eaten, causes sour foods (such as lemons and limes) subsequently consumed to taste sweet. Common names for this species and its berry include miracle fruit, miracle berry, miraculous berry, sweet berry, and in West Africa, where the species originates, àgbáyun (in Yoruba), taami, asaa, and ledidi.",
+        "The berry itself has a low sugar content and a mildly sweet tang. It contains a glycoprotein molecule, with some trailing carbohydrate chains, called miraculin. When the fleshy part of the fruit is eaten, this molecule binds to the tongue's taste buds, causing sour foods to taste sweet. At neutral pH, miraculin binds and blocks the receptors, but at low pH (resulting from ingestion of sour foods) miraculin binds proteins and becomes able to activate the sweet receptors, resulting in the perception of sweet taste. This effect lasts until the protein is washed away by saliva (up to about 30 minutes).",
+        "The names miracle fruit and miracle berry are shared by Gymnema sylvestre and Thaumatococcus daniellii, which are two other species used to alter the perceived sweetness of foods."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "description",
+      "heading": "Botanical description",
+      "paragraphs": [
+        "S. dulcifium is a shrub that grows 1.8–4.5 m (5.9–14.8 ft) in height and has dense foliage. Its leaves are 5–10 cm (2.0–3.9 in) long, 2.0–3.7 cm (0.79–1.46 in) wide, and glabrous below. They are clustered at the ends of the branchlets. The flowers are white. It carries red, 2 cm (0.79 in) long fruits. Each fruit contains one seed about the size of a coffee bean."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "classification",
+      "heading": "Scientific classification",
+      "paragraphs": [
+        "Miracle Fruit (Synsepalum dulcificum) belongs to the family Sapotaceae in the order Ericales. Its scientific classification is listed below."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "uses",
+      "heading": "Uses and importance",
+      "paragraphs": [
+        "In tropical West Africa, where this species originates, the fruit pulp is used to sweeten palm wine. Historically, it was also used to improve the flavor of soured cornbread, but has been used as a sweetener and flavoring agent for diverse beverages and foods, such as beer, cocktails, vinegar, and pickles.",
+        "Since 2011, the United States FDA has imposed a ban on importing Synsepalum dulcificum (specifying 'miraculin') from its origin in Taiwan, declaring it as an \"illegal undeclared sweetener\". However the ban does not apply when it is imported from other countries."
+      ],
+      "bullets": [
+        "In 2021, the company Baïa Food Co. in Spain was granted permission to put Dried Miracle Berry on the market in the EU."
+      ],
+      "topicLink": {
+        "siteName": "Herbal & Uses",
+        "buttonLabel": "Full Uses & Ethnobotany article on Miracle Fruit",
+        "url": "https://uses.plantipedia.org/species/miracle-fruit",
+        "live": false,
+        "summary": "Cultural history, horticultural roles, documented traditional uses, and practical safety guidance for Miracle Fruit."
+      }
+    },
+    {
+      "id": "cultivation",
+      "heading": "Cultivation and care",
+      "paragraphs": [
+        "The plant grows best in soils with a pH as low as 4.5 to 5.8, in an environment free from frost and in partial shade with high humidity. It is tolerant of drought, full sunshine, and slopes.",
+        "The seeds need 14 to 21 days to germinate. A spacing of 4 m (13 ft) between plants is suggested."
+      ],
+      "bullets": [
+        "The plants first bear fruit after growing about 3–4 years, and produce two crops per year, after the end of the rainy season.",
+        "This evergreen plant produces small, red berries, while white flowers are produced for many months of the year.",
+        "In Africa, leaves are attacked by lepidopterous larvae, and fruits are infested with larvae of fruit flies.",
+        "The fungus Rigidoporus microporus has been found on this plant.",
+        "Transgenic tomato plants have been developed in research projects that produce miraculin."
+      ],
+      "topicLink": {
+        "siteName": "Plantipedia Grow",
+        "buttonLabel": "Full Cultivation & Care guide for Miracle Fruit",
+        "url": "https://grow.plantipedia.org/species/miracle-fruit",
+        "live": false,
+        "summary": "Detailed watering cadence, soil recipes, fertilizer schedules, pruning calendars, and propagation methods for Miracle Fruit."
+      }
+    },
+    {
+      "id": "facts",
+      "heading": "Interesting facts",
+      "paragraphs": [],
+      "bullets": [
+        "The berry has been used in West Africa for a long time.",
+        "It is a part of the diet of the Yoruba people.",
+        "Others have used the fruit since at least the 18th century, when a European explorer, the Chevalier des Marchais, provided an account of its use.",
+        "Des Marchais, who was searching West Africa for many different fruits in a 1725 excursion, noticed that local people picked the berry from shrubs and chewed it before meals.",
+        "For a time in the 1970s, US dieters could purchase a pill form of miraculin."
+      ]
+    }
+  ],
+  "relatedSlugs": [
+    "raspberry"
+  ]
+}

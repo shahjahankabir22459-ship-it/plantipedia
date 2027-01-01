@@ -1,0 +1,165 @@
+{
+  "schemaVersion": "2.0",
+  "slug": "elephant-ear",
+  "legacyId": 476,
+  "status": "published",
+  "inMyGarden": false,
+  "updatedAt": "2027-01-01",
+  "names": {
+    "common": "Elephant Ear",
+    "scientific": "Colocasia esculenta",
+    "synonyms": [
+      "taro",
+      "kochu"
+    ]
+  },
+  "classification": {
+    "Kingdom": "Plantae",
+    "Clade": "Monocots",
+    "Order": "Alismatales",
+    "Family": "Araceae",
+    "Genus": "Colocasia",
+    "Species": "Colocasia esculenta"
+  },
+  "category": "Indoor Plant",
+  "groups": [
+    "indoor-climbers",
+    "herbs-shrubs"
+  ],
+  "featured": false,
+  "summary": "Taro (Colocasia esculenta), also known as dasheen, is a root vegetable. It is the most widely cultivated species of several plants in the family Araceae that are used as vegetables for their corms, leaves, stems and petioles.",
+  "theme": {
+    "accent": "#0f766e",
+    "surface": "#effaf8",
+    "ink": "#073c38"
+  },
+  "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/2006-10-22Colocasia01.jpg/960px-2006-10-22Colocasia01.jpg",
+  "images": [
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Colocasia_esculenta_-_amantedarmanin_-_32648831.jpeg/960px-Colocasia_esculenta_-_amantedarmanin_-_32648831.jpeg",
+      "alt": "Elephant Ear (Colocasia esculenta) — Colocasia esculenta - amantedarmanin -",
+      "caption": "Colocasia esculenta - amantedarmanin -"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Elephant_Ear_Flower_One.jpg/960px-Elephant_Ear_Flower_One.jpg",
+      "alt": "Elephant Ear (Colocasia esculenta) — Elephant Ear Flower One",
+      "caption": "Elephant Ear Flower One"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/A_variety_of_taro_plant_at_Mount_Isarog_National_Park.jpg/960px-A_variety_of_taro_plant_at_Mount_Isarog_National_Park.jpg",
+      "alt": "Elephant Ear (Colocasia esculenta) — A variety of taro plant at Mount Isarog National Park",
+      "caption": "A variety of taro plant at Mount Isarog National Park"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Arbi_Gosht.jpg/960px-Arbi_Gosht.jpg",
+      "alt": "Elephant Ear (Colocasia esculenta) — Arbi Gosht",
+      "caption": "Arbi Gosht"
+    }
+  ],
+  "quickFacts": {
+    "Family": "Araceae",
+    "Plant type": "Ornamental foliage plant",
+    "Native range": "Southern India and Southeast Asia",
+    "Genus": "Colocasia",
+    "Scientific name": "Colocasia esculenta",
+    "Known aliases": "taro, kochu"
+  },
+  "sections": [
+    {
+      "id": "introduction",
+      "heading": "Introduction",
+      "paragraphs": [
+        "Taro (Colocasia esculenta), also known as dasheen, is a root vegetable. It is the most widely cultivated species of several plants in the family Araceae that are used as vegetables for their corms, leaves, stems and petioles. Taro corms are a food staple in African, Caribbean, Oceanian, East Asian, Southeast Asian and South Asian cultures (similar to yams)."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "description",
+      "heading": "Botanical description",
+      "paragraphs": [
+        "Colocasia esculenta is a perennial, tropical plant primarily grown as a root vegetable for its edible, starchy corm. The plant has rhizomes of different shapes and sizes. Leaves are up to 40 by 25 centimetres (15+1⁄2 by 10 inches) and sprout from the rhizome. They are dark green above and light green beneath. They are triangular-ovate, sub-rounded and mucronate at the apex, with the tip of the basal lobes rounded or sub-rounded."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "classification",
+      "heading": "Scientific classification",
+      "paragraphs": [
+        "Elephant Ear (Colocasia esculenta) belongs to the family Araceae in the order Alismatales. Its scientific classification is listed below.",
+        "The 18th-century Swedish biologist Carl Linnaeus originally described two species, Colocasia esculenta and Colocasia antiquorum, but many later botanists consider them both to be members of a single, very variable species, the correct name for which is Colocasia esculenta."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "habitat",
+      "heading": "Habitat and distribution",
+      "paragraphs": [
+        "Colocasia esculenta is thought to be native to Southern India and Southeast Asia, but is widely naturalised. Colocasia is thought to have originated in the Indomalayan realm, perhaps in East India, Nepal, and Bangladesh. It spread by cultivation eastward into Southeast Asia, East Asia and the Pacific Islands; westward to Egypt and the eastern Mediterranean Basin; and then southward and westward from there into East Africa and West Africa, where it spread to the Caribbean and Americas.",
+        "Taro was probably first native to the lowland wetlands of Malaysia, where it is called talas. In modern times it is also called keladi Cina (literally Chinese yam).",
+        "In Australia, C. esculenta var. aquatilis is thought to be native to the Kimberley region of Western Australia; the common variety esculenta is now naturalised and considered an invasive weed in Western Australia, the Northern Territory, Queensland and New South Wales.",
+        "In Europe, C. esculenta is cultivated in Cyprus and it's called Colocasi, (Κολοκάσι in Greek) and it is certified as a PDO product. It is also found in the Greek island of Ikaria and cited as a vital source of food for the island during World War II."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Atlas",
+        "buttonLabel": "Full Habitat & Distribution guide for Elephant Ear",
+        "url": "https://atlas.plantipedia.org/species/elephant-ear",
+        "live": false,
+        "summary": "Native range maps, climate suitability zones, soil ecology, and global distribution history for Elephant Ear."
+      }
+    },
+    {
+      "id": "uses",
+      "heading": "Uses and importance",
+      "paragraphs": [
+        "In 2022, world production of taro was 18 million tonnes, led by Nigeria with 46% of the total (table).",
+        "Taro has the fifth largest production among root and tuber crops worldwide. The average yield of taro is around 7 tons per hectare."
+      ],
+      "bullets": [
+        "Taro can be grown in paddy fields where water is abundant or in upland situations where water is supplied by rainfall or supplemental irrigation.",
+        "Taro is one of the few crops (along with rice and lotus) that can be grown under flooded conditions.",
+        "Flooded cultivation has some advantages over dry-land cultivation: higher yields (about double), out-of-season production (which may result in higher prices), and weed control (which flooding facilitates).",
+        "Manmade floodplains particular to taro cultivation are commonly found throughout tropical Polynesian societies called repo.",
+        "Like most root crops, taro and eddoes do well in deep, moist or even swampy soils where the annual rainfall exceeds 2,500 mm (100 in)."
+      ],
+      "topicLink": {
+        "siteName": "Herbal & Uses",
+        "buttonLabel": "Full Uses & Ethnobotany article on Elephant Ear",
+        "url": "https://uses.plantipedia.org/species/elephant-ear",
+        "live": false,
+        "summary": "Cultural history, horticultural roles, documented traditional uses, and practical safety guidance for Elephant Ear."
+      }
+    },
+    {
+      "id": "cultivation",
+      "heading": "Cultivation and care",
+      "paragraphs": [
+        "In the early 1970s, one of the earliest taro breeding programs was initiated in the Solomon Islands to create cultivars that were resistant to taro leaf blight. After taro leaf blight was introduced to Samoa in 1993, another breeding program was initiated. In this program Asian varieties that were resistant to TLB were used. The breeding program helped restore the taro export industry in Samoa.",
+        "Corm yield and corm quality appear to be negatively correlated. In order to produce the uniform fresh healthy corms that the market desires, early maturing cultivars with a growth period of 5 to 7 months can be used."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Grow",
+        "buttonLabel": "Full Cultivation & Care guide for Elephant Ear",
+        "url": "https://grow.plantipedia.org/species/elephant-ear",
+        "live": false,
+        "summary": "Detailed watering cadence, soil recipes, fertilizer schedules, pruning calendars, and propagation methods for Elephant Ear."
+      }
+    },
+    {
+      "id": "facts",
+      "heading": "Interesting facts",
+      "paragraphs": [],
+      "bullets": [
+        "The Ancient Greek word κολοκάσιον (kolokasion, lit. 'lotus root') is the origin of the Modern Greek word kolokasi (κολοκάσι); the word for the plant is kolokas in Greek, gölevez in Turkish, and qulqas (قلقاسlang=ar) in Arabic.",
+        "These were borrowed by Latin as colocasia, thus becoming the genus name Colocasia.",
+        "The specific epithet, esculenta, means \"edible\" in Latin.",
+        "The English name taro was borrowed from the Māori language when Captain Cook first observed Colocasia plantations in New Zealand in 1769.",
+        "The form taro or talo is widespread among Polynesian languages: taro in Tahitian; talo in Samoan and Tongan; kalo in Hawaiian; taʻo in Marquesan."
+      ]
+    }
+  ],
+  "relatedSlugs": [
+    "peace-lily"
+  ]
+}

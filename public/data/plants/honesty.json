@@ -1,0 +1,114 @@
+{
+  "schemaVersion": "2.0",
+  "slug": "honesty",
+  "legacyId": 168,
+  "status": "published",
+  "inMyGarden": false,
+  "updatedAt": "2027-01-01",
+  "names": {
+    "common": "Honesty",
+    "scientific": "Lunaria annua",
+    "synonyms": [
+      "silver dollar",
+      "money plant"
+    ]
+  },
+  "classification": {
+    "Kingdom": "Plantae",
+    "Clade": "Eudicots",
+    "Order": "Brassicales",
+    "Family": "Brassicaceae",
+    "Genus": "Lunaria",
+    "Species": "Lunaria annua"
+  },
+  "category": "Flowering Plant",
+  "groups": [
+    "flowering-plants"
+  ],
+  "featured": false,
+  "summary": "Honesty or truthfulness is a facet of moral character that connotes positive and virtuous attributes such as integrity, truthfulness, straightforwardness (including straightforwardness of conduct: earnestness), along with the absence of lying, cheating, theft, etc. Honesty also involves being trustworthy, loyal, fair, and sincere.",
+  "theme": {
+    "accent": "#be123c",
+    "surface": "#fff1f3",
+    "ink": "#59081d"
+  },
+  "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Lunaria_annua_chile.JPG/960px-Lunaria_annua_chile.JPG",
+  "images": [
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Lunaria_annua_detail.jpg/960px-Lunaria_annua_detail.jpg",
+      "alt": "Honesty (Lunaria annua) — Lunaria annua detail",
+      "caption": "Lunaria annua detail"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Lunaria_annua_flowers.jpg/960px-Lunaria_annua_flowers.jpg",
+      "alt": "Honesty (Lunaria annua) — Lunaria annua flowers",
+      "caption": "Lunaria annua flowers"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Lunaria_annua_seeds_J3.JPG/960px-Lunaria_annua_seeds_J3.JPG",
+      "alt": "Honesty (Lunaria annua) — Lunaria annua seeds J3",
+      "caption": "Lunaria annua seeds J3"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/LunariaAnnua1.jpg/960px-LunariaAnnua1.jpg",
+      "alt": "Honesty (Lunaria annua) — Lunaria Annua1",
+      "caption": "Lunaria Annua1"
+    }
+  ],
+  "quickFacts": {
+    "Family": "Brassicaceae",
+    "Plant type": "Flowering perennial or annual herb",
+    "Genus": "Lunaria",
+    "Scientific name": "Lunaria annua",
+    "Known aliases": "silver dollar, money plant"
+  },
+  "sections": [
+    {
+      "id": "introduction",
+      "heading": "Introduction",
+      "paragraphs": [
+        "Honesty or truthfulness is a facet of moral character that connotes positive and virtuous attributes such as integrity, truthfulness, straightforwardness (including straightforwardness of conduct: earnestness), along with the absence of lying, cheating, theft, etc. Honesty also involves being trustworthy, loyal, fair, and sincere. It is the opposite of dishonesty.",
+        "A reputation for honesty is denoted by terms like reputability and trustworthiness. Honesty about one's future conduct, loyalties, or commitments is called accountability, reliability, dependability, or conscientiousness.",
+        "Someone who goes out of their way to tell possibly unwelcome truths extends honesty into the region of candor or frankness. The Cynics engaged in a challenging sort of frankness like this called parrhêsia."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "description",
+      "heading": "Botanical description",
+      "paragraphs": [
+        "A reputation for honesty is denoted by terms like reputability and trustworthiness. Honesty about one's future conduct, loyalties, or commitments is called accountability, reliability, dependability, or conscientiousness."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "classification",
+      "heading": "Scientific classification",
+      "paragraphs": [
+        "Honesty (Lunaria annua) belongs to the family Brassicaceae in the order Brassicales. Its scientific classification is listed below."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "uses",
+      "heading": "Uses and importance",
+      "paragraphs": [
+        "Raaj Sah studied what determines the level of honesty in a society. No one in a society knows exactly how honest it is. People judge it mostly from their own dealings, from those of friends, relatives and peers, and from qualitative impressions of the society as a whole. Their perceptions are therefore idiosyncratic, limited and partly accidental. A person who has mostly been treated honestly comes to believe that honesty is common, and finds it worthwhile to be honest. A person who has often been cheated may conclude that honesty does not pay. Honesty therefore encourages honesty, and dishonesty encourages dishonesty.",
+        "The Sah social osmosis yields several conclusions about honesty. Dishonesty can survive in a society even if every young person starts out honest. Honesty can survive even if every young person starts out dishonest. When young people believe their society to be more honest, it actually becomes more honest. Depending on conditions, a society may be more or less honest when people live longer, and older people may be more or less honest than younger ones."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Herbal & Uses",
+        "buttonLabel": "Full Uses & Ethnobotany article on Honesty",
+        "url": "https://uses.plantipedia.org/species/honesty",
+        "live": false,
+        "summary": "Cultural history, horticultural roles, documented traditional uses, and practical safety guidance for Honesty."
+      }
+    }
+  ],
+  "relatedSlugs": [
+    "poinsettia",
+    "rhododendron",
+    "snowdrop"
+  ]
+}

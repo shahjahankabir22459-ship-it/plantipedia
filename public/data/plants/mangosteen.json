@@ -1,0 +1,155 @@
+{
+  "schemaVersion": "2.0",
+  "slug": "mangosteen",
+  "legacyId": 255,
+  "status": "published",
+  "inMyGarden": false,
+  "updatedAt": "2027-01-01",
+  "names": {
+    "common": "Mangosteen",
+    "scientific": "Garcinia mangostana",
+    "synonyms": [
+      "purple mangosteen"
+    ]
+  },
+  "classification": {
+    "Kingdom": "Plantae",
+    "Clade": "Eudicots",
+    "Order": "Malpighiales",
+    "Family": "Clusiaceae",
+    "Genus": "Garcinia",
+    "Species": "Garcinia mangostana"
+  },
+  "category": "Fruit Tree",
+  "groups": [
+    "fruit-plants",
+    "trees-palms"
+  ],
+  "featured": false,
+  "summary": "Mangosteen (Garcinia mangostana), also called mangostan or purple mangosteen, is a tropical evergreen tree growing from 6 to 25 metres (20 to 82 feet) tall. The edible endocarp of the fruit is encased in an inedible purplish rind.",
+  "theme": {
+    "accent": "#c26b0c",
+    "surface": "#fef5e8",
+    "ink": "#5c2f05"
+  },
+  "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Flowers_and_fruit_of_the_mangosteen%2C_and_Singapore_monkey%2C_by_Marianne_North.jpg/960px-Flowers_and_fruit_of_the_mangosteen%2C_and_Singapore_monkey%2C_by_Marianne_North.jpg",
+  "images": [
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Mangosteen_Basket.jpg/960px-Mangosteen_Basket.jpg",
+      "alt": "Mangosteen (Garcinia mangostana) — Mangosteen Basket",
+      "caption": "Mangosteen Basket"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Mangosteens_-_whole_and_opened.jpg/960px-Mangosteens_-_whole_and_opened.jpg",
+      "alt": "Mangosteen (Garcinia mangostana) — Mangosteens - whole and opened",
+      "caption": "Mangosteens - whole and opened"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Thread_dyed_with_mangosteen_peel.jpg/960px-Thread_dyed_with_mangosteen_peel.jpg",
+      "alt": "Mangosteen (Garcinia mangostana) — Thread dyed with mangosteen peel",
+      "caption": "Thread dyed with mangosteen peel"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Young_Mangosteen_Fruit.jpg/960px-Young_Mangosteen_Fruit.jpg",
+      "alt": "Mangosteen (Garcinia mangostana) — Young Mangosteen Fruit",
+      "caption": "Young Mangosteen Fruit"
+    }
+  ],
+  "quickFacts": {
+    "Family": "Clusiaceae",
+    "Plant type": "Fruit-bearing tree",
+    "Native range": "Malay Peninsula and Borneo",
+    "Genus": "Garcinia",
+    "Scientific name": "Garcinia mangostana",
+    "Known aliases": "purple mangosteen"
+  },
+  "sections": [
+    {
+      "id": "introduction",
+      "heading": "Introduction",
+      "paragraphs": [
+        "Mangosteen (Garcinia mangostana), also called mangostan or purple mangosteen, is a tropical evergreen tree growing from 6 to 25 metres (20 to 82 feet) tall. The edible endocarp of the fruit is encased in an inedible purplish rind.",
+        "The species is native to the Malay Peninsula and Borneo. It has been cultivated extensively in tropical Asia since ancient times. It is grown mainly in Southeast Asia, southwest India and other tropical areas such as Colombia, Puerto Rico, and Florida."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "description",
+      "heading": "Botanical description",
+      "paragraphs": [
+        "The tree grows from 6 to 25 metres (20 to 82 feet) tall. The fruit of the mangosteen is sweet and tangy, juicy, somewhat fibrous, with fluid-filled vesicles and an inedible, deep reddish-purple colored rind (exocarp) when ripe. The fragrant edible flesh that surrounds each seed is the endocarp, i.e., the inner layer of the ovary.",
+        "The juvenile mangosteen fruit, which does not require fertilisation to form (see agamospermy), first appears as pale green or almost white in the shade of the canopy. As the fruit enlarges over the next two to three months, the exocarp colour deepens to darker green. During this period, the fruit increases in size until its exocarp is 6–8 cm (2+1⁄2–3 in) in outside diameter, remaining hard until a final, abrupt ripening stage.",
+        "The subsurface chemistry of the mangosteen exocarp comprises an array of polyphenols, including xanthones and tannins that assure astringency which discourages infestation by insects, fungi, plant viruses, bacteria, and animal predation while the fruit is immature. Colour changes and softening of the exocarp are natural processes of ripening that indicate the fruit can be eaten and the seeds have finished developing.",
+        "Once the developing mangosteen fruit has stopped expanding, chlorophyll synthesis slows as the next colour phase begins. Initially streaked with red, the exocarp pigmentation transitions from green to red to dark purple, indicating a final ripening stage. This entire process takes place over a period of ten days as the edible quality of the fruit peaks. Over the days following removal from the tree, the exocarp hardens to an extent depending upon post-harvest handling and ambient storage conditions, especially relative humidity levels. If the ambient humidity is high, exocarp hardening may take a week or longer when the flesh quality is peaking and excellent for consumption."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "classification",
+      "heading": "Scientific classification",
+      "paragraphs": [
+        "Mangosteen (Garcinia mangostana) belongs to the family Clusiaceae in the order Malpighiales. Its scientific classification is listed below.",
+        "Cultivated mangosteen (Garcinia mangostana var. mangostana) is dioecious, but male trees are unknown. The trees produce viable seeds via apomixis, where all the embryos are essentially clones of the mother. Its extensive cultivation has made its original native range difficult to ascertain. G. mangostana var. mangostana is likely to be the domesticated descendant of wild populations of G. mangostana var. malaccensis (previously thought to be a separate species) and G. mangostana var. borneensis, native to the Malay Peninsula and Borneo respectively. Both of these wild varieties still possess male trees, unlike the domesticated mangosteen."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "uses",
+      "heading": "Uses and importance",
+      "paragraphs": [
+        "Major mangosteen production occurs in Southeast Asia, mainly in Thailand as the country with the most acreage planted, estimated at 4,000 ha in 1965 and 11,000 ha in 2000, giving a total yield of 46,000 tons. Mangosteen is seasonally available in Thailand from May through September. Indonesia, Malaysia and the Philippines are other major Asian producers. Mangosteen production in Colombia and Puerto Rico has been successful.",
+        "The endocarp – the white part of the fruit having a mild flavor – is edible, but its nutrition content is modest, as all nutrients analyzed are at a low percentage of the Daily Value, (a nutrition guide for consumers used in the US and Canada only – see table for canned fruit in syrup, USDA FoodData Central; note that nutrient values for fresh fruit are likely different, but have not been published by a reputable source)."
+      ],
+      "bullets": [
+        "Without fumigation or irradiation to kill the Asian fruit fly, fresh mangosteens were illegal to import into the United States until 2007.",
+        "Following export from its natural growing regions in Southeast Asia (particularly Thailand), the fresh fruit is available seasonally in some local markets in North America such as those of Chinatowns.",
+        "Mangosteens are available fresh, canned and frozen in Western countries.",
+        "The fruit may be served as a dessert or made into jams.",
+        "In Vietnam, the ripe fruit is also used as a salad ingredient."
+      ],
+      "topicLink": {
+        "siteName": "Herbal & Uses",
+        "buttonLabel": "Full Uses & Ethnobotany article on Mangosteen",
+        "url": "https://uses.plantipedia.org/species/mangosteen",
+        "live": false,
+        "summary": "Cultural history, horticultural roles, documented traditional uses, and practical safety guidance for Mangosteen."
+      }
+    },
+    {
+      "id": "cultivation",
+      "heading": "Cultivation and care",
+      "paragraphs": [
+        "Mangosteen is usually propagated by seedlings. Vegetative propagation is difficult and seedlings are more robust and reach fruiting earlier than vegetatively propagated plants.",
+        "Mangosteen produces a recalcitrant seed which is not a true seed strictly defined, but rather described as a nucellar asexual embryo. As seed formation involves no sexual fertilization, the seedling is genetically identical to the mother plant. If allowed to dry, a seed dies quickly, but if soaked, seed germination takes between 14 and 21 days when the plant can be kept in a nursery for about 2 years growing in a small pot."
+      ],
+      "bullets": [
+        "When the trees are approximately 25–30 cm (10–12 in), they are transplanted to the field at a spacing of 20–40 m (66–131 ft).",
+        "After planting, the field is mulched in order to control weeds.",
+        "Transplanting takes place in the rainy season because young trees are likely to be damaged by drought.",
+        "Because young trees need shade, intercropping with banana, plantain, rambutan, durian or coconut leaves is effective.",
+        "Coconut palms are mainly used in areas with a long dry season, as palms also provide shade for mature mangosteen trees."
+      ],
+      "topicLink": {
+        "siteName": "Plantipedia Grow",
+        "buttonLabel": "Full Cultivation & Care guide for Mangosteen",
+        "url": "https://grow.plantipedia.org/species/mangosteen",
+        "live": false,
+        "summary": "Detailed watering cadence, soil recipes, fertilizer schedules, pruning calendars, and propagation methods for Mangosteen."
+      }
+    },
+    {
+      "id": "facts",
+      "heading": "Interesting facts",
+      "paragraphs": [],
+      "bullets": [
+        "The extract of mangosteen peels is traditionally used in Indonesia as natural dye for coloring tenun ikat and batik textiles in brown, dark brown, purple or red hues.",
+        "The mangosteen's lobed calyx (tampuk manggis) is a common pattern in Malay fabrics like the songket, it symbolises one's pleasant character regardless of their appearance."
+      ]
+    }
+  ],
+  "relatedSlugs": [
+    "pomelo",
+    "salak",
+    "walnut"
+  ]
+}

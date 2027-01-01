@@ -1,0 +1,148 @@
+{
+  "schemaVersion": "2.0",
+  "slug": "bear-paw",
+  "legacyId": 437,
+  "status": "published",
+  "inMyGarden": false,
+  "updatedAt": "2027-01-01",
+  "names": {
+    "common": "Bear Paw",
+    "scientific": "Cotyledon tomentosa",
+    "synonyms": [
+      "bear paw succulent"
+    ]
+  },
+  "classification": {
+    "Kingdom": "Plantae",
+    "Clade": "Eudicots",
+    "Order": "Saxifragales",
+    "Family": "Crassulaceae",
+    "Genus": "Cotyledon",
+    "Species": "Cotyledon tomentosa"
+  },
+  "category": "Succulent Plant",
+  "groups": [
+    "succulents-cacti"
+  ],
+  "featured": false,
+  "summary": "Cotyledon tomentosa is a species of flowering plant in the family Crassulaceae, native to South Africa. It is a succulent evergreen shrub with large chunky ovate fuzzy green leaves.",
+  "theme": {
+    "accent": "#b45309",
+    "surface": "#fdf4eb",
+    "ink": "#572804"
+  },
+  "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/Cotyledon_tomentosa_Berkeley_CA_.jpg/960px-Cotyledon_tomentosa_Berkeley_CA_.jpg",
+  "images": [
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Cotyledon_tomentosa_in_cultivation_-_Cape_Town_9.jpg/960px-Cotyledon_tomentosa_in_cultivation_-_Cape_Town_9.jpg",
+      "alt": "Bear Paw (Cotyledon tomentosa) — Cotyledon tomentosa in cultivation - Cape Town",
+      "caption": "Cotyledon tomentosa in cultivation - Cape Town"
+    },
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/5/52/Cotyledon_tomentosa_subsp_ladismithiensis_%28cropped%2C_leaf_shape%29.jpg",
+      "alt": "Bear Paw (Cotyledon tomentosa) — Cotyledon tomentosa subsp ladismithiensis (cropped, leaf shape)",
+      "caption": "Cotyledon tomentosa subsp ladismithiensis (cropped, leaf shape)"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Cotyledon_tomentosa_ladysmithiensis_kz2.jpg/960px-Cotyledon_tomentosa_ladysmithiensis_kz2.jpg",
+      "alt": "Bear Paw (Cotyledon tomentosa) — Cotyledon tomentosa ladysmithiensis kz2",
+      "caption": "Cotyledon tomentosa ladysmithiensis kz2"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Cotyledon_tomentosa_ssp_ladysmithiensis.jpg/960px-Cotyledon_tomentosa_ssp_ladysmithiensis.jpg",
+      "alt": "Bear Paw (Cotyledon tomentosa) — Cotyledon tomentosa ssp ladysmithiensis",
+      "caption": "Cotyledon tomentosa ssp ladysmithiensis"
+    }
+  ],
+  "quickFacts": {
+    "Family": "Crassulaceae",
+    "Plant type": "Succulent plant",
+    "Native range": "Semidesert Little Karoo region located in the southern parts",
+    "Genus": "Cotyledon",
+    "Scientific name": "Cotyledon tomentosa",
+    "Known aliases": "bear paw succulent"
+  },
+  "sections": [
+    {
+      "id": "introduction",
+      "heading": "Introduction",
+      "paragraphs": [
+        "Cotyledon tomentosa is a species of flowering plant in the family Crassulaceae, native to South Africa. It is a succulent evergreen shrub with large chunky ovate fuzzy green leaves. Its autonymous subspecies is known as the bear's paw because of the prominent \"teeth\" at the tips of its leaves. It forms large orange bell-shaped flowers in spring.",
+        "In its native habitat, the Little Karoo region of South Africa, Cotyledons usually grow in rocky quartz fields where they have excellent drainage provided by very porous soil."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "description",
+      "heading": "Botanical description",
+      "paragraphs": [
+        "Cotyledon tomentosa is a perennial evergreen shrub, which is a member of the Crassulaceae family of succulent flowering plants. C. tomentosa has red, orange, or yellow bell-shaped flowers between July and September,",
+        "and there are two recognized subspecies, subsp. tomentosa and subsp. ladismithiensis.",
+        "C. tomentosa subsp. tomentosa, the autonymous subspecies, is a small, freely branched shrublet that grows to 70 cm tall. It has chunky green tomentose leaves that are oblanceolate to oblong, with 3-8 reddish teeth at the end. The other subspecies, subsp. ladismithiensis, features long cylindrical leaves that generally do not have teeth. Subsp. ladismithiensis also tends to be smaller and less branched than subsp. tomentosa. Finally, subsp. ladismithiensis has brown peeling bark, compared to the green hairy branches of subsp. tomentosa."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "classification",
+      "heading": "Scientific classification",
+      "paragraphs": [
+        "Bear Paw (Cotyledon tomentosa) belongs to the family Crassulaceae in the order Saxifragales. Its scientific classification is listed below.",
+        "Cotyledon tomentosa was described in 1862 by William Henry Harvey, and has no synonyms."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "habitat",
+      "heading": "Habitat and distribution",
+      "paragraphs": [
+        "Cotyledon tomentosa is native to the semidesert Little Karoo region located in the southern parts of South Africa, from Ladismith to Steytlerville. C. tomentosa subsp. tomentosa is found near Calitzdorp, Willowmore, and Steytlerville, in the gravely soil of arid thicket, in slopes of sheltered ravines. In contrast, subsp. ladismithiensis is found in rocky outcrops in the southern Western Cape, between Laingsburg, Ladismith, and Muiskraal.",
+        "As of 2006, both subspecies are listed as vulnerable on the SANBI Red List of South African Plants, because they have only been found in small subpopulations and are threatened by habitat degradation and illegal gathering for the succulent trade. C. tomentosa subsp. tomentosa has only been found in five subpopulations, while subsp. ladismithiensis has only been found in seven subpopulations and has experienced a 10% decline in population over the past 90 years."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Atlas",
+        "buttonLabel": "Full Habitat & Distribution guide for Bear Paw",
+        "url": "https://atlas.plantipedia.org/species/bear-paw",
+        "live": false,
+        "summary": "Native range maps, climate suitability zones, soil ecology, and global distribution history for Bear Paw."
+      }
+    },
+    {
+      "id": "uses",
+      "heading": "Uses and importance",
+      "paragraphs": [
+        "While C. tomentosa may be vulnerable to trampling by livestock, it is also known to be poisonous to livestock, dogs, and humans. Cotyledon species are known to contain cardiac glycosides, including bufadienolides, which are highly toxic to cattle, sheep, goats, and other livestock. The bufadienolides found in Cotyledon cause both acute and chronic poisoning. On the World Health Organization toxicity scale, cardiac glycosides are considered Class Ia, \"extremely hazardous,\" and a dose of only 1.0 g/kg body weight of a related species, Cotyledon orbiculata, was lethal when fed to sheep.",
+        "Bufadienolides are classified as neurotoxins because they are strong inhibitors of sodium potassium pumps which are central to the function of animal nervous systems. Acute poisoning causes cardiac irregularity and heart failure. Other acute symptoms include apathy, hypersalivation, and tremors. Chronic poisoning in sheep and goats causes a paraplegic disease known as krimpsiekte (\"shrink disease\" in Afrikaans), so named because poisoned individuals may arch their backs and bend their necks to one side. Krimpsiekte may have a mortality rate as high as 90%."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Herbal & Uses",
+        "buttonLabel": "Full Uses & Ethnobotany article on Bear Paw",
+        "url": "https://uses.plantipedia.org/species/bear-paw",
+        "live": false,
+        "summary": "Cultural history, horticultural roles, documented traditional uses, and practical safety guidance for Bear Paw."
+      }
+    },
+    {
+      "id": "cultivation",
+      "heading": "Cultivation and care",
+      "paragraphs": [
+        "In cultivation they thrive with bright light and ample airflow. Water thoroughly when soil is dry to the touch. Water with caution in winter, as the plant can lose its roots if the soil stays cold and wet for extended periods. They are dormant in summer. Protect from frost to prevent scarring.",
+        "In the UK Cotyledon tomentosa subsp. tomentosa has received the Royal Horticultural Society's Award of Garden Merit. It does not tolerate temperatures below 5 °C (41 °F), so in temperate zones must be protected with glass throughout the winter months. However, it may be placed in a warm, sunny position outside during summer."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Grow",
+        "buttonLabel": "Full Cultivation & Care guide for Bear Paw",
+        "url": "https://grow.plantipedia.org/species/bear-paw",
+        "live": false,
+        "summary": "Detailed watering cadence, soil recipes, fertilizer schedules, pruning calendars, and propagation methods for Bear Paw."
+      }
+    }
+  ],
+  "relatedSlugs": [
+    "panda-plant",
+    "string-of-bananas",
+    "agave"
+  ]
+}

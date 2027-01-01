@@ -1,0 +1,145 @@
+{
+  "schemaVersion": "2.0",
+  "slug": "dill",
+  "legacyId": 383,
+  "status": "published",
+  "inMyGarden": false,
+  "updatedAt": "2027-01-01",
+  "names": {
+    "common": "Dill",
+    "scientific": "Anethum graveolens",
+    "synonyms": [
+      "dill weed"
+    ]
+  },
+  "classification": {
+    "Kingdom": "Plantae",
+    "Clade": "Eudicots",
+    "Order": "Apiales",
+    "Family": "Apiaceae",
+    "Genus": "Anethum",
+    "Species": "Anethum graveolens"
+  },
+  "category": "Herb",
+  "groups": [
+    "herbs-shrubs"
+  ],
+  "featured": false,
+  "summary": "Dill (Anethum graveolens) is an annual herb in the celery family Apiaceae. Native to North Africa and West Asia, dill is grown widely in Eurasia, where its leaves and seeds are used as a herb or spice for flavouring food.",
+  "theme": {
+    "accent": "#15803d",
+    "surface": "#eef9f1",
+    "ink": "#0b3d1e"
+  },
+  "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/20141003Anethum_graveolens.jpg/960px-20141003Anethum_graveolens.jpg",
+  "images": [
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Anethum_graveolens_001.JPG/960px-Anethum_graveolens_001.JPG",
+      "alt": "Dill (Anethum graveolens) — Anethum graveolens 001",
+      "caption": "Anethum graveolens 001"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Dill1_%28cropped%29.jpg/960px-Dill1_%28cropped%29.jpg",
+      "alt": "Dill (Anethum graveolens) — Dill1 (cropped)",
+      "caption": "Dill1 (cropped)"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Starr-090801-3500-Anethum_graveolens-seedhead-Olinda-Maui_%2824603259659%29.jpg/960px-Starr-090801-3500-Anethum_graveolens-seedhead-Olinda-Maui_%2824603259659%29.jpg",
+      "alt": "Dill (Anethum graveolens) — -Anethum graveolens-seedhead-Olinda-Maui",
+      "caption": "-Anethum graveolens-seedhead-Olinda-Maui"
+    },
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/5/5b/DillEssOil.png",
+      "alt": "Dill (Anethum graveolens) — Dill Ess Oil",
+      "caption": "Dill Ess Oil"
+    }
+  ],
+  "quickFacts": {
+    "Family": "Apiaceae",
+    "Plant type": "Herbaceous plant",
+    "Native range": "North Africa, Iran",
+    "Genus": "Anethum",
+    "Scientific name": "Anethum graveolens",
+    "Known aliases": "dill weed"
+  },
+  "sections": [
+    {
+      "id": "introduction",
+      "heading": "Introduction",
+      "paragraphs": [
+        "Dill (Anethum graveolens) is an annual herb in the celery family Apiaceae. Native to North Africa and West Asia, dill is grown widely in Eurasia, where its leaves and seeds are used as a herb or spice for flavouring food."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "description",
+      "heading": "Botanical description",
+      "paragraphs": [
+        "Growing from a taproot like a carrot, dill grows up to 0.5–1.5 metres (1+1⁄2–5 feet) tall. Its stems are slender and hollow with finely divided, softly delicate leaves; the leaves are alternately arranged, 10–20 centimetres (4–8 inches) long with ultimate leaf divisions measuring 1–2 millimetres (1⁄32–3⁄32 in) broad, slightly wider than the similar leaves of fennel, which are less than 1 mm (1⁄16 in) across but harder in texture.",
+        "In hot or dry weather, small white to yellow scented flowers form in small umbels 2.5–9 cm (1–3+1⁄2 in) in diameter from one long stalk. The seeds come from dried up fruit 4–5 mm (3⁄16–3⁄16 in) long and 1 mm (1⁄16 in) thick, and straight to slightly curved with a longitudinally ridged surface."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "classification",
+      "heading": "Scientific classification",
+      "paragraphs": [
+        "Dill (Anethum graveolens) belongs to the family Apiaceae in the order Apiales. Its scientific classification is listed below."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "habitat",
+      "heading": "Habitat and distribution",
+      "paragraphs": [
+        "Dill is native to North Africa, Iran, and the Arabian Peninsula."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Atlas",
+        "buttonLabel": "Full Habitat & Distribution guide for Dill",
+        "url": "https://atlas.plantipedia.org/species/dill",
+        "live": false,
+        "summary": "Native range maps, climate suitability zones, soil ecology, and global distribution history for Dill."
+      }
+    },
+    {
+      "id": "cultivation",
+      "heading": "Cultivation and care",
+      "paragraphs": [
+        "Successful cultivation requires warm to hot summers with high sunshine levels; even partial shade will reduce the yield substantially. It also prefers rich, well-drained soil. The seed is harvested by cutting the flower heads off the stalks when the seed is beginning to ripen. The seed heads are placed upside down in a paper bag and left in a warm, dry place for a week. The seeds then separate from the stems easily for storage in an airtight container.",
+        "These plants, like their fennel and parsley relatives, often are eaten by black swallowtail caterpillars in areas where that species occurs. For this reason, they may be included in some butterfly gardens."
+      ],
+      "bullets": [
+        "When used as a companion plant, dill attracts many beneficial insects as the umbrella flower heads go to seed, including the predators of pests.",
+        "It makes a good companion plant for cucumbers and broccoli.",
+        "Tomato plants benefit from dill when it is young because it repels harmful pests while attracting pollinators.",
+        "However, the dill must be pruned before it flowers, otherwise it can slow or stop the growth of the tomatoes."
+      ],
+      "topicLink": {
+        "siteName": "Plantipedia Grow",
+        "buttonLabel": "Full Cultivation & Care guide for Dill",
+        "url": "https://grow.plantipedia.org/species/dill",
+        "live": false,
+        "summary": "Detailed watering cadence, soil recipes, fertilizer schedules, pruning calendars, and propagation methods for Dill."
+      }
+    },
+    {
+      "id": "facts",
+      "heading": "Interesting facts",
+      "paragraphs": [],
+      "bullets": [
+        "The genus name Anethum is the Latin form of Greek ἄνῑσον / ἄνησον / ἄνηθον / ἄνητον, which meant both \"dill\" and \"anise\".",
+        "The form 'anīsum' came to be used for anise, and 'anēthum' for dill.",
+        "The Latin word is the origin of dill's names in the Western Romance languages ('anet', 'aneldo' etc.), and also of the obsolete English 'anet'.",
+        "The word dill and its close relatives are found in most of the Germanic languages; its ultimate origin is unknown.",
+        "Dill has been found in the tomb of Egyptian Pharaoh Amenhotep II, dating to around 1400 BC."
+      ]
+    }
+  ],
+  "relatedSlugs": [
+    "rosemary",
+    "sweet-potato",
+    "vetiver"
+  ]
+}

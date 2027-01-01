@@ -1,0 +1,133 @@
+{
+  "schemaVersion": "2.0",
+  "slug": "daisy",
+  "legacyId": 146,
+  "status": "published",
+  "inMyGarden": false,
+  "updatedAt": "2027-01-01",
+  "names": {
+    "common": "Daisy",
+    "scientific": "Bellis perennis",
+    "synonyms": [
+      "common daisy",
+      "English daisy",
+      "lawn daisy"
+    ]
+  },
+  "classification": {
+    "Kingdom": "Plantae",
+    "Clade": "Eudicots",
+    "Order": "Asterales",
+    "Family": "Asteraceae",
+    "Genus": "Bellis",
+    "Species": "Bellis perennis"
+  },
+  "category": "Flowering Plant",
+  "groups": [
+    "flowering-plants"
+  ],
+  "featured": false,
+  "summary": "Bellis perennis, the common daisy, lawn daisy, or English daisy, a European species",
+  "theme": {
+    "accent": "#be123c",
+    "surface": "#fff1f3",
+    "ink": "#59081d"
+  },
+  "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Bellis_perennis_%27Tasso_Red%27_Stokrotka_pospolita_2022-04-09_02.jpg/960px-Bellis_perennis_%27Tasso_Red%27_Stokrotka_pospolita_2022-04-09_02.jpg",
+  "images": [
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Bellis_perennis_%288580127027%29.jpg/960px-Bellis_perennis_%288580127027%29.jpg",
+      "alt": "Daisy (Bellis perennis) — Bellis perennis",
+      "caption": "Bellis perennis"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Bellis_perennis_-_flowers_%2818739573142%29.jpg/960px-Bellis_perennis_-_flowers_%2818739573142%29.jpg",
+      "alt": "Daisy (Bellis perennis) — Bellis perennis - flowers",
+      "caption": "Bellis perennis - flowers"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Bellis_perennis_001.JPG/960px-Bellis_perennis_001.JPG",
+      "alt": "Daisy (Bellis perennis) — Bellis perennis 001",
+      "caption": "Bellis perennis 001"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Bellis_perennis_Aberystwyth_2025.jpg/960px-Bellis_perennis_Aberystwyth_2025.jpg",
+      "alt": "Daisy (Bellis perennis) — Bellis perennis Aberystwyth 2025",
+      "caption": "Bellis perennis Aberystwyth 2025"
+    }
+  ],
+  "quickFacts": {
+    "Family": "Asteraceae",
+    "Plant type": "Flowering perennial or annual herb",
+    "Genus": "Bellis",
+    "Scientific name": "Bellis perennis",
+    "Known aliases": "common daisy, English daisy, lawn daisy"
+  },
+  "sections": [
+    {
+      "id": "introduction",
+      "heading": "Introduction",
+      "paragraphs": [
+        "Bellis perennis, the common daisy, lawn daisy, or English daisy, a European species",
+        "Daisy, Daisies, daisy, daisies, or DAISY may also refer to:"
+      ],
+      "bullets": []
+    },
+    {
+      "id": "description",
+      "heading": "Botanical description",
+      "paragraphs": [
+        "Daisy, Daisies, daisy, daisies, or DAISY may also refer to:"
+      ],
+      "bullets": []
+    },
+    {
+      "id": "classification",
+      "heading": "Scientific classification",
+      "paragraphs": [
+        "Daisy (Bellis perennis) belongs to the family Asteraceae in the order Asterales. Its scientific classification is listed below."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "uses",
+      "heading": "Uses and importance",
+      "paragraphs": [
+        "Daisy (doll), a 1970s doll designed by Mary Quant",
+        "Daisy (steamboat), which ran on Puget Sound, Washington, U.S., 1880–1897"
+      ],
+      "bullets": [
+        "Operation Daisy, a 1981 military operation in Angola",
+        "Tropical Storm Daisy, tropical cyclones named Daisy",
+        "Daisy (perfume), a fragrance brand by Marc Jacobs"
+      ],
+      "topicLink": {
+        "siteName": "Herbal & Uses",
+        "buttonLabel": "Full Uses & Ethnobotany article on Daisy",
+        "url": "https://uses.plantipedia.org/species/daisy",
+        "live": false,
+        "summary": "Cultural history, horticultural roles, documented traditional uses, and practical safety guidance for Daisy."
+      }
+    },
+    {
+      "id": "cultivation",
+      "heading": "Cultivation and care",
+      "paragraphs": [
+        "Gerbera jamesonii, Barberton daisy, Transvaal daisy"
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Grow",
+        "buttonLabel": "Full Cultivation & Care guide for Daisy",
+        "url": "https://grow.plantipedia.org/species/daisy",
+        "live": false,
+        "summary": "Detailed watering cadence, soil recipes, fertilizer schedules, pruning calendars, and propagation methods for Daisy."
+      }
+    }
+  ],
+  "relatedSlugs": [
+    "forget-me-not",
+    "gazania",
+    "goldenrod"
+  ]
+}

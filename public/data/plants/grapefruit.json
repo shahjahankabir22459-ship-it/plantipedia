@@ -1,0 +1,148 @@
+{
+  "schemaVersion": "2.0",
+  "slug": "grapefruit",
+  "legacyId": 243,
+  "status": "published",
+  "inMyGarden": false,
+  "updatedAt": "2027-01-01",
+  "names": {
+    "common": "Grapefruit",
+    "scientific": "Citrus × paradisi",
+    "synonyms": [
+      "forbidden fruit"
+    ]
+  },
+  "classification": {
+    "Kingdom": "Plantae",
+    "Clade": "Eudicots",
+    "Order": "Sapindales",
+    "Family": "Rutaceae",
+    "Genus": "Citrus",
+    "Species": "Citrus × paradisi"
+  },
+  "category": "Fruit Tree",
+  "groups": [
+    "fruit-plants",
+    "trees-palms"
+  ],
+  "featured": false,
+  "summary": "The grapefruit (Citrus × paradisi) is a subtropical citrus tree known for its relatively large, sour to semi-sweet, somewhat bitter fruit. The flesh of the fruit is segmented and varies in color from pale yellow to dark red.",
+  "theme": {
+    "accent": "#c26b0c",
+    "surface": "#fef5e8",
+    "ink": "#5c2f05"
+  },
+  "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Caramelized_Grapefruit_at_Palace_Diner_in_Biddeford_ME.jpg/960px-Caramelized_Grapefruit_at_Palace_Diner_in_Biddeford_ME.jpg",
+  "images": [
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Citrus_paradisi_%28Grapefruit%2C_pink%29_white_bg.jpg/960px-Citrus_paradisi_%28Grapefruit%2C_pink%29_white_bg.jpg",
+      "alt": "Grapefruit (Citrus × paradisi) — Citrus paradisi (Grapefruit, pink) white bg",
+      "caption": "Citrus paradisi (Grapefruit, pink) white bg"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Citrus_swallowtail_caterpillar.jpg/960px-Citrus_swallowtail_caterpillar.jpg",
+      "alt": "Grapefruit (Citrus × paradisi) — Citrus swallowtail caterpillar",
+      "caption": "Citrus swallowtail caterpillar"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Grapefruit.ebola.jpeg/960px-Grapefruit.ebola.jpeg",
+      "alt": "Grapefruit (Citrus × paradisi) — Grapefruit.ebola",
+      "caption": "Grapefruit.ebola"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Grapefruits_-_whole-halved-segments.jpg/960px-Grapefruits_-_whole-halved-segments.jpg",
+      "alt": "Grapefruit (Citrus × paradisi) — Grapefruits - whole-halved-segments",
+      "caption": "Grapefruits - whole-halved-segments"
+    }
+  ],
+  "quickFacts": {
+    "Family": "Rutaceae",
+    "Plant type": "Fruit-bearing tree",
+    "Native range": "Barbados in the 18th century",
+    "Genus": "Citrus",
+    "Scientific name": "Citrus × paradisi",
+    "Known aliases": "forbidden fruit"
+  },
+  "sections": [
+    {
+      "id": "introduction",
+      "heading": "Introduction",
+      "paragraphs": [
+        "The grapefruit (Citrus × paradisi) is a subtropical citrus tree known for its relatively large, sour to semi-sweet, somewhat bitter fruit. The flesh of the fruit is segmented and varies in color from pale yellow to dark red.",
+        "Grapefruits originated in Barbados in the 18th century. They are a citrus hybrid that was created through an accidental cross between the sweet orange (C. × sinensis) and the pomelo (C. maxima), both of which were introduced to the Caribbean from Asia in the 17th century. It has also been called the 'forbidden fruit'. In the past it was called the pomelo, but that term is now mostly used as the common name for Citrus maxima.",
+        "Grapefruit–drug interactions are common, as the juice contains furanocoumarins that interfere with the metabolism of many drugs. This can prolong and intensify the effects of those drugs, leading to multiple side-effects such as abnormal heart rhythms, bleeding inside the stomach, low blood pressure, difficulty breathing, and dizziness."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "description",
+      "heading": "Botanical description",
+      "paragraphs": [
+        "The evergreen grapefruit trees usually grow to around 4.5–6 m (15–20 ft) tall, although they may reach 13.7 m (45 ft). The leaves are up to 15 cm (6 in) long, thin, glossy, and dark green. They produce 5 cm (2 in) white flowers with four or five petals. The fruit is yellow-orange skinned and generally an oblate spheroid in shape; it ranges in diameter from 10 to 15 cm (4 to 6 in). Its flesh is segmented and acidic, varying in color depending on the cultivars, which include white, pink, and red pulps of varying sweetness (generally, the redder varieties are the sweetest)."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "classification",
+      "heading": "Scientific classification",
+      "paragraphs": [
+        "Grapefruit (Citrus × paradisi) belongs to the family Rutaceae in the order Sapindales. Its scientific classification is listed below."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "uses",
+      "heading": "Uses and importance",
+      "paragraphs": [
+        "Raw white grapefruit may vary in content but is approximately 90% water, 8% carbohydrates and 1% protein, with negligible fat (table). In a reference amount of 100 grams (3+1⁄2 ounces), raw grapefruit provides 138 kilojoules (33 kilocalories) of food energy and is a rich source of vitamin C (37% of the DV), with no other micronutrients in significant amounts (table).",
+        "Like other citrus fruits, grapefruits are sour because of their citric acid content; grapefruit juice contains about half the citric acid content of lemon juice, and nearly 50% more than orange juice. In Costa Rica, especially in Atenas, grapefruit are often cooked with sugar to balance their sourness, rendering them as sweets; or they are stuffed with dulce de leche as a dessert. In Haiti, grapefruit is used primarily for its juice (French: jus de Chadèque), but also is used to make jam (French: confiture de Chadèque). The peel of the grapefruit can also be candied. In Cuba, during the Special Period in the 1990s, grapefruit pith was breaded and fried to make a famine food called bistec de toronja."
+      ],
+      "bullets": [
+        "Grapefruit varieties are differentiated by the colour of the fruit's flesh.",
+        "Common varieties are yellow and pink.",
+        "Some are highly acidic, others somewhat sour to sweet and tart, resulting from their content of sugars (mainly sucrose), organic acids (mainly citric acid), and monoterpenes and sesquiterpenes providing aromas.",
+        "Grapefruit mercaptan, a sulphur-containing terpene, is one of the aroma compounds influencing the taste and odour of grapefruit, compared with other citrus fruits.",
+        "In 2023, world production of grapefruits (combined with pomelos) was 9.93 million tonnes, led by China with 52% of the total and Vietnam as a secondary producer (table)."
+      ],
+      "topicLink": {
+        "siteName": "Herbal & Uses",
+        "buttonLabel": "Full Uses & Ethnobotany article on Grapefruit",
+        "url": "https://uses.plantipedia.org/species/grapefruit",
+        "live": false,
+        "summary": "Cultural history, horticultural roles, documented traditional uses, and practical safety guidance for Grapefruit."
+      }
+    },
+    {
+      "id": "cultivation",
+      "heading": "Cultivation and care",
+      "paragraphs": [
+        "Grapefruits are hosts for fruit flies (family Tephritidae) such as A. suspensa, which lay their eggs in overripe or spoiled grapefruits, sometimes causing serious damage in plantations in the Americas. In sub-Saharan Africa, the Citrus swallowtail, Papilio demodocus, is a minor pest of Citrus plantations. Grapefruits are subject to several diseases of Citrus trees, including citrus tristeza virus, citrus canker (caused by a bacterium, Xanthomonas), and the vector-transmitted citrus greening disease, where the vector is a psyllid bug, and the pathogen is a bacterium, Liberibacter."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Grow",
+        "buttonLabel": "Full Cultivation & Care guide for Grapefruit",
+        "url": "https://grow.plantipedia.org/species/grapefruit",
+        "live": false,
+        "summary": "Detailed watering cadence, soil recipes, fertilizer schedules, pruning calendars, and propagation methods for Grapefruit."
+      }
+    },
+    {
+      "id": "facts",
+      "heading": "Interesting facts",
+      "paragraphs": [],
+      "bullets": [
+        "White grapefruit varieties include Camulos, Cecily, Duncan, Frost Marsh, Genetic Dwarf Marsh, Hall, Jochimsen, Marsh seedy, Nicholson navel, Perlis, Reed Marsh, Tetraploid, Warren Marsh, and Whitney Marsh.",
+        "Red or pink grapefruit varieties include Flame, Foster Pink, Henderson Ruby, Hudson Foster, Marsh Pink, Ray Ruby, Redblush, Rio Red, Shambar, and Star Ruby.",
+        "The 1929 'Ruby Red' (or 'Redblush') patent was associated with real commercial success, which came after the discovery of a red grapefruit growing on a pink variety.",
+        "The Texas Legislature designated this variety the official \"State Fruit of Texas\" in 1993.",
+        "Using radiation to trigger mutations, new varieties were developed to retain the red tones that typically faded to pink."
+      ]
+    }
+  ],
+  "relatedSlugs": [
+    "bilberry",
+    "cashew",
+    "date-palm"
+  ]
+}

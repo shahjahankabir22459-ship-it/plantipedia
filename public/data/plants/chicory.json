@@ -1,0 +1,182 @@
+{
+  "schemaVersion": "2.0",
+  "slug": "chicory",
+  "legacyId": 376,
+  "status": "published",
+  "inMyGarden": false,
+  "updatedAt": "2027-01-01",
+  "names": {
+    "common": "Chicory",
+    "scientific": "Cichorium intybus",
+    "synonyms": [
+      "blue sailors",
+      "succory"
+    ]
+  },
+  "classification": {
+    "Kingdom": "Plantae",
+    "Clade": "Eudicots",
+    "Order": "Asterales",
+    "Family": "Asteraceae",
+    "Genus": "Cichorium",
+    "Species": "Cichorium intybus"
+  },
+  "category": "Herb",
+  "groups": [
+    "herbs-shrubs",
+    "flowering-plants"
+  ],
+  "featured": false,
+  "summary": "Common chicory (Cichorium intybus) is a somewhat woody, perennial herbaceous plant of the family Asteraceae, usually with bright blue flowers, rarely white or pink.",
+  "theme": {
+    "accent": "#15803d",
+    "surface": "#eef9f1",
+    "ink": "#0b3d1e"
+  },
+  "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Bloem_van_een_wilde_cichorei_%28Cichorium_intybus%29_24-06-2026._%28actm.%29_01.jpg/960px-Bloem_van_een_wilde_cichorei_%28Cichorium_intybus%29_24-06-2026._%28actm.%29_01.jpg",
+  "images": [
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Chicory_Anther.jpg/960px-Chicory_Anther.jpg",
+      "alt": "Chicory (Cichorium intybus) — Chicory Anther",
+      "caption": "Chicory Anther"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Chicory_Stamen.jpg/960px-Chicory_Stamen.jpg",
+      "alt": "Chicory (Cichorium intybus) — Chicory Stamen",
+      "caption": "Chicory Stamen"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Chicory_Stomata.jpg/960px-Chicory_Stomata.jpg",
+      "alt": "Chicory (Cichorium intybus) — Chicory Stomata",
+      "caption": "Chicory Stomata"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Chicory_tea.jpg/960px-Chicory_tea.jpg",
+      "alt": "Chicory (Cichorium intybus) — Chicory tea",
+      "caption": "Chicory tea"
+    }
+  ],
+  "quickFacts": {
+    "Family": "Asteraceae",
+    "Plant type": "Herbaceous plant",
+    "Native range": "Western Asia, North Africa",
+    "Genus": "Cichorium",
+    "Scientific name": "Cichorium intybus",
+    "Known aliases": "blue sailors, succory"
+  },
+  "sections": [
+    {
+      "id": "introduction",
+      "heading": "Introduction",
+      "paragraphs": [
+        "Common chicory (Cichorium intybus) is a somewhat woody, perennial herbaceous plant of the family Asteraceae, usually with bright blue flowers, rarely white or pink. Native to Europe, North Africa, and western Asia, it has been introduced to the Americas, Australia, and South Africa.",
+        "Many varieties are cultivated for salad leaves, chicons, or blanched buds, or roots (var. sativum), which are baked, ground, and used as a coffee substitute and food additive. In the 21st century, inulin, an extract from chicory root, has been used in food manufacturing as a sweetener and source of dietary fiber. Chicory is also grown as a forage crop for livestock."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "description",
+      "heading": "Botanical description",
+      "paragraphs": [
+        "When flowering, chicory has a tough, grooved, and more or less hairy stem. It can grow to 1.5 metres (5 feet) tall. The leaves are stalked, lanceolate and unlobed; they range from 7.5 to 32 centimetres (3 to 12+1⁄2 inches) in length (smallest near the top) and 2 to 8 cm (3⁄4 to 3+1⁄4 in) wide. The flower heads are 3–5 cm (1+1⁄4–2 in) wide, and usually light blue or lavender; it has also rarely been described as white or pink. Of the two rows of involucral bracts, the inner is longer and erect, the outer is shorter and spreading. It flowers from March until October. The seed has small scales at the tip.",
+        "Substances that contribute to the plant's bitterness are primarily the two sesquiterpene lactones, lactucin and lactucopicrin. Other components are aesculetin, aesculin, cichoriin, umbelliferone, scopoletin, 6,7-dihydrocoumarin, and further sesquiterpene lactones and their glycosides. Around 1970, it was discovered that the root contains up to 20% inulin, a polysaccharide similar to starch."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "classification",
+      "heading": "Scientific classification",
+      "paragraphs": [
+        "Chicory (Cichorium intybus) belongs to the family Asteraceae in the order Asterales. Its scientific classification is listed below."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "habitat",
+      "heading": "Habitat and distribution",
+      "paragraphs": [
+        "Chicory is native to western Asia, North Africa, and Europe. It lives as a wild plant on roadsides in Europe. The plant was brought to North America by early European colonists. It is also common in China and Australia, where it has become widely naturalized.",
+        "It is more common in areas with abundant rain."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Atlas",
+        "buttonLabel": "Full Habitat & Distribution guide for Chicory",
+        "url": "https://atlas.plantipedia.org/species/chicory",
+        "live": false,
+        "summary": "Native range maps, climate suitability zones, soil ecology, and global distribution history for Chicory."
+      }
+    },
+    {
+      "id": "ecology",
+      "heading": "Ecology and reproduction",
+      "paragraphs": [
+        "Chicory is both a cultivated crop and a weedy plant with a cosmopolitan distribution. Analysis of introduced weedy populations in North America has revealed that naturalized weedy chicory is partially descended from domesticated cultivars.",
+        "Chicory grows in roadsides, waste places, and other disturbed areas, and can survive in lawns due to its ability to resprout from its low basal rosette of leaves. It typically does not enter undisturbed natural areas. It most prefers limestone soils, but tolerates an array of conditions. Bees, butterflies, and flies feed upon it. Chicory is classified as a drought tolerant plant."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Origins",
+        "buttonLabel": "Explore Evolution & Ecology of Chicory",
+        "url": "https://shahjahankabir22459-ship-it.github.io/plantipedia-origin/",
+        "live": true,
+        "summary": "Pollination relationships, ecological niches, and the deep evolutionary story connecting Chicory to early plant lineages."
+      }
+    },
+    {
+      "id": "uses",
+      "heading": "Uses and importance",
+      "paragraphs": [
+        "Raw chicory leaves are 92% water, 5% carbohydrates, 2% protein, and contain negligible fat. In a 100-gram (3+1⁄2 oz) (3½ oz) reference amount, raw chicory leaves provide 23 calories (96 J) and significant amounts (more than 20% of the Daily Value) of vitamin K, vitamin A, vitamin C, some B vitamins, and manganese. Vitamin E and calcium are present in moderate amounts. Raw endive is 94% water and has low nutrient content.",
+        "Chicory root contains essential oils similar to those found in plants in the related genus Tanacetum. In alternative medicine, chicory has been listed as one of the 38 plants used to prepare Bach flower remedies."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Herbal & Uses",
+        "buttonLabel": "Full Uses & Ethnobotany article on Chicory",
+        "url": "https://uses.plantipedia.org/species/chicory",
+        "live": false,
+        "summary": "Cultural history, horticultural roles, documented traditional uses, and practical safety guidance for Chicory."
+      }
+    },
+    {
+      "id": "cultivation",
+      "heading": "Cultivation and care",
+      "paragraphs": [
+        "Chicory may be cultivated for its leaves, usually eaten raw as salad leaves. Cultivated chicory is generally divided into three types, of which there are many varieties:",
+        "Radicchio usually has variegated red or red and green leaves. Some only refer to the white-veined red-leaved type as radicchio, also known as red endive and red chicory. It has a bitter and spicy taste, which mellows when it is grilled or roasted. It can also be used to add color and zest to salads. It is largely used in Italy in different varieties, the most famous being the ones from Treviso (known as radicchio rosso di Treviso), from Verona (radicchio di Verona), and Chioggia (radicchio di Chioggia), which are classified as an IGP. It is also common in Greece, where it is known as radiki and mainly boiled in salads, and is used in pies."
+      ],
+      "bullets": [
+        "It has a small head of cream-colored, bitter leaves.",
+        "The harvested root is allowed to sprout indoors in the absence of sunlight, which prevents the leaves from turning green and opening up (etiolation).",
+        "It is often sold wrapped in blue paper to protect it from light, so as to preserve its pale color and delicate flavor.",
+        "The smooth, creamy white leaves may be served stuffed, baked, boiled, cut, or cooked in a milk sauce, or simply cut raw.",
+        "Catalogna chicory (Cichorium intybus var. foliosum), also known as puntarelle, includes a whole subfamily (some varieties from Belgian endive and some from radicchio) of chicory and is used throughout Italy."
+      ],
+      "topicLink": {
+        "siteName": "Plantipedia Grow",
+        "buttonLabel": "Full Cultivation & Care guide for Chicory",
+        "url": "https://grow.plantipedia.org/species/chicory",
+        "live": false,
+        "summary": "Detailed watering cadence, soil recipes, fertilizer schedules, pruning calendars, and propagation methods for Chicory."
+      }
+    },
+    {
+      "id": "facts",
+      "heading": "Interesting facts",
+      "paragraphs": [],
+      "bullets": [
+        "Common chicory is also known as blue daisy, blue dandelion, blue sailors, blue weed, and wild endive, among other regional names.",
+        "(\"Cornflower\" is also commonly applied to Centaurea cyanus.) Common names for varieties of var. foliosum include endive, radicchio, radichetta, Belgian endive, French endive, red endive, sugarloaf, and witloof (or witlof).",
+        "The scientific genus name Cichorium is ultimately from Ancient Greek: κίχορα, romanized: kíkhora: kíkhora, meaning endive.",
+        "The species name intybus is a variant of Latin: intibus also meaning endive.",
+        "Moreover, intibus is the ultimate etymological source of the English word endive."
+      ]
+    }
+  ],
+  "relatedSlugs": [
+    "clove",
+    "curry-leaf",
+    "garlic"
+  ]
+}

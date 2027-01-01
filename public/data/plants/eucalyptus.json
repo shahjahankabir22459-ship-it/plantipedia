@@ -1,0 +1,175 @@
+{
+  "schemaVersion": "2.0",
+  "slug": "eucalyptus",
+  "legacyId": 310,
+  "status": "published",
+  "inMyGarden": false,
+  "updatedAt": "2027-01-01",
+  "names": {
+    "common": "Eucalyptus",
+    "scientific": "Eucalyptus globulus",
+    "synonyms": [
+      "blue gum",
+      "Tasmanian blue gum"
+    ]
+  },
+  "classification": {
+    "Kingdom": "Plantae",
+    "Clade": "Eudicots",
+    "Order": "Myrtales",
+    "Family": "Myrtaceae",
+    "Genus": "Eucalyptus",
+    "Species": "Eucalyptus globulus"
+  },
+  "category": "Tree",
+  "groups": [
+    "trees-palms"
+  ],
+  "featured": false,
+  "summary": "Eucalyptus is a genus of more than 700 species of flowering plants in the family Myrtaceae. Most species of Eucalyptus are trees, often mallees, and a few are shrubs.",
+  "theme": {
+    "accent": "#166534",
+    "surface": "#edf7f0",
+    "ink": "#0c3b1e"
+  },
+  "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Eucalyptus_globulus_subsp._bicostata_buds.jpg/960px-Eucalyptus_globulus_subsp._bicostata_buds.jpg",
+  "images": [
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Eucalyptus_globulus_subsp._bicostata_fruit.jpg/960px-Eucalyptus_globulus_subsp._bicostata_fruit.jpg",
+      "alt": "Eucalyptus (Eucalyptus globulus) — Eucalyptus globulus subsp. bicostata fruit",
+      "caption": "Eucalyptus globulus subsp. bicostata fruit"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Starr_050125-3236_Eucalyptus_globulus.jpg/960px-Starr_050125-3236_Eucalyptus_globulus.jpg",
+      "alt": "Eucalyptus (Eucalyptus globulus) — Eucalyptus globulus",
+      "caption": "Eucalyptus globulus"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Starr_050818-4120_Eucalyptus_globulus.jpg/960px-Starr_050818-4120_Eucalyptus_globulus.jpg",
+      "alt": "Eucalyptus (Eucalyptus globulus) — Eucalyptus globulus",
+      "caption": "Eucalyptus globulus"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/CPonte_Eucalyptus.jpg/960px-CPonte_Eucalyptus.jpg",
+      "alt": "Eucalyptus (Eucalyptus globulus) — CPonte Eucalyptus",
+      "caption": "CPonte Eucalyptus"
+    }
+  ],
+  "quickFacts": {
+    "Family": "Myrtaceae",
+    "Plant type": "Woody tree",
+    "Native range": "Australia",
+    "Genus": "Eucalyptus",
+    "Scientific name": "Eucalyptus globulus",
+    "Known aliases": "blue gum, Tasmanian blue gum"
+  },
+  "sections": [
+    {
+      "id": "introduction",
+      "heading": "Introduction",
+      "paragraphs": [
+        "Eucalyptus is a genus of more than 700 species of flowering plants in the family Myrtaceae. Most species of Eucalyptus are trees, often mallees, and a few are shrubs. Along with several other genera in the tribe Eucalypteae, including Corymbia and Angophora, they are commonly known as eucalypts or \"gum trees\". Species of Eucalyptus have bark that is either smooth, fibrous, hard, or stringy and leaves that have oil glands. The sepals and petals are fused to form a \"cap\" or operculum over the stamens, hence the name from Greek eû 'well' and kaluptós 'covered'.",
+        "Most species of Eucalyptus are native to Australia, and every state and territory has representative species. A few species are native to islands north of Australia, and a smaller number are only found outside the continent. Eucalypts have been grown in plantations in many other countries because they are fast-growing, have valuable timber, or can be used for pulpwood, honey production, or essential oils. In some countries, however, they have been removed because of the danger of forest fires due to their high flammability."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "description",
+      "heading": "Botanical description",
+      "paragraphs": [
+        "All eucalypts add a layer of bark every year and the outermost layer dies. In about half of the species, the dead bark is shed exposing a new layer of fresh, living bark. The dead bark may be shed in large slabs, in ribbons or in small flakes. These species are known as \"smooth barks\" and include E. sheathiana, E. diversicolor, E. cosmophylla and E. cladocalyx. The remaining species retain the dead bark which dries out and accumulates.",
+        "Many species are 'half-barks' or 'blackbutts' in which the dead bark is retained in the lower half of the trunks or stems—for example, E. brachycalyx, E. ochrophloia, and E. occidentalis—or only in a thick, black accumulation at the base, as in E. clelandii. In some species in this category, for example E. youngiana and E. viminalis, the rough basal bark is very ribbony at the top, where it gives way to the smooth upper stems. The smooth upper bark of the half-barks and that of the completely smooth-barked trees and mallees can produce remarkable colour and interest, for example E. deglupta.",
+        "E. globulus bark cells are able to photosynthesize in the absence of foliage, conferring an \"increased capacity to re-fix internal CO2 following partial defoliation\". This allows the tree to grow in less-than-ideal climates, in addition to providing a better chance of recovery from damage sustained to its leaves in an event such as a fire.",
+        "Different commonly recognised types of bark include:"
+      ],
+      "bullets": []
+    },
+    {
+      "id": "classification",
+      "heading": "Scientific classification",
+      "paragraphs": [
+        "Eucalyptus (Eucalyptus globulus) belongs to the family Myrtaceae in the order Myrtales. Its scientific classification is listed below.",
+        "The genus Eucalyptus was first formally described by Charles Louis L'Héritier de Brutelle who published the description in his book Sertum Anglicum in 1789 [date on title page 1788 but see TL-2], along with a description of the type species, Eucalyptus obliqua."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "habitat",
+      "heading": "Habitat and distribution",
+      "paragraphs": [
+        "According to Plants of the World Online, there are more than 715 species of plants in the genus Eucalyptus and most are native to Australia; a very small number are found in adjacent areas of New Guinea and Indonesia. One species, Eucalyptus deglupta, ranges as far north as the Philippines. Of the 15 species found outside Australia, just nine are exclusively non-Australian. Species of eucalyptus are cultivated widely in the tropical and temperate world, including the Americas, Europe, Africa, the Mediterranean Basin, the Middle East, China, and the Indian subcontinent. However, the range over which many eucalypts can be planted in the temperate zone is constrained by their limited cold tolerance.",
+        "Australia is covered by 92,000,000 hectares (230,000,000 acres) of eucalypt forest, comprising three quarters of the area covered by native forest. The Blue Mountains of southeastern Australia have been a centre of eucalypt diversification; their name is in reference to the blue haze prevalent in the area, believed derived from the volatile terpenoids emitted by these trees.",
+        "Due to similar favourable climatic conditions, Eucalyptus plantations have often replaced oak woodlands, for example in California, Spain and Portugal. The resulting monocultures have raised concerns about loss of biological diversity, through loss of acorns that mammals and birds feed on, absence of hollows that in oak trees provide shelter and nesting sites for birds and small mammals and for bee colonies, as well as lack of downed trees in managed plantations. A study of the relationship between birds and Eucalyptus in the San Francisco Bay Area found that bird diversity was similar in native forest versus Eucalyptus forest, but the species were different.",
+        "Birds that thrive in Eucalyptus groves in California tend to prefer tall vertical habitat. These avian species include herons and egrets, which also nest in redwoods. The Point Reyes Bird Observatory observes that sometimes short-billed birds like the ruby-crowned kinglet are found dead beneath Eucalyptus trees with their nostrils clogged with pitch."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Atlas",
+        "buttonLabel": "Full Habitat & Distribution guide for Eucalyptus",
+        "url": "https://atlas.plantipedia.org/species/eucalyptus",
+        "live": false,
+        "summary": "Native range maps, climate suitability zones, soil ecology, and global distribution history for Eucalyptus."
+      }
+    },
+    {
+      "id": "uses",
+      "heading": "Uses and importance",
+      "paragraphs": [
+        "Several eucalypt species are among the tallest trees in the world. Eucalyptus regnans, the Australian 'mountain ash', is the tallest of all flowering plants (angiosperms); today, the tallest measured specimen named Centurion is 100.5 m (330 ft) tall. Coast Douglas-fir is about the same height; only coast redwood is taller, and they are conifers (gymnosperms). Six other eucalypt species exceed 80 metres in height: Eucalyptus obliqua, Eucalyptus delegatensis, Eucalyptus diversicolor, Eucalyptus nitens, Eucalyptus globulus and Eucalyptus viminalis.",
+        "Eucalypts were introduced from Australia to the rest of the world following the Cook expedition in 1770. Collected by Sir Joseph Banks, botanist on the expedition, they were subsequently introduced to many parts of the world, notably California, southern Europe, Africa, the Middle East, South Asia and South America. About 250 species are under cultivation in California. In Portugal and also Spain, eucalypts have been grown in plantations for the production of pulpwood. Eucalyptuses are the basis for several industries, such as sawmilling, pulp, charcoal and others. Several species have become invasive and are causing major problems for local ecosystems, mainly due to the absence of wildlife corridors and rotations management."
+      ],
+      "bullets": [
+        "Best-known are perhaps the varieties karri and yellow box.",
+        "Due to their fast growth, the foremost benefit of these trees is their wood.",
+        "They can be chopped off at the root and grow back again.",
+        "They provide many desirable characteristics for use as ornament, timber, firewood and pulpwood.",
+        "Eucalyptus oil finds many uses like in fuels, fragrances, insect repellence and antimicrobial activity."
+      ],
+      "topicLink": {
+        "siteName": "Herbal & Uses",
+        "buttonLabel": "Full Uses & Ethnobotany article on Eucalyptus",
+        "url": "https://uses.plantipedia.org/species/eucalyptus",
+        "live": false,
+        "summary": "Cultural history, horticultural roles, documented traditional uses, and practical safety guidance for Eucalyptus."
+      }
+    },
+    {
+      "id": "cultivation",
+      "heading": "Cultivation and care",
+      "paragraphs": [
+        "Fungal species Mycosphaerella and Teratosphaeria have been associated with leaf disease on various eucalyptus species.",
+        "Several fungal species from the Teratosphaeriaceae family are causal agents in leaf diseases and stem cankers of Eucalyptus in Uruguay, and Australia."
+      ],
+      "bullets": [
+        "In the 20th century, scientists around the world experimented with Eucalyptus species.",
+        "They hoped to grow them in the tropics, but most experimental results failed until breakthroughs in the 1960s-1980s in species selection, silviculture, and breeding programs \"unlocked\" the potential of eucalypts in the tropics.",
+        "Prior to then, as Brett Bennett noted in a 2010 article, eucalypts were something of the \"El Dorado\" of forestry.",
+        "Today, Eucalyptus is the most widely planted type of tree in plantations around the world, in South America (mainly in Brazil, Argentina, Paraguay and Uruguay), South Africa, Australia, India, Galicia, Portugal and many more."
+      ],
+      "topicLink": {
+        "siteName": "Plantipedia Grow",
+        "buttonLabel": "Full Cultivation & Care guide for Eucalyptus",
+        "url": "https://grow.plantipedia.org/species/eucalyptus",
+        "live": false,
+        "summary": "Detailed watering cadence, soil recipes, fertilizer schedules, pruning calendars, and propagation methods for Eucalyptus."
+      }
+    },
+    {
+      "id": "facts",
+      "heading": "Interesting facts",
+      "paragraphs": [],
+      "bullets": [
+        "Although eucalypts must have been seen by the very early European explorers and collectors, no botanical collections of them are known to have been made until 1770 when Joseph Banks and Daniel Solander arrived at Botany Bay with Captain James Cook.",
+        "There they collected specimens of E. gummifera and later, near the Endeavour River in northern Queensland, E. platyphylla.",
+        "In 1777, on Cook's third expedition, David Nelson collected a eucalypt on Bruny Island in southern Tasmania.",
+        "This specimen was taken to the British Museum in London, and was named Eucalyptus obliqua by the French botanist L'Héritier, who was working in London at the time.",
+        "The name obliqua was derived from the Latin obliquus, meaning 'oblique', which is the botanical term describing a leaf base where the two sides of the leaf blade are of unequal length and do not meet the petiole at the same place."
+      ]
+    }
+  ],
+  "relatedSlugs": [
+    "drumstick-tree",
+    "hawthorn",
+    "japanese-maple"
+  ]
+}

@@ -1,0 +1,152 @@
+{
+  "schemaVersion": "2.0",
+  "slug": "lime",
+  "legacyId": 250,
+  "status": "published",
+  "inMyGarden": false,
+  "updatedAt": "2027-01-01",
+  "names": {
+    "common": "Lime",
+    "scientific": "Citrus × aurantiifolia",
+    "synonyms": [
+      "key lime",
+      "lebu"
+    ]
+  },
+  "classification": {
+    "Kingdom": "Plantae",
+    "Clade": "Eudicots",
+    "Order": "Sapindales",
+    "Family": "Rutaceae",
+    "Genus": "Citrus",
+    "Species": "Citrus × aurantiifolia"
+  },
+  "category": "Fruit Tree",
+  "groups": [
+    "fruit-plants",
+    "trees-palms"
+  ],
+  "featured": false,
+  "summary": "The Key lime, also known as West Indian lime, Mexican lime, or Egyptian lime (Citrus × aurantiifolia) is a type of lime.",
+  "theme": {
+    "accent": "#c26b0c",
+    "surface": "#fef5e8",
+    "ink": "#5c2f05"
+  },
+  "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/A_tree_full_of_key_limes_in_West_Bengal%2C_India.jpg/960px-A_tree_full_of_key_limes_in_West_Bengal%2C_India.jpg",
+  "images": [
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Citrus_%C3%97_aurantiifolia_%28Christm.%29_Swingle_%2851906868474%29.jpg/960px-Citrus_%C3%97_aurantiifolia_%28Christm.%29_Swingle_%2851906868474%29.jpg",
+      "alt": "Lime (Citrus × aurantiifolia) — Citrus × aurantiifolia (Christm.) Swingle",
+      "caption": "Citrus × aurantiifolia (Christm.) Swingle"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Dayap_or_Philippine_keylime.jpg/960px-Dayap_or_Philippine_keylime.jpg",
+      "alt": "Lime (Citrus × aurantiifolia) — Dayap or Philippine keylime",
+      "caption": "Dayap or Philippine keylime"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/KeyLime_2010_07_25_0001.jpg/960px-KeyLime_2010_07_25_0001.jpg",
+      "alt": "Lime (Citrus × aurantiifolia) — Key Lime 2010 07 25 0001",
+      "caption": "Key Lime 2010 07 25 0001"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Keylime-flower.jpg/960px-Keylime-flower.jpg",
+      "alt": "Lime (Citrus × aurantiifolia) — Keylime-flower",
+      "caption": "Keylime-flower"
+    }
+  ],
+  "quickFacts": {
+    "Family": "Rutaceae",
+    "Plant type": "Fruit-bearing tree",
+    "Native range": "Southeast Asia",
+    "Genus": "Citrus",
+    "Scientific name": "Citrus × aurantiifolia",
+    "Known aliases": "key lime, lebu"
+  },
+  "sections": [
+    {
+      "id": "introduction",
+      "heading": "Introduction",
+      "paragraphs": [
+        "The Key lime, also known as West Indian lime, Mexican lime, or Egyptian lime (Citrus × aurantiifolia) is a type of lime. While it is treated as a species in botanical classification, it originated as a natural hybrid between Citrus micrantha (a wild papeda) and Citrus medica (citron).",
+        "The Key lime has thinner rind and is smaller, seedier, more acidic, and more aromatic than the Persian lime (Citrus × latifolia). It is valued for its characteristic flavor. The name comes from its association with the Florida Keys, where it is best known as the flavoring ingredient in Key lime pie. The Key lime is also known as the bartender's lime or Omani lime. Philippine varieties have various names, including \"dayap\" and \"bilolo\"."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "description",
+      "heading": "Botanical description",
+      "paragraphs": [
+        "C. aurantiifolia is a shrubby tree, growing to 5 metres (16 feet), with many thorns. Dwarf varieties exist that can be grown indoors during winter months and in colder climates. Its trunk, which rarely grows straight, has many branches, and they often originate quite far down on the trunk. The leaves are ovate, 2.5–9 centimetres (1–3+1⁄2 inches) long, resembling orange leaves (the scientific name aurantiifolia referring to this resemblance to the leaves of Citrus aurantium). The flowers are 2.5 cm (1 in) in diameter, are yellowish white with a light purple tinge on the margins. Flowers and fruit appear throughout the year, but are most abundant from May to September in the Northern Hemisphere.",
+        "Termed small-fruited acid lime, as opposed to large-fruited acid lime (Tahitian or Persian lime), it has a spherical fruit, 3-6 cm in diameter, sometimes with apical papillae, greenish-yellow; peel very thin, very densely glandular; segments with yellow-green pulp-vesicles, very acid, juicy and fragrant. Seeds are small, plump, ovoid, pale, smooth with white embryos (polyembryonic). The Key lime is usually picked while it is still green, but it becomes yellow when ripe.",
+        "Skin contact can sometimes cause phytophotodermatitis, which makes the skin especially sensitive to ultraviolet light."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "classification",
+      "heading": "Scientific classification",
+      "paragraphs": [
+        "Lime (Citrus × aurantiifolia) belongs to the family Rutaceae in the order Sapindales. Its scientific classification is listed below.",
+        "'Mexican' lime and its clonal derivatives like 'West Indian' lime, 'Kagzi' lime and 'Key' lime are the most common cultivars of Citrus aurantifolia. Other small-fruited acid limes are cultivated in certain regions only; examples are, 'Abhayapuri' lime, 'Everglade' lime, 'Egyptian' lime, and 'India' lime."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "habitat",
+      "heading": "Habitat and distribution",
+      "paragraphs": [
+        "C. aurantiifolia is native to Southeast Asia. Its apparent path of introduction was through the Middle East to North Africa, then to Sicily and Andalucia and then, via Spanish explorers and colonizers, to the West Indies, including the Florida Keys.",
+        "Archaeological evidence of this spread includes a dried Key lime dated to the second half of the 13th century CE, recovered from a cave in Nahal Hever in the Judaean Desert during a 1953 excavation. Preserving 11 segments and two seeds, the specimen was identified in 2026 as Citrus × aurantiifolia and described by the researchers as the only known archaeological example of the species.Henry Perrine is credited with introducing the Key lime to Florida. From the Caribbean, lime cultivation spread to tropical and subtropical North America, including Mexico, Florida, and later California."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Atlas",
+        "buttonLabel": "Full Habitat & Distribution guide for Lime",
+        "url": "https://atlas.plantipedia.org/species/lime",
+        "live": false,
+        "summary": "Native range maps, climate suitability zones, soil ecology, and global distribution history for Lime."
+      }
+    },
+    {
+      "id": "cultivation",
+      "heading": "Cultivation and care",
+      "paragraphs": [
+        "There are various approaches to the cultivation of Key limes. This variety of citrus can be propagated from seed and will grow true to the parent. The seeds must be kept moist until they can be planted, as they will not germinate if allowed to dry out.If the plants are propagated from seed, the seeds should be stored at least 5–6 months before planting. Alternatively, vegetative propagation from cuttings or by air layering may permit fruit production within one year, and from genetically more predictable lines of plants. Another method, digging around a mature tree to sever roots, will encourage new sprouts that can be transplanted to another location. Clones are often bud grafted into rough lemon or bitter orange to obtain strong root stocks.",
+        "It is often advisable to graft the plants onto rootstocks with low susceptibility to gummosis because seedlings generally are highly vulnerable to the disease. Useful rootstocks include wild grapefruit, cleopatra mandarin and tahiti limes. C. macrophylla is also sometimes used as a rootstock in Florida to add vigor."
+      ],
+      "bullets": [
+        "Climatic conditions and fruit maturation are crucial in cultivation of the lime tree.",
+        "Under consistently warm conditions potted trees can be planted at any season, whereas in cooler temperate regions it is best to wait for the late winter or early spring.",
+        "The Key lime tree does best in sunny sites, well-drained soils, good air circulation, and protection from cold wind.",
+        "Because its root system is shallow, the Key lime is planted in trenches or into prepared and broken rocky soil to give the roots a better anchorage and improve the trees' wind resistance.",
+        "Pruning and topping should be planned to maximise the circulation of air and provide plenty of sunlight."
+      ],
+      "topicLink": {
+        "siteName": "Plantipedia Grow",
+        "buttonLabel": "Full Cultivation & Care guide for Lime",
+        "url": "https://grow.plantipedia.org/species/lime",
+        "live": false,
+        "summary": "Detailed watering cadence, soil recipes, fertilizer schedules, pruning calendars, and propagation methods for Lime."
+      }
+    },
+    {
+      "id": "facts",
+      "heading": "Interesting facts",
+      "paragraphs": [],
+      "bullets": [
+        "The English word lime was derived, via Spanish then French, from the Arabic word ليمة līma, which is, in turn, a derivation of the Persian word limu لیمو.",
+        "Key is from Florida Keys, where the fruit was naturalized.",
+        "The earliest known use of the name is from 1905, where the fruit was described as \"the finest on the market.",
+        "It is aromatic, juicy, and highly superior to the lemon\".",
+        "In California in the late 19th century, \"Mexican\" limes were more highly valued than lemons; however, in Florida, they were generally considered weeds."
+      ]
+    }
+  ],
+  "relatedSlugs": [
+    "langsat",
+    "mango",
+    "peach"
+  ]
+}

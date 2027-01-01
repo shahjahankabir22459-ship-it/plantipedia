@@ -1,0 +1,184 @@
+{
+  "schemaVersion": "2.0",
+  "slug": "california-redwood",
+  "legacyId": 297,
+  "status": "published",
+  "inMyGarden": false,
+  "updatedAt": "2027-01-01",
+  "names": {
+    "common": "California Redwood",
+    "scientific": "Sequoia sempervirens",
+    "synonyms": [
+      "coast redwood"
+    ]
+  },
+  "classification": {
+    "Kingdom": "Plantae",
+    "Clade": "Gymnosperms",
+    "Order": "Pinales",
+    "Family": "Cupressaceae",
+    "Genus": "Sequoia",
+    "Species": "Sequoia sempervirens"
+  },
+  "category": "Tree",
+  "groups": [
+    "trees-palms"
+  ],
+  "featured": false,
+  "summary": "Sequoia sempervirens, the coast redwood, is the sole living species of the genus Sequoia in the cypress family, Cupressaceae. Other common names include coastal redwood and California redwood.",
+  "theme": {
+    "accent": "#166534",
+    "surface": "#edf7f0",
+    "ink": "#0c3b1e"
+  },
+  "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Sequoia-sap.jpg/960px-Sequoia-sap.jpg",
+  "images": [
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Sequoia_sempervirens_Big_Basin_Redwoods_State_Park_4.jpg/960px-Sequoia_sempervirens_Big_Basin_Redwoods_State_Park_4.jpg",
+      "alt": "California Redwood (Sequoia sempervirens) — Sequoia sempervirens Big Basin Redwoods State Park",
+      "caption": "Sequoia sempervirens Big Basin Redwoods State Park"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/2025-08-10_15_39_52_View_along_the_Redwood_Loop_Trail_five_years_after_the_CZU_Lightning_Complex_fires_within_Big_Basin_Redwoods_State_Park_in_Santa_Cruz_County%2C_California.jpg/960px-thumbnail.jpg",
+      "alt": "California Redwood (Sequoia sempervirens) — 15 39 52 View along the Redwood Loop Trail five years after the CZU Lightni…",
+      "caption": "15 39 52 View along the Redwood Loop Trail five years after the CZU Lightni…"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Clouded_Salamander%2C_Aneides_ferreus.jpg/960px-Clouded_Salamander%2C_Aneides_ferreus.jpg",
+      "alt": "California Redwood (Sequoia sempervirens) — Clouded Salamander, Aneides ferreus",
+      "caption": "Clouded Salamander, Aneides ferreus"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Lignotuber_active_redwood.jpg/960px-Lignotuber_active_redwood.jpg",
+      "alt": "California Redwood (Sequoia sempervirens) — Lignotuber active redwood",
+      "caption": "Lignotuber active redwood"
+    }
+  ],
+  "quickFacts": {
+    "Family": "Cupressaceae",
+    "Plant type": "Woody tree",
+    "Genus": "Sequoia",
+    "Scientific name": "Sequoia sempervirens",
+    "Known aliases": "coast redwood"
+  },
+  "sections": [
+    {
+      "id": "introduction",
+      "heading": "Introduction",
+      "paragraphs": [
+        "Sequoia sempervirens, the coast redwood, is the sole living species of the genus Sequoia in the cypress family, Cupressaceae. Other common names include coastal redwood and California redwood. It is a coniferous, long-lived, monoecious tree that has reached ages of about 2,000 years. The species has produced the tallest living trees on Earth, reaching up to 116.22 m (381.3 ft) in height (without the roots) and up to 8.9 m (29 ft) in diameter at breast height. These trees are also among the longest-living trees on Earth.",
+        "Before commercial logging and clearing began by the 1850s, this massive tree occurred naturally in an estimated 810,000 ha (2,000,000 acres) along much of coastal California (excluding southern California where rainfall is not sufficient) and the southwestern corner of coastal Oregon within the United States. Being the tallest tree species, with a small range and an extremely long lifespan, many redwoods are preserved in various state and national parks; many of the largest specimens have their own official names."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "description",
+      "heading": "Botanical description",
+      "paragraphs": [
+        "The coast redwood normally reaches a height of 60 to 100 m (200 to 330 ft), but can be more than 110 m (360 ft) in some cases, with a trunk diameter of 9 m (30 ft). Historically, the American naturalist, physician and founder member of the California Academy of Sciences, William P. Gibbons (1812–1897) described in 1893 the hollow shell of a coast redwood in the Oakland Hills of Alameda County with diameter of 9.9 metres (32 ft) at breast height. This tree's girth is rivalled by the \"Fieldbrook Stump\" of Humboldt County with a diameter of 9.8 metres (32 ft) at 1.5 metres (4.9 ft) from the ground. This stump is still intact, with numerous healthy basal shoots encircling it.",
+        "Coast redwoods have a conical crown, with horizontal to slightly drooping branches. The trunk is remarkably straight. The bark can be very thick, up to 35 cm (1.15 ft), and quite soft and fibrous, with a bright red-brown color when freshly exposed (hence the name redwood), weathering darker. The root system is composed of shallow, wide-spreading lateral roots.",
+        "The leaves are variable, being 15–25 mm (5⁄8–1 in) long and flat on young trees and shaded lower branches in older trees. The leaves are scalelike, 5–10 mm (1⁄4–3⁄8 in) long on shoots in full sun in the upper crown of older trees, with a full range of transition between the two extremes. They are dark green above and have two blue-white stomatal bands below. Leaf arrangement is spiral, but the larger shade leaves are twisted at the base to lie in a flat plane for maximum light capture.",
+        "The species is monoecious, with pollen and seed cones on the same plant. The seed cones are ovoid, 15–32 mm (9⁄16–1+1⁄4 in) long, with 15–25 spirally arranged scales; pollination is in late winter with maturation about 8–9 months after. Each cone scale bears three to seven seeds, each seed 3–4 mm (1⁄8–3⁄16 in) long and 0.5 mm (1⁄32 in) broad, with two wings 1 mm (1⁄16 in) wide. The seeds are released when the cone scales dry and open at maturity. The pollen cones are ovular and 4–6 mm (3⁄16–1⁄4 in) long."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "classification",
+      "heading": "Scientific classification",
+      "paragraphs": [
+        "California Redwood (Sequoia sempervirens) belongs to the family Cupressaceae in the order Pinales. Its scientific classification is listed below.",
+        "Scottish botanist David Don described the redwood as Taxodium sempervirens, the \"evergreen Taxodium\", in his colleague Aylmer Bourke Lambert's 1824 work A description of the genus Pinus. Austrian botanist Stephan Endlicher erected the genus Sequoia in his 1847 work Synopsis coniferarum, giving the redwood its current binomial name of Sequoia sempervirens. It is unknown how Endlicher derived the name Sequoia. See Sequoia Etymology."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "habitat",
+      "heading": "Habitat and distribution",
+      "paragraphs": [
+        "Before commercial logging and clearing began by the 1850s, this tree occurred naturally in an estimated 810,000 ha (2,000,000 acres) along much of coastal California (excluding southern California where rainfall is not sufficient) and the southwestern corner of coastal Oregon within the United States.",
+        "Today, coast redwoods occupy a narrow strip of land approximately 750 km (470 mi) in length and 8–75 km (5–47 mi) in width along the Pacific coast of North America; the most southerly native grove is in Monterey County, California, and the most northerly groves are in extreme southwestern Oregon. The aforementioned qualification of \"native\" is because the species was introduced to various locations in Victoria, Australia, in the 1930s for experimental reasons and have since flourished. The prevailing native elevation range is 30–750 m (100–2,460 ft) above sea level, occasionally down to 0 and up to about 900 m (3,000 ft). They usually grow in the mountains where precipitation from the incoming moisture off the ocean is greater.",
+        "The northern boundary of its range is marked by two groves on mountain slopes along the north side of the Chetco River, which is on the western fringe of the Klamath Mountains, near the California–Oregon border. The northernmost grove is located within Alfred A. Loeb State Park and Siskiyou National Forest at the approximate coordinates 42°07'36\"N 124°12'17\"W. The southern boundary of its range is the Los Padres National Forest's Silver Peak Wilderness in the Santa Lucia Mountains of the Big Sur area of Monterey County, California. The southernmost grove is in the Southern Redwood Botanical Area, just north of the national forest's Salmon Creek trailhead and near the San Luis Obispo County line.",
+        "The largest and tallest populations are in California's Redwood National and State Parks (Del Norte and Humboldt counties) and Humboldt Redwoods State Park, with the overall majority located in the large Humboldt County."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Atlas",
+        "buttonLabel": "Full Habitat & Distribution guide for California Redwood",
+        "url": "https://atlas.plantipedia.org/species/california-redwood",
+        "live": false,
+        "summary": "Native range maps, climate suitability zones, soil ecology, and global distribution history for California Redwood."
+      }
+    },
+    {
+      "id": "ecology",
+      "heading": "Ecology and reproduction",
+      "paragraphs": [
+        "Coast redwood reproduces both sexually by seed and asexually by sprouting of buds, layering, or lignotubers. Seed production begins at 10–15 years of age. Cones develop in the winter and mature by fall. In the early stages, the cones look like flowers, and are commonly called \"flowers\" by professional foresters, although this is not strictly correct. Coast redwoods produce many cones, with redwoods in new forests producing thousands per year.",
+        "Coast redwoods can also reproduce asexually by layering or sprouting from the root crown, stump, or even fallen branches; if a tree falls over, it generates a row of new trees along the trunk, so many trees naturally grow in a straight line. Sprouts originate from dormant or adventitious buds at or under the surface of the bark. The dormant sprouts are stimulated when the main adult stem gets damaged or starts to die. Many sprouts spontaneously erupt and develop around the circumference of the tree trunk. Within a short period after sprouting, each sprout develops its own root system, with the dominant sprouts forming a ring of trees around the parent root crown or stump.",
+        "Redwoods may also reproduce using burls. A burl is a woody lignotuber that commonly appears on a redwood tree below the soil line, though usually within 3 m (10 ft) in depth from the soil surface. Coast redwoods develop burls as seedlings from the axils of their cotyledon, a trait that is extremely rare in conifers. When provoked by damage, dormant buds in the burls sprout new shoots and roots. Burls are also capable of sprouting into new trees when detached from the parent tree, though exactly how this happens is yet to be studied. Shoot clones commonly sprout from burls and are often turned into decorative hedges when found in suburbia."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Origins",
+        "buttonLabel": "Explore Evolution & Ecology of California Redwood",
+        "url": "https://shahjahankabir22459-ship-it.github.io/plantipedia-origin/",
+        "live": true,
+        "summary": "Pollination relationships, ecological niches, and the deep evolutionary story connecting California Redwood to early plant lineages."
+      }
+    },
+    {
+      "id": "uses",
+      "heading": "Uses and importance",
+      "paragraphs": [
+        "Coast redwood is one of the most valuable timber species in the lumbering industry. In California, 3,640 km2 (899,000 acres) of redwood forest are logged, virtually all of it second growth. Though many entities have existed in the cutting and management of redwoods, perhaps none has had a more storied role than the Pacific Lumber Company (1863–2008) of Humboldt County, California, where it owned and managed over 810 km2 (200,000 acres) of forests, primarily redwood. Coast redwood lumber is highly valued for its beauty, light weight, and resistance to decay. Its lack of resin makes it absorb water and resist fire.",
+        "P. H. Shaughnessy, Chief Engineer of the San Francisco Fire Department wrote:"
+      ],
+      "bullets": [
+        "Because of its impressive resistance to decay, redwood was extensively used for railroad ties and trestles throughout California.",
+        "Many of the old ties have been recycled for use in gardens as borders, steps, house beams, etc. Redwood burls are used in the production of table tops, veneers, and turned goods."
+      ],
+      "topicLink": {
+        "siteName": "Herbal & Uses",
+        "buttonLabel": "Full Uses & Ethnobotany article on California Redwood",
+        "url": "https://uses.plantipedia.org/species/california-redwood",
+        "live": false,
+        "summary": "Cultural history, horticultural roles, documented traditional uses, and practical safety guidance for California Redwood."
+      }
+    },
+    {
+      "id": "cultivation",
+      "heading": "Cultivation and care",
+      "paragraphs": [
+        "Coast redwoods are resistant to insect attack, fungal infection, and rot. These properties are conferred by concentrations of terpenoids and tannic acid in redwood leaves, roots, bark, and wood. Despite these chemical defenses, redwoods are still subject to insect infestations; none, however, are capable of killing a healthy tree. Bark is so thick on the bole that bark beetles cannot enter there. However, the canopy branches have thin bark (see photo at right) that native bark beetles are able to bore into for egg-laying and larval growth via tunnels.",
+        "Redwoods also face herbivory from mammals: black bears are reported to consume the inner bark of small redwoods, and black-tailed deer are known to eat redwood sprouts."
+      ],
+      "bullets": [
+        "The oldest known coast redwood is perhaps 2,200 years old.",
+        "Because of their seemingly timeless lifespans, coast redwoods were deemed the \"everlasting redwood\" at the turn of the century; in Latin, sempervirens means \"ever green\" or \"everlasting\".",
+        "Redwoods must endure various environmental disturbances to attain such great ages."
+      ],
+      "topicLink": {
+        "siteName": "Plantipedia Grow",
+        "buttonLabel": "Full Cultivation & Care guide for California Redwood",
+        "url": "https://grow.plantipedia.org/species/california-redwood",
+        "live": false,
+        "summary": "Detailed watering cadence, soil recipes, fertilizer schedules, pruning calendars, and propagation methods for California Redwood."
+      }
+    },
+    {
+      "id": "facts",
+      "heading": "Interesting facts",
+      "paragraphs": [],
+      "bullets": [
+        "The species name \"sempervirens\" means \"evergreen\", thought to be because of its previous placement in the same genus as Taxodium distichum (baldcypress) of the southeastern USA.",
+        "Unlike coast redwood, baldcypress loses its leaves in winter.",
+        "The common name \"redwood\", applied to both the coast redwood and the giant redwood, is a reference to the red heartwood of the trees.",
+        "Common names that refer to Sequoia sempervirens alone include \"California redwood\", \"coastal redwood\", \"coastal sequoia\", and \"coast redwood\".",
+        "The Blossom Rock Navigation Trees were two especially tall sequoias located in the Berkeley Hills used as a navigational aid by sailors to avoid the treacherous Blossom Rock near Yerba Buena Island."
+      ]
+    }
+  ],
+  "relatedSlugs": [
+    "poplar"
+  ]
+}

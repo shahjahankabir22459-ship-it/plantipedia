@@ -1,0 +1,157 @@
+{
+  "schemaVersion": "2.0",
+  "slug": "cucumber",
+  "legacyId": 380,
+  "status": "published",
+  "inMyGarden": false,
+  "updatedAt": "2027-01-01",
+  "names": {
+    "common": "Cucumber",
+    "scientific": "Cucumis sativus",
+    "synonyms": [
+      "shosha",
+      "garden cucumber"
+    ]
+  },
+  "classification": {
+    "Kingdom": "Plantae",
+    "Clade": "Eudicots",
+    "Order": "Cucurbitales",
+    "Family": "Cucurbitaceae",
+    "Genus": "Cucumis",
+    "Species": "Cucumis sativus"
+  },
+  "category": "Vegetable Plant",
+  "groups": [
+    "herbs-shrubs",
+    "indoor-climbers"
+  ],
+  "featured": false,
+  "summary": "The cucumber (Cucumis sativus) is a widely-cultivated creeping vine plant in the family Cucurbitaceae that bears cylindrical to spherical fruits, used as culinary vegetables. Considered an annual plant, there are three main types: slicing, pickling, and seedless.",
+  "theme": {
+    "accent": "#15803d",
+    "surface": "#eef9f1",
+    "ink": "#0b3d1e"
+  },
+  "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/An_Indian_yellow_cucumber.jpg/960px-An_Indian_yellow_cucumber.jpg",
+  "images": [
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Cucumber_grated.jpg/960px-Cucumber_grated.jpg",
+      "alt": "Cucumber (Cucumis sativus) — Cucumber grated",
+      "caption": "Cucumber grated"
+    },
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/d/d1/Cucumber_hanging_on_the_vine.JPG",
+      "alt": "Cucumber (Cucumis sativus) — Cucumber hanging on the vine",
+      "caption": "Cucumber hanging on the vine"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Cucumber_seeds.jpg/960px-Cucumber_seeds.jpg",
+      "alt": "Cucumber (Cucumis sativus) — Cucumber seeds",
+      "caption": "Cucumber seeds"
+    },
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/f/f4/Hmong_cucumber.jpg",
+      "alt": "Cucumber (Cucumis sativus) — Hmong cucumber",
+      "caption": "Hmong cucumber"
+    }
+  ],
+  "quickFacts": {
+    "Family": "Cucurbitaceae",
+    "Plant type": "Cultivated vegetable plant",
+    "Native range": "Asia",
+    "Genus": "Cucumis",
+    "Scientific name": "Cucumis sativus",
+    "Known aliases": "shosha, garden cucumber"
+  },
+  "sections": [
+    {
+      "id": "introduction",
+      "heading": "Introduction",
+      "paragraphs": [
+        "The cucumber (Cucumis sativus) is a widely-cultivated creeping vine plant in the family Cucurbitaceae that bears cylindrical to spherical fruits, used as culinary vegetables. Considered an annual plant, there are three main types: slicing, pickling, and seedless.",
+        "The cucumber originates in Asia, in a region extending from India, Nepal, Bangladesh, China (Yunnan, Guizhou, Guangxi), and Northern Thailand.",
+        "Cucumbers have been cultivated for at least 3,000 years, and were eaten all year round by the Roman Emperor Tiberius. In the Middle Ages, Charlemagne had them grown for him, and the Spanish brought them to the Americas in the Columbian exchange in 1494. World production is led by China with over three quarters of the total."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "description",
+      "heading": "Botanical description",
+      "paragraphs": [
+        "The cucumber is an annual creeping vine that roots in the ground and grows up trellises or other supporting frames, wrapping around supports with thin, spiraling tendrils. The plant can root in a soilless medium, then sprawl along the ground in the absence of a supporting structure. The vine has large leaves that form a canopy over the fruits.",
+        "The fruit of typical cultivars of cucumber is roughly cylindrical, but elongated with tapered ends, and may be as large as 62 centimeters (24 in) long and 10 centimeters (4 in) in diameter.",
+        "Cucumber fruits consist of 95% water (see nutrition table). In botanical terms, the cucumber is classified as a pepo, a type of botanical berry with seeds and an outer rind. In a culinary context, it is considered a vegetable."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "classification",
+      "heading": "Scientific classification",
+      "paragraphs": [
+        "Cucumber (Cucumis sativus) belongs to the family Cucurbitaceae in the order Cucurbitales. Its scientific classification is listed below.",
+        "Cucumis sativus was described by Carl Linnaeus in 1753 in his Species Plantarum. As of October 2022, Plants of the World Online accepted 61 species in the genus Cucumis, also created by Linnaeus."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "ecology",
+      "heading": "Ecology and reproduction",
+      "paragraphs": [
+        "Most cucumber cultivars are seeded and require pollination. For this purpose, thousands of honey beehives are carried to cucumber fields each year just before bloom. Cucumbers can be pollinated by bumblebees and several other wild bee species. Most cucumbers that require pollination are self-incompatible, thus requiring the pollen of another plant in order to form seeds and fruit. Some self-compatible cultivars exist that are related to the 'Lemon cucumber' cultivar.",
+        "Some cultivars are parthenocarpic, creating seedless fruit without pollination; these are often grown in greenhouses. However, fruit set is significantly higher when bees visit the flowers.",
+        "Traditional cultivars produce male blossoms first, then female, in about equivalent numbers. Newer gynoecious hybrid cultivars produce almost all female blossoms. They may have a pollenizer cultivar interplanted, and the number of beehives per unit area is increased, but temperature changes induce male flowers even on these plants, which may be sufficient for pollination to occur."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Origins",
+        "buttonLabel": "Explore Evolution & Ecology of Cucumber",
+        "url": "https://shahjahankabir22459-ship-it.github.io/plantipedia-origin/",
+        "live": true,
+        "summary": "Pollination relationships, ecological niches, and the deep evolutionary story connecting Cucumber to early plant lineages."
+      }
+    },
+    {
+      "id": "uses",
+      "heading": "Uses and importance",
+      "paragraphs": [
+        "In 2024, world production of cucumbers and gherkins was 88 million tonnes, led by China with 78% of the total (table).",
+        "Raw cucumber (with peel) is 95% water, 4% carbohydrates, 1% protein, and contains negligible fat (table). In a reference amount of 100 grams (3+1⁄2 ounces), raw cucumber provides 65 kilojoules (16 kilocalories) of food energy, and has a low content of micronutrients notable only for vitamin K at 14% of the Daily Value (table)."
+      ],
+      "bullets": [
+        "In horticulture, cucumbers are classified into three main cultivar groups: slicing, pickling, and seedless/burpless.",
+        "Cucumbers grown to eat fresh are called slicing cucumbers.",
+        "The main varieties of slicers mature on vines with large leaves that provide shading.",
+        "Slicers grown commercially for the North American market are generally longer, smoother, more uniform in color, and have much tougher skin.",
+        "In contrast, those in other countries, often called European cucumbers, are smaller and have thinner, more delicate skin, often with fewer seeds."
+      ],
+      "topicLink": {
+        "siteName": "Herbal & Uses",
+        "buttonLabel": "Full Uses & Ethnobotany article on Cucumber",
+        "url": "https://uses.plantipedia.org/species/cucumber",
+        "live": false,
+        "summary": "Cultural history, horticultural roles, documented traditional uses, and practical safety guidance for Cucumber."
+      }
+    },
+    {
+      "id": "cultivation",
+      "heading": "Cultivation and care",
+      "paragraphs": [
+        "Cultivated for at least 3,000 years, \"Cucumis sativus\" were domesticated in India from wild \"C. sativus var. hardwickii\". where a great many varieties have been observed, along with its closest living relative, Cucumis hystrix. The three main cultivar groups of cucumber are Eurasian cucumbers (slicing cucumbers eaten raw and immature), East Asian cucumbers (pickling cucumbers), and Xishuangbanna cucumbers. Based on demographic modelling, the East Asian C. sativus cultivars diverged from the Indian cultivars about 2,500 years ago. It was probably introduced to Europe by the Greeks or Romans. Records of cucumber cultivation appear in France in the 9th century, England in the 14th century, and in North America by the mid-16th century."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Grow",
+        "buttonLabel": "Full Cultivation & Care guide for Cucumber",
+        "url": "https://grow.plantipedia.org/species/cucumber",
+        "live": false,
+        "summary": "Detailed watering cadence, soil recipes, fertilizer schedules, pruning calendars, and propagation methods for Cucumber."
+      }
+    }
+  ],
+  "relatedSlugs": [
+    "cardamom",
+    "chives",
+    "curry-leaf"
+  ]
+}

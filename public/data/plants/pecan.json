@@ -1,0 +1,170 @@
+{
+  "schemaVersion": "2.0",
+  "slug": "pecan",
+  "legacyId": 261,
+  "status": "published",
+  "inMyGarden": false,
+  "updatedAt": "2027-01-01",
+  "names": {
+    "common": "Pecan",
+    "scientific": "Carya illinoinensis",
+    "synonyms": [
+      "pecan tree"
+    ]
+  },
+  "classification": {
+    "Kingdom": "Plantae",
+    "Clade": "Eudicots",
+    "Order": "Fagales",
+    "Family": "Juglandaceae",
+    "Genus": "Carya",
+    "Species": "Carya illinoinensis"
+  },
+  "category": "Fruit Tree",
+  "groups": [
+    "fruit-plants",
+    "trees-palms"
+  ],
+  "featured": false,
+  "summary": "The pecan (Carya illinoinensis) is a species of hickory native to the Southern United States and northern Mexico in the region of the Mississippi River.",
+  "theme": {
+    "accent": "#c26b0c",
+    "surface": "#fef5e8",
+    "ink": "#5c2f05"
+  },
+  "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Carya_illinoinensis_MHNT.BOT.2011.3.85.jpg/960px-Carya_illinoinensis_MHNT.BOT.2011.3.85.jpg",
+  "images": [
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Cluster_of_young_pecan.jpg/960px-Cluster_of_young_pecan.jpg",
+      "alt": "Pecan (Carya illinoinensis) — Cluster of young pecan",
+      "caption": "Cluster of young pecan"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/PecanPie.JPG/960px-PecanPie.JPG",
+      "alt": "Pecan (Carya illinoinensis) — Pecan Pie",
+      "caption": "Pecan Pie"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Pecan_halves_with_centimeter_scale.jpg/960px-Pecan_halves_with_centimeter_scale.jpg",
+      "alt": "Pecan (Carya illinoinensis) — Pecan halves with centimeter scale",
+      "caption": "Pecan halves with centimeter scale"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Pecan_hulls_burst_open_revealing_fruit.jpg/960px-Pecan_hulls_burst_open_revealing_fruit.jpg",
+      "alt": "Pecan (Carya illinoinensis) — Pecan hulls burst open revealing fruit",
+      "caption": "Pecan hulls burst open revealing fruit"
+    }
+  ],
+  "quickFacts": {
+    "Family": "Juglandaceae",
+    "Plant type": "Fruit-bearing tree",
+    "Native range": "South-central U",
+    "Genus": "Carya",
+    "Scientific name": "Carya illinoinensis",
+    "Known aliases": "pecan tree"
+  },
+  "sections": [
+    {
+      "id": "introduction",
+      "heading": "Introduction",
+      "paragraphs": [
+        "The pecan (Carya illinoinensis) is a species of hickory native to the Southern United States and northern Mexico in the region of the Mississippi River.",
+        "Originally native to the south-central U.S., the tree is cultivated for its seed primarily in the U.S. states of Georgia, New Mexico, Texas, Louisiana and in Mexico. The seed is an edible nut used as a snack and in various recipes, such as praline candy and pecan pie. The pecan is the state nut of Alabama, Arkansas, California, Texas, and Louisiana, and is also the state tree of Texas."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "description",
+      "heading": "Botanical description",
+      "paragraphs": [
+        "The pecan tree is a large deciduous tree, growing to 20–40 m (66–131 ft) in height, rarely to 44 m (144 ft). It typically has a spread of 12–23 m (39–75 ft) with a trunk up to 2 m (6 ft 7 in) diameter. A 10-year-old sapling grown in optimal conditions will stand about 5 m (16 ft) tall. The leaves are alternate, 30–45 cm (12–18 in) long, and pinnate with 9–17 leaflets, each leaflet 5–12 cm (2–4+1⁄2 in) long and 2–6 cm (1–2+1⁄2 in) broad.",
+        "A pecan, like the fruit of all other members of the hickory genus, is not truly a nut, but is technically a drupe, a fruit with a single stone or pit, surrounded by a husk. The husks are produced from the exocarp tissue of the flower, while the part known as the nut develops from the endocarp and contains the seed. The husk itself is aeneous, that is, brassy greenish-gold in color, oval to oblong in shape, 2.6–6 cm (1–2+3⁄8 in) long, and 1.5–3 cm (5⁄8–1+1⁄8 in) broad. The outer husk is 3–4 mm (1⁄8–5⁄32 in) thick, starts out green, and turns brown at maturity, at which time it splits off in four sections to release the thin-shelled seed."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "classification",
+      "heading": "Scientific classification",
+      "paragraphs": [
+        "Pecan (Carya illinoinensis) belongs to the family Juglandaceae in the order Fagales. Its scientific classification is listed below.",
+        "Carya illinoinensis is a member of the Juglandaceae family. Juglandaceae are represented worldwide by seven and ten extant genera and more than 60 species. Most of these species are concentrated in the Northern Hemisphere of the New World, but some can be found on every continent except Antarctica."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "habitat",
+      "heading": "Habitat and distribution",
+      "paragraphs": [
+        "Pecan trees are native to the south-central U.S., but have spread due to cultivation.",
+        "C. illinoinensis is found in bottomlands, suburban woodlands, disturbed areas, and along forest edges; it commonly naturalizes near where cultivated trees are located. C. illinoinensis grows on soils that are not subject to frequent flooding, preferring moist, well-drained, rich soils."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Atlas",
+        "buttonLabel": "Full Habitat & Distribution guide for Pecan",
+        "url": "https://atlas.plantipedia.org/species/pecan",
+        "live": false,
+        "summary": "Native range maps, climate suitability zones, soil ecology, and global distribution history for Pecan."
+      }
+    },
+    {
+      "id": "uses",
+      "heading": "Uses and importance",
+      "paragraphs": [
+        "Pecan seeds are edible, with a rich, buttery flavor. They can be eaten fresh or roasted, or used in cooking, particularly in sweet desserts, such as pecan pie, a traditional Southern U.S. dish. Butter pecan is also a common flavor in cookies, cakes, and ice creams. Pecans are a significant ingredient in American praline candy. Other applications of cooking with pecans include pecan oil and pecan butter.",
+        "Pecan wood is used in making furniture and wood flooring, as well as flavoring fuel for smoking meats, giving grilled foods a sweet and nutty flavor stronger than many fruit woods."
+      ],
+      "bullets": [
+        "A pecan nut is 4% water, 72% fat, 9% protein, and 14% carbohydrates.",
+        "Pecans are a moderate source (10–19% DV) of iron, potassium, and several B vitamins.",
+        "Pecan fat content consists principally of oleic acid (57% of total fat), and linoleic acid (29% of total fat) (table source)."
+      ],
+      "topicLink": {
+        "siteName": "Herbal & Uses",
+        "buttonLabel": "Full Uses & Ethnobotany article on Pecan",
+        "url": "https://uses.plantipedia.org/species/pecan",
+        "live": false,
+        "summary": "Cultural history, horticultural roles, documented traditional uses, and practical safety guidance for Pecan."
+      }
+    },
+    {
+      "id": "cultivation",
+      "heading": "Cultivation and care",
+      "paragraphs": [
+        "Pecans are one of the most recently domesticated of the major crops. Although wild pecans were well known among native and colonial Americans as a delicacy, the commercial growth of pecans in the United States did not begin until the 1880s. As of 2014, the United States produced an annual crop of 119.8 million kilograms (264.2 million pounds), with 75% of the total crop produced in Georgia, New Mexico, and Texas. They can be grown from USDA hardiness zones approximately 5 to 9, and grow best where summers are long, hot and humid. The nut harvest for growers is typically around mid-October.",
+        "The tree requires little pruning because it naturally forms a vase-shaped canopy; the only pruning necessary is to remove diseased, broken, or dead limbs."
+      ],
+      "bullets": [
+        "In 2017, outside the U.S., Mexico produced nearly half of the world's total, similar in volume to that of the U.S., together accounting for 93% of global production.",
+        "As of 2024, South Africa is the third largest producer, mostly exporting to China.",
+        "Pecan trees require large quantities of water during the growing",
+        "season, and most orchards in the region use flood irrigation to optimize consumptive water use and production of mature pecans.",
+        "Generally, two or more trees of different cultivars must be present to pollinate each other."
+      ],
+      "topicLink": {
+        "siteName": "Plantipedia Grow",
+        "buttonLabel": "Full Cultivation & Care guide for Pecan",
+        "url": "https://grow.plantipedia.org/species/pecan",
+        "live": false,
+        "summary": "Detailed watering cadence, soil recipes, fertilizer schedules, pruning calendars, and propagation methods for Pecan."
+      }
+    },
+    {
+      "id": "facts",
+      "heading": "Interesting facts",
+      "paragraphs": [],
+      "bullets": [
+        "The word \"pecan\" derives from the Algonquian languages variously referring to pecans, walnuts, and hickory nuts.",
+        "There are many pronunciations, some regional and others not.",
+        "There is little agreement in the United States regarding the \"correct\" pronunciation, even regionally.",
+        "Before European settlement, pecans were widely consumed and traded by Native Americans.",
+        "As a wild forage, the fruit of the previous growing season is commonly still edible when found on the ground."
+      ]
+    }
+  ],
+  "relatedSlugs": [
+    "elderberry",
+    "hazelnut",
+    "kumquat"
+  ]
+}

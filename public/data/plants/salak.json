@@ -1,0 +1,113 @@
+{
+  "schemaVersion": "2.0",
+  "slug": "salak",
+  "legacyId": 273,
+  "status": "published",
+  "inMyGarden": false,
+  "updatedAt": "2027-01-01",
+  "names": {
+    "common": "Salak",
+    "scientific": "Salacca zalacca",
+    "synonyms": [
+      "snake fruit"
+    ]
+  },
+  "classification": {
+    "Kingdom": "Plantae",
+    "Clade": "Monocots",
+    "Order": "Arecales",
+    "Family": "Arecaceae",
+    "Genus": "Salacca",
+    "Species": "Salacca zalacca"
+  },
+  "category": "Fruit Palm",
+  "groups": [
+    "fruit-plants",
+    "trees-palms"
+  ],
+  "featured": false,
+  "summary": "Salak (Salacca zalacca) is a species of palm tree (family Arecaceae) native to Java and Sumatra in Indonesia. It is cultivated in other regions of Indonesia as a food crop or snack, and popularly grown in Bali, Lombok, Timor, Maluku, Sulawesi and Papua.",
+  "theme": {
+    "accent": "#c26b0c",
+    "surface": "#fef5e8",
+    "ink": "#5c2f05"
+  },
+  "heroImage": "https://upload.wikimedia.org/wikipedia/commons/2/20/Salacca_P_071118_1165_ipb.jpg",
+  "images": [
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Salak_%28Salacca_zalacca%29%2C_2015-05-17.jpg/960px-Salak_%28Salacca_zalacca%29%2C_2015-05-17.jpg",
+      "alt": "Salak (Salacca zalacca) — Salak (Salacca zalacca), 2015-05-17",
+      "caption": "Salak (Salacca zalacca), 2015-05-17"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Salak_%28Salacca_zalacca%29_jm161636.jpg/960px-Salak_%28Salacca_zalacca%29_jm161636.jpg",
+      "alt": "Salak (Salacca zalacca) — Salak (Salacca zalacca) jm161636",
+      "caption": "Salak (Salacca zalacca) jm161636"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/Salak_Bali_Gula_Pasir.jpg/960px-Salak_Bali_Gula_Pasir.jpg",
+      "alt": "Salak (Salacca zalacca) — Salak Bali Gula Pasir",
+      "caption": "Salak Bali Gula Pasir"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Salak_peeled.JPG/960px-Salak_peeled.JPG",
+      "alt": "Salak (Salacca zalacca) — Salak peeled",
+      "caption": "Salak peeled"
+    }
+  ],
+  "quickFacts": {
+    "Family": "Arecaceae",
+    "Plant type": "Fruit-bearing palm",
+    "Native range": "Java and Sumatra in Indonesia",
+    "Genus": "Salacca",
+    "Scientific name": "Salacca zalacca",
+    "Known aliases": "snake fruit"
+  },
+  "sections": [
+    {
+      "id": "introduction",
+      "heading": "Introduction",
+      "paragraphs": [
+        "Salak (Salacca zalacca) is a species of palm tree (family Arecaceae) native to Java and Sumatra in Indonesia. It is cultivated in other regions of Indonesia as a food crop or snack, and popularly grown in Bali, Lombok, Timor, Maluku, Sulawesi and Papua."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "description",
+      "heading": "Botanical description",
+      "paragraphs": [
+        "Salak is a very short-stemmed palm, with leaves up to 6 metres (20 ft) long; each leaf has a two-metre-long (6+1⁄2-foot) petiole with spines up to 15 centimetres (6 inches) long, and numerous leaflets.",
+        "The fruit grows in clusters at the base of the palm, and are also known as snake fruit or snakeskin fruit due to the reddish-brown scaly skin, which is removed before eating. Resembling a ripe fig in size and shape, it has a crunchy and moist consistency. The edible pulp inside, often compared to large peeled garlic cloves in appearance, offers a unique flavor profile. It typically presents a sweet and acidic taste with a notable astringent edge, which can vary significantly among different cultivars. The most recognized cultivars include the salak pondoh from Yogyakarta, known for its sweet flavor and dry, crumbly texture, and the salak Bali, famed for its moist crunchiness."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "classification",
+      "heading": "Scientific classification",
+      "paragraphs": [
+        "Salak (Salacca zalacca) belongs to the family Arecaceae in the order Arecales. Its scientific classification is listed below."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "cultivation",
+      "heading": "Cultivation and care",
+      "paragraphs": [
+        "The salak tree has been cultivated throughout Indonesia, and there are at least 30 cultivars, most of which have an astringent taste and are sweet. Three popular cultivars are salak pondoh from Yogyakarta province (found in 1980s), salak madu also from Yogyakarta, and salak Bali from Bali."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Grow",
+        "buttonLabel": "Full Cultivation & Care guide for Salak",
+        "url": "https://grow.plantipedia.org/species/salak",
+        "live": false,
+        "summary": "Detailed watering cadence, soil recipes, fertilizer schedules, pruning calendars, and propagation methods for Salak."
+      }
+    }
+  ],
+  "relatedSlugs": [
+    "grapefruit",
+    "jujube",
+    "longan"
+  ]
+}

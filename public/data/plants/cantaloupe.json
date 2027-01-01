@@ -1,0 +1,146 @@
+{
+  "schemaVersion": "2.0",
+  "slug": "cantaloupe",
+  "legacyId": 229,
+  "status": "published",
+  "inMyGarden": false,
+  "updatedAt": "2027-01-01",
+  "names": {
+    "common": "Cantaloupe",
+    "scientific": "Cucumis melo",
+    "synonyms": [
+      "muskmelon",
+      "rockmelon"
+    ]
+  },
+  "classification": {
+    "Kingdom": "Plantae",
+    "Clade": "Eudicots",
+    "Order": "Cucurbitales",
+    "Family": "Cucurbitaceae",
+    "Genus": "Cucumis",
+    "Species": "Cucumis melo"
+  },
+  "category": "Fruit Plant",
+  "groups": [
+    "fruit-plants"
+  ],
+  "featured": false,
+  "summary": "Cucumis melo, also known as melon or true melon, is a species of Cucumis that has been developed into many cultivated varieties.",
+  "theme": {
+    "accent": "#c26b0c",
+    "surface": "#fef5e8",
+    "ink": "#5c2f05"
+  },
+  "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Cucumis_melo_1_%28Piotr_Kuczynski%29.jpg/960px-Cucumis_melo_1_%28Piotr_Kuczynski%29.jpg",
+  "images": [
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Cucumis_melo_var._reticulatus_%28photo_by_Scott_Bauer%29.jpg/960px-Cucumis_melo_var._reticulatus_%28photo_by_Scott_Bauer%29.jpg",
+      "alt": "Cantaloupe (Cucumis melo) — Cucumis melo var. reticulatus (photo by Scott Bauer)",
+      "caption": "Cucumis melo var. reticulatus (photo by Scott Bauer)"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Muskmelon.jpg/960px-Muskmelon.jpg",
+      "alt": "Cantaloupe (Cucumis melo) — Muskmelon",
+      "caption": "Muskmelon"
+    },
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/b/b0/03-05-JPN202.jpg",
+      "alt": "Cantaloupe (Cucumis melo) — 03-05-JPN202",
+      "caption": "03-05-JPN202"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Muskmelon_Seeds.jpg/960px-Muskmelon_Seeds.jpg",
+      "alt": "Cantaloupe (Cucumis melo) — Muskmelon Seeds",
+      "caption": "Muskmelon Seeds"
+    }
+  ],
+  "quickFacts": {
+    "Family": "Cucurbitaceae",
+    "Plant type": "Fruit-bearing plant",
+    "Native range": "Levant and Egypt, while others place their origin in Iran",
+    "Genus": "Cucumis",
+    "Scientific name": "Cucumis melo",
+    "Known aliases": "muskmelon, rockmelon"
+  },
+  "sections": [
+    {
+      "id": "introduction",
+      "heading": "Introduction",
+      "paragraphs": [
+        "Cucumis melo, also known as melon or true melon, is a species of Cucumis that has been developed into many cultivated varieties. The fruit is a pepo. The flesh is either sweet or bland, with or without an aroma, and the rind can be smooth (such as honeydew), ribbed (such as European cantaloupe), wrinkled (such as Casaba melon) or netted (such as American cantaloupe). The species is sometimes referred to as muskmelon. However, there is no consensus about the usage of this term, as it can also be used as a specific name for the musky netted-rind American cantaloupe, or as a generic name for any sweet-flesh variety such the inodorous smooth-rind honeydew melon.",
+        "Melon were domesticated four times independently. Research has revealed that seeds and rootstocks were among the goods traded along the caravan routes of the Ancient World. Some botanists consider melons native to the Levant and Egypt, while others place their origin in Iran, India or Central Asia. Still others support an African origin; in modern times, wild melons can still be found in some African countries."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "description",
+      "heading": "Botanical description",
+      "paragraphs": [
+        "Melon were domesticated four times independently. Research has revealed that seeds and rootstocks were among the goods traded along the caravan routes of the Ancient World. Some botanists consider melons native to the Levant and Egypt, while others place their origin in Iran, India or Central Asia. Still others support an African origin; in modern times, wild melons can still be found in some African countries."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "classification",
+      "heading": "Scientific classification",
+      "paragraphs": [
+        "Cantaloupe (Cucumis melo) belongs to the family Cucurbitaceae in the order Cucurbitales. Its scientific classification is listed below."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "uses",
+      "heading": "Uses and importance",
+      "paragraphs": [
+        "For a reference amount of 100 g (3.5 oz), a raw cantaloupe melon provides 34 calories and is a rich source (defined as at least 20% of Daily Value, DV) of both vitamin A and vitamin C; other micronutrients are at a negligible level. A raw melon is 90% water and 9% carbohydrates, with less than 1% each of protein and fat.",
+        "In addition to their consumption when fresh, melons are sometimes dried. Other varieties are cooked, or grown for their seeds, which are processed to produce melon oil. Still other varieties are grown only for their pleasant fragrance. The Japanese liqueur Midori is flavored with melon."
+      ],
+      "bullets": [
+        "It was once a frequently cultivated plant in Tonga (katiu) as a snack and its flowers used for leis, but has since been extirpated."
+      ],
+      "topicLink": {
+        "siteName": "Herbal & Uses",
+        "buttonLabel": "Full Uses & Ethnobotany article on Cantaloupe",
+        "url": "https://uses.plantipedia.org/species/cantaloupe",
+        "live": false,
+        "summary": "Cultural history, horticultural roles, documented traditional uses, and practical safety guidance for Cantaloupe."
+      }
+    },
+    {
+      "id": "cultivation",
+      "heading": "Cultivation and care",
+      "paragraphs": [
+        "The melon is an annual, trailing herb. It grows well in subtropical or warm, temperate climates. It can be found as a weed around sites of recently built airports in American Samoa.",
+        "Melons prefer warm, well-fertilized soil with good drainage that is rich in nutrients, but are vulnerable to downy mildew and anthracnose. Disease risk is reduced by crop rotation with non-cucurbit crops, avoiding crops susceptible to similar diseases as melons. Cross pollination has resulted in some varieties developing resistance to powdery mildew."
+      ],
+      "bullets": [
+        "Arthropod pest species attracted to melons include the cucumber beetle, Aphis gossypii, melonworm moth and the pickleworm."
+      ],
+      "topicLink": {
+        "siteName": "Plantipedia Grow",
+        "buttonLabel": "Full Cultivation & Care guide for Cantaloupe",
+        "url": "https://grow.plantipedia.org/species/cantaloupe",
+        "live": false,
+        "summary": "Detailed watering cadence, soil recipes, fertilizer schedules, pruning calendars, and propagation methods for Cantaloupe."
+      }
+    },
+    {
+      "id": "facts",
+      "heading": "Interesting facts",
+      "paragraphs": [],
+      "bullets": [
+        "Melon were domesticated independently in Northeast Africa, twice in India and in China.",
+        "Over time many cultivars developed with variety in shape and sweetness.",
+        "Iran, India, Uzbekistan, Afghanistan and China became centers for melon production.",
+        "Melons were consumed in Ancient Greece and Rome.",
+        "Debate exists among scholars whether the abattiach in The Book of Numbers 11:5 refers to a melon or a watermelon."
+      ]
+    }
+  ],
+  "relatedSlugs": [
+    "soursop",
+    "yuzu",
+    "banana"
+  ]
+}

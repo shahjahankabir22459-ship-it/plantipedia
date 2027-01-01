@@ -1,0 +1,169 @@
+{
+  "schemaVersion": "2.0",
+  "slug": "bleeding-heart",
+  "legacyId": 124,
+  "status": "published",
+  "inMyGarden": false,
+  "updatedAt": "2027-01-01",
+  "names": {
+    "common": "Bleeding Heart",
+    "scientific": "Lamprocapnos spectabilis",
+    "synonyms": [
+      "Asian bleeding heart",
+      "lyre flower"
+    ]
+  },
+  "classification": {
+    "Kingdom": "Plantae",
+    "Clade": "Eudicots",
+    "Order": "Ranunculales",
+    "Family": "Papaveraceae",
+    "Genus": "Lamprocapnos",
+    "Species": "Lamprocapnos spectabilis"
+  },
+  "category": "Flowering Plant",
+  "groups": [
+    "flowering-plants"
+  ],
+  "featured": false,
+  "summary": "Lamprocapnos spectabilis, commonly known as bleeding heart or Asian bleeding heart, is a species of flowering plant belonging to the fumitory subfamily (Fumarioideae) of the Papaveraceae (poppy family).",
+  "theme": {
+    "accent": "#be123c",
+    "surface": "#fff1f3",
+    "ink": "#59081d"
+  },
+  "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Bleeding_heart.jpg/960px-Bleeding_heart.jpg",
+  "images": [
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Lamprocapnos.jpg/960px-Lamprocapnos.jpg",
+      "alt": "Bleeding Heart (Lamprocapnos spectabilis) — Lamprocapnos",
+      "caption": "Lamprocapnos"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Lamprocapnos_spectabilis_2016-04-08_6981.JPG/960px-Lamprocapnos_spectabilis_2016-04-08_6981.JPG",
+      "alt": "Bleeding Heart (Lamprocapnos spectabilis) — Lamprocapnos spectabilis 2016-04-08 6981",
+      "caption": "Lamprocapnos spectabilis 2016-04-08 6981"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Bleeding_Hearts_%28Serduszka_Okaza%C5%82e%29.jpg/960px-Bleeding_Hearts_%28Serduszka_Okaza%C5%82e%29.jpg",
+      "alt": "Bleeding Heart (Lamprocapnos spectabilis) — Bleeding Hearts (Serduszka Okazałe)",
+      "caption": "Bleeding Hearts (Serduszka Okazałe)"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Lamprocapnos_spectabilis_001.JPG/960px-Lamprocapnos_spectabilis_001.JPG",
+      "alt": "Bleeding Heart (Lamprocapnos spectabilis) — Lamprocapnos spectabilis 001",
+      "caption": "Lamprocapnos spectabilis 001"
+    }
+  ],
+  "quickFacts": {
+    "Family": "Papaveraceae",
+    "Plant type": "Flowering perennial or annual herb",
+    "Native range": "Northeast Asia, specifically Northeast China (provinces",
+    "Genus": "Lamprocapnos",
+    "Scientific name": "Lamprocapnos spectabilis",
+    "Known aliases": "Asian bleeding heart, lyre flower"
+  },
+  "sections": [
+    {
+      "id": "introduction",
+      "heading": "Introduction",
+      "paragraphs": [
+        "Lamprocapnos spectabilis, commonly known as bleeding heart or Asian bleeding heart, is a species of flowering plant belonging to the fumitory subfamily (Fumarioideae) of the Papaveraceae (poppy family). It is native to Northeast China and the Korean Peninsula; however, it has been introduced by humans into a larger area of Northeast Asia, including parts of Siberia, Russia and Japan.",
+        "It is the sole species in the monotypic genus Lamprocapnos, but is still widely sold under the obsolete name Dicentra spectabilis (now listed as a synonym), not to be confused with the North American native bleeding heart plants of the genus Dicentra. It is valued in flower gardens for the heart-shaped pink and white flowers it produces in spring."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "description",
+      "heading": "Botanical description",
+      "paragraphs": [
+        "The Asian bleeding-heart grows to 120 cm (47 in) tall and 45 cm (18 in) wide. It is a rhizomatous herbaceous perennial with 3-lobed compound leaves on fleshy green to pink stems. The arching horizontal racemes of up to 20 pendent flowers are borne in spring and early summer. The outer petals are bright fuchsia-pink, while the inner ones are white. The flowers strikingly resemble the conventional heart shape, with a droplet beneath – hence the common name.",
+        "The plant sometimes behaves as a spring ephemeral, becoming dormant in summer."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "classification",
+      "heading": "Scientific classification",
+      "paragraphs": [
+        "Bleeding Heart (Lamprocapnos spectabilis) belongs to the family Papaveraceae in the order Ranunculales. Its scientific classification is listed below."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "habitat",
+      "heading": "Habitat and distribution",
+      "paragraphs": [
+        "In Korea, L. spectabilis behaves as a shade-loving chasmophyte, growing in rock crevices at low altitudes in the mountains of the central and southern parts of the country.",
+        "Lamprocapnos spectabilis is native to Northeast Asia, specifically Northeast China (provinces of Liaoning, Jilin and Heilongjiang) and the Korean Peninsula; however, L. spectabilis has been cultivated as an ornamental species for so long in this region that it has become hard to determine exactly which regions it is native and in which it is introduced."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Atlas",
+        "buttonLabel": "Full Habitat & Distribution guide for Bleeding Heart",
+        "url": "https://atlas.plantipedia.org/species/bleeding-heart",
+        "live": false,
+        "summary": "Native range maps, climate suitability zones, soil ecology, and global distribution history for Bleeding Heart."
+      }
+    },
+    {
+      "id": "uses",
+      "heading": "Uses and importance",
+      "paragraphs": [
+        "玲珑奇巧涎欲滴，Delicate and quaint, with pendent drop of yearning unashamed",
+        "传言古时洛阳镇，'Tis said that, long ago, near ancient Luoyang town,"
+      ],
+      "bullets": [
+        "镇上玉女慧且纯；There dwelt a jade-bright maiden, wise and pure,",
+        "无奈情郎充军去，Whose secret love was called away to war,",
+        "只得寄情绣包存；Each month a wondrous purse embroidered she to hang upon the bough,",
+        "In Traditional Chinese medicine the root is employed for detoxification, to improve blood circulation, and as an analgesic.",
+        "It is recorded in the \"Lingnan Medicine Collection\" (1949) that Lamprocapnos root can disperse blood, eliminate sores, eliminate \"wind\" (风; fēng), and \"harmonize the blood\"."
+      ],
+      "topicLink": {
+        "siteName": "Herbal & Uses",
+        "buttonLabel": "Full Uses & Ethnobotany article on Bleeding Heart",
+        "url": "https://uses.plantipedia.org/species/bleeding-heart",
+        "live": false,
+        "summary": "Cultural history, horticultural roles, documented traditional uses, and practical safety guidance for Bleeding Heart."
+      }
+    },
+    {
+      "id": "cultivation",
+      "heading": "Cultivation and care",
+      "paragraphs": [
+        "In a moist and cool climate, it will grow in full sun, but in warmer and drier climates it requires some shade.",
+        "Aphids, slugs and snails sometimes feed on the leaves."
+      ],
+      "bullets": [
+        "Clumps remain compact for many years and do not need dividing.",
+        "They have brittle roots which are easily damaged when disturbed.",
+        "Root cuttings should be taken in spring.",
+        "Seeds with whitish elaiosomes are borne in long pods.",
+        "Division should be done in the late fall (autumn) or early spring."
+      ],
+      "topicLink": {
+        "siteName": "Plantipedia Grow",
+        "buttonLabel": "Full Cultivation & Care guide for Bleeding Heart",
+        "url": "https://grow.plantipedia.org/species/bleeding-heart",
+        "live": false,
+        "summary": "Detailed watering cadence, soil recipes, fertilizer schedules, pruning calendars, and propagation methods for Bleeding Heart."
+      }
+    },
+    {
+      "id": "facts",
+      "heading": "Interesting facts",
+      "paragraphs": [],
+      "bullets": [
+        "The Latin term \"spectabilis\" translates to words such as \"spectacular\", \"showy\", \"remarkable\", or \"worth seeing\".",
+        "The literal translation means \"Spectacular sparkling smoke\".",
+        "Other common names include lyre flower, heart flower, and lady-in-a-bath.",
+        "The Korean common name for the plant, 금낭화 (geum nang hwa) or \"Gold bag flower\", makes the same comparison between the shape of the flower and that of an old-fashioned drawstring purse as does the Chinese.",
+        "Both the Chinese and Korean purse and the Japanese sea bream referenced in names for Lamprocapnos are not only considered auspicious, but also associated specifically with the New Year celebrations of their respective countries."
+      ]
+    }
+  ],
+  "relatedSlugs": [
+    "geranium"
+  ]
+}

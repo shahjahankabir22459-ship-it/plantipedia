@@ -1,0 +1,130 @@
+{
+  "schemaVersion": "2.0",
+  "slug": "stevia",
+  "legacyId": 422,
+  "status": "published",
+  "inMyGarden": false,
+  "updatedAt": "2027-01-01",
+  "names": {
+    "common": "Stevia",
+    "scientific": "Stevia rebaudiana",
+    "synonyms": [
+      "sweetleaf",
+      "sugarleaf"
+    ]
+  },
+  "classification": {
+    "Kingdom": "Plantae",
+    "Clade": "Eudicots",
+    "Order": "Asterales",
+    "Family": "Asteraceae",
+    "Genus": "Stevia",
+    "Species": "Stevia rebaudiana"
+  },
+  "category": "Herb",
+  "groups": [
+    "herbs-shrubs"
+  ],
+  "featured": false,
+  "summary": "Stevia is a sugar substitute that is about 50 to 300 times sweeter than sugar. It is extracted from the leaves of Stevia rebaudiana, a plant native to areas of Paraguay and Brazil.",
+  "theme": {
+    "accent": "#15803d",
+    "surface": "#eef9f1",
+    "ink": "#0b3d1e"
+  },
+  "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Stevia_rebaudiana_flowers.jpg/960px-Stevia_rebaudiana_flowers.jpg",
+  "images": [
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Coffee_with_cream_and_stevia_%289736365530%29.jpg/960px-Coffee_with_cream_and_stevia_%289736365530%29.jpg",
+      "alt": "Stevia (Stevia rebaudiana) — Coffee with cream and stevia",
+      "caption": "Coffee with cream and stevia"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Stevia_plant.jpg/960px-Stevia_plant.jpg",
+      "alt": "Stevia (Stevia rebaudiana) — Stevia plant",
+      "caption": "Stevia plant"
+    },
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/d/d9/Stevia-rebaudiana-total.JPG",
+      "alt": "Stevia (Stevia rebaudiana) — Stevia-rebaudiana-total",
+      "caption": "Stevia-rebaudiana-total"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Stevia_rebaudiana_foliage.jpg/960px-Stevia_rebaudiana_foliage.jpg",
+      "alt": "Stevia (Stevia rebaudiana) — Stevia rebaudiana foliage",
+      "caption": "Stevia rebaudiana foliage"
+    }
+  ],
+  "quickFacts": {
+    "Family": "Asteraceae",
+    "Plant type": "Herbaceous plant",
+    "Native range": "Areas of Paraguay and Brazil",
+    "Genus": "Stevia",
+    "Scientific name": "Stevia rebaudiana",
+    "Known aliases": "sweetleaf, sugarleaf"
+  },
+  "sections": [
+    {
+      "id": "introduction",
+      "heading": "Introduction",
+      "paragraphs": [
+        "Stevia is a sugar substitute that is about 50 to 300 times sweeter than sugar. It is extracted from the leaves of Stevia rebaudiana, a plant native to areas of Paraguay and Brazil. The active compounds in stevia are steviol glycosides, mainly stevioside and rebaudioside A. Some 60 different steviol glycosides have been identified in the leaves of Stevia rebaudiana.",
+        "Humans cannot metabolize the glycosides in stevia, and it therefore has zero calories. Its taste has a slower onset and longer duration than that of sugar, and at high concentrations some of its extracts may have an aftertaste described as liquorice-like or bitter. Stevia is used in sugar- and calorie-reduced food and beverage products as an alternative to variants with sugar.",
+        "The plant Stevia rebaudiana has been used for centuries by the Guaraní people of South America, who called it ka'a he'ê (\"sweet herb\"). The genus was named for the Spanish botanist and physician Pedro Jaime Esteve (Petrus James Stevus, 1500–1556) a professor of botany at the University of Valencia. The leaves have been used traditionally for hundreds of years in both Paraguay and Brazil to sweeten local teas, and as a \"sweet treat\"."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "description",
+      "heading": "Botanical description",
+      "paragraphs": [
+        "Humans cannot metabolize the glycosides in stevia, and it therefore has zero calories. Its taste has a slower onset and longer duration than that of sugar, and at high concentrations some of its extracts may have an aftertaste described as liquorice-like or bitter. Stevia is used in sugar- and calorie-reduced food and beverage products as an alternative to variants with sugar."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "classification",
+      "heading": "Scientific classification",
+      "paragraphs": [
+        "Stevia (Stevia rebaudiana) belongs to the family Asteraceae in the order Asterales. Its scientific classification is listed below."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "uses",
+      "heading": "Uses and importance",
+      "paragraphs": [
+        "Use of stevia as a sweetener began in Japan, with the aqueous extract of the leaves yielding purified steviosides developed as sweeteners. Japanese firm Morita Kagaku Kogyo say they were the first in 1971 to commercialize stevia sweetener production.",
+        "In the mid-1980s, stevia was commonly used in U.S. natural foods and health food industries, as a noncaloric natural sweetener for teas and weight-loss blends. The makers of the synthetic sweetener NutraSweet (at the time Monsanto) asked the FDA to require testing of stevia extracts."
+      ],
+      "bullets": [
+        "In May 2008, Coca-Cola and Cargill announced the availability of Truvia, a consumer-brand Stevia sweetener containing erythritol and Rebiana, which the FDA permitted as a food additive in December 2008.",
+        "Coca-Cola announced intentions to release stevia-sweetened beverages in late December 2008.",
+        "From 2013 onwards, Coca-Cola Life, containing stevia as a sweetener, was launched in various countries around the world.",
+        "Shortly afterward, PepsiCo and Pure Circle announced PureVia, their brand of Stevia-based sweetener, but withheld release of beverages sweetened with rebaudioside A until receipt of FDA confirmation.",
+        "Since the FDA permitted Truvia and PureVia, both the Coca-Cola Company and PepsiCo have introduced products that contain their new sweeteners."
+      ],
+      "topicLink": {
+        "siteName": "Herbal & Uses",
+        "buttonLabel": "Full Uses & Ethnobotany article on Stevia",
+        "url": "https://uses.plantipedia.org/species/stevia",
+        "live": false,
+        "summary": "Cultural history, horticultural roles, documented traditional uses, and practical safety guidance for Stevia."
+      }
+    },
+    {
+      "id": "facts",
+      "heading": "Interesting facts",
+      "paragraphs": [],
+      "bullets": [
+        "Swiss botanist Moisés Santiago Bertoni first described the plant and its sweet taste in detail in 1899, while conducting research in eastern Paraguay.",
+        "Little research was conducted on the topic until 1931, when two French chemists isolated the glycosides that give stevia its sweet taste."
+      ]
+    }
+  ],
+  "relatedSlugs": [
+    "cumin",
+    "fenugreek",
+    "holy-basil"
+  ]
+}

@@ -1,0 +1,190 @@
+{
+  "schemaVersion": "2.0",
+  "slug": "chestnut",
+  "legacyId": 301,
+  "status": "published",
+  "inMyGarden": false,
+  "updatedAt": "2027-01-01",
+  "names": {
+    "common": "Chestnut",
+    "scientific": "Castanea sativa",
+    "synonyms": [
+      "sweet chestnut",
+      "Spanish chestnut"
+    ]
+  },
+  "classification": {
+    "Kingdom": "Plantae",
+    "Clade": "Eudicots",
+    "Order": "Fagales",
+    "Family": "Fagaceae",
+    "Genus": "Castanea",
+    "Species": "Castanea sativa"
+  },
+  "category": "Tree",
+  "groups": [
+    "trees-palms"
+  ],
+  "featured": false,
+  "summary": "Chestnuts are the deciduous trees and shrubs in the genus Castanea, in the beech family Fagaceae. The name also refers to the edible nuts they produce.",
+  "theme": {
+    "accent": "#166534",
+    "surface": "#edf7f0",
+    "ink": "#0c3b1e"
+  },
+  "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Chestnuts.jpg/960px-Chestnuts.jpg",
+  "images": [
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/Afgevallen_kastanje_van_een_Tamme_kastanje_%28Castanea_sativa%29_24-10-2021_%28d.j.b.%29_01.jpg/960px-Afgevallen_kastanje_van_een_Tamme_kastanje_%28Castanea_sativa%29_24-10-2021_%28d.j.b.%29_01.jpg",
+      "alt": "Chestnut (Castanea sativa) — Afgevallen kastanje van een Tamme kastanje (Castanea sativa) 24-10-2021 (d.…",
+      "caption": "Afgevallen kastanje van een Tamme kastanje (Castanea sativa) 24-10-2021 (d.…"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Castanea_sativa_-_Anatolian_sweet_chestnut%2C_2018-08-18_03.jpg/960px-Castanea_sativa_-_Anatolian_sweet_chestnut%2C_2018-08-18_03.jpg",
+      "alt": "Chestnut (Castanea sativa) — Castanea sativa - Anatolian sweet chestnut, 2018-08-18",
+      "caption": "Castanea sativa - Anatolian sweet chestnut, 2018-08-18"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/Castanea_sativa_-_Anatolian_sweet_chestnut_04.jpg/960px-Castanea_sativa_-_Anatolian_sweet_chestnut_04.jpg",
+      "alt": "Chestnut (Castanea sativa) — Castanea sativa - Anatolian sweet chestnut",
+      "caption": "Castanea sativa - Anatolian sweet chestnut"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Castanea_sativa_A.jpg/960px-Castanea_sativa_A.jpg",
+      "alt": "Chestnut (Castanea sativa) — Castanea sativa",
+      "caption": "Castanea sativa"
+    }
+  ],
+  "quickFacts": {
+    "Family": "Fagaceae",
+    "Plant type": "Woody tree",
+    "Native range": "Temperate regions of the Northern Hemisphere",
+    "Genus": "Castanea",
+    "Scientific name": "Castanea sativa",
+    "Known aliases": "sweet chestnut, Spanish chestnut"
+  },
+  "sections": [
+    {
+      "id": "introduction",
+      "heading": "Introduction",
+      "paragraphs": [
+        "Chestnuts are the deciduous trees and shrubs in the genus Castanea, in the beech family Fagaceae. The name also refers to the edible nuts they produce. They are native to temperate regions of the Northern Hemisphere."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "description",
+      "heading": "Botanical description",
+      "paragraphs": [
+        "Chestnut trees are of moderate growth rate (for the Chinese chestnut) to a fast growth rate (for American and European species). Their mature heights vary from the tallest, C. sativa that can reach 35–36 metres (115–118 feet), and C. dentata that can reach around 30 metres (100 feet), to the smallest species of chinkapins, often shrubby, Between these extremes are found the Japanese chestnut tree (C. crenata) at 10 m average; followed by the Chinese chestnut tree (C. mollissima) at about 15 m.",
+        "The Chinese and more so the Japanese chestnut trees are both often multistemmed and wide-spreading, while C. sativa and C. dentata tend to grow very erect when planted among others, with little tapering of their columnar trunks, which are firmly set and massive. When standing on their own, they spread on the sides and develop broad, rounded, dense crowns at maturity. The foliage of the European and American species has striking yellow autumn colour.",
+        "Chestnut bark is smooth when young, of a vinous maroon or red-brown colour for the American chestnut, grey for the sweet chestnut. With age, the bark becomes grey-brown and darker, thick, and deeply furrowed; the furrows run longitudinally, and tend to twist around the trunk as the tree ages, sometimes reminiscent of a large cable with twisted strands.",
+        "The leaves are simple, ovate or lanceolate, 10–32 cm long, and 4–10 cm wide, with sharply pointed, widely spaced teeth, with shallow rounded sinuates between."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "classification",
+      "heading": "Scientific classification",
+      "paragraphs": [
+        "Chestnut (Castanea sativa) belongs to the family Fagaceae in the order Fagales. Its scientific classification is listed below."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "habitat",
+      "heading": "Habitat and distribution",
+      "paragraphs": [
+        "Chestnuts produce a better crop when subjected to chill temperatures during the dormant period. Frosts and snowfalls are beneficial rather than harmful to the trees. The dormant plant is very cold-hardy in Britain, to the Royal Horticultural Society's H6 hardiness rating, to -20 °C. and grows well throughout the country, north to northern Scotland. The young growth in spring, even on mature plants, however, is frost-tender; bud-burst is later than most other fruit trees, so late frosts can be damaging to young buds.",
+        "Trees can be found at altitudes between 200 and 1000 m above sea level; some mention between 300 and 759 m altitude, while the famous Hundred Horse Chestnut on Mount Etna stands at 1200 metres. They can tolerate maritime exposure, although growth is reduced.",
+        "Seeds germinate in late winter or early spring, but the life length is short. If kept moist, they can be stored in a cool place for a few months, but must be checked regularly for signs of germination. Low temperature prolongs dormancy. Sowing them as soon as ripe is better, either in cold frames or seedbeds outdoors, where they can be left in situ for one to two years before being planted in their permanent positions, or in pots, where the plants can be put out into their permanent positions in summer or autumn. They must be protected from the cold in their first winter, and also from mice and squirrels.",
+        "Chestnuts are considered self-sterile, so at least two trees are needed for pollination."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Atlas",
+        "buttonLabel": "Full Habitat & Distribution guide for Chestnut",
+        "url": "https://atlas.plantipedia.org/species/chestnut",
+        "live": false,
+        "summary": "Native range maps, climate suitability zones, soil ecology, and global distribution history for Chestnut."
+      }
+    },
+    {
+      "id": "ecology",
+      "heading": "Ecology and reproduction",
+      "paragraphs": [
+        "The tree is noted for attracting wildlife. The nuts are an important food for jays, pigeons, wild boar, deer, and squirrels.",
+        "American and Chinese chinquapins (C. pumila and C. henryi) have very small nuts that are an important source of food for wildlife."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Origins",
+        "buttonLabel": "Explore Evolution & Ecology of Chestnut",
+        "url": "https://shahjahankabir22459-ship-it.github.io/plantipedia-origin/",
+        "live": true,
+        "summary": "Pollination relationships, ecological niches, and the deep evolutionary story connecting Chestnut to early plant lineages."
+      }
+    },
+    {
+      "id": "uses",
+      "heading": "Uses and importance",
+      "paragraphs": [
+        "Castanea grows best in a soil with good drainage and adequate moisture. The tree prefers sloping, deep soils; it does not like shallow or heavy soils with impermeable, clay subsoils. The Chinese chestnut prefers a fertile, well-drained soil, but it grows well in fairly dry, rocky, or poor soils.",
+        "Although Castanea can grow in very acidic soil, and while these soils are reasonably well tolerated, the preferred range is from pH 5.5-6.0. It does not grow well on alkaline soils, such as chalk, but thrives on soils such as those derived from granite, sandstone, or schist. On alkaline soils, chestnut trees can be grown by grafting them onto oak rootstocks. Recently cleared land is best avoided to help resist the root rot, Armillaria mellia."
+      ],
+      "bullets": [
+        "In 2020, world production of cultivated chestnuts was 2,322 tonnes, led by China with 75% of the total (table).",
+        "Chestnuts depart from the norm for culinary nuts, as they have little protein or fat; their calories come chiefly from carbohydrates.",
+        "Fresh chestnut fruit provide about 820 kJ (200 kcal) of food energy per 100 g of edible parts, which is much lower than walnuts, almonds, other nuts, and dried fruit (about 2,500 kJ or 600 kcal per 100 g).",
+        "In some areas, sweet chestnut trees are called \"bread trees\".",
+        "When chestnuts are just starting to ripen, the fruit are mostly starch and are firm under finger pressure from the high water content."
+      ],
+      "topicLink": {
+        "siteName": "Herbal & Uses",
+        "buttonLabel": "Full Uses & Ethnobotany article on Chestnut",
+        "url": "https://uses.plantipedia.org/species/chestnut",
+        "live": false,
+        "summary": "Cultural history, horticultural roles, documented traditional uses, and practical safety guidance for Chestnut."
+      }
+    },
+    {
+      "id": "cultivation",
+      "heading": "Cultivation and care",
+      "paragraphs": [
+        "The optimum rainfall for chestnut trees is 800 mm (31 in) or more, ideally in even distribution throughout the year. Mulching during summer is recommended. Rainfall below 700 mm (28 in) per year needs be complemented with, for example, a drip irrigation system. This should water the soil at the outer half of the circle formed by the drip line to encourage root growth.",
+        "Independently from annual rainfall, watering young trees is recommended at least during summer and early autumn. Once established, they resist droughts well."
+      ],
+      "bullets": [
+        "Chestnut blight fungus (Cryphonectria parasitica) (formerly Endothia parasitica) affects chestnut trees.",
+        "The Eastern Asian species have coevolved with this disease and are moderately to very resistant to it, while the European and North American species, not having been exposed to it in the past, have little or no resistance.",
+        "Early in the 20th century, chestnut blight destroyed about four billion American chestnut trees, and reduced the most important tree throughout the East Coast to an insignificant presence.",
+        "The American chinkapins are also very susceptible to chestnut blight.",
+        "The European and West Asian chestnuts are susceptible, but less so than the American species."
+      ],
+      "topicLink": {
+        "siteName": "Plantipedia Grow",
+        "buttonLabel": "Full Cultivation & Care guide for Chestnut",
+        "url": "https://grow.plantipedia.org/species/chestnut",
+        "live": false,
+        "summary": "Detailed watering cadence, soil recipes, fertilizer schedules, pruning calendars, and propagation methods for Chestnut."
+      }
+    },
+    {
+      "id": "facts",
+      "heading": "Interesting facts",
+      "paragraphs": [],
+      "bullets": [
+        "The name \"chestnut\" is derived from an earlier English term \"chesten nut\", which descends from the Old French word chastain (Modern French, châtaigne).",
+        "The French word in turn derives from Latin Castanea (also the scientific name of the tree), which traces to the Ancient Greek word κάστανον (sweet chestnut).",
+        "A possible source of the Greek word is the ancient town of Casthanaea in Magnesia.",
+        "Its location is at the modern village of Keramidi.",
+        "The town probably took its name, though, from the trees growing around it."
+      ]
+    }
+  ],
+  "relatedSlugs": [
+    "acacia",
+    "bald-cypress",
+    "black-walnut"
+  ]
+}

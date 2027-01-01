@@ -1,0 +1,125 @@
+{
+  "schemaVersion": "2.0",
+  "slug": "asparagus-fern",
+  "legacyId": 463,
+  "status": "published",
+  "inMyGarden": false,
+  "updatedAt": "2027-01-01",
+  "names": {
+    "common": "Asparagus Fern",
+    "scientific": "Asparagus densiflorus",
+    "synonyms": [
+      "foxtail fern"
+    ]
+  },
+  "classification": {
+    "Kingdom": "Plantae",
+    "Clade": "Monocots",
+    "Order": "Asparagales",
+    "Family": "Asparagaceae",
+    "Genus": "Asparagus",
+    "Species": "Asparagus densiflorus"
+  },
+  "category": "Indoor Plant",
+  "groups": [
+    "indoor-climbers"
+  ],
+  "featured": false,
+  "summary": "Asparagus densiflorus (among several species colloquially called asparagus ferns; no relation to actual ferns), or the foxtail fern (asparagus) or plume fern, is a variable, evergreen-perennial plant related to cultivated, edible asparagus.",
+  "theme": {
+    "accent": "#0f766e",
+    "surface": "#effaf8",
+    "ink": "#073c38"
+  },
+  "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Asparagus_densiflorus_%27Myersii%27.jpg/960px-Asparagus_densiflorus_%27Myersii%27.jpg",
+  "images": [
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Asparagus_aethiopicus_5Dsr_7742.jpg/960px-Asparagus_aethiopicus_5Dsr_7742.jpg",
+      "alt": "Asparagus Fern (Asparagus densiflorus) — Asparagus aethiopicus 5Dsr 7742",
+      "caption": "Asparagus aethiopicus 5Dsr 7742"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/Asparagus_aethiopicus_5Dsr_7752.jpg/960px-Asparagus_aethiopicus_5Dsr_7752.jpg",
+      "alt": "Asparagus Fern (Asparagus densiflorus) — Asparagus aethiopicus 5Dsr 7752",
+      "caption": "Asparagus aethiopicus 5Dsr 7752"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Asparagus_aethiopicus_5Dsr_7566.jpg/960px-Asparagus_aethiopicus_5Dsr_7566.jpg",
+      "alt": "Asparagus Fern (Asparagus densiflorus) — Asparagus aethiopicus 5Dsr 7566",
+      "caption": "Asparagus aethiopicus 5Dsr 7566"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Asparagus_setaceus_Leaves_2760px.jpg/960px-Asparagus_setaceus_Leaves_2760px.jpg",
+      "alt": "Asparagus Fern (Asparagus densiflorus) — Asparagus setaceus Leaves 2760px",
+      "caption": "Asparagus setaceus Leaves 2760px"
+    }
+  ],
+  "quickFacts": {
+    "Family": "Asparagaceae",
+    "Plant type": "Ornamental foliage plant",
+    "Native range": "Cape Provinces, KwaZulu-Natal and the Northern Provinces",
+    "Genus": "Asparagus",
+    "Scientific name": "Asparagus densiflorus",
+    "Known aliases": "foxtail fern"
+  },
+  "sections": [
+    {
+      "id": "introduction",
+      "heading": "Introduction",
+      "paragraphs": [
+        "Asparagus densiflorus (among several species colloquially called asparagus ferns; no relation to actual ferns), or the foxtail fern (asparagus) or plume fern, is a variable, evergreen-perennial plant related to cultivated, edible asparagus.",
+        "It is native to southern Africa, from Mozambique to South Africa, but is widely cultivated."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "description",
+      "heading": "Botanical description",
+      "paragraphs": [
+        "It is native to southern Africa, from Mozambique to South Africa, but is widely cultivated."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "classification",
+      "heading": "Scientific classification",
+      "paragraphs": [
+        "Asparagus Fern (Asparagus densiflorus) belongs to the family Asparagaceae in the order Asparagales. Its scientific classification is listed below."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "habitat",
+      "heading": "Habitat and distribution",
+      "paragraphs": [
+        "Asparagus densiflorus is native to the Cape Provinces, KwaZulu-Natal and the Northern Provinces in South Africa, Eswatini (Swaziland) and the Inhaca Islands of Mozambique."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Atlas",
+        "buttonLabel": "Full Habitat & Distribution guide for Asparagus Fern",
+        "url": "https://atlas.plantipedia.org/species/asparagus-fern",
+        "live": false,
+        "summary": "Native range maps, climate suitability zones, soil ecology, and global distribution history for Asparagus Fern."
+      }
+    },
+    {
+      "id": "cultivation",
+      "heading": "Cultivation and care",
+      "paragraphs": [
+        "As it cannot tolerate frost, in temperate regions A.densiflorus is usually grown under glass. Numerous cultivars have been developed, of which the compact form 'Meyersii' has gained the Royal Horticultural Society's Award of Garden Merit. Its dense 50 cm (20 in) plumes of foliage are especially valued in flower arranging."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Grow",
+        "buttonLabel": "Full Cultivation & Care guide for Asparagus Fern",
+        "url": "https://grow.plantipedia.org/species/asparagus-fern",
+        "live": false,
+        "summary": "Detailed watering cadence, soil recipes, fertilizer schedules, pruning calendars, and propagation methods for Asparagus Fern."
+      }
+    }
+  ],
+  "relatedSlugs": [
+    "croton"
+  ]
+}

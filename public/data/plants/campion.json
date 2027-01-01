@@ -1,0 +1,172 @@
+{
+  "schemaVersion": "2.0",
+  "slug": "campion",
+  "legacyId": 131,
+  "status": "published",
+  "inMyGarden": false,
+  "updatedAt": "2027-01-01",
+  "names": {
+    "common": "Campion",
+    "scientific": "Silene dioica",
+    "synonyms": [
+      "red campion",
+      "red catchfly"
+    ]
+  },
+  "classification": {
+    "Kingdom": "Plantae",
+    "Clade": "Eudicots",
+    "Order": "Caryophyllales",
+    "Family": "Caryophyllaceae",
+    "Genus": "Silene",
+    "Species": "Silene dioica"
+  },
+  "category": "Flowering Plant",
+  "groups": [
+    "flowering-plants"
+  ],
+  "featured": false,
+  "summary": "Silene dioica (syn. Melandrium rubrum), known as red campion and red catchfly, is a herbaceous flowering plant in the family Caryophyllaceae, native to Europe and introduced to the Americas.",
+  "theme": {
+    "accent": "#be123c",
+    "surface": "#fff1f3",
+    "ink": "#59081d"
+  },
+  "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Silene_dioica_Aberystwyth_buds.jpg/960px-Silene_dioica_Aberystwyth_buds.jpg",
+  "images": [
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Silene_dioica_Aberystwyth_leaves.jpg/960px-Silene_dioica_Aberystwyth_leaves.jpg",
+      "alt": "Campion (Silene dioica) — Silene dioica Aberystwyth leaves",
+      "caption": "Silene dioica Aberystwyth leaves"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/The_larva_of_Hadena_bicruris_is_feeding_on_the_seeds_of_Red_Campion_%28Silene_dioica%29.jpg/960px-The_larva_of_Hadena_bicruris_is_feeding_on_the_seeds_of_Red_Campion_%28Silene_dioica%29.jpg",
+      "alt": "Campion (Silene dioica) — The larva of Hadena bicruris is feeding on the seeds of Red Campion (Silene…",
+      "caption": "The larva of Hadena bicruris is feeding on the seeds of Red Campion (Silene…"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Dagkoekoeksbloem%2C_10-07-2025._%28d.j.b.%29_01.jpg/960px-Dagkoekoeksbloem%2C_10-07-2025._%28d.j.b.%29_01.jpg",
+      "alt": "Campion (Silene dioica) — Dagkoekoeksbloem, 10-07-2025. (d.j.b.)",
+      "caption": "Dagkoekoeksbloem, 10-07-2025. (d.j.b.)"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Bayrischer_Wald_9929.JPG/960px-Bayrischer_Wald_9929.JPG",
+      "alt": "Campion (Silene dioica) — Bayrischer Wald 9929",
+      "caption": "Bayrischer Wald 9929"
+    }
+  ],
+  "quickFacts": {
+    "Family": "Caryophyllaceae",
+    "Plant type": "Flowering perennial or annual herb",
+    "Native range": "Northern and central Europe",
+    "Genus": "Silene",
+    "Scientific name": "Silene dioica",
+    "Known aliases": "red campion, red catchfly"
+  },
+  "sections": [
+    {
+      "id": "introduction",
+      "heading": "Introduction",
+      "paragraphs": [
+        "Silene dioica (syn. Melandrium rubrum), known as red campion and red catchfly, is a herbaceous flowering plant in the family Caryophyllaceae, native to Europe and introduced to the Americas."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "description",
+      "heading": "Botanical description",
+      "paragraphs": [
+        "It is a biennial or perennial plant, which grows to 30–90 centimetres (12–35 inches) tall, with branching stems. The deep green leaves are in opposite and decussate pairs, simple acute ovate, 3–8 cm (1–3 in) long with an untoothed margin; both the leaves and stems of the plant are hairy and slightly sticky. The upper leaves are stalkless.",
+        "Blooming from May to October, the unscented flowers are dark pink to red, each 1.8–2.5 cm (3⁄4–1 in) across. There are five petals which are deeply notched at the end, narrowed at the base and all go into an urn-shaped calyx. As indicated by the specific name, male and female flowers are borne on separate plants (dioecious), the male with 10 stamens and a 10-veined calyx, the female with 5 styles and a 20-veined calyx.",
+        "The fruit, produced from July onwards, is an ovoid capsule containing numerous seeds, opening at the apex by 10 teeth which curve back."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "classification",
+      "heading": "Scientific classification",
+      "paragraphs": [
+        "Campion (Silene dioica) belongs to the family Caryophyllaceae in the order Caryophyllales. Its scientific classification is listed below.",
+        "Plants of Silene latifolia × Silene dioica = Silene × hampeana that are fertile hybrids with the closely related white campion (Silene latifolia) are common in some areas. They may have paler pink flowers and be intermediate between the two species in other characters."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "habitat",
+      "heading": "Habitat and distribution",
+      "paragraphs": [
+        "Silene dioica is native to northern and central Europe and is locally abundant throughout the British Isles. It is generally common in Northern Ireland, but rare elsewhere in Ireland. It is common on the Isle of Man. It has been introduced in Iceland, Canada, the US, and Argentina.",
+        "Red campion grows in roadsides, woodlands, and rocky slopes. It prefers to grow on damp, non-acid soils."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Atlas",
+        "buttonLabel": "Full Habitat & Distribution guide for Campion",
+        "url": "https://atlas.plantipedia.org/species/campion",
+        "live": false,
+        "summary": "Native range maps, climate suitability zones, soil ecology, and global distribution history for Campion."
+      }
+    },
+    {
+      "id": "ecology",
+      "heading": "Ecology and reproduction",
+      "paragraphs": [
+        "The flowers are frequently visited by flies such as Rhingia campestris. The nectar of the flowers is utilised by bumblebees and butterflies, and several species of moth feed on the foliage.",
+        "The flowers of red-campion along with a number of other Caryophyllaceae members, are very susceptible to a smut infection. In this case by Microbotryum silenes-dioicae known as anther-smut which appears as a mass of brown spores in the mouth of the flower where the anthers would normally be."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Origins",
+        "buttonLabel": "Explore Evolution & Ecology of Campion",
+        "url": "https://shahjahankabir22459-ship-it.github.io/plantipedia-origin/",
+        "live": true,
+        "summary": "Pollination relationships, ecological niches, and the deep evolutionary story connecting Campion to early plant lineages."
+      }
+    },
+    {
+      "id": "uses",
+      "heading": "Uses and importance",
+      "paragraphs": [
+        "The young leaves and flowers of red campion are edible, although cooking or blanching is recommended to remove the bitter aftertaste.",
+        "Nicholas Culpeper recommended red campion for the treatment of warts, corns, kidney disease, internal bleeding, insect stings, and adder bites."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Herbal & Uses",
+        "buttonLabel": "Full Uses & Ethnobotany article on Campion",
+        "url": "https://uses.plantipedia.org/species/campion",
+        "live": false,
+        "summary": "Cultural history, horticultural roles, documented traditional uses, and practical safety guidance for Campion."
+      }
+    },
+    {
+      "id": "cultivation",
+      "heading": "Cultivation and care",
+      "paragraphs": [
+        "This plant is used as an ornamental perennial flower for the perennial border. One particularly notable variety is a hot pink, double flowered variety with deep green leaves called 'Firefly'."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Grow",
+        "buttonLabel": "Full Cultivation & Care guide for Campion",
+        "url": "https://grow.plantipedia.org/species/campion",
+        "live": false,
+        "summary": "Detailed watering cadence, soil recipes, fertilizer schedules, pruning calendars, and propagation methods for Campion."
+      }
+    },
+    {
+      "id": "facts",
+      "heading": "Interesting facts",
+      "paragraphs": [],
+      "bullets": [
+        "On the Isle of Man, it is known as \"blaa ny ferrishyn\" or \"fairy flower\", and there is a local taboo against picking it.",
+        "In the Catholic Church, red campion flowers are associated with the Jesuit martyr Edmund Campion."
+      ]
+    }
+  ],
+  "relatedSlugs": [
+    "dahlia",
+    "flame-of-the-forest",
+    "gaillardia"
+  ]
+}

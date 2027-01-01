@@ -1,0 +1,132 @@
+{
+  "schemaVersion": "2.0",
+  "slug": "corn-plant",
+  "legacyId": 471,
+  "status": "published",
+  "inMyGarden": false,
+  "updatedAt": "2027-01-01",
+  "names": {
+    "common": "Corn Plant",
+    "scientific": "Dracaena fragrans",
+    "synonyms": [
+      "happy plant"
+    ]
+  },
+  "classification": {
+    "Kingdom": "Plantae",
+    "Clade": "Monocots",
+    "Order": "Asparagales",
+    "Family": "Asparagaceae",
+    "Genus": "Dracaena",
+    "Species": "Dracaena fragrans"
+  },
+  "category": "Indoor Plant",
+  "groups": [
+    "indoor-climbers",
+    "trees-palms"
+  ],
+  "featured": false,
+  "summary": "Dracaena fragrans (cornstalk dracaena), is a flowering plant species that is native to tropical Africa, from Sudan south to Mozambique, west to Côte d'Ivoire and southwest to Angola, growing in upland regions at 600–2,250 m (1,970–7,380 ft) altitude.",
+  "theme": {
+    "accent": "#0f766e",
+    "surface": "#effaf8",
+    "ink": "#073c38"
+  },
+  "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Dracaena_Fragrans_Massangeana%2C_Honolulu.jpg/960px-Dracaena_Fragrans_Massangeana%2C_Honolulu.jpg",
+  "images": [
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Dracaena_fragrans%2C_vrugte%2C_Manie_van_der_Schijff_BT.jpg/960px-Dracaena_fragrans%2C_vrugte%2C_Manie_van_der_Schijff_BT.jpg",
+      "alt": "Corn Plant (Dracaena fragrans) — Dracaena fragrans, vrugte, Manie van der Schijff BT",
+      "caption": "Dracaena fragrans, vrugte, Manie van der Schijff BT"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Dracaena_fragrans_%282%29.jpg/960px-Dracaena_fragrans_%282%29.jpg",
+      "alt": "Corn Plant (Dracaena fragrans) — Dracaena fragrans",
+      "caption": "Dracaena fragrans"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Dracaena_fragrans_CV_Massangeana.JPG/960px-Dracaena_fragrans_CV_Massangeana.JPG",
+      "alt": "Corn Plant (Dracaena fragrans) — Dracaena fragrans CV Massangeana",
+      "caption": "Dracaena fragrans CV Massangeana"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Fiore_di_Dracaena_fragrans.jpg/960px-Fiore_di_Dracaena_fragrans.jpg",
+      "alt": "Corn Plant (Dracaena fragrans) — Fiore di Dracaena fragrans",
+      "caption": "Fiore di Dracaena fragrans"
+    }
+  ],
+  "quickFacts": {
+    "Family": "Asparagaceae",
+    "Plant type": "Ornamental foliage plant",
+    "Native range": "Tropical Africa, from Sudan south to Mozambique",
+    "Genus": "Dracaena",
+    "Scientific name": "Dracaena fragrans",
+    "Known aliases": "happy plant"
+  },
+  "sections": [
+    {
+      "id": "introduction",
+      "heading": "Introduction",
+      "paragraphs": [
+        "Dracaena fragrans (cornstalk dracaena), is a flowering plant species that is native to tropical Africa, from Sudan south to Mozambique, west to Côte d'Ivoire and southwest to Angola, growing in upland regions at 600–2,250 m (1,970–7,380 ft) altitude."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "description",
+      "heading": "Botanical description",
+      "paragraphs": [
+        "Dracaena fragrans is a slow growing shrub, usually multistemmed at the base, mature specimens reaching 15 m (49 ft) or more with a narrow crown of usually slender erect branches. Stems may reach up to 30 cm (12 in) diameter on old plants; in forest habitats they may become horizontal with erect side branches. Young plants have a single unbranched stem with a rosette of leaves until the growing tip flowers or is damaged, after which it branches, producing two or more new stems; thereafter, branching increases with subsequent flowering episodes.",
+        "The leaves are glossy green, lanceolate, 20–150 cm (7.9–59.1 in) long and 2–12 cm (0.79–4.72 in) wide; small leaves are erect to spreading, and larger leaves usually drooping under their weight. The flowers are produced in panicles 15–160 cm (5.9–63.0 in) long, the individual flowers are 2.5 cm (0.98 in) diameter, with a six-lobed corolla, pink at first, opening white with a fine red or purple central line on each of the 7–12 mm (0.28–0.47 in) lobes; they are highly fragrant, and popular with pollinating insects. The fruit is an orange-red berry 1–2 cm (0.39–0.79 in) diameter, containing several seeds."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "classification",
+      "heading": "Scientific classification",
+      "paragraphs": [
+        "Corn Plant (Dracaena fragrans) belongs to the family Asparagaceae in the order Asparagales. Its scientific classification is listed below."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "cultivation",
+      "heading": "Cultivation and care",
+      "paragraphs": [
+        "In Africa, D. fragrans is commonly grown as a hedge plant. It is suited to frost-free climates and USDA Hardiness zones 10-11. Elsewhere, it is primarily popular as a houseplant and valued for its tolerance of a wide range of indoor conditions, from bright indirect light, to bright shade (which brings out more variegation in certain hybrids) and even deep shade (where it will have a darker green color). It is also very tolerant of neglect.",
+        "The plant is known as \"masale\" to the Chagga people of Tanzania, who regard it as holy."
+      ],
+      "bullets": [
+        "In cultivation, in the Neotropics, a few generalist hummingbird species, like the sapphire-spangled emerald (Chionomesa lactea), visit the flowers.",
+        "Dracaena fragrans can be propagated by cutting segments of old stems, about 10–20 cm (3.9–7.9 in) long, drying them in shade for a day, and then inserting them into moist perlite, sphagnum moss and/or sand, until they root.",
+        "Signs of new root growth are usually indicated as new leaves emerging.",
+        "Lateral, bushy stem growth (typically being two or three shoots) comes from old foliar scars, from the leaf \"eyes\" that are located growing up along the entire stem.",
+        "Additionally, anywhere a cutting is made (at any point along the stem) is likely to be where new stems will form, where a leaf once grew."
+      ],
+      "topicLink": {
+        "siteName": "Plantipedia Grow",
+        "buttonLabel": "Full Cultivation & Care guide for Corn Plant",
+        "url": "https://grow.plantipedia.org/species/corn-plant",
+        "live": false,
+        "summary": "Detailed watering cadence, soil recipes, fertilizer schedules, pruning calendars, and propagation methods for Corn Plant."
+      }
+    },
+    {
+      "id": "facts",
+      "heading": "Interesting facts",
+      "paragraphs": [],
+      "bullets": [
+        "Several cultivars have variegated foliage.",
+        "'Massangeana' (also commonly called \"Mass Cane\"), has a bright-yellow central stripe on the foliage.",
+        "'Compacta' is more compact and suitable for indoor cultivation, with smaller, flatter and slightly pointed leaves.",
+        "Some of the most popular cultivars include 'Janet Craig', 'Lemon Lime', and 'Warneckei' ('Warneckii'), which are often sold under the synonym D. deremensis.",
+        "The cultivars 'Lemon Lime', 'Massangeana', and 'Warneckei' bear the Royal Horticultural Society's Award of Garden Merit."
+      ]
+    }
+  ],
+  "relatedSlugs": [
+    "parlor-palm",
+    "rattlesnake-plant",
+    "string-of-turtles"
+  ]
+}

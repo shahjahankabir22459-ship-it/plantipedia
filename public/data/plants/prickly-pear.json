@@ -1,0 +1,173 @@
+{
+  "schemaVersion": "2.0",
+  "slug": "prickly-pear",
+  "legacyId": 267,
+  "status": "published",
+  "inMyGarden": false,
+  "updatedAt": "2027-01-01",
+  "names": {
+    "common": "Prickly Pear",
+    "scientific": "Opuntia ficus-indica",
+    "synonyms": [
+      "Indian fig opuntia",
+      "tuna cactus"
+    ]
+  },
+  "classification": {
+    "Kingdom": "Plantae",
+    "Clade": "Eudicots",
+    "Order": "Caryophyllales",
+    "Family": "Cactaceae",
+    "Genus": "Opuntia",
+    "Species": "Opuntia ficus-indica"
+  },
+  "category": "Fruit Cactus",
+  "groups": [
+    "fruit-plants",
+    "succulents-cacti"
+  ],
+  "featured": false,
+  "summary": "Opuntia ficus-indica, the Indian fig opuntia, fig opuntia, or prickly pear, is a species of cactus that has long been a domesticated crop plant grown in agricultural economies throughout arid and semiarid parts of the world.",
+  "theme": {
+    "accent": "#c26b0c",
+    "surface": "#fef5e8",
+    "ink": "#5c2f05"
+  },
+  "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Opuntia_ficus-indica4.jpg/960px-Opuntia_ficus-indica4.jpg",
+  "images": [
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/4/44/Opuntia_ficus-indica_%28Indian_Fig%29_at_Secunderabad%2C_AP_W_IMG_6674.jpg",
+      "alt": "Prickly Pear (Opuntia ficus-indica) — Opuntia ficus-indica (Indian Fig) at Secunderabad, AP W",
+      "caption": "Opuntia ficus-indica (Indian Fig) at Secunderabad, AP W"
+    },
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/6/62/Opuntia_ficus-indica_%28Indian_Fig%29_flowering_at_Secunderabad%2C_AP_W_IMG_6673.jpg",
+      "alt": "Prickly Pear (Opuntia ficus-indica) — Opuntia ficus-indica (Indian Fig) flowering at Secunderabad, AP W",
+      "caption": "Opuntia ficus-indica (Indian Fig) flowering at Secunderabad, AP W"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Opuntia_ficus-indica_-_amantedarmanin_-_129060770.jpeg/960px-Opuntia_ficus-indica_-_amantedarmanin_-_129060770.jpeg",
+      "alt": "Prickly Pear (Opuntia ficus-indica) — Opuntia ficus-indica - amantedarmanin - 129060770",
+      "caption": "Opuntia ficus-indica - amantedarmanin - 129060770"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/Opuntia_ficus-indica_fruit9.jpg/960px-Opuntia_ficus-indica_fruit9.jpg",
+      "alt": "Prickly Pear (Opuntia ficus-indica) — Opuntia ficus-indica fruit9",
+      "caption": "Opuntia ficus-indica fruit9"
+    }
+  ],
+  "quickFacts": {
+    "Family": "Cactaceae",
+    "Plant type": "Fruit-bearing cactus",
+    "Native range": "Central Mexico",
+    "Genus": "Opuntia",
+    "Scientific name": "Opuntia ficus-indica",
+    "Known aliases": "Indian fig opuntia, tuna cactus"
+  },
+  "sections": [
+    {
+      "id": "introduction",
+      "heading": "Introduction",
+      "paragraphs": [
+        "Opuntia ficus-indica, the Indian fig opuntia, fig opuntia, or prickly pear, is a species of cactus that has long been a domesticated crop plant grown in agricultural economies throughout arid and semiarid parts of the world. O. ficus-indica is the most widespread and most commercially important cactus. It is grown primarily as a fruit crop, and also for the vegetable nopales and other uses. Cacti are good crops for dry areas because they efficiently convert water into biomass. O. ficus-indica is the most widespread of the long-domesticated cactuses. Opuntia species hybridize easily, but the wild origin of O. ficus-indica is likely to have been in central Mexico, where its closest genetic relatives are found."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "description",
+      "heading": "Botanical description",
+      "paragraphs": [
+        "O. ficus-indica is polyploid, hermaphroditic, and autogamous. As Opuntia species grow in semiarid environments, the main limiting factor in their environment is water. They have developed several adaptations to dry conditions, notably succulence.",
+        "A perennial shrub, O. ficus-indica can grow up to 5 m in height, with thick, succulent, and oblong to spatulate stems called cladodes. It has a water-repellent and sun-reflecting waxy epidermis. Cladodes 1–2 years old produce flowers, with the fruit's colours ranging from pale green to deep red.",
+        "The plants flower in three distinct colours: white, yellow, and red. The flowers first appear in early May through the early summer in the Northern Hemisphere, and the fruits ripen from August through October. The fruits are typically eaten, minus the thick outer skin, after chilling in a refrigerator for a few hours. They have a taste similar to sweet watermelon. The bright red/purple or white/yellowish flesh contains many tiny hard seeds that are usually swallowed but should be avoided by those who have problems digesting seeds."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "classification",
+      "heading": "Scientific classification",
+      "paragraphs": [
+        "Prickly Pear (Opuntia ficus-indica) belongs to the family Cactaceae in the order Caryophyllales. Its scientific classification is listed below."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "habitat",
+      "heading": "Habitat and distribution",
+      "paragraphs": [
+        "Commercial use for O. ficus-indica is for the large, sweet fruits called tunas. An area with a significant tuna-growing cultivation is Mexico. The cactus grows wild and cultivated to heights of 12–16 feet (3.7–4.9 m). In Namibia, O. ficus-indica is a common drought-resistant fodder plant. O. ficus-indica grows in many frost-free areas of the world, including the Southern United States.",
+        "Prickly pears are a massive weed problem for some parts of Australia, especially southeast Queensland, some inland parts of New South Wales, Victoria, and south-eastern and eastern South Australia.",
+        "The plant is considered an invasive species in northern Africa.",
+        "DNA analysis indicated O. ficus-indica was domesticated from Opuntia species native to central Mexico. The Codex Mendoza, and other early sources, show Opuntia cladodes, as well as cochineal dye (which must be cultivated on Opuntia), in Aztec tribute rolls. The plant spread to many parts of the Americas in pre-Columbian times. Since Columbus, it has spread to many parts of the world, especially the Mediterranean, where it has become naturalized."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Atlas",
+        "buttonLabel": "Full Habitat & Distribution guide for Prickly Pear",
+        "url": "https://atlas.plantipedia.org/species/prickly-pear",
+        "live": false,
+        "summary": "Native range maps, climate suitability zones, soil ecology, and global distribution history for Prickly Pear."
+      }
+    },
+    {
+      "id": "uses",
+      "heading": "Uses and importance",
+      "paragraphs": [
+        "O. ficus-indica is planted in hedges to provide a cheap but effective erosion control in the Mediterranean basin. Under those hedges and adjacent areas, soil physical properties, nitrogen, and organic matter are considerably improved. The structural stability of the soil is enhanced, runoff and erosion are reduced, and water storage capacity and permeability are enhanced.",
+        "Prickly pear plantations also positively impact the plant growth of other species by improving severe environmental conditions, which facilitate the colonization and development of herbaceous species."
+      ],
+      "bullets": [
+        "O. ficus-indica is being advantageously used in Tunisia and Algeria to slow and direct sand movement and enhance the restoration of vegetative cover, thus minimizing deterioration of built terraces with its deep and strong rooting system.",
+        "O. ficus-indica for human and animal consumption is valuable for its water content in an arid environment, containing about 85% water as a water source for wildlife.",
+        "The seeds contain 3–10% protein and 6–13% of fatty acids, mainly linoleic acid.",
+        "However, the seeds contained in the fruits can be unpleasant to chew because of their hardness and can lead to constipation.",
+        "For this reason, some agronomic studies in Italy and Mexico have focused on decreasing the seed content of Opuntia ficus-indica fruits."
+      ],
+      "topicLink": {
+        "siteName": "Herbal & Uses",
+        "buttonLabel": "Full Uses & Ethnobotany article on Prickly Pear",
+        "url": "https://uses.plantipedia.org/species/prickly-pear",
+        "live": false,
+        "summary": "Cultural history, horticultural roles, documented traditional uses, and practical safety guidance for Prickly Pear."
+      }
+    },
+    {
+      "id": "cultivation",
+      "heading": "Cultivation and care",
+      "paragraphs": [
+        "Factors that limit the growth of prickly pear are rainfall, soil, atmospheric humidity, and temperature. Its minimum rainfall requirement is 200 mm per year as long as the soils are sandy and deep. The ideal growth conditions regarding rainfall are 200–400 mm (7.9–15.7 in) per year.",
+        "O. ficus-indica is sensitive to lack of oxygen in the root zone, requiring well-drained soils. It is similar to crassulacean acid metabolism species, which are not salt-tolerant in their root zone, and growth may cease under high salt concentration. O. ficus-indica usually grows in regions where relative humidity is above 60%, and saturation deficit occurs. It is absent in regions where less than 40% humidity occurs for more than a month. Mean daily temperature required to develop is at least 1.5–2.0 °C. At −10 to −12 °C, prickly pear growth is inhibited even if it is exposed to these temperatures only for a few minutes. The maximum temperature limit of prickly pear is above 50 °C."
+      ],
+      "bullets": [
+        "As the fruits of O. ficus-indica are delicate, they need to be carefully harvested by hand.",
+        "The small spines on the fruits are removed by rubbing them on an abrasive surface or sweeping them through the grass.",
+        "Before consumption, they are peeled.",
+        "The pads of the plant (mainly used as fodder) also must be harvested by hand.",
+        "The pads are cut with a knife, detaching the pad from the plant in the joint."
+      ],
+      "topicLink": {
+        "siteName": "Plantipedia Grow",
+        "buttonLabel": "Full Cultivation & Care guide for Prickly Pear",
+        "url": "https://grow.plantipedia.org/species/prickly-pear",
+        "live": false,
+        "summary": "Detailed watering cadence, soil recipes, fertilizer schedules, pruning calendars, and propagation methods for Prickly Pear."
+      }
+    },
+    {
+      "id": "facts",
+      "heading": "Interesting facts",
+      "paragraphs": [],
+      "bullets": [
+        "Most culinary references to the \"prickly pear\" refer to this species.",
+        "The Spanish name tuna is also used for the fruit of this cactus and for Opuntia in general; according to Alexander von Humboldt, it was a word of Taino origin taken into the Spanish language around 1500.",
+        "Common English names for the plant and its fruit are Indian fig opuntia, Barbary fig, cactus pear, prickly pear, and spineless cactus, among many others.",
+        "In Mexican Spanish, the plant is called nopal, a name that may be used in American English as culinary terms.",
+        "Peninsular Spanish mostly uses higo chumbo for the fruit and chumbera for the plant."
+      ]
+    }
+  ],
+  "relatedSlugs": [
+    "carambola",
+    "rambutan"
+  ]
+}

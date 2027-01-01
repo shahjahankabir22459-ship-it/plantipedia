@@ -1,0 +1,168 @@
+{
+  "schemaVersion": "2.0",
+  "slug": "poinsettia",
+  "legacyId": 195,
+  "status": "published",
+  "inMyGarden": false,
+  "updatedAt": "2027-01-01",
+  "names": {
+    "common": "Poinsettia",
+    "scientific": "Euphorbia pulcherrima",
+    "synonyms": [
+      "Christmas star",
+      "lobster flower"
+    ]
+  },
+  "classification": {
+    "Kingdom": "Plantae",
+    "Clade": "Eudicots",
+    "Order": "Malpighiales",
+    "Family": "Euphorbiaceae",
+    "Genus": "Euphorbia",
+    "Species": "Euphorbia pulcherrima"
+  },
+  "category": "Flowering Shrub",
+  "groups": [
+    "flowering-plants",
+    "indoor-climbers"
+  ],
+  "featured": false,
+  "summary": "The poinsettia (Euphorbia pulcherrima) is a commercially important flowering plant species of the diverse spurge family Euphorbiaceae well known for its red and green foliage.",
+  "theme": {
+    "accent": "#be123c",
+    "surface": "#fff1f3",
+    "ink": "#59081d"
+  },
+  "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Euphorbia-pulcherrima-polen.jpg/960px-Euphorbia-pulcherrima-polen.jpg",
+  "images": [
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Euphorbia_pulcherrima_%28Barlovento%29_01.jpg/960px-Euphorbia_pulcherrima_%28Barlovento%29_01.jpg",
+      "alt": "Poinsettia (Euphorbia pulcherrima) — Euphorbia pulcherrima (Barlovento)",
+      "caption": "Euphorbia pulcherrima (Barlovento)"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Euphorbia_pulcherrima_%28Barlovento%29_04.jpg/960px-Euphorbia_pulcherrima_%28Barlovento%29_04.jpg",
+      "alt": "Poinsettia (Euphorbia pulcherrima) — Euphorbia pulcherrima (Barlovento)",
+      "caption": "Euphorbia pulcherrima (Barlovento)"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Euphorbia_pulcherrima_%28poinsettia%29_%2832073624970%29.jpg/960px-Euphorbia_pulcherrima_%28poinsettia%29_%2832073624970%29.jpg",
+      "alt": "Poinsettia (Euphorbia pulcherrima) — Euphorbia pulcherrima (poinsettia)",
+      "caption": "Euphorbia pulcherrima (poinsettia)"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Euphorbia_pulcherrima_Blanco1.167-cropped.jpg/960px-Euphorbia_pulcherrima_Blanco1.167-cropped.jpg",
+      "alt": "Poinsettia (Euphorbia pulcherrima) — Euphorbia pulcherrima Blanco1.167-cropped",
+      "caption": "Euphorbia pulcherrima Blanco1.167-cropped"
+    }
+  ],
+  "quickFacts": {
+    "Family": "Euphorbiaceae",
+    "Plant type": "Flowering shrub",
+    "Native range": "Mexico and Central America",
+    "Genus": "Euphorbia",
+    "Scientific name": "Euphorbia pulcherrima",
+    "Known aliases": "Christmas star, lobster flower"
+  },
+  "sections": [
+    {
+      "id": "introduction",
+      "heading": "Introduction",
+      "paragraphs": [
+        "The poinsettia (Euphorbia pulcherrima) is a commercially important flowering plant species of the diverse spurge family Euphorbiaceae well known for its red and green foliage. Indigenous to Mexico and Central America, they were cultivated by the Aztecs for use in traditional medicine. With the arrival of Christianity in Mexico, they became associated with the Christmas holiday given the name nochebuena ('Holy Night') and are popular seasonal decorations. It was first described in modern taxonomy in 1834, its common English name derives from Joel Roberts Poinsett, the first United States minister to Mexico, who is credited with introducing the plant to the US in the 1820s.",
+        "Poinsettias are shrubs or small trees, with heights of 0.6 to 4 m (2.0 to 13.1 ft). Wild poinsettias occur from Mexico to southern Guatemala, growing on mid-elevation, Pacific-facing slopes. One population in the Mexican state of Guerrero is much further inland, however, and is thought to be the ancestor of most cultivated populations. Wild poinsettia populations are highly fragmented, as their habitat is experiencing largely unregulated deforestation.",
+        "Every year in the United States, approximately 70 million poinsettias of many cultivated varieties are sold in a six-week period. Many of these poinsettias are grown by Paul Ecke Ranch, which serves half the worldwide market and 70 percent of the US market. Though often stated to be highly toxic, the poinsettia is not dangerous to pets or children. Exposure to the plant, even consumption, most often results in no effect, though it can cause nausea, vomiting, or diarrhea."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "description",
+      "heading": "Botanical description",
+      "paragraphs": [
+        "Euphorbia pulcherrima is a shrub or small tree, typically reaching a height of 0.6–4 metres (2–13 ft). The plant bears dark green dentate leaves that measure 6–16 centimetres (2.4–6.3 in) in length. The colored bracts—which are normally flaming red, with cultivars being orange, pale green, cream, pink, white, or marbled—are often mistaken for flower petals because of their groupings and colors, but are actually leaves. The colors of the bracts are created through photoperiodism, meaning that they require darkness (at least fourteen hours at a time for 6–8 weeks in a row) to change color. The plants also require abundant light during the day for the brightest color. Semi-evergreen, they generally lose most of their leaves during winter.",
+        "The flowers of the poinsettia are unassuming. They are grouped within the cyathia (small yellow structures found in the center of each leaf bunch, or false flowers). Nothing is known about pollination in wild poinsettias, though wasps are noted to occasionally visit the cyathia. All flowers in the Euphorbiaceae are unisexual (either male or female only), and they are often very small in size. In Euphorbia, the flowers are reduced even more and then aggregated into an inflorescence or cluster of flowers. Extrafloral nectaries in E. pulcherrima were first reported by Zimmerman in 1932."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "classification",
+      "heading": "Scientific classification",
+      "paragraphs": [
+        "Poinsettia (Euphorbia pulcherrima) belongs to the family Euphorbiaceae in the order Malpighiales. Its scientific classification is listed below.",
+        "The poinsettia was described as a new species in 1834 by the German scientist Johann Friedrich Klotzsch. Klotzsch credited Carl Ludwig Willdenow with the species name \"pulcherrima\", and the authority is given as Willd. ex Klotzsch. The holotype had been collected in Mexico during an 1803–1804 expedition by Alexander von Humboldt and Aimé Bonpland."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "habitat",
+      "heading": "Habitat and distribution",
+      "paragraphs": [
+        "The poinsettia occurs in North and Central America, from Mexico to southern Guatemala. Its range is about 2,000 km (1,200 mi) long, encompassing mid-elevation tropical dry forests. Most wild populations are on Pacific-facing slopes in steep canyons. Populations were once found in rolling hill areas, though many have gone extinct. It has been hypothesized that the inaccessibility of the canyons may protect the wild populations from human disturbance.",
+        "The tropical dry forests where wild poinsettias grow experience largely unregulated deforestation, resulting in habitat loss. Its natural habitat is thus highly fragmented, particularly near metropolitan areas such as Taxco. Population sizes are frequently very small, with as few as a dozen individuals. Populations can be up to several hundred individuals, but this is not typical. A conservation risk typical for species with wild and cultivated populations is the contamination of the wild gene pool by hybridization with cultivated individuals. This has not been documented in wild poinsettias, though, as cultivars seldom flower and do not produce fruits. As of 2012, wild poinsettias were not protected by Mexican law."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Atlas",
+        "buttonLabel": "Full Habitat & Distribution guide for Poinsettia",
+        "url": "https://atlas.plantipedia.org/species/poinsettia",
+        "live": false,
+        "summary": "Native range maps, climate suitability zones, soil ecology, and global distribution history for Poinsettia."
+      }
+    },
+    {
+      "id": "uses",
+      "heading": "Uses and importance",
+      "paragraphs": [
+        "Poinsettias are popularly, though incorrectly, said to be toxic to humans and other animals. This misconception was spread by a 1919 urban legend of a two-year-old child dying after consuming a poinsettia leaf. In 1944, the plant was included in H. R. Arnold's book Poisonous Plants of Hawaii on this premise. Though Arnold later admitted that the story was hearsay and that poinsettias were not proven to be poisonous, the plant was thus thought deadly. In 1970 the US Food and Drug Administration published a newsletter stating erroneously that \"one poinsettia leaf can kill a child\", and in 1980 they were prohibited from nursing homes in a county in North Carolina due to this supposed toxicity.",
+        "An attempt to determine a poisonous dose of poinsettia to rats failed, even after reaching experimental doses equivalent to consuming 500 leaves, or nearly 1 kg (2.2 lb) of sap. Contact with any part of the plant by children or pets often has no effect, though it may cause nausea, diarrhea, or vomiting if swallowed. External exposure to the plant may result in a skin rash for some. A survey of more than 20,000 calls to the American Association of Poison Control Centers from 1985–1992 related to poinsettia exposure showed no fatalities. In 92.4% of calls, there was no effect from exposure, and in 3.4% of calls there were minor effects, defined as \"minimally bothersome\"."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Herbal & Uses",
+        "buttonLabel": "Full Uses & Ethnobotany article on Poinsettia",
+        "url": "https://uses.plantipedia.org/species/poinsettia",
+        "live": false,
+        "summary": "Cultural history, horticultural roles, documented traditional uses, and practical safety guidance for Poinsettia."
+      }
+    },
+    {
+      "id": "cultivation",
+      "heading": "Cultivation and care",
+      "paragraphs": [
+        "The Aztecs were the first to cultivate poinsettias. Cultivation in the US began when diplomat Joel Roberts Poinsett sent some of the plants back to his greenhouses in South Carolina in the 1820s. Specific details about its spread from there are largely unverifiable, but it was exhibited at the Pennsylvania Horticultural Society's 1829 Philadelphia Flower Show by Colonel Robert Carr. Carr described it as \"a new Euphorbia with bright scarlet bracts or floral leaves, presented to the Bartram Collection by Mr. Poinsett, United States Minister of Mexico.\"",
+        "The poinsettia is the world's most economically important potted plant. Each year in the US, approximately 70 million poinsettias are sold in a period of six weeks, at a value of US$250 million. In Puerto Rico, where poinsettias are grown extensively in greenhouses, the industry is valued at $5 million annually. There are over 100 cultivated varieties of poinsettia that have been patented in the US."
+      ],
+      "bullets": [
+        "To produce extra axillary buds that are necessary for plants containing multiple flowers, a phytoplasma infection—whose symptoms include the proliferation of axillary buds—is used.",
+        "The discovery of the role phytoplasmas play in the growth of axillary buds is credited to Ing-Ming Lee of the USDA Agricultural Research Service.",
+        "Poinsettias are susceptible to several diseases, mostly fungal, but also bacterial and parasitic.",
+        "Conditions that promote poinsettia propagation also favor certain diseases.",
+        "Fungal diseases affecting greenhouse poinsettia operations include Pythium root rot, Rhizoctonia root and stem rot, black root rot, scab, powdery mildew, and Botrytis blight."
+      ],
+      "topicLink": {
+        "siteName": "Plantipedia Grow",
+        "buttonLabel": "Full Cultivation & Care guide for Poinsettia",
+        "url": "https://grow.plantipedia.org/species/poinsettia",
+        "live": false,
+        "summary": "Detailed watering cadence, soil recipes, fertilizer schedules, pruning calendars, and propagation methods for Poinsettia."
+      }
+    },
+    {
+      "id": "facts",
+      "heading": "Interesting facts",
+      "paragraphs": [],
+      "bullets": [
+        "It was known by the common name \"poinsettia\" as early as 1836, derived from Joel Roberts Poinsett, a botanist and the first US Minister to Mexico.",
+        "Possibly as early as 1826, Poinsett began sending poinsettias from Mexico back to his greenhouses in South Carolina.",
+        "Prior to poinsettia, it was known as \"Mexican flame flower\" or \"painted leaf\".",
+        "In Nahuatl, the Aztec language of its indigenous distribution, the plant is called cuetlaxōchitl with several intepretations:",
+        "'mortal flower (xochitl) that perishes and withers (cuetlauh) like all that is pure'"
+      ]
+    }
+  ],
+  "relatedSlugs": [
+    "hellebore",
+    "ice-plant",
+    "kamini"
+  ]
+}

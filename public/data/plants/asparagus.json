@@ -1,0 +1,170 @@
+{
+  "schemaVersion": "2.0",
+  "slug": "asparagus",
+  "legacyId": 358,
+  "status": "published",
+  "inMyGarden": false,
+  "updatedAt": "2027-01-01",
+  "names": {
+    "common": "Asparagus",
+    "scientific": "Asparagus officinalis",
+    "synonyms": [
+      "garden asparagus"
+    ]
+  },
+  "classification": {
+    "Kingdom": "Plantae",
+    "Clade": "Monocots",
+    "Order": "Asparagales",
+    "Family": "Asparagaceae",
+    "Genus": "Asparagus",
+    "Species": "Asparagus officinalis"
+  },
+  "category": "Vegetable Plant",
+  "groups": [
+    "herbs-shrubs"
+  ],
+  "featured": false,
+  "summary": "Asparagus (Asparagus officinalis) or garden asparagus is a perennial flowering plant species in the genus Asparagus native to Eurasia. Widely cultivated as a vegetable crop, its young shoots are used as a spring vegetable.",
+  "theme": {
+    "accent": "#15803d",
+    "surface": "#eef9f1",
+    "ink": "#0b3d1e"
+  },
+  "heroImage": "https://upload.wikimedia.org/wikipedia/commons/0/0d/Asparagus3.JPG",
+  "images": [
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/1/17/AsparagusFernMilduraVictoriaAustralia.jpg",
+      "alt": "Asparagus (Asparagus officinalis) — Asparagus Fern Mildura Victoria Australia",
+      "caption": "Asparagus Fern Mildura Victoria Australia"
+    },
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/f/f9/Asparagus_aphyllus_-_2018.jpg",
+      "alt": "Asparagus (Asparagus officinalis) — Asparagus aphyllus - 2018",
+      "caption": "Asparagus aphyllus - 2018"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Asparagus_image.jpg/960px-Asparagus_image.jpg",
+      "alt": "Asparagus (Asparagus officinalis) — Asparagus image",
+      "caption": "Asparagus image"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Green_Asparagus_New_York_11_May_2006.jpg/960px-Green_Asparagus_New_York_11_May_2006.jpg",
+      "alt": "Asparagus (Asparagus officinalis) — Green Asparagus New York 11 May 2006",
+      "caption": "Green Asparagus New York 11 May 2006"
+    }
+  ],
+  "quickFacts": {
+    "Family": "Asparagaceae",
+    "Plant type": "Cultivated vegetable plant",
+    "Native range": "Eurasia",
+    "Genus": "Asparagus",
+    "Scientific name": "Asparagus officinalis",
+    "Known aliases": "garden asparagus"
+  },
+  "sections": [
+    {
+      "id": "introduction",
+      "heading": "Introduction",
+      "paragraphs": [
+        "Asparagus (Asparagus officinalis) or garden asparagus is a perennial flowering plant species in the genus Asparagus native to Eurasia. Widely cultivated as a vegetable crop, its young shoots are used as a spring vegetable. In 2024, world production of asparagus was 8.9 million tonnes, led by China with 87% of the total."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "description",
+      "heading": "Botanical description",
+      "paragraphs": [
+        "Asparagus is an herbaceous, perennial plant growing typically to 100–150 centimetres (3–5 feet) tall, with stout stems with much-branched, feathery foliage. It has been known to grow as long as 3.5 metres (11 ft). The 'leaves' are needle-like cladodes (modified stems) in the axils of scale leaves; they are 6–32 millimetres (1⁄4–1+1⁄4 inches) long and 1 mm (1⁄32 in) broad, and clustered in fours, up to 15, together, in a rose-like shape. The root system, often referred to as a 'crown', is adventitious; the root type is fasciculated.",
+        "The flowers are bell-shaped, greenish-white to yellowish, 4.5–6.5 mm (3⁄16–1⁄4 in) long, with six tepals partially fused together at the base; they are produced singly or in clusters of two or three in the junctions of the branchlets. It is usually dioecious, with male and female flowers on separate plants, but sometimes hermaphrodite flowers are found. The fruit is a small red berry 6–10 mm (1⁄4–13⁄32 in) in diameter, which is toxic to humans.",
+        "Asparagus grown natively to the western coasts of Europe (from northern Spain to northwest Germany, north Ireland, and Great Britain) are treated as A. officinalis subsp. prostratus (Dumort.) Corb., distinguished by its low-growing, often prostrate stems growing to only 30–70 cm (12–28 in) high, and shorter cladodes 2–18 mm (3⁄32–23⁄32 in) long. Some authors treat it as a distinct species, A. prostratus Dumort."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "classification",
+      "heading": "Scientific classification",
+      "paragraphs": [
+        "Asparagus (Asparagus officinalis) belongs to the family Asparagaceae in the order Asparagales. Its scientific classification is listed below.",
+        "Asparagus was once classified in the lily family, as were the related Allium species onions and garlic. Genetic research currently places lilies, Allium, and asparagus in three separate families: the Liliaceae, Amaryllidaceae, and Asparagaceae, respectively. The latter two are part of the order Asparagales."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "habitat",
+      "heading": "Habitat and distribution",
+      "paragraphs": [
+        "Sources differ as to the plant's native range, but generally include most of Europe and western temperate Asia."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Atlas",
+        "buttonLabel": "Full Habitat & Distribution guide for Asparagus",
+        "url": "https://atlas.plantipedia.org/species/asparagus",
+        "live": false,
+        "summary": "Native range maps, climate suitability zones, soil ecology, and global distribution history for Asparagus."
+      }
+    },
+    {
+      "id": "uses",
+      "heading": "Uses and importance",
+      "paragraphs": [
+        "In 2024, world production of asparagus was 8.9 million tonnes, with China accounting for 87% of the total (table).",
+        "The genome of the species has been sequenced as a model to study the evolution of sex chromosomes in plants and dioecy."
+      ],
+      "bullets": [
+        "Raw asparagus is 93% water, 4% carbohydrates, 2% protein, and contains negligible fat (table).",
+        "Only young asparagus shoots (\"spears\") are commonly eaten: once the buds start to open (\"ferning out\"), the shoots quickly turn woody.",
+        "The shape of edible spears can vary according to variety; typical shapes are long thin spears from 8mm to 24mm diameter, no longer than 22cm.",
+        "The shoots are prepared and served in a number of ways around the world, typically as an appetizer or vegetable side dish.",
+        "In Asian-style cooking, asparagus is often stir-fried."
+      ],
+      "topicLink": {
+        "siteName": "Herbal & Uses",
+        "buttonLabel": "Full Uses & Ethnobotany article on Asparagus",
+        "url": "https://uses.plantipedia.org/species/asparagus",
+        "live": false,
+        "summary": "Cultural history, horticultural roles, documented traditional uses, and practical safety guidance for Asparagus."
+      }
+    },
+    {
+      "id": "cultivation",
+      "heading": "Cultivation and care",
+      "paragraphs": [
+        "Since asparagus often originates in maritime habitats, it thrives in soils that are too saline for normal weeds to grow. Thus, a little salt was traditionally used to suppress weeds in beds intended for asparagus; this has the disadvantage that the soil cannot be used for anything else. Some regions and gardening zones are better-suited for growing asparagus than others, such as the west coast of North America and other more maritime, \"Mediterranean\" environments. The fertility of the soil is a large factor. \"Crowns\" are planted in winter, and the first shoots appear in spring; the first pickings or \"thinnings\" are known as sprue asparagus. Sprue has thin stems.",
+        "A breed of \"early-season asparagus\" that can be harvested two months earlier than usual was announced by a UK grower in early 2011. This variety does not need to lie dormant and blooms at 7 °C (45 °F), rather than the usual 9 °C (48 °F)."
+      ],
+      "bullets": [
+        "Purple asparagus differs from its green and white counterparts in having high sugar and low fibre levels.",
+        "Purple asparagus was originally developed in Italy, near the city of Albenga and commercialized under the variety name 'Violetto d' Albenga'.",
+        "Purple asparagus can also turn green while being cooked due to its sensitivity to heat.",
+        "Asparagus is said to be a useful companion plant for tomatoes, as the tomato plant repels the asparagus beetle.",
+        "Asparagus may repel some harmful root nematodes that affect tomato plants."
+      ],
+      "topicLink": {
+        "siteName": "Plantipedia Grow",
+        "buttonLabel": "Full Cultivation & Care guide for Asparagus",
+        "url": "https://grow.plantipedia.org/species/asparagus",
+        "live": false,
+        "summary": "Detailed watering cadence, soil recipes, fertilizer schedules, pruning calendars, and propagation methods for Asparagus."
+      }
+    },
+    {
+      "id": "facts",
+      "heading": "Interesting facts",
+      "paragraphs": [],
+      "bullets": [
+        "The English word asparagus derives from classical Latin but the plant was once known in English as sperage, from the Medieval Latin sparagus.",
+        "This term itself derives from the Ancient Greek: ἀσπάραγος (aspáragos), a variant of Ancient Greek: ἀσφάραγος (aspháragos).",
+        "Asparagus was corrupted by folk etymology in some places to \"sparrow grass\"; indeed, John Walker wrote in 1791 that \"Sparrowgrass is so general that asparagus has an air of stiffness and pedantry\".",
+        "The name 'sparrow grass' was still in common use in rural East Anglia, England well into the twentieth century.",
+        "Asparagus was used as a food in legend by Emperor Augustus who coined the expression \"faster than cooking asparagus\" for quick action."
+      ]
+    }
+  ],
+  "relatedSlugs": [
+    "jute",
+    "lovage",
+    "onion"
+  ]
+}

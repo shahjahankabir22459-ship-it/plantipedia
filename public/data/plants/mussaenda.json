@@ -1,0 +1,90 @@
+{
+  "schemaVersion": "2.0",
+  "slug": "mussaenda",
+  "legacyId": 187,
+  "status": "published",
+  "inMyGarden": false,
+  "updatedAt": "2027-01-01",
+  "names": {
+    "common": "Mussaenda",
+    "scientific": "Mussaenda erythrophylla",
+    "synonyms": [
+      "red flag bush",
+      "Ashanti blood"
+    ]
+  },
+  "classification": {
+    "Kingdom": "Plantae",
+    "Clade": "Eudicots",
+    "Order": "Gentianales",
+    "Family": "Rubiaceae",
+    "Genus": "Mussaenda",
+    "Species": "Mussaenda erythrophylla"
+  },
+  "category": "Flowering Shrub",
+  "groups": [
+    "flowering-plants",
+    "herbs-shrubs"
+  ],
+  "featured": false,
+  "summary": "Mussaenda is a genus of flowering plants in the family Rubiaceae. They are native to the African and Asian tropics and subtropics.",
+  "theme": {
+    "accent": "#be123c",
+    "surface": "#fff1f3",
+    "ink": "#59081d"
+  },
+  "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/MUSSAENDA_FLOWER.jpg/960px-MUSSAENDA_FLOWER.jpg",
+  "images": [
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Mussaenda_erythrophylla_flower.jpg/960px-Mussaenda_erythrophylla_flower.jpg",
+      "alt": "Mussaenda (Mussaenda erythrophylla) — Mussaenda erythrophylla flower",
+      "caption": "Mussaenda erythrophylla flower"
+    },
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/b/be/Mussaenda_erythrophylla_%2819%29_1200.jpg",
+      "alt": "Mussaenda (Mussaenda erythrophylla) — Mussaenda erythrophylla 1200",
+      "caption": "Mussaenda erythrophylla 1200"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/Mussaenda_frondosa.jpg/960px-Mussaenda_frondosa.jpg",
+      "alt": "Mussaenda (Mussaenda erythrophylla) — Mussaenda frondosa",
+      "caption": "Mussaenda frondosa"
+    },
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/c/c6/Mussaenda_pubescens_-_flower_view_01.jpg",
+      "alt": "Mussaenda (Mussaenda erythrophylla) — Mussaenda pubescens - flower view",
+      "caption": "Mussaenda pubescens - flower view"
+    }
+  ],
+  "quickFacts": {
+    "Family": "Rubiaceae",
+    "Plant type": "Flowering shrub",
+    "Native range": "African and Asian tropics and subtropics",
+    "Genus": "Mussaenda",
+    "Scientific name": "Mussaenda erythrophylla",
+    "Known aliases": "red flag bush, Ashanti blood"
+  },
+  "sections": [
+    {
+      "id": "introduction",
+      "heading": "Introduction",
+      "paragraphs": [
+        "Mussaenda is a genus of flowering plants in the family Rubiaceae. They are native to the African and Asian tropics and subtropics. Several species are cultivated as ornamental plants."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "classification",
+      "heading": "Scientific classification",
+      "paragraphs": [
+        "Mussaenda (Mussaenda erythrophylla) belongs to the family Rubiaceae in the order Gentianales. Its scientific classification is listed below."
+      ],
+      "bullets": []
+    }
+  ],
+  "relatedSlugs": [
+    "plumeria",
+    "red-hot-poker",
+    "snapdragon"
+  ]
+}

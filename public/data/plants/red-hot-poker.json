@@ -1,0 +1,112 @@
+{
+  "schemaVersion": "2.0",
+  "slug": "red-hot-poker",
+  "legacyId": 199,
+  "status": "published",
+  "inMyGarden": false,
+  "updatedAt": "2027-01-01",
+  "names": {
+    "common": "Red Hot Poker",
+    "scientific": "Kniphofia uvaria",
+    "synonyms": [
+      "torch lily",
+      "tritoma"
+    ]
+  },
+  "classification": {
+    "Kingdom": "Plantae",
+    "Clade": "Monocots",
+    "Order": "Asparagales",
+    "Family": "Asphodelaceae",
+    "Genus": "Kniphofia",
+    "Species": "Kniphofia uvaria"
+  },
+  "category": "Flowering Plant",
+  "groups": [
+    "flowering-plants"
+  ],
+  "featured": false,
+  "summary": "Kniphofia is a genus of perennial flowering plants in the family Asphodelaceae, first described as a genus in 1794. All species of Kniphofia are native to Africa.",
+  "theme": {
+    "accent": "#be123c",
+    "surface": "#fff1f3",
+    "ink": "#59081d"
+  },
+  "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Kniphofia_uvaria.jpg/960px-Kniphofia_uvaria.jpg",
+  "images": [
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/Kniphofia_uvaria_close.JPG/960px-Kniphofia_uvaria_close.JPG",
+      "alt": "Red Hot Poker (Kniphofia uvaria) — Kniphofia uvaria close",
+      "caption": "Kniphofia uvaria close"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Kniphofia_laxiflora_115169314.jpg/960px-Kniphofia_laxiflora_115169314.jpg",
+      "alt": "Red Hot Poker (Kniphofia uvaria) — Kniphofia laxiflora 115169314",
+      "caption": "Kniphofia laxiflora 115169314"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Kniphofia_northiae_12440449.jpg/960px-Kniphofia_northiae_12440449.jpg",
+      "alt": "Red Hot Poker (Kniphofia uvaria) — Kniphofia northiae",
+      "caption": "Kniphofia northiae"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/London_MMB_%C2%ABJ5_Canary_Wharf_-_Kniphofia.jpg/960px-London_MMB_%C2%ABJ5_Canary_Wharf_-_Kniphofia.jpg",
+      "alt": "Red Hot Poker (Kniphofia uvaria) — London MMB «J5 Canary Wharf - Kniphofia",
+      "caption": "London MMB «J5 Canary Wharf - Kniphofia"
+    }
+  ],
+  "quickFacts": {
+    "Family": "Asphodelaceae",
+    "Plant type": "Flowering perennial or annual herb",
+    "Native range": "Africa",
+    "Genus": "Kniphofia",
+    "Scientific name": "Kniphofia uvaria",
+    "Known aliases": "torch lily, tritoma"
+  },
+  "sections": [
+    {
+      "id": "introduction",
+      "heading": "Introduction",
+      "paragraphs": [
+        "Kniphofia is a genus of perennial flowering plants in the family Asphodelaceae, first described as a genus in 1794. All species of Kniphofia are native to Africa. Common names include tritoma, red hot poker, torch lily and poker plant."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "description",
+      "heading": "Botanical description",
+      "paragraphs": [
+        "The genus has herbaceous and evergreen species. The herbaceous species and hybrids have narrow, grass-like leaves 10–100 cm (4–39 in) long, while evergreen species have broader, strap-shaped foliage up to 1.5 m (5 ft) long. All plants produce spikes of upright, brightly coloured flowers well above the foliage, in shades of red, orange and yellow, often bicoloured. The flowers produce copious nectar while blooming and are attractive to bees and nectar-feeding birds such as sugarbirds and sunbirds. The Ethiopian wolf (Canis simensis) has been observed to feed on the nectar produced by Kniphofia foliosa with the researchers claiming it is only large carnivore known to eat nectar, suggesting it may aid the plant's pollination."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "classification",
+      "heading": "Scientific classification",
+      "paragraphs": [
+        "Red Hot Poker (Kniphofia uvaria) belongs to the family Asphodelaceae in the order Asparagales. Its scientific classification is listed below.",
+        "The genus Kniphofia was first erected by Conrad Moench in 1794. Moench considered the species he was describing (now Kniphofia uvaria) sufficiently different from Carl Linnaeus's genus Aletris and from Veltheimia to warrant a new genus. The name honours Johann Hieronymus Kniphof, an 18th-century German physician and botanist."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "cultivation",
+      "heading": "Cultivation and care",
+      "paragraphs": [
+        "Several species of Kniphofia are cultivated as garden plants, valued for their architectural properties. These include K. galpini, K. northiae, K. rooperi and K. thomsonii.",
+        "In addition to the species, many named cultivars of mixed or uncertain parentage have been selected for garden use. The following have gained the Royal Horticultural Society's Award of Garden Merit:"
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Grow",
+        "buttonLabel": "Full Cultivation & Care guide for Red Hot Poker",
+        "url": "https://grow.plantipedia.org/species/red-hot-poker",
+        "live": false,
+        "summary": "Detailed watering cadence, soil recipes, fertilizer schedules, pruning calendars, and propagation methods for Red Hot Poker."
+      }
+    }
+  ],
+  "relatedSlugs": [
+    "hyacinth"
+  ]
+}

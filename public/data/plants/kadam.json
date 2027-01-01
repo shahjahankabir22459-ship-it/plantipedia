@@ -1,0 +1,153 @@
+{
+  "schemaVersion": "2.0",
+  "slug": "kadam",
+  "legacyId": 173,
+  "status": "published",
+  "inMyGarden": false,
+  "updatedAt": "2027-01-01",
+  "names": {
+    "common": "Kadam",
+    "scientific": "Neolamarckia cadamba",
+    "synonyms": [
+      "burflower tree",
+      "kodom"
+    ]
+  },
+  "classification": {
+    "Kingdom": "Plantae",
+    "Clade": "Eudicots",
+    "Order": "Gentianales",
+    "Family": "Rubiaceae",
+    "Genus": "Neolamarckia",
+    "Species": "Neolamarckia cadamba"
+  },
+  "category": "Flowering Tree",
+  "groups": [
+    "flowering-plants",
+    "trees-palms"
+  ],
+  "featured": false,
+  "summary": "Neolamarckia cadamba, with English common names burflower-tree, laran, and Leichhardt pine, and called kadamba or kadam or cadamba locally, is an evergreen, tropical tree native to South and Southeast Asia. The genus name honours French naturalist Jean-Baptiste Lamarck.",
+  "theme": {
+    "accent": "#be123c",
+    "surface": "#fff1f3",
+    "ink": "#59081d"
+  },
+  "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Kadam_%28Neolamarckia_cadamba%29.jpg/960px-Kadam_%28Neolamarckia_cadamba%29.jpg",
+  "images": [
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Kadamba_%28Neolamarckia_cadamba%29_Tree_lower_trunk.jpg/960px-Kadamba_%28Neolamarckia_cadamba%29_Tree_lower_trunk.jpg",
+      "alt": "Kadam (Neolamarckia cadamba) — Kadamba (Neolamarckia cadamba) Tree lower trunk",
+      "caption": "Kadamba (Neolamarckia cadamba) Tree lower trunk"
+    },
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/d/dc/Neolamarckia_cadamba_6226.jpg",
+      "alt": "Kadam (Neolamarckia cadamba) — Neolamarckia cadamba 6226",
+      "caption": "Neolamarckia cadamba 6226"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/Neolamarckia_cadamba_aka_Kadamba_%E0%B4%95%E0%B4%9F%E0%B4%AE%E0%B5%8D%E0%B4%AA%E0%B5%8D_2.jpg/960px-Neolamarckia_cadamba_aka_Kadamba_%E0%B4%95%E0%B4%9F%E0%B4%AE%E0%B5%8D%E0%B4%AA%E0%B5%8D_2.jpg",
+      "alt": "Kadam (Neolamarckia cadamba) — Neolamarckia cadamba aka Kadamba കടമ്പ്",
+      "caption": "Neolamarckia cadamba aka Kadamba കടമ്പ്"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Neolamarckia_cadamba_flower_02.jpg/960px-Neolamarckia_cadamba_flower_02.jpg",
+      "alt": "Kadam (Neolamarckia cadamba) — Neolamarckia cadamba flower",
+      "caption": "Neolamarckia cadamba flower"
+    }
+  ],
+  "quickFacts": {
+    "Family": "Rubiaceae",
+    "Plant type": "Flowering tree",
+    "Native range": "South and Southeast Asia",
+    "Genus": "Neolamarckia",
+    "Scientific name": "Neolamarckia cadamba",
+    "Known aliases": "burflower tree, kodom"
+  },
+  "sections": [
+    {
+      "id": "introduction",
+      "heading": "Introduction",
+      "paragraphs": [
+        "Neolamarckia cadamba, with English common names burflower-tree, laran, and Leichhardt pine, and called kadamba or kadam or cadamba locally, is an evergreen, tropical tree native to South and Southeast Asia. The genus name honours French naturalist Jean-Baptiste Lamarck. It has scented orange flowers in dense globe-shaped clusters. The flowers are used in perfumes. The tree is grown as an ornamental plant and for timber and paper-making. Kadamba features in Indian religions."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "description",
+      "heading": "Botanical description",
+      "paragraphs": [
+        "A fully mature tree can reach up to 45 m (148 ft) in height. It is a large tree with a broad crown and straight cylindrical bole. It is quick growing, with broad spreading branches and grows rapidly in the first 6–8 years. The trunk has a diameter of 100–160 cm, but typically less than that. Leaves are 13–32 cm (5.1–12.6 in) long. Flowering usually begins when the tree is 4–5 years old.",
+        "Its flowers are sweetly fragrant, red to orange in colour, occurring in dense, globular heads of approximately 5.5 cm (2.2 in) diameter. The fruit of N. cadamba occur in small, fleshy capsules packed closely together to form a fleshy yellow-orange infructescence containing approximately 8000 seeds. On maturing, the fruit splits apart, releasing the seeds, which are then dispersed by wind or rain.",
+        "Stamens 5, inserted on the corolla tube, filaments short, anthers basifixed. Ovary inferior, bi-locular, sometimes 4-locular in the upper part, style exserted and a spindle-shaped stigma.",
+        "Fruitlets numerous with their upper parts containing 4 hollow or solid structures. Seed trigonal or irregularly shaped."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "classification",
+      "heading": "Scientific classification",
+      "paragraphs": [
+        "Kadam (Neolamarckia cadamba) belongs to the family Rubiaceae in the order Gentianales. Its scientific classification is listed below.",
+        "The botanical name of this species has been the subject of a long taxonomic debate, beginning in the 1930s. The problem arose because scientific names are based on type specimens. In 1785 Jean-Baptiste Lamarck described a specimen under the name Cephalanthus chinensis, stating that it came from Madagascar. In 1830, Achille Richard created the name Anthocephalus indicus, stating that the species came from Asia and that his description was based on the same specimen as Lamarck's Cephalanthus chinensis. (Under the rules of the International Code of Nomenclature for algae, fungi, and plants, Richard should have used the name A. chinensis rather than A. indicus, as he should not have changed the specific epithet.)"
+      ],
+      "bullets": []
+    },
+    {
+      "id": "ecology",
+      "heading": "Ecology and reproduction",
+      "paragraphs": [
+        "Indian subcontinent: India (n. & w.); Bangladesh; Nepal; Sri Lanka",
+        "Southeast Asia: Cambodia; Laos; Myanmar; Thailand; Vietnam, Indonesia; Malaysia; Papua New Guinea; Australia",
+        "It is an introduced species in Puerto Rico at Toro Negro State Forest."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Origins",
+        "buttonLabel": "Explore Evolution & Ecology of Kadam",
+        "url": "https://shahjahankabir22459-ship-it.github.io/plantipedia-origin/",
+        "live": true,
+        "summary": "Pollination relationships, ecological niches, and the deep evolutionary story connecting Kadam to early plant lineages."
+      }
+    },
+    {
+      "id": "uses",
+      "heading": "Uses and importance",
+      "paragraphs": [
+        "The fruit and inflorescences are reportedly edible by humans. The fresh leaves are fed to cattle.",
+        "N. lamarckia is grown as an ornamental, and for low-grade timber and paper. The timber is used for plywood, light construction, pulp and paper, boxes and crates, dug-out canoes, and furniture components. Kadamba yields a pulp of satisfactory brightness and performance as a hand sheet. The wood can be easily impregnated with synthetic resins to increase its density and compressive strength. The wood has a density of 290–560 kg/cu m at 15% moisture content, a fine to medium texture; straight grain; low luster and has no characteristic odor or taste."
+      ],
+      "bullets": [
+        "Kadamba is one of the most frequently planted trees in the tropics.",
+        "The tree is grown along avenues, roadsides and villages for shade.",
+        "Kadamba are suitable for reforestation programs.",
+        "It sheds large amounts of leaf and non-leaf litter which on decomposition improves some physical and chemical properties of soil under its canopy.",
+        "This reflects an increase in the level of soil organic carbon, cation-exchange capacity, available plant nutrients and exchangeable bases."
+      ],
+      "topicLink": {
+        "siteName": "Herbal & Uses",
+        "buttonLabel": "Full Uses & Ethnobotany article on Kadam",
+        "url": "https://uses.plantipedia.org/species/kadam",
+        "live": false,
+        "summary": "Cultural history, horticultural roles, documented traditional uses, and practical safety guidance for Kadam."
+      }
+    },
+    {
+      "id": "facts",
+      "heading": "Interesting facts",
+      "paragraphs": [],
+      "bullets": [
+        "The kadamba flower was the emblem of Athmallik State, one of the princely states of India during the period of the British Raj.",
+        "Ediga community in india worship kadamba tree as there devote tree, Edgar thurston mention in his book, the main goddes of this community was yellamma who later blessed in this tree.",
+        "The kadamba lends its name to the Kadamba Dynasty that ruled from Banavasi in what is now the state of Karnataka from 345 CE to 525 CE, as per Talagunda inscription of c.450 CE.",
+        "The kadamba tree was considered a holy tree by the Kadamba dynasty.",
+        "According to Hindu tradition the 27 nakshatras, constituting 12 Houses (Rasis) and nine planets, are specifically represented precisely by 27 trees —one for each star."
+      ]
+    }
+  ],
+  "relatedSlugs": [
+    "marigold",
+    "nasturtium",
+    "passion-flower"
+  ]
+}

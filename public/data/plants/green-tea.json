@@ -1,0 +1,150 @@
+{
+  "schemaVersion": "2.0",
+  "slug": "green-tea",
+  "legacyId": 391,
+  "status": "published",
+  "inMyGarden": false,
+  "updatedAt": "2027-01-01",
+  "names": {
+    "common": "Green Tea",
+    "scientific": "Camellia sinensis",
+    "synonyms": [
+      "tea plant",
+      "cha"
+    ]
+  },
+  "classification": {
+    "Kingdom": "Plantae",
+    "Clade": "Eudicots",
+    "Order": "Ericales",
+    "Family": "Theaceae",
+    "Genus": "Camellia",
+    "Species": "Camellia sinensis"
+  },
+  "category": "Flowering Shrub",
+  "groups": [
+    "herbs-shrubs",
+    "flowering-plants"
+  ],
+  "featured": false,
+  "summary": "Green tea is a type of tea made from the leaves and buds of the Camellia sinensis that have not undergone the withering and oxidation process that creates oolong teas and black teas.",
+  "theme": {
+    "accent": "#15803d",
+    "surface": "#eef9f1",
+    "ink": "#0b3d1e"
+  },
+  "heroImage": "https://upload.wikimedia.org/wikipedia/commons/8/84/Camellia_sinensis-fruto.jpg",
+  "images": [
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Camellia_sinensis_MHNT.BOT.2016.12.24.jpg/960px-Camellia_sinensis_MHNT.BOT.2016.12.24.jpg",
+      "alt": "Green Tea (Camellia sinensis) — Camellia sinensis MHNT.BOT.2016.12.24",
+      "caption": "Camellia sinensis MHNT.BOT.2016.12.24"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Camellia_sinensis_var._assamica_in_Auckland_Botanic_Gardens.jpg/960px-Camellia_sinensis_var._assamica_in_Auckland_Botanic_Gardens.jpg",
+      "alt": "Green Tea (Camellia sinensis) — Camellia sinensis var. assamica in Auckland Botanic Gardens",
+      "caption": "Camellia sinensis var. assamica in Auckland Botanic Gardens"
+    },
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/f/fe/Four_GreenTeas_in_White_Bowls_-1_%286196131680%29.jpg",
+      "alt": "Green Tea (Camellia sinensis) — Four Green Teas in White Bowls -1",
+      "caption": "Four Green Teas in White Bowls -1"
+    },
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/0/03/Green_Tea.jpg",
+      "alt": "Green Tea (Camellia sinensis) — Green Tea",
+      "caption": "Green Tea"
+    }
+  ],
+  "quickFacts": {
+    "Family": "Theaceae",
+    "Plant type": "Flowering shrub",
+    "Native range": "China in the late 1st millennium BC",
+    "Genus": "Camellia",
+    "Scientific name": "Camellia sinensis",
+    "Known aliases": "tea plant, cha"
+  },
+  "sections": [
+    {
+      "id": "introduction",
+      "heading": "Introduction",
+      "paragraphs": [
+        "Green tea is a type of tea made from the leaves and buds of the Camellia sinensis that have not undergone the withering and oxidation process that creates oolong teas and black teas. Green tea originated in China in the late 1st millennium BC, and since then, its cultivation and manufacturing have spread to other countries in East Asia. As one of several tea varieties, it is a commonly consumed beverage worldwide, and may be sold in dietary supplements as an extract powder or as a topical ointment.",
+        "Several varieties of green tea exist, which differ substantially based on the variety of C. sinensis used, growing conditions, horticultural methods, production processing, and time of harvest. While it may slightly lower blood pressure and increase alertness, consuming green tea does not improve overall health, whereas excessive intake of its extracts can cause liver damage, interfere with prescription drugs, and produce gastrointestinal discomfort."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "description",
+      "heading": "Botanical description",
+      "paragraphs": [
+        "Several varieties of green tea exist, which differ substantially based on the variety of C. sinensis used, growing conditions, horticultural methods, production processing, and time of harvest. While it may slightly lower blood pressure and increase alertness, consuming green tea does not improve overall health, whereas excessive intake of its extracts can cause liver damage, interfere with prescription drugs, and produce gastrointestinal discomfort."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "classification",
+      "heading": "Scientific classification",
+      "paragraphs": [
+        "Green Tea (Camellia sinensis) belongs to the family Theaceae in the order Ericales. Its scientific classification is listed below."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "uses",
+      "heading": "Uses and importance",
+      "paragraphs": [
+        "In 2013, global production of green tea was approximately 1.7 million tonnes, with a forecast to double in volume by 2023. As of 2015, China provided 80% of the world's green tea market, leading to its green tea exports rising by 9% annually, while exporting 325,000 tonnes in 2015. In 2015, the US was the largest importer of Chinese green tea (6,800 tonnes), an increase of 10% over 2014, and Britain imported 1,900 tonnes, 15% more than in 2014.",
+        "Excessive consumption of green tea and green tea extract has been associated with hepatotoxicity and liver failure, in particular due to their content of epigallocatechin gallate (EGCG). In 2017, Health Canada recommended a warning label and suggested that green tea extract should only be taken by adults. Other regulatory agencies, such as the European Food Safety Authority (EFSA) and the Food Standards Agency also reviewed the safety of green tea and green tea extract. In particular longer-term intake of green tea extracts containing more than 800 mg of EGCG per day resulted in an elevation of liver enzymes and potential hepatotoxicity in some people. There was insufficient data to establish a safe dose or acceptable daily intake."
+      ],
+      "bullets": [
+        "The average intake of EGCG from green tea is generally below 800 mg per day.",
+        "In the European Union, average intake of EGCG from green tea is between 90 to 300 mg per day, but intake can exceed 850 mg per day.",
+        "According to EFSA, the consumption of green tea prepared in the traditional way is safe, and only rare cases of liver damage occur."
+      ],
+      "topicLink": {
+        "siteName": "Herbal & Uses",
+        "buttonLabel": "Full Uses & Ethnobotany article on Green Tea",
+        "url": "https://uses.plantipedia.org/species/green-tea",
+        "live": false,
+        "summary": "Cultural history, horticultural roles, documented traditional uses, and practical safety guidance for Green Tea."
+      }
+    },
+    {
+      "id": "cultivation",
+      "heading": "Cultivation and care",
+      "paragraphs": [
+        "Green tea is processed and grown in a variety of ways, depending on the type of green tea desired. As a result of these methods, maximum amounts of polyphenols and volatile organic compounds are retained, affecting aroma and taste. The growing conditions can be broken down into two basic types − those grown in the sun and those grown under the shade. The green tea plants are grown in rows that are pruned to produce shoots in a regular manner, and in general are harvested three times per year. The first flush takes place in late April to early May.",
+        "Green tea is processed after picking using either artisanal or modern methods. Sun-drying, basket or charcoal firing, or pan-firing are common artisanal methods. Oven-drying, tumbling, or steaming are common modern methods. Processed green teas, known as aracha, are stored under low humidity refrigeration in 30- or 60-kilogram paper bags at 0–5 °C (32–41 °F). This aracha has yet to be refined at this stage, with a final firing taking place before blending, selection and packaging take place."
+      ],
+      "bullets": [
+        "A meta-analysis of observational studies reported an increase in one cup of green tea per day was correlated with slightly lower risk of death from cardiovascular causes.",
+        "Green tea consumption may be correlated with a reduced risk of stroke.",
+        "Meta-analyses of randomized controlled trials found that green tea consumption for 3–6 months may produce small reductions (about 2–3 mm Hg each) in systolic and diastolic blood pressures."
+      ],
+      "topicLink": {
+        "siteName": "Plantipedia Grow",
+        "buttonLabel": "Full Cultivation & Care guide for Green Tea",
+        "url": "https://grow.plantipedia.org/species/green-tea",
+        "live": false,
+        "summary": "Detailed watering cadence, soil recipes, fertilizer schedules, pruning calendars, and propagation methods for Green Tea."
+      }
+    },
+    {
+      "id": "facts",
+      "heading": "Interesting facts",
+      "paragraphs": [],
+      "bullets": [
+        "Tea consumption has its legendary origins in China during the reign of mythological Emperor Shennong.",
+        "A book written by Lu Yu in 618–907 AD, The Classic of Tea (Chinese: 茶經; pinyin: chájīng), is considered important in green tea history.",
+        "Another early text, the Book of Tea (Kissa Yōjōki, lit. Record [of] Drinking Tea [for] Nourishing Life), written by Zen priest Eisai in 1211, discusses tea drinking in relation to health and the five viscera.",
+        "In 2006, the United States Food and Drug Administration approved an ointment containing green tea extract as a prescription drug for treating genital warts."
+      ]
+    }
+  ],
+  "relatedSlugs": [
+    "angelica",
+    "basil",
+    "brahmi"
+  ]
+}

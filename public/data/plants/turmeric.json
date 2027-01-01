@@ -1,0 +1,137 @@
+{
+  "schemaVersion": "2.0",
+  "slug": "turmeric",
+  "legacyId": 428,
+  "status": "published",
+  "inMyGarden": false,
+  "updatedAt": "2027-01-01",
+  "names": {
+    "common": "Turmeric",
+    "scientific": "Curcuma longa",
+    "synonyms": [
+      "holud",
+      "haldi"
+    ]
+  },
+  "classification": {
+    "Kingdom": "Plantae",
+    "Clade": "Monocots",
+    "Order": "Zingiberales",
+    "Family": "Zingiberaceae",
+    "Genus": "Curcuma",
+    "Species": "Curcuma longa"
+  },
+  "category": "Medicinal Plant",
+  "groups": [
+    "herbs-shrubs"
+  ],
+  "featured": false,
+  "summary": "Turmeric, or Curcuma longa, is a flowering plant in the ginger family Zingiberaceae.",
+  "theme": {
+    "accent": "#15803d",
+    "surface": "#eef9f1",
+    "ink": "#0b3d1e"
+  },
+  "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/TurmericAcidBase.jpg/960px-TurmericAcidBase.jpg",
+  "images": [
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/TurmericMyanmar3.jpg/960px-TurmericMyanmar3.jpg",
+      "alt": "Turmeric (Curcuma longa) — Turmeric Myanmar3",
+      "caption": "Turmeric Myanmar3"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Turmeric_Flower_Maharashtra_India.jpg/960px-Turmeric_Flower_Maharashtra_India.jpg",
+      "alt": "Turmeric (Curcuma longa) — Turmeric Flower Maharashtra India",
+      "caption": "Turmeric Flower Maharashtra India"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Turmeric_farm.jpg/960px-Turmeric_farm.jpg",
+      "alt": "Turmeric (Curcuma longa) — Turmeric farm",
+      "caption": "Turmeric farm"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Naturalis_Biodiversity_Center_-_L.0939330_-_Bernecker%2C_A._-_Curcuma_domestica_Valeton_-_Artwork.jpeg/960px-Naturalis_Biodiversity_Center_-_L.0939330_-_Bernecker%2C_A._-_Curcuma_domestica_Valeton_-_Artwork.jpeg",
+      "alt": "Turmeric (Curcuma longa) — Naturalis Biodiversity Center - L.0939330 - Bernecker, A. - Curcuma domesti…",
+      "caption": "Naturalis Biodiversity Center - L.0939330 - Bernecker, A. - Curcuma domesti…"
+    }
+  ],
+  "quickFacts": {
+    "Family": "Zingiberaceae",
+    "Plant type": "Medicinal perennial plant",
+    "Native range": "Indian subcontinent and Southeast Asia that requires temperat",
+    "Genus": "Curcuma",
+    "Scientific name": "Curcuma longa",
+    "Known aliases": "holud, haldi"
+  },
+  "sections": [
+    {
+      "id": "introduction",
+      "heading": "Introduction",
+      "paragraphs": [
+        "Turmeric, or Curcuma longa, is a flowering plant in the ginger family Zingiberaceae. It is a perennial, rhizomatous, herbaceous plant native to the Indian subcontinent and Southeast Asia that requires temperatures between 20 and 30 °C (68 and 86 °F) and high annual rainfall to thrive. Plants are gathered each year for their rhizomes, some for propagation in the following season and some for consumption or dyeing.",
+        "The rhizomes can be used fresh, but they are often boiled in water and dried, after which they are ground into a deep orange-yellow shelf-stable spice powder commonly used as a coloring and flavoring agent in many Asian cuisines, especially for curries and is commonly included in curry powder. Turmeric powder has a warm, bitter, black pepper-like flavor and earthy, mustard-like aroma.",
+        "Although long used in Ayurvedic medicine, there is no high-quality clinical evidence that consuming turmeric or the principal turmeric constituent, curcumin, is effective for treating any disease. Curcumin, a bright yellow chemical produced by the turmeric plant, is approved as a food additive by the World Health Organization, European Union, and United States Food and Drug Administration. Turmeric and its extract curcumin are generally safe but have recently been linked, especially in high-bioavailability forms, to rare cases of immune-mediated acute liver injury that typically resolve after stopping use, though severe outcomes can occur if use continues."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "description",
+      "heading": "Botanical description",
+      "paragraphs": [
+        "Turmeric is a perennial herbaceous plant that reaches up to 1 m (3 ft 3 in) tall. It has highly branched, yellow to orange, cylindrical, aromatic rhizomes.",
+        "The leaves are alternate and arranged in two rows. They are divided into leaf sheath, petiole, and leaf blade. From the leaf sheaths, a false stem is formed. The petiole is 50 to 115 cm (20–45 in) long. The simple leaf blades are usually 76 to 115 cm (30–45 in) long and rarely up to 230 cm (7 ft 7 in). They have a width of 38 to 45 cm (15 to 17+1⁄2 in) and are oblong to elliptical, narrowing at the tip.",
+        "At the top of the inflorescence, stem bracts are present on which no flowers occur; these are white to green and sometimes tinged reddish-purple, and the upper ends are tapered.",
+        "The hermaphrodite flowers are zygomorphic and threefold. The three sepals are 0.8 to 1.2 cm (3⁄8 to 1⁄2 in) long, fused, and white, and have fluffy hairs; the three calyx teeth are unequal. The three bright-yellow petals are fused into a corolla tube up to 3 cm (1+1⁄4 in) long. The three corolla lobes have a length of 1.0 to 1.5 cm (3⁄8–5⁄8 in) and are triangular with soft-spiny upper ends. While the average corolla lobe is larger than the two lateral, only the median stamen of the inner circle is fertile."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "classification",
+      "heading": "Scientific classification",
+      "paragraphs": [
+        "Turmeric (Curcuma longa) belongs to the family Zingiberaceae in the order Zingiberales. Its scientific classification is listed below.",
+        "The greatest diversity of Curcuma species by number alone is in India, at around 40 to 45 species. Thailand has a comparable 30 to 40 species. Other countries in tropical Asia also have numerous wild species of Curcuma. Recent studies have also shown that the taxonomy of C. longa is problematic, with only the specimens from South India being identifiable as C. longa. The phylogeny, relationships, intraspecific and interspecific variation, and even identity of other species and cultivars in other parts of the world still need to be established and validated. Various species currently utilized and sold as \"turmeric\" in other parts of Asia have been shown to belong to several physically similar taxa, with overlapping local names."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "uses",
+      "heading": "Uses and importance",
+      "paragraphs": [
+        "Turmeric powder is about 67% carbohydrates, 12% water, 9% protein, 3% fat, 3–7% dietary minerals, 3–7% essential oils, 22% dietary fiber, and 1–6% curcuminoids. The golden yellow color of turmeric is due to curcumin.",
+        "Phytochemical components of turmeric include diarylheptanoids, a class including numerous curcuminoids, such as curcumin, demethoxycurcumin, and bisdemethoxycurcumin. Curcumin constitutes an average of 3.14% by weight of assayed commercial samples of turmeric powder; curry powder contains much less (an average of 0.29%). Some 34 essential oils are present in turmeric, among which turmerone, germacrone, atlantone, and zingiberene are major constituents."
+      ],
+      "bullets": [
+        "Turmeric is one of the key ingredients in many Asian dishes, imparting a mustard-like, earthy aroma and pungent, slightly bitter flavor to foods.",
+        "It is used mostly in savory dishes, but also is used in some sweet dishes, such as the Lebanese cake sfouf.",
+        "In India, turmeric leaf is used to prepare special sweet dishes, patoleo, by layering rice flour and coconut-jaggery mixture on the leaf, then closing and steaming it in a special utensil (chondrõ).",
+        "Most turmeric is used in the form of rhizome powder to impart a golden yellow color.",
+        "It is used in many products such as canned beverages, baked products, dairy products, ice cream, yogurt, yellow cakes, orange juice, biscuits, popcorn, cereals and sauces."
+      ],
+      "topicLink": {
+        "siteName": "Herbal & Uses",
+        "buttonLabel": "Full Uses & Ethnobotany article on Turmeric",
+        "url": "https://uses.plantipedia.org/species/turmeric",
+        "live": false,
+        "summary": "Cultural history, horticultural roles, documented traditional uses, and practical safety guidance for Turmeric."
+      }
+    },
+    {
+      "id": "facts",
+      "heading": "Interesting facts",
+      "paragraphs": [],
+      "bullets": [
+        "Turmeric has been used in Asia for centuries and is a major part of Ayurveda, Siddha medicine, traditional Chinese medicine, Unani, and the animistic rituals of Austronesian peoples.",
+        "It was first used as a dye, and then later for its supposed properties in folk medicine.",
+        "In India, it spread with Hinduism and Buddhism, as the yellow dye is used to color the robes of monks and priests.",
+        "In Maritime Southeast Asia, there is linguistic and circumstantial evidence of the ancient use of turmeric among the Austronesian peoples soon after dispersal from Taiwan (starting c. 3000 BCE), before contact with India.",
+        "In Indonesia and the Philippines, turmeric was used for food, dyeing textiles, medicine, as well as body painting."
+      ]
+    }
+  ],
+  "relatedSlugs": [
+    "artichoke",
+    "beetroot",
+    "caraway"
+  ]
+}

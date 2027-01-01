@@ -1,0 +1,146 @@
+{
+  "schemaVersion": "2.0",
+  "slug": "ashwagandha",
+  "legacyId": 357,
+  "status": "published",
+  "inMyGarden": false,
+  "updatedAt": "2027-01-01",
+  "names": {
+    "common": "Ashwagandha",
+    "scientific": "Withania somnifera",
+    "synonyms": [
+      "Indian ginseng",
+      "winter cherry"
+    ]
+  },
+  "classification": {
+    "Kingdom": "Plantae",
+    "Clade": "Eudicots",
+    "Order": "Solanales",
+    "Family": "Solanaceae",
+    "Genus": "Withania",
+    "Species": "Withania somnifera"
+  },
+  "category": "Medicinal Herb",
+  "groups": [
+    "herbs-shrubs"
+  ],
+  "featured": false,
+  "summary": "Withania somnifera, known commonly as ashwagandha, is an evergreen shrub in the Solanaceae family that is native to the Middle East and the Indian subcontinent, and Southeast Asia. Several other species in the genus Withania are morphologically similar.",
+  "theme": {
+    "accent": "#15803d",
+    "surface": "#eef9f1",
+    "ink": "#0b3d1e"
+  },
+  "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Ashwagandha_Roots.jpg/960px-Ashwagandha_Roots.jpg",
+  "images": [
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/3/3c/Withania_somnifera00.jpg",
+      "alt": "Ashwagandha (Withania somnifera) — Withania somnifera00",
+      "caption": "Withania somnifera00"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Withania_somnifera_MHNT.BOT.2012.10.13.jpg/960px-Withania_somnifera_MHNT.BOT.2012.10.13.jpg",
+      "alt": "Ashwagandha (Withania somnifera) — Withania somnifera MHNT.BOT.2012.10.13",
+      "caption": "Withania somnifera MHNT.BOT.2012.10.13"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/WithaniaFruit.jpg/960px-WithaniaFruit.jpg",
+      "alt": "Ashwagandha (Withania somnifera) — Withania Fruit",
+      "caption": "Withania Fruit"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Withaniae2.JPG/960px-Withaniae2.JPG",
+      "alt": "Ashwagandha (Withania somnifera) — Withaniae2",
+      "caption": "Withaniae2"
+    }
+  ],
+  "quickFacts": {
+    "Family": "Solanaceae",
+    "Plant type": "Medicinal herb",
+    "Native range": "Middle East and the Indian subcontinent, and Southeast Asia",
+    "Genus": "Withania",
+    "Scientific name": "Withania somnifera",
+    "Known aliases": "Indian ginseng, winter cherry"
+  },
+  "sections": [
+    {
+      "id": "introduction",
+      "heading": "Introduction",
+      "paragraphs": [
+        "Withania somnifera, known commonly as ashwagandha, is an evergreen shrub in the Solanaceae family that is native to the Middle East and the Indian subcontinent, and Southeast Asia. Several other species in the genus Withania are morphologically similar. Other common names include Indian ginseng and winter cherry.",
+        "Withania somnifera is a short shrub 35–75 cm (14–30 in) tall with tomentose branches, dull green elliptic leaves up to 10–12 cm (3.9–4.7 in) long, small green bell-shaped flowers, and orange-red ripe fruit. It is affected by various pests and diseases in India, which can damage plant health and reduce its secondary metabolite content.",
+        "The plant, particularly its root powder, has been used for centuries in traditional Indian medicine. W. somnifera is commonly sold as a dietary supplement containing root or leaf powder or extracts. It is undergoing research for potential effects on stress, anxiety, and sleep, but current clinical evidence is insufficient to confirm its safety or efficacy. The primary phytochemicals in W. somnifera are withanolides—structurally similar to ginsenosides in Panax ginseng—along with alkaloids and sitoindosides, leading to its nickname, Indian ginseng."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "description",
+      "heading": "Botanical description",
+      "paragraphs": [
+        "This species is a short shrub growing 35–75 cm (14–30 in) tall. Tomentose branches extend radially from a central stem. Leaves are dull green, elliptic, and usually up to 10–12 cm (3.9–4.7 in) long. The flowers are small, green, and bell-shaped. The ripe fruit is orange-red."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "classification",
+      "heading": "Scientific classification",
+      "paragraphs": [
+        "Ashwagandha (Withania somnifera) belongs to the family Solanaceae in the order Solanales. Its scientific classification is listed below."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "uses",
+      "heading": "Uses and importance",
+      "paragraphs": [
+        "The main phytochemical constituents of W. somnifera are withanolides, a group of triterpene lactones that include withaferin A, alkaloids, steroidal lactones, tropine, and cuscohygrine. Forty withanolides, twelve alkaloids, and various sitoindosides have been isolated from this plant species. As these withanolides are structurally similar to the ginsenosides of Panax ginseng, W. somnifera is commonly referred to as \"Indian ginseng\".",
+        "The plant, particularly its root powder, has been used for centuries in traditional Indian medicine. W. somnifera is commonly sold as a dietary supplement containing root or leaf powder or extracts. It is undergoing research for potential effects on stress, anxiety, and sleep, but current clinical evidence is insufficient to confirm its safety or efficacy."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Herbal & Uses",
+        "buttonLabel": "Full Uses & Ethnobotany article on Ashwagandha",
+        "url": "https://uses.plantipedia.org/species/ashwagandha",
+        "live": false,
+        "summary": "Cultural history, horticultural roles, documented traditional uses, and practical safety guidance for Ashwagandha."
+      }
+    },
+    {
+      "id": "cultivation",
+      "heading": "Cultivation and care",
+      "paragraphs": [
+        "Withania somnifera is cultivated in many of the drier regions of India. It is also found in Nepal, Sri Lanka, China, and Yemen. It prefers dry, stony soil with sun to partial shade. It can be propagated from seeds in the early spring or from greenwood cuttings in the later spring.",
+        "Withania somnifera is prone to several pests and diseases. Leaf-spot disease caused by Alternaria alternata is the most prevalent disease, which occurs in a severe form in Punjab, Haryana, and Himachal Pradesh. Leaf-spot disease reduces the concentration of its secondary metabolites. The leaves are also prone to Alternaria dianthicola in India."
+      ],
+      "bullets": [
+        "A treehopper (Oxyrachis tarandus) feeds on the apical portions of the stem, making them rough and woody in appearance and brown in colour.",
+        "The carmine red spider mite (Tetranychus urticae) is the most prevalent pest of the plant in India.",
+        "In recent years, this plant has been serving as a new reservoir host for an invasive mealybug species Phenacoccus solenopsis.",
+        "The plant is also attacked by the beetle Henosepilachna vigintioctopunctata.",
+        "Infestation increases the levels of withanosides and phenylpropanoids in its leaves in response."
+      ],
+      "topicLink": {
+        "siteName": "Plantipedia Grow",
+        "buttonLabel": "Full Cultivation & Care guide for Ashwagandha",
+        "url": "https://grow.plantipedia.org/species/ashwagandha",
+        "live": false,
+        "summary": "Detailed watering cadence, soil recipes, fertilizer schedules, pruning calendars, and propagation methods for Ashwagandha."
+      }
+    },
+    {
+      "id": "facts",
+      "heading": "Interesting facts",
+      "paragraphs": [],
+      "bullets": [
+        "The Latin species name somnifera means \"sleep-inducing\".",
+        "The name ashwagandha is a combination of the Sanskrit words ashva, meaning \"horse\", and gandha, meaning \"smell\", reflecting that the root has a strong, horse-like odor."
+      ]
+    }
+  ],
+  "relatedSlugs": [
+    "aloe-vera",
+    "cumin",
+    "okra"
+  ]
+}

@@ -1,0 +1,140 @@
+{
+  "schemaVersion": "2.0",
+  "slug": "foxtail-palm",
+  "legacyId": 313,
+  "status": "published",
+  "inMyGarden": false,
+  "updatedAt": "2027-01-01",
+  "names": {
+    "common": "Foxtail Palm",
+    "scientific": "Wodyetia bifurcata",
+    "synonyms": [
+      "foxtail palm"
+    ]
+  },
+  "classification": {
+    "Kingdom": "Plantae",
+    "Clade": "Monocots",
+    "Order": "Arecales",
+    "Family": "Arecaceae",
+    "Genus": "Wodyetia",
+    "Species": "Wodyetia bifurcata"
+  },
+  "category": "Palm",
+  "groups": [
+    "trees-palms"
+  ],
+  "featured": false,
+  "summary": "Wodyetia is a genus of the palm family Arecaceae, containing the single species Wodyetia bifurcata. The species, commonly known as foxtail palm, is native to a very small area of northeastern Queensland, Australia, but has been widely cultivated around the world.",
+  "theme": {
+    "accent": "#166534",
+    "surface": "#edf7f0",
+    "ink": "#0c3b1e"
+  },
+  "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Foxtail_%26_black_palms_comparison_SF25299_1.jpg/960px-Foxtail_%26_black_palms_comparison_SF25299_1.jpg",
+  "images": [
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Ripeningfoxtailfruit.JPG/960px-Ripeningfoxtailfruit.JPG",
+      "alt": "Foxtail Palm (Wodyetia bifurcata) — Ripeningfoxtailfruit",
+      "caption": "Ripeningfoxtailfruit"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Starr-110215-1249-Wodyetia_bifurcata-leaves-KiHana_Nursery_Kihei-Maui_%2825049591636%29.jpg/960px-Starr-110215-1249-Wodyetia_bifurcata-leaves-KiHana_Nursery_Kihei-Maui_%2825049591636%29.jpg",
+      "alt": "Foxtail Palm (Wodyetia bifurcata) — -Wodyetia bifurcata-leaves-Ki Hana Nursery Kihei-Maui",
+      "caption": "-Wodyetia bifurcata-leaves-Ki Hana Nursery Kihei-Maui"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Starr-120522-6272-Wodyetia_bifurcata-crown-Iao_Tropical_Gardens_of_Maui-Maui_%2824775726519%29.jpg/960px-Starr-120522-6272-Wodyetia_bifurcata-crown-Iao_Tropical_Gardens_of_Maui-Maui_%2824775726519%29.jpg",
+      "alt": "Foxtail Palm (Wodyetia bifurcata) — -Wodyetia bifurcata-crown-Iao Tropical Gardens of Maui-Maui",
+      "caption": "-Wodyetia bifurcata-crown-Iao Tropical Gardens of Maui-Maui"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/Wodyetia_bifurcata_flower.jpg/960px-Wodyetia_bifurcata_flower.jpg",
+      "alt": "Foxtail Palm (Wodyetia bifurcata) — Wodyetia bifurcata flower",
+      "caption": "Wodyetia bifurcata flower"
+    }
+  ],
+  "quickFacts": {
+    "Family": "Arecaceae",
+    "Plant type": "Palm tree",
+    "Native range": "Cape Melville range",
+    "Genus": "Wodyetia",
+    "Scientific name": "Wodyetia bifurcata",
+    "Known aliases": "foxtail palm"
+  },
+  "sections": [
+    {
+      "id": "introduction",
+      "heading": "Introduction",
+      "paragraphs": [
+        "Wodyetia is a genus of the palm family Arecaceae, containing the single species Wodyetia bifurcata. The species, commonly known as foxtail palm, is native to a very small area of northeastern Queensland, Australia, but has been widely cultivated around the world."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "description",
+      "heading": "Botanical description",
+      "paragraphs": [
+        "The foxtail palm is a single-stemmed palm growing to a height of 6 to 15 m (20 to 49 ft) tall and up to 25 cm (9.8 in) diameter. The trunk is light grey, smooth (without spines), somewhat bottle- or spindle-shaped, and marked by annular leaf scars. There are about 6–10 fronds in the crown of a mature tree, and they grow to about 3 m (9.8 ft) in length with a petiole about 90 cm (35 in) long and a leaf sheath about 120 cm (47 in) long. The leaflets are divided into numerous segments (as many as 950), which are arranged radially around the midrib, giving the frond a 'bushy' appearance.",
+        "This species is monoecious, meaning that individual flowers are either pistillate (functionally female), or staminate (functionally male), but both types are produced by each plant. Flowers are carried on a panicle that emerges from the base of the crownshaft, it may be up to 165 cm (65 in) long. Numerous flowers are clustered together in groups of three, each group with one female and two male flowers. They measure about 25 mm (1 in) diameter (including the petals), and have three yellow-green petals and three green sepals.",
+        "The fruit is a drupe up to 6.5 cm (2.6 in) long and 5 cm (2 in) wide, orange-red when ripe. It contains a single large seed coated in a hard but fibrous, black mesocarp."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "classification",
+      "heading": "Scientific classification",
+      "paragraphs": [
+        "Foxtail Palm (Wodyetia bifurcata) belongs to the family Arecaceae in the order Arecales. Its scientific classification is listed below.",
+        "The foxtail palm was unknown to botanists and horticulturalists as late 1968, when two employees of the Queensland Department of Forestry found it during a survey of the Melville Range. One of the men, Bernard Hyland, returned to the site seven years later and collected the first specimens of the tree. In 1982 botanist Anthony Kyle Irvine also collected specimens from the area, and he set about describing the plant. He created a new genus, Wodyetia, to accommodate the plant, and his work was published in 1983 in the journal of the International Palm Society, Principes."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "habitat",
+      "heading": "Habitat and distribution",
+      "paragraphs": [
+        "This species is endemic to the Cape Melville range, within the Cape Melville National Park in Queensland Australia. The Park is extremely remote and difficult to access. It is about 475 km (295 mi) by road north of Cairns, the nearest major population centre, much of that distance is on very challenging unsealed roads.",
+        "The foxtail palm grows amongst massive granite boulders on southern slopes of the Cape, in vine thickets with adjacent rainforest. They occur on course sandy soils and are the dominant species within their communities. Co-occurring species include Buchanania arborescens, Ficus obliqua, Ficus benjamina, Myristica insipida, and climbers such as Capparis and Cissus species. Near the base of the slopes it grows alongside Eucalyptus polycarpa (now Corymbia polycarpa), Eucalyptus drepanophylla (now E. crebra), Bombax ceiba and Cochlospermum gillivraei. The altitudinal range is small, from near sea level to about 400 m (1,300 ft).",
+        "After it was described by Irvine in 1982, the foxtail palm became very much in demand for landscaping. Since it only occurred naturally in a very remote location and was subject to protection laws, a thriving black market trade arose, with the actions of illegal collectors threatening to ravage native populations. In 1982 Irvine sent seeds to a few horticulturalists in anticipation of, and an attempt to allay, the demand that would follow the publication of this new species. In 1988, a paper was published which cited a Brisbane-based nursery grower, stating that a single seed was selling in Australia for up to A$5, which equates to about $14 in October 2025.",
+        "The International Union for Conservation of Nature (IUCN) last assessed this species in 1998, and gave it a rating of \"Lower Risk/conservation dependent\". That rating is specified in version 2.3 of the IUCN's rating system, which is now superseded by version 3.1. The IUCN's webpage for the foxtail palm has the annotation 'Needs updating', but does not provide a timeframe for it. In Queensland, where it is native, the species is assessed as near threatened as of October 2025 under the Nature Conservation Act 1992. It has not been listed in the Australian Government's Species Profile and Threats Database under the Environment Protection and Biodiversity Conservation Act 1999."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Atlas",
+        "buttonLabel": "Full Habitat & Distribution guide for Foxtail Palm",
+        "url": "https://atlas.plantipedia.org/species/foxtail-palm",
+        "live": false,
+        "summary": "Native range maps, climate suitability zones, soil ecology, and global distribution history for Foxtail Palm."
+      }
+    },
+    {
+      "id": "ecology",
+      "heading": "Ecology and reproduction",
+      "paragraphs": [
+        "The area has been recognised for its rich biocultural diversity, having long and intense Aboriginal associations and a rich biodiversity."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Origins",
+        "buttonLabel": "Explore Evolution & Ecology of Foxtail Palm",
+        "url": "https://shahjahankabir22459-ship-it.github.io/plantipedia-origin/",
+        "live": true,
+        "summary": "Pollination relationships, ecological niches, and the deep evolutionary story connecting Foxtail Palm to early plant lineages."
+      }
+    },
+    {
+      "id": "facts",
+      "heading": "Interesting facts",
+      "paragraphs": [],
+      "bullets": [
+        "The generic name Wodyetia is derived from the name of the last aboriginal man, Wodyeti, with knowledge of the plants in the Cape Melville area.",
+        "The species epithet bifurcata means 'divided in two', and refers to the divided leaflets of the fronds as well as the forked fibres that surround the seed."
+      ]
+    }
+  ],
+  "relatedSlugs": [
+    "douglas-fir",
+    "areca-palm"
+  ]
+}

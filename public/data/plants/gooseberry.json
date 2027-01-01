@@ -1,0 +1,163 @@
+{
+  "schemaVersion": "2.0",
+  "slug": "gooseberry",
+  "legacyId": 242,
+  "status": "published",
+  "inMyGarden": false,
+  "updatedAt": "2027-01-01",
+  "names": {
+    "common": "Gooseberry",
+    "scientific": "Ribes uva-crispa",
+    "synonyms": [
+      "European gooseberry"
+    ]
+  },
+  "classification": {
+    "Kingdom": "Plantae",
+    "Clade": "Eudicots",
+    "Order": "Saxifragales",
+    "Family": "Grossulariaceae",
+    "Genus": "Ribes",
+    "Species": "Ribes uva-crispa"
+  },
+  "category": "Fruit Shrub",
+  "groups": [
+    "fruit-plants",
+    "herbs-shrubs"
+  ],
+  "featured": false,
+  "summary": "Gooseberry is a common name for many species of Ribes (which also includes currants), as well as a large number of plants of similar appearance, and also several unrelated plants. The term gooseberry has a debated etymology.",
+  "theme": {
+    "accent": "#c26b0c",
+    "surface": "#fef5e8",
+    "ink": "#5c2f05"
+  },
+  "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Ribes_uva-crispa_kz04.jpg/960px-Ribes_uva-crispa_kz04.jpg",
+  "images": [
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Gooseberry_sectioned.jpg/960px-Gooseberry_sectioned.jpg",
+      "alt": "Gooseberry (Ribes uva-crispa) — Gooseberry sectioned",
+      "caption": "Gooseberry sectioned"
+    },
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/2/24/Stachelbeere_%28Ribes_uva-crispa%29.jpg",
+      "alt": "Gooseberry (Ribes uva-crispa) — Stachelbeere (Ribes uva-crispa)",
+      "caption": "Stachelbeere (Ribes uva-crispa)"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Leaf_1_web.jpg/960px-Leaf_1_web.jpg",
+      "alt": "Gooseberry (Ribes uva-crispa) — Leaf 1 web",
+      "caption": "Leaf 1 web"
+    },
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/1/1f/Stachelbeeren.jpg",
+      "alt": "Gooseberry (Ribes uva-crispa) — Stachelbeeren",
+      "caption": "Stachelbeeren"
+    }
+  ],
+  "quickFacts": {
+    "Family": "Grossulariaceae",
+    "Plant type": "Fruit-bearing shrub",
+    "Genus": "Ribes",
+    "Scientific name": "Ribes uva-crispa",
+    "Known aliases": "European gooseberry"
+  },
+  "sections": [
+    {
+      "id": "introduction",
+      "heading": "Introduction",
+      "paragraphs": [
+        "Gooseberry is a common name for many species of Ribes (which also includes currants), as well as a large number of plants of similar appearance, and also several unrelated plants. The term gooseberry has a debated etymology.",
+        "The berries of those in the genus Ribes are edible and may be green, orange, red, purple, yellow, white, or black. Black bears, birds, and small mammals eat the berries, while game animals, coyotes, foxes and raccoons browse the foliage. The bushes are hosts to various insect species, including the magpie moth and the comma butterfly.",
+        "William Turner described the gooseberry in his Herball, written about the middle of the 16th century. Improved varieties were probably first raised by the gardeners of Holland. The gooseberry was more populous in North America before it was discovered that it carries blister rust, deadly to certain pines, resulting in its removal from forest areas."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "description",
+      "heading": "Botanical description",
+      "paragraphs": [
+        "The berries of those in the genus Ribes are edible and may be green, orange, red, purple, yellow, white, or black. Black bears, birds, and small mammals eat the berries, while game animals, coyotes, foxes and raccoons browse the foliage. The bushes are hosts to various insect species, including the magpie moth and the comma butterfly."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "classification",
+      "heading": "Scientific classification",
+      "paragraphs": [
+        "Gooseberry (Ribes uva-crispa) belongs to the family Grossulariaceae in the order Saxifragales. Its scientific classification is listed below."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "ecology",
+      "heading": "Ecology and reproduction",
+      "paragraphs": [
+        "The berries of plants in the genus Ribes (sometimes placed in the genus Grossularia) are edible and may be green, orange, red, purple, yellow, white, or black. Black bears, various birds and small mammals eat the berries, while game animals, coyotes, foxes and raccoons browse the foliage.",
+        "Gooseberry bushes (Ribes) are hosts to magpie moth (Abraxas grossulariata) caterpillars. Gooseberry plants are also a preferred host plant for comma butterfly (Polygonia c-album), whose larvae frequently feed upon the plant during the development stage, v-moth (Macaria wauaria), and gooseberry sawfly (Nematus ribesii). Nematus ribesii grubs will bury themselves in the ground to pupate; on hatching into adult form, they lay their eggs, which hatch into larvae on the underside of gooseberry leaves.",
+        "Gooseberries, like other members of genus Ribes, are banned or restricted in several states of the United States because they are secondary (telial) hosts for white pine blister rust."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Origins",
+        "buttonLabel": "Explore Evolution & Ecology of Gooseberry",
+        "url": "https://shahjahankabir22459-ship-it.github.io/plantipedia-origin/",
+        "live": true,
+        "summary": "Pollination relationships, ecological niches, and the deep evolutionary story connecting Gooseberry to early plant lineages."
+      }
+    },
+    {
+      "id": "uses",
+      "heading": "Uses and importance",
+      "paragraphs": [
+        "Gooseberries are edible and can be eaten raw, or cooked as an ingredient in desserts, such as pies, fools and crumbles. Early pickings are generally sour and more appropriate for culinary use. This includes most supermarket gooseberries, which are often picked before fully ripe to increase shelf life. Gooseberries are also used to flavour beverages such as sodas, flavoured waters, or milk, and can be made into fruit wines and teas. Gooseberries can be preserved in the form of jams, dried fruit, as the primary or a secondary ingredient in pickling, or stored in sugar syrup. Pastry dishes often pair gooseberry with flavors such as hazelnut, honey, raspberry, strawberry, and white chocolate.",
+        "Raw gooseberries are 88% water, 10% carbohydrates, and 1% each of fat and protein. In a reference amount of 100 g (3.5 oz), raw gooseberries supply 44 calories and are a rich source of vitamin C (31% of the Daily Value), with no other micronutrients in significant content."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Herbal & Uses",
+        "buttonLabel": "Full Uses & Ethnobotany article on Gooseberry",
+        "url": "https://uses.plantipedia.org/species/gooseberry",
+        "live": false,
+        "summary": "Cultural history, horticultural roles, documented traditional uses, and practical safety guidance for Gooseberry."
+      }
+    },
+    {
+      "id": "cultivation",
+      "heading": "Cultivation and care",
+      "paragraphs": [
+        "Humans cultivate gooseberries as insect habitats or directly for the sweet fruits. Numerous cultivars have been developed for both commercial and domestic use. Of special note are Ribes 'Careless', 'Greenfinch', 'Invicta', 'Leveller', and 'Whinham's Industry', to which the Royal Horticultural Society has awarded Garden Merit.",
+        "Ribes gooseberries are commonly raised from cuttings rather than seed; cuttings planted in the autumn will take root quickly and begin to bear fruit within a few years. Nevertheless, bushes planted from seed also rapidly reach maturity, exhibit similar pest-tolerance, and yield heavily. Fruit is produced on lateral spurs and the previous year's shoots."
+      ],
+      "bullets": [
+        "Gooseberries must be pruned to insolate the interior and make space for the next year's branches, as well as reduce scratching from the spines when picking.",
+        "Overladen branches can be (and often are) cut off complete with berries without substantially harming the plant.",
+        "Heavy nitrogen composting produces excessive growth, weakening the bush to mildew."
+      ],
+      "topicLink": {
+        "siteName": "Plantipedia Grow",
+        "buttonLabel": "Full Cultivation & Care guide for Gooseberry",
+        "url": "https://grow.plantipedia.org/species/gooseberry",
+        "live": false,
+        "summary": "Detailed watering cadence, soil recipes, fertilizer schedules, pruning calendars, and propagation methods for Gooseberry."
+      }
+    },
+    {
+      "id": "facts",
+      "heading": "Interesting facts",
+      "paragraphs": [],
+      "bullets": [
+        "The goose in gooseberry has been mistakenly seen as a corruption of either the Dutch word kruisbes or the allied German Krausbeere, or of the earlier forms of the French groseille.",
+        "Alternatively, the word has been connected to the Middle High German krus ('curl, crisped'), in Latin as grossularia.",
+        "Gooseberry bush was 19th-century slang for pubic hair, and from this comes the saying that babies are \"born under a gooseberry bush\".",
+        "William Turner described the gooseberry in his Herball, written about the middle of the 16th century, and a few years later it is mentioned in one of Thomas Tusser's quaint rhymes as an ordinary object of garden culture.",
+        "Improved varieties were probably first raised by the skilful gardeners of Holland, whose name for the fruit, Kruisbezie, may have been corrupted into the present English vernacular word."
+      ]
+    }
+  ],
+  "relatedSlugs": [
+    "pear",
+    "pomegranate",
+    "rose-apple"
+  ]
+}

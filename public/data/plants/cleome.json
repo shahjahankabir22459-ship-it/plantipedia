@@ -1,0 +1,113 @@
+{
+  "schemaVersion": "2.0",
+  "slug": "cleome",
+  "legacyId": 137,
+  "status": "published",
+  "inMyGarden": false,
+  "updatedAt": "2027-01-01",
+  "names": {
+    "common": "Cleome",
+    "scientific": "Cleome hassleriana",
+    "synonyms": [
+      "spider flower",
+      "spider plant"
+    ]
+  },
+  "classification": {
+    "Kingdom": "Plantae",
+    "Clade": "Eudicots",
+    "Order": "Brassicales",
+    "Family": "Cleomaceae",
+    "Genus": "Tarenaya",
+    "Species": "Cleome hassleriana"
+  },
+  "category": "Flowering Plant",
+  "groups": [
+    "flowering-plants"
+  ],
+  "featured": false,
+  "summary": "Cleome is a genus of flowering plants in the family Cleomaceae, commonly known as spider flowers, spider plants, spider weeds, or bee plants.",
+  "theme": {
+    "accent": "#be123c",
+    "surface": "#fff1f3",
+    "ink": "#59081d"
+  },
+  "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Cleome-hassleriana-pink.jpg/960px-Cleome-hassleriana-pink.jpg",
+  "images": [
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Cleome-hassleriana-white.jpg/960px-Cleome-hassleriana-white.jpg",
+      "alt": "Cleome (Cleome hassleriana) — Cleome-hassleriana-white",
+      "caption": "Cleome-hassleriana-white"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Cleome_houtteana_at_Felda_Sungai_Sayong_in_Kota_Tinggi%2C_Johor_20250401_130156.jpg/960px-Cleome_houtteana_at_Felda_Sungai_Sayong_in_Kota_Tinggi%2C_Johor_20250401_130156.jpg",
+      "alt": "Cleome (Cleome hassleriana) — Cleome houtteana at Felda Sungai Sayong in Kota Tinggi, Johor 130156",
+      "caption": "Cleome houtteana at Felda Sungai Sayong in Kota Tinggi, Johor 130156"
+    },
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/1/12/Cleome_chelidonii_in_AP_W_IMG_9951.jpg",
+      "alt": "Cleome (Cleome hassleriana) — Cleome chelidonii in AP W",
+      "caption": "Cleome chelidonii in AP W"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Cleome_chelidonii_plant.jpg/960px-Cleome_chelidonii_plant.jpg",
+      "alt": "Cleome (Cleome hassleriana) — Cleome chelidonii plant",
+      "caption": "Cleome chelidonii plant"
+    }
+  ],
+  "quickFacts": {
+    "Family": "Cleomaceae",
+    "Plant type": "Flowering perennial or annual herb",
+    "Genus": "Tarenaya",
+    "Scientific name": "Cleome hassleriana",
+    "Known aliases": "spider flower, spider plant"
+  },
+  "sections": [
+    {
+      "id": "introduction",
+      "heading": "Introduction",
+      "paragraphs": [
+        "Cleome is a genus of flowering plants in the family Cleomaceae, commonly known as spider flowers, spider plants, spider weeds, or bee plants. Previously, it had been placed in the family Capparaceae, until DNA studies found the Cleomaceae genera to be more closely related to the Brassicaceae than the Capparaceae. Cleome and clammyweed (Polanisia dodecandra) can sometimes be confused.",
+        "The genus sensu stricto includes about 170 species of herbaceous annual or perennial plants and shrubs. The genus has a subcosmopolitan distribution throughout the tropical and warm temperate regions of the world. However, a recent DNA study failed to separate Cleome, Podandrogyne, and Polanisia from each other, so some taxonomists have abandoned the last two of these genera, treating them as part of Cleome sensu lato; in this case, Cleome contains about 275 species, the vast majority of the Cleomaceae.",
+        "The genus contains species which show an evolutionary progression from C3 to C4 photosynthesis. This, combined with it being very close to the Brassicaceae with the model plant species Arabidopsis thaliana, makes it an ideal genus in which to study the evolution of C4 photosynthesis. Morphological differences that demonstrate the transition from C3 to C4 include C3 species having leaves with more veins and larger bundle sheath cells. Also, species such as Cleome gynandra produce proteins needed for C4 photosynthesis. Three species independently acquired the C4 pathway, while others are C3–C4 intermediate or C4-like."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "description",
+      "heading": "Botanical description",
+      "paragraphs": [
+        "The genus sensu stricto includes about 170 species of herbaceous annual or perennial plants and shrubs. The genus has a subcosmopolitan distribution throughout the tropical and warm temperate regions of the world. However, a recent DNA study failed to separate Cleome, Podandrogyne, and Polanisia from each other, so some taxonomists have abandoned the last two of these genera, treating them as part of Cleome sensu lato; in this case, Cleome contains about 275 species, the vast majority of the Cleomaceae."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "classification",
+      "heading": "Scientific classification",
+      "paragraphs": [
+        "Cleome (Cleome hassleriana) belongs to the family Cleomaceae in the order Brassicales. Its scientific classification is listed below."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "uses",
+      "heading": "Uses and importance",
+      "paragraphs": [
+        "Cleome gynandra is used as a vegetable crop. C. houtteana is a commonly cultivated ornamental plant with purple, pink, or white flowers."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Herbal & Uses",
+        "buttonLabel": "Full Uses & Ethnobotany article on Cleome",
+        "url": "https://uses.plantipedia.org/species/cleome",
+        "live": false,
+        "summary": "Cultural history, horticultural roles, documented traditional uses, and practical safety guidance for Cleome."
+      }
+    }
+  ],
+  "relatedSlugs": [
+    "broom",
+    "campion",
+    "chrysanthemum"
+  ]
+}

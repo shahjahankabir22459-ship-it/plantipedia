@@ -1,0 +1,189 @@
+{
+  "schemaVersion": "2.0",
+  "slug": "cork-oak",
+  "legacyId": 303,
+  "status": "published",
+  "inMyGarden": false,
+  "updatedAt": "2027-01-01",
+  "names": {
+    "common": "Cork Oak",
+    "scientific": "Quercus suber",
+    "synonyms": [
+      "cork tree"
+    ]
+  },
+  "classification": {
+    "Kingdom": "Plantae",
+    "Clade": "Eudicots",
+    "Order": "Fagales",
+    "Family": "Fagaceae",
+    "Genus": "Quercus",
+    "Species": "Quercus suber"
+  },
+  "category": "Tree",
+  "groups": [
+    "trees-palms"
+  ],
+  "featured": false,
+  "summary": "Quercus suber, commonly called the cork oak, is a medium-sized, evergreen oak tree in the section Quercus sect. It is the primary source of cork for wine bottle stoppers and other uses, such as cork flooring and as the cores of cricket balls.",
+  "theme": {
+    "accent": "#166534",
+    "surface": "#edf7f0",
+    "ink": "#0c3b1e"
+  },
+  "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/2018_winner_%C2%A8Whistler_Cork_Oak%C2%A8%2C_Portugal.jpg/960px-2018_winner_%C2%A8Whistler_Cork_Oak%C2%A8%2C_Portugal.jpg",
+  "images": [
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Cork_Oak_Way.jpg/960px-Cork_Oak_Way.jpg",
+      "alt": "Cork Oak (Quercus suber) — Cork Oak Way",
+      "caption": "Cork Oak Way"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Cork_oak_%2828864190188%29.jpg/960px-Cork_oak_%2828864190188%29.jpg",
+      "alt": "Cork Oak (Quercus suber) — Cork oak",
+      "caption": "Cork oak"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Cork_oak_trees_near_Roses_Catalonia.jpg/960px-Cork_oak_trees_near_Roses_Catalonia.jpg",
+      "alt": "Cork Oak (Quercus suber) — Cork oak trees near Roses Catalonia",
+      "caption": "Cork oak trees near Roses Catalonia"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Cork_oak_trunk_section.jpg/960px-Cork_oak_trunk_section.jpg",
+      "alt": "Cork Oak (Quercus suber) — Cork oak trunk section",
+      "caption": "Cork oak trunk section"
+    }
+  ],
+  "quickFacts": {
+    "Family": "Fagaceae",
+    "Plant type": "Woody tree",
+    "Native range": "Southwest Europe and northwest Africa",
+    "Genus": "Quercus",
+    "Scientific name": "Quercus suber",
+    "Known aliases": "cork tree"
+  },
+  "sections": [
+    {
+      "id": "introduction",
+      "heading": "Introduction",
+      "paragraphs": [
+        "Quercus suber, commonly called the cork oak, is a medium-sized, evergreen oak tree in the section Quercus sect. Cerris. It is the primary source of cork for wine bottle stoppers and other uses, such as cork flooring and as the cores of cricket balls. It is native to southwest Europe and northwest Africa. In the Mediterranean basin the tree is an ancient species with fossil remnants dating back to the Tertiary period. It can survive for as long as two centuries. Typically, once it reaches 25 years old, its thick bark can be harvested for cork every 9 to 12 years without causing harm to the tree.",
+        "It endures drought and makes little demand on the soil quality and is regarded as a defence against desertification. Cork oak woodlands are home to a multitude of animal and plant species. Since cork for sealing bottles is increasingly being displaced by other materials, these forests are at risk as part of the cultural landscape and as a result animal species such as the Iberian lynx and imperial eagles are threatened with extinction."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "description",
+      "heading": "Botanical description",
+      "paragraphs": [
+        "The cork oak grows as an evergreen tree, reaching an average height of 10 to 15 metres (33 to 49 feet) or in rare cases up to 25 m and a trunk diameter (DBH) of 50 to 100 centimetres (20 to 39 inches). It forms a dense and asymmetrical crown that starts at a height of 2–3 m (6+1⁄2–10 ft) and spreads widely in free-standing trees. The crown can be divided into several separate, rounded partial crowns.",
+        "The young twigs are densely hairy light gray or whitish. Older branches are strong and knotty. Older trees only form short shoots between 7 and 15 cm (3 and 6 in) in length.",
+        "The thick, longitudinally cracked cork layers of the gray-brown trunk bark are characteristic of the cork oak. The cambium of the smooth bark of young trees forms a cork layer very early on, which can be 3 to 5 cm (1+1⁄4 to 2 in) thick. The light and spongy cork fabric shows vertical cracks and is white on the outside and red to red-brown on the inside. After the cork has been harvested, the trunk appears reddish brown, but later it is significantly darker. The wood is ring-pored, has a brown heartwood and a light reddish sapwood.",
+        "The leathery leaves are alternate and are 2.5 to 10 cm (1 to 4 in) long and 1.2 to 6.5 cm (1⁄2 to 2+1⁄2 in) wide. The shape varies between round, oval and lanceolate-oval. The leaf blade has five to seven sharp teeth on both edges and a pointed vegetation cone (apex). The midrib stands out clearly on the underside of the leaf, the first-order lateral nerves usually lead to the teeth of the leaf margin. The upper side of the leaf is light green, the underside of the leaf whitish and densely hairy."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "classification",
+      "heading": "Scientific classification",
+      "paragraphs": [
+        "Cork Oak (Quercus suber) belongs to the family Fagaceae in the order Fagales. Its scientific classification is listed below.",
+        "Quercus suber is a species of the section Cerris to which, for example, the following species also belong:"
+      ],
+      "bullets": []
+    },
+    {
+      "id": "habitat",
+      "heading": "Habitat and distribution",
+      "paragraphs": [
+        "The cork oak occupies the area around the western Mediterranean basin. In Portugal, natural and cultivated stands cover an area of 750,000 ha (1,900,000 acres). There are natural populations of the nominate form at altitudes between 150 and 300 m (490 and 980 ft) above sea level, while the subspecies occidentalis is found along the Atlantic coast. In Spain the occurrences remain mostly below 600 m (2,000 ft), but rarely reach heights of 1,200 m (3,900 ft); cork oaks are common in the southern half of the country, as well as in the western and northeastern areas, but rare in central Spain.",
+        "Outside of its natural range, the cork oak is cultivated in the Crimea, the Caucasus, India and the Southwestern United States. The subspecies Quercus suber occidentalis also thrives in mild areas of England.",
+        "The species needs a lot of light and cannot survive in dense populations. It thrives in warm regions, growing with annual mean temperatures of 13 to 17 °C (55 to 63 °F) and can withstand maximum temperatures of up to 40 °C (104 °F). In its distribution, the temperature rarely falls below freezing point, but cork oaks tolerate temperatures down to −5 °C (23 °F) without damage and down to −10 °C (14 °F) without major damage. The species is not hardy in Central Europe. It endures drought and survives dry periods in summer by reducing its metabolism."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Atlas",
+        "buttonLabel": "Full Habitat & Distribution guide for Cork Oak",
+        "url": "https://atlas.plantipedia.org/species/cork-oak",
+        "live": false,
+        "summary": "Native range maps, climate suitability zones, soil ecology, and global distribution history for Cork Oak."
+      }
+    },
+    {
+      "id": "ecology",
+      "heading": "Ecology and reproduction",
+      "paragraphs": [
+        "The cork oak forest is one of the major plant communities of the Mediterranean woodlands and forests ecoregion. In natural populations, the cork oak grows together with the holm oaks (Quercus ilex, Quercus rotundifolia), the Portuguese oak (Quercus faginea), the Pyrenean oak (Quercus pyrenaica), Mirbeck's oak (Quercus canariensis), the maritime pine (Pinus pinaster), the stone pine (Pinus pinea), the strawberry tree (Arbutus unedo) and the olive tree (Olea europaea), in cooler locations also with the sweet chestnut (Castanea sativa).",
+        "As a pyrophyte, this tree has a thick, insulating bark that makes it well adapted to forest fires. After a fire, many tree species regenerate from seeds (as, for example, the maritime pine) or re-sprout from the base of the tree (as, for example, the holm oak). The bark of the cork oak allows it to survive fires and then simply regrow branches to fill out the canopy. The quick regeneration of this oak makes it successful in the fire-adapted ecosystems of the Mediterranean biome.",
+        "The cork oak enters into a mycorrhizal symbiosis with several types of fungus. The fine root system of the oak is in close contact with the mycelium of the fungus. The oak receives water and nutrient salts from the fungus in exchange for products of photosynthesis. Such a symbiosis exists among others with the following species:"
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Origins",
+        "buttonLabel": "Explore Evolution & Ecology of Cork Oak",
+        "url": "https://shahjahankabir22459-ship-it.github.io/plantipedia-origin/",
+        "live": true,
+        "summary": "Pollination relationships, ecological niches, and the deep evolutionary story connecting Cork Oak to early plant lineages."
+      }
+    },
+    {
+      "id": "uses",
+      "heading": "Uses and importance",
+      "paragraphs": [
+        "The cork oak is grown for the production of cork in several Mediterranean countries. The centers of cork production are in southern Portugal (accounting for 50% of the total production) and southern Spain, where low trees with large crowns and strong branches are grown in large areas, which provide the highest yield of cork. These mostly extensively managed habitats are called montados in Portugal and dehesas in Spain. They are considered to be extremely valuable from the point of view of biodiversity and cultural heritage.",
+        "The cork consists of dead, air-filled, thin-walled cells and contains cellulose and suberin. Cork is heat and sound insulating, the suberine gives it water-repellent properties. The cork layer is replicated by the cork-producing phellogen and can therefore be harvested repeatedly without damaging the tree too much. The first harvest usually takes place after about 25 years with a trunk diameter (DBH) of 70 cm (28 in), though new techniques (such as better irrigation systems) could shorten it to only 8 to 10 years. The first cork layer is called \"male cork\" or \"virgin cork\", is still not very elastic and cracked and is only used for insulating mats."
+      ],
+      "bullets": [
+        "The cork is mainly used for the production of stoppers and corks, as well as for heat and sound insulation, cork",
+        "paper, badminton shuttlecocks, cricket balls, handles of fishing rods and hand tools, special devices for the space industry and for other technical applications (including composite materials, shoe soles, floor coverings).",
+        "Bottle cork production accounts for around 70% of the added value in cork cultivation.",
+        "Since natural corks are increasingly being replaced by plastic or sheet metal closures, there could be a significant decline in the cork oak population in southwestern Europe, which endangers the biodiversity in these areas.",
+        "The bark, which contains around twelve percent extractable tannin, is also used."
+      ],
+      "topicLink": {
+        "siteName": "Herbal & Uses",
+        "buttonLabel": "Full Uses & Ethnobotany article on Cork Oak",
+        "url": "https://uses.plantipedia.org/species/cork-oak",
+        "live": false,
+        "summary": "Cultural history, horticultural roles, documented traditional uses, and practical safety guidance for Cork Oak."
+      }
+    },
+    {
+      "id": "cultivation",
+      "heading": "Cultivation and care",
+      "paragraphs": [
+        "Cork oak is relatively resistant to pathogens, but some diseases occur in the species. Leaf spot can be caused by the fungus Apiognomonia errabunda. Other fungi can cause leaf scorching, powdery mildew, rust, and cankers.",
+        "The most virulent cork oak pathogen may be Diplodia corticola, a sac fungus which causes sap-bleeding sunken canker wounds in the wood, withering of the leaves, and lesions on the acorns. The fungus Biscogniauxia mediterranea is becoming more common in cork oak forests. Its fruiting bodies appear as charcoal-black cankers. Both of these fungi are transmitted by the oak pinhole borer (Platypus cylindrus), a species of weevil."
+      ],
+      "bullets": [
+        "The common water mould Phytophthora cinnamomi grows in the roots of the tree and has been known to devastate cork oak woodlands.",
+        "Several species of butterflies damage the cork oak, the most important being the spongy moth (Lymantria dispar).",
+        "The species lays its eggs in the bark of the branches and trunks, and the caterpillars that hatch in spring are distributed in the crown and eat them bare.",
+        "The bacterial species Bacillus thuringiensis is used as a biological plant protection agent against the spongy moth.",
+        "Another pest is the green oak tortrix (Tortrix viridana), whose caterpillars eat flowers and young leaves and roll them up with thread to form typical coils."
+      ],
+      "topicLink": {
+        "siteName": "Plantipedia Grow",
+        "buttonLabel": "Full Cultivation & Care guide for Cork Oak",
+        "url": "https://grow.plantipedia.org/species/cork-oak",
+        "live": false,
+        "summary": "Detailed watering cadence, soil recipes, fertilizer schedules, pruning calendars, and propagation methods for Cork Oak."
+      }
+    },
+    {
+      "id": "facts",
+      "heading": "Interesting facts",
+      "paragraphs": [],
+      "bullets": [
+        "The cork oak is featured in the city arms of several cities in Portugal, such as the city of Reguengos de Monsaraz, which shows a freshly harvested cork tree.",
+        "In 2007, a 2 euro commemorative coin with the motif of a cork oak was issued in Portugal in memory of the Portuguese Presidency of the European Union.",
+        "It has been considered a National Monument since 1988, and Guinness World Records lists it as the largest cork tree in the world."
+      ]
+    }
+  ],
+  "relatedSlugs": [
+    "fan-palm",
+    "hornbeam",
+    "kauri"
+  ]
+}

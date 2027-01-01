@@ -1,0 +1,159 @@
+{
+  "schemaVersion": "2.0",
+  "slug": "cotton",
+  "legacyId": 379,
+  "status": "published",
+  "inMyGarden": false,
+  "updatedAt": "2027-01-01",
+  "names": {
+    "common": "Cotton",
+    "scientific": "Gossypium hirsutum",
+    "synonyms": [
+      "tula",
+      "upland cotton"
+    ]
+  },
+  "classification": {
+    "Kingdom": "Plantae",
+    "Clade": "Eudicots",
+    "Order": "Malvales",
+    "Family": "Malvaceae",
+    "Genus": "Gossypium",
+    "Species": "Gossypium hirsutum"
+  },
+  "category": "Flowering Shrub",
+  "groups": [
+    "herbs-shrubs",
+    "flowering-plants"
+  ],
+  "featured": false,
+  "summary": "Cotton is a soft, fluffy staple fiber that grows in a boll, or protective case, around the seeds of the cotton plants of the genus Gossypium in the mallow family Malvaceae. The fiber is almost pure cellulose and may contain minor percentages of waxes, fats, pectins, and water.",
+  "theme": {
+    "accent": "#15803d",
+    "surface": "#eef9f1",
+    "ink": "#0b3d1e"
+  },
+  "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/CottonPlant.JPG/960px-CottonPlant.JPG",
+  "images": [
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Gossypium_hirsutum_Florida.jpg/960px-Gossypium_hirsutum_Florida.jpg",
+      "alt": "Cotton (Gossypium hirsutum) — Gossypium hirsutum Florida",
+      "caption": "Gossypium hirsutum Florida"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/2015.07-431-444ap_upland_cotton%2Ccattle%28zebu%29%2Cweeding%2Cfurrowing_Kani%2CNafanga_Cmn.%28Koutiala_Crc.%2CSikasso_Rgn%29%2CML_thu30jul2015-0906h.jpg/960px-2015.07-431-444ap_upland_cotton%2Ccattle%28zebu%29%2Cweeding%2Cfurrowing_Kani%2CNafanga_Cmn.%28Koutiala_Crc.%2CSikasso_Rgn%29%2CML_thu30jul2015-0906h.jpg",
+      "alt": "Cotton (Gossypium hirsutum) — 2015.07-431-444ap upland cotton,cattle(zebu),weeding,furrowing Kani,Nafanga…",
+      "caption": "2015.07-431-444ap upland cotton,cattle(zebu),weeding,furrowing Kani,Nafanga…"
+    },
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/e/ec/Armenian_cotton.jpg",
+      "alt": "Cotton (Gossypium hirsutum) — Armenian cotton",
+      "caption": "Armenian cotton"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/BALLS_OF_COTTON_%28ANDHRA_-SOUTH_INDIA%29_READY_FOR_HARVEST.jpg/960px-BALLS_OF_COTTON_%28ANDHRA_-SOUTH_INDIA%29_READY_FOR_HARVEST.jpg",
+      "alt": "Cotton (Gossypium hirsutum) — BALLS OF COTTON (ANDHRA -SOUTH INDIA) READY FOR HARVEST",
+      "caption": "BALLS OF COTTON (ANDHRA -SOUTH INDIA) READY FOR HARVEST"
+    }
+  ],
+  "quickFacts": {
+    "Family": "Malvaceae",
+    "Plant type": "Flowering shrub",
+    "Native range": "Tropical and subtropical regions around the world",
+    "Genus": "Gossypium",
+    "Scientific name": "Gossypium hirsutum",
+    "Known aliases": "tula, upland cotton"
+  },
+  "sections": [
+    {
+      "id": "introduction",
+      "heading": "Introduction",
+      "paragraphs": [
+        "Cotton is a soft, fluffy staple fiber that grows in a boll, or protective case, around the seeds of the cotton plants of the genus Gossypium in the mallow family Malvaceae. The fiber is almost pure cellulose and may contain minor percentages of waxes, fats, pectins, and water. Under natural conditions, cotton bolls facilitate the dispersal of the seeds.",
+        "The plant is a shrub native to tropical and subtropical regions around the world, including the Americas, Africa (including Egypt) and India. The greatest diversity of wild cotton species is found in Mexico, followed by Australia and Africa. Cotton was independently domesticated in the Old and New Worlds.",
+        "The fiber is most often spun into yarn or thread and used to make a soft, breathable, and durable textile. The use of cotton for fabric is known to date to prehistoric times; the presence of Gossypium barbadense has been identified at a site in Nanchoc District, Peru, and dated to the 7th–6th millennia BC, while indigo dyed textile fragments, dated to the 4th–3rd millennia BC, having been found at Huaca Prieta, in Peru. Fragments of a cotton thread, used to connect a string of eight copper beads and dated to the sixth millennium BC, have been found at Mehrgarh, Kachi, Pakistan."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "description",
+      "heading": "Botanical description",
+      "paragraphs": [
+        "The cottonseed which remains after the cotton is ginned is used to produce cottonseed oil, which, after refining, can be consumed by humans like any other vegetable oil. The cottonseed meal that is left generally is fed to ruminant livestock; the gossypol remaining in the meal is toxic to monogastric animals. Cottonseed hulls can be added to dairy cattle rations for roughage. During the American slavery period, cotton root bark was used in folk remedies as an abortifacient, that is, to induce a miscarriage. Gossypol was one of the many substances found in all parts of the cotton plant and it was described by the scientists as 'poisonous pigment'.",
+        "Cotton has a more complex structure among the other crops. A matured cotton fiber is a single, elongated complete dried multilayer cell that develops in the surface layer of cottonseed. It has the following parts.",
+        "The cuticle is the outer most layer. It is a waxy layer that contains pectins and proteinaceous materials.",
+        "The primary wall is the original thin cell wall. Primary wall is mainly cellulose, it is made up of a network of fine fibrils (small strands of cellulose)."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "classification",
+      "heading": "Scientific classification",
+      "paragraphs": [
+        "Cotton (Gossypium hirsutum) belongs to the family Malvaceae in the order Malvales. Its scientific classification is listed below."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "uses",
+      "heading": "Uses and importance",
+      "paragraphs": [
+        "Organic cotton is generally understood as cotton from plants not genetically modified and that is certified to be grown without the use of any synthetic agricultural chemicals, such as fertilizers or pesticides. Its production also promotes and enhances biodiversity and biological cycles. In the United States, organic cotton plantations are required to enforce the National Organic Program (NOP). This institution determines the allowed practices for pest control, growing, fertilizing, and handling of organic crops. As of 2007, 265,517 bales of organic cotton were produced in 24 countries, and worldwide production was growing at a rate of more than 50% per year.",
+        "The era of manufactured fibers began with the development of rayon in France in the 1890s. Rayon is derived from a natural cellulose and cannot be considered synthetic, but requires extensive processing in a manufacturing process, and led the less expensive replacement of more naturally derived materials. A succession of new synthetic fibers were introduced by the chemicals industry in the following decades. Acetate in fiber form was developed in 1924. Nylon, the first fiber synthesized entirely from petrochemicals, was introduced as a sewing thread by DuPont in 1936, followed by DuPont's acrylic in 1944."
+      ],
+      "bullets": [
+        "High water and pesticide use in cotton cultivation has prompted sustainability concerns and created a market for natural fiber alternatives.",
+        "Other cellulose fibers, such as hemp, are seen as more sustainable options because of higher yields per acre with less water and pesticide use than cotton.",
+        "Cellulose fiber alternatives have similar characteristics but are not perfect substitutes for cotton textiles with differences in properties like tensile strength and thermal regulation.",
+        "Cotton is used to make a number of textile products.",
+        "These include terrycloth for highly absorbent bath towels and robes; denim for blue jeans; cambric, popularly used in the manufacture of blue work shirts (from which the term \"blue-collar\" is derived) and corduroy, seersucker, and cotton twill."
+      ],
+      "topicLink": {
+        "siteName": "Herbal & Uses",
+        "buttonLabel": "Full Uses & Ethnobotany article on Cotton",
+        "url": "https://uses.plantipedia.org/species/cotton",
+        "live": false,
+        "summary": "Cultural history, horticultural roles, documented traditional uses, and practical safety guidance for Cotton."
+      }
+    },
+    {
+      "id": "cultivation",
+      "heading": "Cultivation and care",
+      "paragraphs": [
+        "Successful cultivation of cotton requires a long frost-free period, plenty of sunshine, and a moderate rainfall, usually from 50 to 100 cm (19.5 to 39.5 in). Soils usually need to be fairly heavy, although the level of nutrients does not need to be exceptional. In general, these conditions are met within the seasonally dry tropics and subtropics in the Northern and Southern hemispheres, but a large proportion of the cotton grown today is cultivated in areas with less rainfall that obtain the water from irrigation. Production of the crop for a given year usually starts soon after harvesting the preceding autumn. Cotton is naturally a perennial but is grown as an annual to help control pests.",
+        "Cotton can also be cultivated to have colors other than the yellowish off-white typical of modern commercial cotton fibers. Naturally colored cotton can come in red, green, and several shades of brown."
+      ],
+      "bullets": [
+        "The water footprint of cotton fibers is substantially larger than for most other plant fibers.",
+        "Cotton is also known as a thirsty crop; on average, globally, cotton requires 8,000–10,000 liters of water for one kilogram of cotton, and in dry areas, it may require even more such as in some areas of India, it may need 22,500 liters.",
+        "The cotton industry relies heavily on chemicals, such as fertilizers, insecticides and herbicides, although a very small number of farmers are moving toward an organic model of production.",
+        "Under most definitions, organic products do not use transgenic Bt cotton which contains a bacterial gene that codes for a plant-produced protein that is toxic to a number of pests especially the bollworms.",
+        "For most producers, Bt cotton has allowed a substantial reduction in the use of synthetic insecticides, although in the long term resistance may become problematic."
+      ],
+      "topicLink": {
+        "siteName": "Plantipedia Grow",
+        "buttonLabel": "Full Cultivation & Care guide for Cotton",
+        "url": "https://grow.plantipedia.org/species/cotton",
+        "live": false,
+        "summary": "Detailed watering cadence, soil recipes, fertilizer schedules, pruning calendars, and propagation methods for Cotton."
+      }
+    },
+    {
+      "id": "facts",
+      "heading": "Interesting facts",
+      "paragraphs": [],
+      "bullets": [
+        "The word is ultimately derived from the Hebrew כֻּתֹּנֶת kuttṓnĕṯ, ironically meaning a clothing made of linen.",
+        "This was the usual word for cotton in medieval Arabic.",
+        "Marco Polo in chapter 2 in his book, describes a province he calls Khotan in Turkestan, today's Xinjiang, where cotton was grown in abundance.",
+        "The word entered the Romance languages in the mid-12th century, and English a century later.",
+        "Cotton fabric was known to the ancient Romans as an import, but cotton was rare in the Romance-speaking lands until imports from the Arabic-speaking lands in the later medieval era at transformatively lowered prices."
+      ]
+    }
+  ],
+  "relatedSlugs": [
+    "shatavari",
+    "thyme",
+    "alfalfa"
+  ]
+}

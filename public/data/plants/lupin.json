@@ -1,0 +1,166 @@
+{
+  "schemaVersion": "2.0",
+  "slug": "lupin",
+  "legacyId": 181,
+  "status": "published",
+  "inMyGarden": false,
+  "updatedAt": "2027-01-01",
+  "names": {
+    "common": "Lupin",
+    "scientific": "Lupinus polyphyllus",
+    "synonyms": [
+      "large-leaved lupine",
+      "garden lupin"
+    ]
+  },
+  "classification": {
+    "Kingdom": "Plantae",
+    "Clade": "Eudicots",
+    "Order": "Fabales",
+    "Family": "Fabaceae",
+    "Genus": "Lupinus",
+    "Species": "Lupinus polyphyllus"
+  },
+  "category": "Flowering Plant",
+  "groups": [
+    "flowering-plants"
+  ],
+  "featured": false,
+  "summary": "Lupinus, commonly known as lupin, lupine, or regionally bluebonnet, is a genus of plants in the legume family Fabaceae. The genus includes over 199 species, with centres of diversity in North and South America.",
+  "theme": {
+    "accent": "#be123c",
+    "surface": "#fff1f3",
+    "ink": "#59081d"
+  },
+  "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/Blaue.Lupine.jpg/960px-Blaue.Lupine.jpg",
+  "images": [
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Flores_de_lupino_%28Ushuaia%29.jpg/960px-Flores_de_lupino_%28Ushuaia%29.jpg",
+      "alt": "Lupin (Lupinus polyphyllus) — Flores de lupino (Ushuaia)",
+      "caption": "Flores de lupino (Ushuaia)"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Lupina_mnoholist%C3%A1_%28Lupinus_polyphyllus%29_-_Cesta_slobody.jpg/960px-Lupina_mnoholist%C3%A1_%28Lupinus_polyphyllus%29_-_Cesta_slobody.jpg",
+      "alt": "Lupin (Lupinus polyphyllus) — Lupina mnoholistá (Lupinus polyphyllus) - Cesta slobody",
+      "caption": "Lupina mnoholistá (Lupinus polyphyllus) - Cesta slobody"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Russell_lupins_Canterbury_New_Zealand.jpg/960px-Russell_lupins_Canterbury_New_Zealand.jpg",
+      "alt": "Lupin (Lupinus polyphyllus) — Russell lupins Canterbury New Zealand",
+      "caption": "Russell lupins Canterbury New Zealand"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Wild_Lupins..._Them_have_again..._-_panoramio.jpg/960px-Wild_Lupins..._Them_have_again..._-_panoramio.jpg",
+      "alt": "Lupin (Lupinus polyphyllus) — Wild Lupins... Them have again... - panoramio",
+      "caption": "Wild Lupins... Them have again... - panoramio"
+    }
+  ],
+  "quickFacts": {
+    "Family": "Fabaceae",
+    "Plant type": "Flowering perennial or annual herb",
+    "Native range": "Australia, in the past decade it has produced 85 pe",
+    "Genus": "Lupinus",
+    "Scientific name": "Lupinus polyphyllus",
+    "Known aliases": "large-leaved lupine, garden lupin"
+  },
+  "sections": [
+    {
+      "id": "introduction",
+      "heading": "Introduction",
+      "paragraphs": [
+        "Lupinus, commonly known as lupin, lupine, or regionally bluebonnet, is a genus of plants in the legume family Fabaceae. The genus includes over 199 species, with centres of diversity in North and South America. Smaller centres occur in North Africa and the Mediterranean. They are widely cultivated both as a food source and as ornamental plants, but are invasive to some areas. For instance, lupine has become an ecological problem in Iceland since the beginning of the 21st century.",
+        "The part of the plant which is eaten is the leguminous seed. It is nutritious, sustainable, and affordable. Because they are bitter and contain strong alkaloids, they must be pickled prior to consumption, to avoid toxicity. They can also be made into a flour and used as fertilizer. They were historically eaten in the Mediterranean, North Africa, and Latin America, but have now gained popularity in other parts of the world, such as Denmark and Belarus. In spite of lupins not being native to Australia, in the past decade it has produced 85 percent of commercially grown lupins.",
+        "There are ancient texts which refer to the utilization of lupine seeds, such as the Mishnah, and the Roman writer Pliny the Elder. Evidence of their consumption have been found in Egyptian Pharonic tombs and in the Western Galilee, Israel, with the latter dating back to hunter and gatherer Natufian cave residents."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "description",
+      "heading": "Botanical description",
+      "paragraphs": [
+        "The part of the plant which is eaten is the leguminous seed. It is nutritious, sustainable, and affordable. Because they are bitter and contain strong alkaloids, they must be pickled prior to consumption, to avoid toxicity. They can also be made into a flour and used as fertilizer. They were historically eaten in the Mediterranean, North Africa, and Latin America, but have now gained popularity in other parts of the world, such as Denmark and Belarus. In spite of lupins not being native to Australia, in the past decade it has produced 85 percent of commercially grown lupins."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "classification",
+      "heading": "Scientific classification",
+      "paragraphs": [
+        "Lupin (Lupinus polyphyllus) belongs to the family Fabaceae in the order Fabales. Its scientific classification is listed below.",
+        "The genus Lupinus L. and, in particular, its North American species were divided by Sereno Watson (1873) into three sections: Lupinus, Platycarpos, and Lupinnelus. Differences in habitat and in the number of ovules were the basis for this classification. A majority of the perennial and annual species from the American continent described by Watson were referred to Lupinus. Some annual species with two ovules in the ovary and two seeds in the pod (L. densiflorus, L. microcarpus, etc.) were attributed to the Platycarpos section. Section Lupinnelus consisted of one species (L. uncialis), with axillary and solitary flowers, scarcely reflexed banner, and also with two ovules in the ovary."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "ecology",
+      "heading": "Ecology and reproduction",
+      "paragraphs": [
+        "Certain species, such as the yellow bush lupin (L. arboreus), are considered invasive weeds when they appear outside their native ranges. In New Zealand, lupines are viewed as invasive and a severe threat in some cases. L. polyphyllus has escaped into the wild and grows in large numbers along main roads and streams on the South Island. A similar spread of the species has occurred in Sweden, Finland and Norway after the non-native species was first deliberately planted in the landscaping along the main roads. Lupins have been planted in some parts of Australia with a considerably cooler climate, particularly in rural Victoria and New South Wales.",
+        "Lupins are important larval food plants for many lepidopterans (butterflies and moths). These include:",
+        "Iraricia icarioides missionensis (Mission blue butterfly), larvae limited to Lupinus"
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Origins",
+        "buttonLabel": "Explore Evolution & Ecology of Lupin",
+        "url": "https://shahjahankabir22459-ship-it.github.io/plantipedia-origin/",
+        "live": true,
+        "summary": "Pollination relationships, ecological niches, and the deep evolutionary story connecting Lupin to early plant lineages."
+      }
+    },
+    {
+      "id": "uses",
+      "heading": "Uses and importance",
+      "paragraphs": [
+        "Some lupins contain certain secondary compounds, including isoflavones and toxic alkaloids, such as lupinine, anagyrine and sparteine. With early detection, these can be removed through processing, although lupins containing these elements are not usually selected for food-grade products.",
+        "A risk of lupin allergy exists in patients allergic to peanuts. Most lupin reactions reported have been in people with peanut allergy. Because of the cross-allergenicity of peanut and lupin, the European Commission, as of 2006, has required that food labels indicate the presence of \"lupin and products thereof\" in food."
+      ],
+      "bullets": [
+        "Lupin plants can be colonized by the fungus Diaporthe toxica which can cause a mycotoxicosis known as lupinosis when ingested by grazing animals.",
+        "The legume seeds of lupins, commonly called lupin beans, were popular with the Romans, who cultivated the plants throughout the Roman Empire where the lupin is still known in extant Romance languages by names such as lupini.",
+        "Seeds of various species of lupins have been used as a food for over 3,000 years around the Mediterranean and for as long as 6,000 years in the Andes.",
+        "Lupins were also used by many Native American peoples of North America such as the Yavapai.",
+        "The Andean lupin or tarwi (Lupinus mutabilis) was a widespread food in the Incan Empire; but they have never been accorded the same status as soybeans, dry peas and other pulse crops."
+      ],
+      "topicLink": {
+        "siteName": "Herbal & Uses",
+        "buttonLabel": "Full Uses & Ethnobotany article on Lupin",
+        "url": "https://uses.plantipedia.org/species/lupin",
+        "live": false,
+        "summary": "Cultural history, horticultural roles, documented traditional uses, and practical safety guidance for Lupin."
+      }
+    },
+    {
+      "id": "cultivation",
+      "heading": "Cultivation and care",
+      "paragraphs": [
+        "Lupinus polyphyllus, the garden lupin, and Lupinus arboreus, the tree lupin, are popular ornamental plants in gardens, and are the source of numerous hybrids and cultivars in a wide range of colours, including bicolors. As legumes, lupins are good companion plants in gardens, increasing the soil nitrogen for vegetables and other plants. As well as growing in the ground, lupins can do well in pots on balconies or patios."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Grow",
+        "buttonLabel": "Full Cultivation & Care guide for Lupin",
+        "url": "https://grow.plantipedia.org/species/lupin",
+        "live": false,
+        "summary": "Detailed watering cadence, soil recipes, fertilizer schedules, pruning calendars, and propagation methods for Lupin."
+      }
+    },
+    {
+      "id": "facts",
+      "heading": "Interesting facts",
+      "paragraphs": [],
+      "bullets": [
+        "The status of the following binomials is unresolved:",
+        "But a more likely explanation is that lupinus meant that the plants were as dangerous to livestock as wolves, because the alkaloid poisons of lupines can sicken or kill grazing animals, especially sheep.",
+        "Farmers have known since ancient Rome that lupines improve soil by adding nitrogen and loosening compacted earth with their strong root systems, so the Collins explanation is improbable.",
+        "Like other legumes, lupines can fix nitrogen from the atmosphere into ammonia via a rhizobium–root nodule symbiosis, fertilizing the soil for other plants.",
+        "This adaptation allows lupins to be tolerant of infertile soils and capable of pioneering change in barren and poor-quality soils."
+      ]
+    }
+  ],
+  "relatedSlugs": [
+    "coneflower",
+    "daffodil",
+    "evening-primrose"
+  ]
+}

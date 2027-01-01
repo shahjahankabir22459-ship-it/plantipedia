@@ -1,0 +1,136 @@
+{
+  "schemaVersion": "2.0",
+  "slug": "gotu-kola",
+  "legacyId": 390,
+  "status": "published",
+  "inMyGarden": false,
+  "updatedAt": "2027-01-01",
+  "names": {
+    "common": "Gotu Kola",
+    "scientific": "Centella asiatica",
+    "synonyms": [
+      "thankuni",
+      "Indian pennywort"
+    ]
+  },
+  "classification": {
+    "Kingdom": "Plantae",
+    "Clade": "Eudicots",
+    "Order": "Apiales",
+    "Family": "Apiaceae",
+    "Genus": "Centella",
+    "Species": "Centella asiatica"
+  },
+  "category": "Medicinal Herb",
+  "groups": [
+    "herbs-shrubs"
+  ],
+  "featured": false,
+  "summary": "Centella asiatica, commonly known as Indian pennywort, Asiatic pennywort, spadeleaf, coinwort or gotu kola, is a herbaceous, perennial plant in the flowering plant family Apiaceae.",
+  "theme": {
+    "accent": "#15803d",
+    "surface": "#eef9f1",
+    "ink": "#0b3d1e"
+  },
+  "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Centella_asiatica_%28%E0%A6%A5%E0%A6%BE%E0%A6%A8%E0%A6%95%E0%A7%81%E0%A6%A8%E0%A6%BF%29_%283%29.jpg/960px-Centella_asiatica_%28%E0%A6%A5%E0%A6%BE%E0%A6%A8%E0%A6%95%E0%A7%81%E0%A6%A8%E0%A6%BF%29_%283%29.jpg",
+  "images": [
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Centella_asiatica_-_Flickr_-_Kevin_Thiele.jpg/960px-Centella_asiatica_-_Flickr_-_Kevin_Thiele.jpg",
+      "alt": "Gotu Kola (Centella asiatica) — Centella asiatica - Flickr - Kevin Thiele",
+      "caption": "Centella asiatica - Flickr - Kevin Thiele"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Centella_asiatica_in_Karnataka.jpg/960px-Centella_asiatica_in_Karnataka.jpg",
+      "alt": "Gotu Kola (Centella asiatica) — Centella asiatica in Karnataka",
+      "caption": "Centella asiatica in Karnataka"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/A_patch_of_Centella_Asiatica_or_pegaga_in_Malay..jpg/960px-A_patch_of_Centella_Asiatica_or_pegaga_in_Malay..jpg",
+      "alt": "Gotu Kola (Centella asiatica) — A patch of Centella Asiatica or pegaga in Malay.",
+      "caption": "A patch of Centella Asiatica or pegaga in Malay."
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/Centella_asiatica_-_Flickr_-_Kevin_Thiele_%281%29.jpg/960px-Centella_asiatica_-_Flickr_-_Kevin_Thiele_%281%29.jpg",
+      "alt": "Gotu Kola (Centella asiatica) — Centella asiatica - Flickr - Kevin Thiele",
+      "caption": "Centella asiatica - Flickr - Kevin Thiele"
+    }
+  ],
+  "quickFacts": {
+    "Family": "Apiaceae",
+    "Plant type": "Medicinal herb",
+    "Native range": "Tropical regions of Africa, Asia",
+    "Genus": "Centella",
+    "Scientific name": "Centella asiatica",
+    "Known aliases": "thankuni, Indian pennywort"
+  },
+  "sections": [
+    {
+      "id": "introduction",
+      "heading": "Introduction",
+      "paragraphs": [
+        "Centella asiatica, commonly known as Indian pennywort, Asiatic pennywort, spadeleaf, coinwort or gotu kola, is a herbaceous, perennial plant in the flowering plant family Apiaceae. It is native to tropical regions of Africa, Asia, Australia, and islands in the western Pacific Ocean. It is consumed as a culinary vegetable and is used in traditional medicine."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "description",
+      "heading": "Botanical description",
+      "paragraphs": [
+        "The stems are slender, creeping stolons, green to reddish-green in color, connecting plants to each other. It has long-stalked, green leaves; the leaf blade has a rounded apex, a smooth texture and palmately netted veins; the leaf stalk is broadened at the base into a leaf-sheath. The rootstock consists of rhizomes, growing vertically down. They are cream in color and covered with root hairs.",
+        "The flowers are white or crimson in color, born in small, rounded bunches (umbels) near the surface of the soil. Each flower is partly enclosed in two green bracts. The hermaphrodite flowers are minute in size, less than 3 mm (0.12 in), with five to six corolla lobes per flower. Each flower bears five stamens and two styles. The fruit are densely reticulate, distinguishing it from species of Hydrocotyle which have smooth, ribbed or warty fruit. The crop matures in three months, and the whole plant, including the roots, is harvested manually. C. asiatica has numerous common names in its regions of distribution."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "classification",
+      "heading": "Scientific classification",
+      "paragraphs": [
+        "Gotu Kola (Centella asiatica) belongs to the family Apiaceae in the order Apiales. Its scientific classification is listed below."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "ecology",
+      "heading": "Ecology and reproduction",
+      "paragraphs": [
+        "Centella grows in temperate and tropical swampy areas in many regions of the world. C. asiatica is indigenous to the Indian subcontinent (including Sri Lanka), Southeast Asia, parts of Australia, and wetland regions of the Southeastern US. Because the plant is aquatic, it is especially sensitive to biological and chemical pollutants in the water, which may be absorbed into the plant. It can be cultivated in drier soils, including sandy loam, as long as they are watered regularly enough (such as in a home garden arrangement).",
+        "It is considered a highly invasive plant in a number of Pacific islands to which it has been introduced, being rated as \"high risk\" in this context. There is however not much data on what problems it is actually causing. It is noted as a contributor to the decline of Hawaiian sedge species Carex thunbergii and Carex echinata. It is considered invasive in: Chagos Archipelago, Seychelles, Hawaii, Lord Howe Island, French Polynesia, Marshall Islands, Niue, Norfolk Island, Solomon Islands, and Wallis and Futuna Islands."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Origins",
+        "buttonLabel": "Explore Evolution & Ecology of Gotu Kola",
+        "url": "https://shahjahankabir22459-ship-it.github.io/plantipedia-origin/",
+        "live": true,
+        "summary": "Pollination relationships, ecological niches, and the deep evolutionary story connecting Gotu Kola to early plant lineages."
+      }
+    },
+    {
+      "id": "uses",
+      "heading": "Uses and importance",
+      "paragraphs": [
+        "Centella asiatica contains pentacyclic triterpenoids and their trisaccharide glycosides. For example it contains asiatic acid and brahmic acid (madecassic acid) along with their corresponding derivatives, asiaticoside and brahmoside (madecassoside). Other constituents include centellose and centelloside. Approximately 124 chemical compounds have been isolated and identified from Centella asiatica.",
+        "In Burmese cuisine, raw pennywort is used as the main constituent in a salad mixed with onions, crushed peanuts, bean powder and seasoned with lime juice and fish sauce."
+      ],
+      "bullets": [
+        "Centella is used as a leafy green in Sri Lankan cuisine, being the predominantly locally available leafy green, where it is called gotu kola or vallaarai.",
+        "It is most often prepared as malluma, a traditional accompaniment to rice and vegetarian dishes, such as lentils, and jackfruit or pumpkin curry.",
+        "In addition to finely chopped gotu kola plants, the gotu kola malluma may be eaten with grated coconut, diced shallots, lime (or lemon) juice, and sea salt.",
+        "Additional ingredients are finely chopped green chilis, chili powder, turmeric powder, or chopped carrots.",
+        "In Indonesia, the leaves are used for sambai oi peuga-ga, an Aceh type of salad, and is also mixed into asinan in Bogor."
+      ],
+      "topicLink": {
+        "siteName": "Herbal & Uses",
+        "buttonLabel": "Full Uses & Ethnobotany article on Gotu Kola",
+        "url": "https://uses.plantipedia.org/species/gotu-kola",
+        "live": false,
+        "summary": "Cultural history, horticultural roles, documented traditional uses, and practical safety guidance for Gotu Kola."
+      }
+    }
+  ],
+  "relatedSlugs": [
+    "angelica",
+    "basil",
+    "brahmi"
+  ]
+}

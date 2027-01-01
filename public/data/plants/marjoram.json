@@ -1,0 +1,129 @@
+{
+  "schemaVersion": "2.0",
+  "slug": "marjoram",
+  "legacyId": 403,
+  "status": "published",
+  "inMyGarden": false,
+  "updatedAt": "2027-01-01",
+  "names": {
+    "common": "Marjoram",
+    "scientific": "Origanum majorana",
+    "synonyms": [
+      "sweet marjoram"
+    ]
+  },
+  "classification": {
+    "Kingdom": "Plantae",
+    "Clade": "Eudicots",
+    "Order": "Lamiales",
+    "Family": "Lamiaceae",
+    "Genus": "Origanum",
+    "Species": "Origanum majorana"
+  },
+  "category": "Herb",
+  "groups": [
+    "herbs-shrubs"
+  ],
+  "featured": false,
+  "summary": "Marjoram (, Origanum majorana, syn. Majorana hortensis Moench) is a cold-sensitive perennial herb or undershrub with sweet pine and citrus flavours.",
+  "theme": {
+    "accent": "#15803d",
+    "surface": "#eef9f1",
+    "ink": "#0b3d1e"
+  },
+  "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/Marjoram_flowers.jpg/960px-Marjoram_flowers.jpg",
+  "images": [
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Origanum_majorana_002.JPG/960px-Origanum_majorana_002.JPG",
+      "alt": "Marjoram (Origanum majorana) — Origanum majorana 002",
+      "caption": "Origanum majorana 002"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Majeranek2.jpg/960px-Majeranek2.jpg",
+      "alt": "Marjoram (Origanum majorana) — Majeranek2",
+      "caption": "Majeranek2"
+    }
+  ],
+  "quickFacts": {
+    "Family": "Lamiaceae",
+    "Plant type": "Herbaceous plant",
+    "Genus": "Origanum",
+    "Scientific name": "Origanum majorana",
+    "Known aliases": "sweet marjoram"
+  },
+  "sections": [
+    {
+      "id": "introduction",
+      "heading": "Introduction",
+      "paragraphs": [
+        "Marjoram (, Origanum majorana, syn. Majorana hortensis Moench) is a cold-sensitive perennial herb or undershrub with sweet pine and citrus flavours. In some Middle Eastern countries, marjoram is synonymous with oregano, and there the names sweet marjoram and knotted marjoram are used to distinguish it from other plants of the genus Origanum. It is also called pot marjoram, although this name is also used for other cultivated species of Origanum."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "description",
+      "heading": "Botanical description",
+      "paragraphs": [
+        "Leaves are smooth, simple, petiolated, ovate to oblong-ovate, 0.5–1.5 cm (0.2–0.6 inches) long, 0.2–0.8 cm (0.1–0.3 inches) wide, with obtuse apex, entire margin, symmetrical but tapering base, and reticulate venation. The texture of the leaf is extremely smooth due to the presence of numerous hairs. Its flowers can be white, pink to red, or blue to purple."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "classification",
+      "heading": "Scientific classification",
+      "paragraphs": [
+        "Marjoram (Origanum majorana) belongs to the family Lamiaceae in the order Lamiales. Its scientific classification is listed below."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "uses",
+      "heading": "Uses and importance",
+      "paragraphs": [
+        "Marjoram is used for seasoning lamb and vegetable dishes, soups, stews, salad dressings, sauces, herbal teas, and sausages. Its flavor resembles that of oregano.",
+        "Marjoram has long been used as a medicinal herb. Marjoram or marjoram oil has been used to treat cancer, colds, coughs, cramps, depression, ear infections, gastrointestinal problems, headaches, and paralysis, as well as arthritis, chest congestion, muscle aches, and as a diuretic. It has also been used as an aphrodisiac, mouthwash, tea, and in poultices, tinctures, and infusions. Though not all of its historic uses are scientifically backed, the plant has verifiable medical use. For example, it contains the phenol carvacrol, which is antibacterial, antifungal and antimicrobial."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Herbal & Uses",
+        "buttonLabel": "Full Uses & Ethnobotany article on Marjoram",
+        "url": "https://uses.plantipedia.org/species/marjoram",
+        "live": false,
+        "summary": "Cultural history, horticultural roles, documented traditional uses, and practical safety guidance for Marjoram."
+      }
+    },
+    {
+      "id": "cultivation",
+      "heading": "Cultivation and care",
+      "paragraphs": [
+        "Considered a tender perennial (USDA Zones 7–9), marjoram can sometimes prove hardy even in zone 5. Under proper conditions it spreads prolifically, and so is usually grown in pots to prevent it from taking over a garden.",
+        "Marjoram is cultivated for its aromatic leaves, either green or dry, for culinary purposes; the tops are cut as the plants begin to flower and are dried slowly in the shade. It is often used in herb combinations such as herbes de Provence and za'atar. The flowering leaves and tops of marjoram are steam-distilled to produce an essential oil that is yellowish (darkening to brown as it ages). It has many chemical components, some of which are borneol, camphor, and pinene."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Grow",
+        "buttonLabel": "Full Cultivation & Care guide for Marjoram",
+        "url": "https://grow.plantipedia.org/species/marjoram",
+        "live": false,
+        "summary": "Detailed watering cadence, soil recipes, fertilizer schedules, pruning calendars, and propagation methods for Marjoram."
+      }
+    },
+    {
+      "id": "facts",
+      "heading": "Interesting facts",
+      "paragraphs": [],
+      "bullets": [
+        "Marjoram is indigenous to Cyprus, Turkey, the Levant and the Arabian Peninsula, and was known to the ancient Greeks and Romans as a symbol of happiness.",
+        "It may have spread to the British Isles during the Middle Ages.",
+        "Marjoram was not widely used in the United States until after World War II.",
+        "The name marjoram (Old French: majorane; Medieval Latin: majorana) does not directly derive from the Latin word maior (major).",
+        "It has been used in Sephardi Jewish tradition as a ritual medical practice."
+      ]
+    }
+  ],
+  "relatedSlugs": [
+    "sage",
+    "tarragon",
+    "wheat"
+  ]
+}

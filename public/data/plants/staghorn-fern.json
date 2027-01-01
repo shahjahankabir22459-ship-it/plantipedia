@@ -1,0 +1,139 @@
+{
+  "schemaVersion": "2.0",
+  "slug": "staghorn-fern",
+  "legacyId": 494,
+  "status": "published",
+  "inMyGarden": false,
+  "updatedAt": "2027-01-01",
+  "names": {
+    "common": "Staghorn Fern",
+    "scientific": "Platycerium bifurcatum",
+    "synonyms": [
+      "elkhorn fern"
+    ]
+  },
+  "classification": {
+    "Kingdom": "Plantae",
+    "Clade": "Ferns (Monilophytes)",
+    "Order": "Polypodiales",
+    "Family": "Polypodiaceae",
+    "Genus": "Platycerium",
+    "Species": "Platycerium bifurcatum"
+  },
+  "category": "Indoor Plant",
+  "groups": [
+    "indoor-climbers"
+  ],
+  "featured": false,
+  "summary": "Platycerium bifurcatum, commonly known as elkhorn fern, is a species of epiphytic plant in the fern family Polypodiaceae. It is native to Australia and is widespread on the entire east coast.",
+  "theme": {
+    "accent": "#0f766e",
+    "surface": "#effaf8",
+    "ink": "#073c38"
+  },
+  "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Elkhorn_Fern_%28Platycerium_bifurcatum%29_%289951620343%29.jpg/960px-Elkhorn_Fern_%28Platycerium_bifurcatum%29_%289951620343%29.jpg",
+  "images": [
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Platycerium_bifurcatum_612351086.jpg/960px-Platycerium_bifurcatum_612351086.jpg",
+      "alt": "Staghorn Fern (Platycerium bifurcatum) — Platycerium bifurcatum 612351086",
+      "caption": "Platycerium bifurcatum 612351086"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Platycerium_bifurcatum_front.JPG/960px-Platycerium_bifurcatum_front.JPG",
+      "alt": "Staghorn Fern (Platycerium bifurcatum) — Platycerium bifurcatum front",
+      "caption": "Platycerium bifurcatum front"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Holttum%27s_Staghorn_-_Platycerium_holttumii_%287105572791%29.jpg/960px-Holttum%27s_Staghorn_-_Platycerium_holttumii_%287105572791%29.jpg",
+      "alt": "Staghorn Fern (Platycerium bifurcatum) — Holttum's Staghorn - Platycerium holttumii",
+      "caption": "Holttum's Staghorn - Platycerium holttumii"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/PlatyceriumWandae.JPG/960px-PlatyceriumWandae.JPG",
+      "alt": "Staghorn Fern (Platycerium bifurcatum) — Platycerium Wandae",
+      "caption": "Platycerium Wandae"
+    }
+  ],
+  "quickFacts": {
+    "Family": "Polypodiaceae",
+    "Plant type": "Ornamental foliage plant",
+    "Native range": "Eastern Australia, from southern New South Wales to norther",
+    "Genus": "Platycerium",
+    "Scientific name": "Platycerium bifurcatum",
+    "Known aliases": "elkhorn fern"
+  },
+  "sections": [
+    {
+      "id": "introduction",
+      "heading": "Introduction",
+      "paragraphs": [
+        "Platycerium bifurcatum, commonly known as elkhorn fern, is a species of epiphytic plant in the fern family Polypodiaceae. It is native to Australia and is widespread on the entire east coast."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "description",
+      "heading": "Botanical description",
+      "paragraphs": [
+        "Platycerium bifurcatum is an epiphytic fern with dimorphic fronds, usually found growing on tree trunks and branches. The rhizome is short-creeping and much-branched. It is covered by the shield-like nest fronds (also called basal fronds or sterile fronds), which are more or less rounded and overlapping, and are appressed to the host tree. They can grow to about 45 cm (18 in) diameter. Their upper margins are deeply lobed and spreading, such that they trap organic litter which later becomes a nutrient source for the plant.",
+        "The fertile fronds (also known as foliage fronds) are markedly different. They are semi-erect becoming pendant, up to 90 cm (35 in) long, very narrow at the base and gradually widening. They fork two or three times, with the final segments being up to 30 cm (12 in) long and 3 cm (1.2 in) wide. Spores are produced on the undersides of these final segments.",
+        "Elkhorn ferns form a colony, with new plantlets growing from buds on the lower margin of the nest fronds. Nest fronds die back after reaching maturity but remain with the colony, curling inwards and retaining whatever litter they have collected, while roots of the colony members grow into them. In this way, with nest leaves building up and new plantlets on the exterior, the colony can grow to huge sizes.",
+        "A study published in 2021 attempted to determine whether the individuals in these colonies specialise for different roles. The researchers found that the foliage fronds (called \"strap fronds\" in the study) of colony members near the bottom are less likely to produce spores than those of members near the top of the colony. They also found evidence that the nest fronds of lower members absorb more water than those of the members above them – in turn those higher members have more hydrophobic nest fronds that channel water to the lower members."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "classification",
+      "heading": "Scientific classification",
+      "paragraphs": [
+        "Staghorn Fern (Platycerium bifurcatum) belongs to the family Polypodiaceae in the order Polypodiales. Its scientific classification is listed below.",
+        "This plant was first described in 1799, as Acrostichum bifurcatum, by Spanish botanist Antonio José Cavanilles. It was given its current binomial name by Danish botanist Carl Christensen in 1906."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "habitat",
+      "heading": "Habitat and distribution",
+      "paragraphs": [
+        "This species is native to eastern Australia, from southern New South Wales to northern Queensland, including Lord Howe Island. In the southern areas it grows on trees and boulders in a variety of forest types, including swamp forest and open forest, while in north Queensland it grows mainly on trees in montane rainforest.",
+        "It has been introduced to many countries, including the Canary Islands, Colombia, Hawaii, KwaZulu-Natal, New Zealand and Taiwan. The map at the Global Biodiversity Information Facility website shows occurrences in North and South America, Europe, south eastern Africa and throughout the Asia-Pacific region.",
+        "This species has been assessed to be of least concern by the Queensland Government under its Nature Conservation Act.. It is not listed on either of the New South Wales or Australian Governments' threatened species lists, nor has it been assessed by the International Union for Conservation of Nature."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Atlas",
+        "buttonLabel": "Full Habitat & Distribution guide for Staghorn Fern",
+        "url": "https://atlas.plantipedia.org/species/staghorn-fern",
+        "live": false,
+        "summary": "Native range maps, climate suitability zones, soil ecology, and global distribution history for Staghorn Fern."
+      }
+    },
+    {
+      "id": "cultivation",
+      "heading": "Cultivation and care",
+      "paragraphs": [
+        "Platycerium bifurcatum is commonly cultivated around the world as an ornamental plant. They are easily propagated by division and can be mounted on trees or boards, or grown in baskets. With a minimum temperature requirement of 5 °C (41 °F), in temperate regions it may be grown outdoors in sheltered locations, otherwise as a houseplant. It has gained the Royal Horticultural Society's Award of Garden Merit."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Grow",
+        "buttonLabel": "Full Cultivation & Care guide for Staghorn Fern",
+        "url": "https://grow.plantipedia.org/species/staghorn-fern",
+        "live": false,
+        "summary": "Detailed watering cadence, soil recipes, fertilizer schedules, pruning calendars, and propagation methods for Staghorn Fern."
+      }
+    },
+    {
+      "id": "facts",
+      "heading": "Interesting facts",
+      "paragraphs": [],
+      "bullets": [
+        "The genus name Platycerium comes from the Greek platys (flat), and ceras (horn), while the specific epithet bifurcatum means forked.",
+        "Both names are referring to the morphology of the fertile fronds."
+      ]
+    }
+  ],
+  "relatedSlugs": [
+    "chinese-money-plant"
+  ]
+}

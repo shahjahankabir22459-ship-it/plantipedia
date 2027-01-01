@@ -1,0 +1,146 @@
+{
+  "schemaVersion": "2.0",
+  "slug": "gasteria",
+  "legacyId": 443,
+  "status": "published",
+  "inMyGarden": false,
+  "updatedAt": "2027-01-01",
+  "names": {
+    "common": "Gasteria",
+    "scientific": "Gasteria bicolor",
+    "synonyms": [
+      "ox tongue"
+    ]
+  },
+  "classification": {
+    "Kingdom": "Plantae",
+    "Clade": "Monocots",
+    "Order": "Asparagales",
+    "Family": "Asphodelaceae",
+    "Genus": "Gasteria",
+    "Species": "Gasteria bicolor"
+  },
+  "category": "Succulent Plant",
+  "groups": [
+    "succulents-cacti"
+  ],
+  "featured": false,
+  "summary": "Gasteria is a genus of succulent plants, native to South Africa and the far south-west corner of Namibia.",
+  "theme": {
+    "accent": "#b45309",
+    "surface": "#fdf4eb",
+    "ink": "#572804"
+  },
+  "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Gasteria_bicolor_var_bicolor_4.jpg/960px-Gasteria_bicolor_var_bicolor_4.jpg",
+  "images": [
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Gasterialiliputana.jpg/960px-Gasterialiliputana.jpg",
+      "alt": "Gasteria (Gasteria bicolor) — Gasterialiliputana",
+      "caption": "Gasterialiliputana"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/1_Gasteria_carinata_var_verrucosa_1.jpg/960px-1_Gasteria_carinata_var_verrucosa_1.jpg",
+      "alt": "Gasteria (Gasteria bicolor) — 1 Gasteria carinata var verrucosa",
+      "caption": "1 Gasteria carinata var verrucosa"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Gasteria_Ellaphieae_%286191712549%29.jpg/960px-Gasteria_Ellaphieae_%286191712549%29.jpg",
+      "alt": "Gasteria (Gasteria bicolor) — Gasteria Ellaphieae",
+      "caption": "Gasteria Ellaphieae"
+    },
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/6/61/Gasteria_armstrongii_sunburnt.jpg",
+      "alt": "Gasteria (Gasteria bicolor) — Gasteria armstrongii sunburnt",
+      "caption": "Gasteria armstrongii sunburnt"
+    }
+  ],
+  "quickFacts": {
+    "Family": "Asphodelaceae",
+    "Plant type": "Succulent plant",
+    "Native range": "Eastern Cape Province, South Africa",
+    "Genus": "Gasteria",
+    "Scientific name": "Gasteria bicolor",
+    "Known aliases": "ox tongue"
+  },
+  "sections": [
+    {
+      "id": "introduction",
+      "heading": "Introduction",
+      "paragraphs": [
+        "Gasteria is a genus of succulent plants, native to South Africa and the far south-west corner of Namibia."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "description",
+      "heading": "Botanical description",
+      "paragraphs": [
+        "Gasterias are recognisable from their thick, hard, succulent \"tongue-shaped\" leaves. These are either in two opposite ranks (distichous), or in various distinctive spiral arrangements. Their inflorescence is also unique, with their curved, stomach-shaped flowers, which hang from inclined racemes.",
+        "Using morphology (especially flower structure), a traditional and widely accepted taxonomy was described in 1994 (van Jaarsveld et al.), dividing the genus into 2 sections, 4 series, and 16 species. E. J. van Jaarsveld has revised the taxonomy since then and the most recent synoptic review was published in 2007. Several new species have been described in recent years, as well. Currently the number of accepted species is 29.",
+        "Gasteria acinacifolia (J.Jacq.) Haw. – southern coast of Cape Province",
+        "Gasteria barbae van Jaarsv. – southern coast of Cape Province, between Knysna and Plettenberg Bay"
+      ],
+      "bullets": []
+    },
+    {
+      "id": "classification",
+      "heading": "Scientific classification",
+      "paragraphs": [
+        "Gasteria (Gasteria bicolor) belongs to the family Asphodelaceae in the order Asparagales. Its scientific classification is listed below.",
+        "Gasteria is part of the Gaster family, subfamily Asphodeloideae. Closely related genera include Aloe and Haworthia, and the species of these genera are known to hybridise relatively easily with each other."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "habitat",
+      "heading": "Habitat and distribution",
+      "paragraphs": [
+        "The species of this genus are mostly native to the Eastern Cape Province, South Africa, where the bulk of the species occur – especially in the small area between Makhanda and Uniondale which enjoys rainfall throughout the year. However, the distribution of several species extends widely across the low-altitude coastal regions of the country, in an arched horseshoe shape across South Africa. At the one end of the genus's distribution, a species, Gasteria pillansii, extends into the far south-west corner of Namibia. At the other end, a species reaches the Lebombo mountains of Eswatini."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Atlas",
+        "buttonLabel": "Full Habitat & Distribution guide for Gasteria",
+        "url": "https://atlas.plantipedia.org/species/gasteria",
+        "live": false,
+        "summary": "Native range maps, climate suitability zones, soil ecology, and global distribution history for Gasteria."
+      }
+    },
+    {
+      "id": "cultivation",
+      "heading": "Cultivation and care",
+      "paragraphs": [
+        "Gasteria species are grown in well-drained, sandy soils in light shade. The species can all be propagated by off-sets and cuttings (leaf cuttings can usually be rooted easily). They are also commonly propagated by seed. Germination usually occurs within 8 days but may take as long as one month depending on the species.",
+        "Flowering times vary between species, but is usually in the spring & summer."
+      ],
+      "bullets": [
+        "Those in the summer rainfall areas to the east, tend to always flower in spring to summer (October–January in South Africa) such as Gasteria batesiana, Gasteria croucheri & Gasteria acinacifolia.",
+        "Those in the areas which receive rainfall all year, usually flower also in later summer (December–January) such as Gasteria excelsa, Gasteria nitida, Gasteria vlokii and Gasteria brachyphylla var. bayeri.",
+        "Others in this region flower all year, but with a peak in the spring, such as Gasteria rawlinsonii, Gasteria bicolor & Gasteria carinata.",
+        "The westernmost species vary in their flowering times, within the species.",
+        "Gasteria pillansii in the far west, flowers in summer (December–January), except for its northernmost variety \"var. ernesti-ruschii\" which flowers in autumn (March–April)."
+      ],
+      "topicLink": {
+        "siteName": "Plantipedia Grow",
+        "buttonLabel": "Full Cultivation & Care guide for Gasteria",
+        "url": "https://grow.plantipedia.org/species/gasteria",
+        "live": false,
+        "summary": "Detailed watering cadence, soil recipes, fertilizer schedules, pruning calendars, and propagation methods for Gasteria."
+      }
+    },
+    {
+      "id": "facts",
+      "heading": "Interesting facts",
+      "paragraphs": [],
+      "bullets": [
+        "The genus is named for its stomach-shaped flowers (\"gaster\" is Greek for \"stomach\") that result from the swollen base on the corolla.",
+        "Common names include ox-tongue, cow-tongue, lawyer's tongue and, occasionally, mother-in-law's tongue."
+      ]
+    }
+  ],
+  "relatedSlugs": [
+    "cactus",
+    "haworthia",
+    "peyote"
+  ]
+}

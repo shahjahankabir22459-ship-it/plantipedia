@@ -1,0 +1,169 @@
+{
+  "schemaVersion": "2.0",
+  "slug": "saguaro",
+  "legacyId": 453,
+  "status": "published",
+  "inMyGarden": false,
+  "updatedAt": "2027-01-01",
+  "names": {
+    "common": "Saguaro",
+    "scientific": "Carnegiea gigantea",
+    "synonyms": [
+      "giant saguaro"
+    ]
+  },
+  "classification": {
+    "Kingdom": "Plantae",
+    "Clade": "Eudicots",
+    "Order": "Caryophyllales",
+    "Family": "Cactaceae",
+    "Genus": "Carnegiea",
+    "Species": "Carnegiea gigantea"
+  },
+  "category": "Succulent Shrub",
+  "groups": [
+    "succulents-cacti",
+    "trees-palms"
+  ],
+  "featured": false,
+  "summary": "The saguaro WAR-oh, Spanish: [saˈɣwaɾo]; Carnegiea gigantea) is a tree-like cactus species in the monotypic genus Carnegiea that can grow to be over 12 meters (40 feet) tall.",
+  "theme": {
+    "accent": "#b45309",
+    "surface": "#fdf4eb",
+    "ink": "#572804"
+  },
+  "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/A_large_cactus_%28Carnegiea_gigantea%29_at_Saguaro_National_Park.jpg/960px-A_large_cactus_%28Carnegiea_gigantea%29_at_Saguaro_National_Park.jpg",
+  "images": [
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Carnegiea_gigantea_%28Saguaro_cactus%29_blossoms.jpg/960px-Carnegiea_gigantea_%28Saguaro_cactus%29_blossoms.jpg",
+      "alt": "Saguaro (Carnegiea gigantea) — Carnegiea gigantea (Saguaro cactus) blossoms",
+      "caption": "Carnegiea gigantea (Saguaro cactus) blossoms"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Carnegiea_gigantea_trunk_-_close_up_%286989395593%29.jpg/960px-Carnegiea_gigantea_trunk_-_close_up_%286989395593%29.jpg",
+      "alt": "Saguaro (Carnegiea gigantea) — Carnegiea gigantea trunk - close up",
+      "caption": "Carnegiea gigantea trunk - close up"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Old_growth_Saguaro_Cactus_at_Sunrise_Near_Phoenix_AZ.jpg/960px-Old_growth_Saguaro_Cactus_at_Sunrise_Near_Phoenix_AZ.jpg",
+      "alt": "Saguaro (Carnegiea gigantea) — Old growth Saguaro Cactus at Sunrise Near Phoenix AZ",
+      "caption": "Old growth Saguaro Cactus at Sunrise Near Phoenix AZ"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Saguaro1a.jpg/960px-Saguaro1a.jpg",
+      "alt": "Saguaro (Carnegiea gigantea) — Saguaro1a",
+      "caption": "Saguaro1a"
+    }
+  ],
+  "quickFacts": {
+    "Family": "Cactaceae",
+    "Plant type": "Woody succulent shrub",
+    "Native range": "Sonoran Desert",
+    "Genus": "Carnegiea",
+    "Scientific name": "Carnegiea gigantea",
+    "Known aliases": "giant saguaro"
+  },
+  "sections": [
+    {
+      "id": "introduction",
+      "heading": "Introduction",
+      "paragraphs": [
+        "The saguaro WAR-oh, Spanish: [saˈɣwaɾo]; Carnegiea gigantea) is a tree-like cactus species in the monotypic genus Carnegiea that can grow to be over 12 meters (40 feet) tall. It is native to the Sonoran Desert in Arizona, the Mexican state of Sonora, and the Whipple Mountains and Imperial County areas of California. Saguaro typically grow at elevations ranging from sea level to 4,500 feet (1,400 m), although they may be found at up to 5,000 feet (1,500 m). The saguaro blossom is the state wildflower of Arizona. Its scientific name is given in honor of Andrew Carnegie. In 1933, Saguaro National Park, near Tucson, Arizona, was designated to help protect this species and its habitat.",
+        "Saguaros have a relatively long lifespan, often exceeding 150 years. They may grow their first side arm around 75–100 years of age, but some never grow any arms. Arms are developed to increase the plant's reproductive capacity, as more apices lead to more flowers and fruit. A saguaro can absorb and store considerable amounts of rainwater, visibly expanding in the process, while slowly using the stored water as needed. This characteristic enables the saguaro to survive during periods of drought. It is a keystone species, and provides food and habitat to a large number of species.",
+        "Saguaros have been a source of food and shelter for humans for thousands of years. Their sweet red fleshed fruits are turned into syrup by native peoples, such as the Tohono Oʼodham and Pima. Their ribs are used as building materials in the wood-poor deserts. The saguaro cactus is a common image in Mexican and Arizonan culture, and American Southwest films."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "description",
+      "heading": "Botanical description",
+      "paragraphs": [
+        "The saguaro is a columnar cactus that grows branches, usually referred to as arms. Over 50 arms may grow on one plant, with one specimen having 78 arms. Saguaros grow from 3–16 m (10–52 ft) tall, and up to 75 cm (30 in) in diameter. They are slow growing, and routinely live 150 to 200 years. They are the largest cactus in the United States.",
+        "The growth rate of this cactus is strongly dependent on precipitation; saguaros in drier western Arizona grow only half as fast as those in and around Tucson. Saguaros grow slowly from seed, and may be only 6.4 mm (1⁄4 in) tall after two years. Cuttings rarely root, and when they do, they do not go through the juvenile growth phase, which gives a different appearance. Since 2014, the National Register of Champion Trees listed the largest known living saguaro in the United States in Maricopa County, Arizona, measuring 13.8 m (45 ft 3 in) high with a girth of 3.1 m (10 ft 2 in); it has an estimated age of 200 years and survived damage in the 2005 Cave Creek Complex Fire.",
+        "Saguaros have a very large root network that can extend up to 30 m (100 ft), and long taproots of up to 1 m (3 ft 3 in) deep.",
+        "Saguaros may take between 20 and 50 years to reach a height of 1 m (3 ft 3 in). Individual stomatal guard cells and medulla cells can live and function for as long as 150 years, possibly the longest living of all cells, except nerve cells in some tortoises."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "classification",
+      "heading": "Scientific classification",
+      "paragraphs": [
+        "Saguaro (Carnegiea gigantea) belongs to the family Cactaceae in the order Caryophyllales. Its scientific classification is listed below.",
+        "Carnegiea gigantea is the only species in the monotypic genus Carnegiea. The first description of the species was made by William H. Emory in 1848, during his surveys along the pre-Gadsden Purchase United States-Mexican border. This description allowed cactus expert George Engelmann to formally name it, during his work on the United States and Mexican Boundary Survey, published in 1859. The next major taxonomic treatment came from The Cactaceae, the seminal work on cactus by Nathaniel Lord Britton and Joseph Nelson Rose."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "habitat",
+      "heading": "Habitat and distribution",
+      "paragraphs": [
+        "The Saguaro is endemic to the Sonoran Desert and is found primarily in western Sonora in Mexico, and in western Arizona in the US. There are only 30 known wild saguaros found in southeastern California. Elevation is a limiting factor to its environment, as the saguaro is sensitive to extended frost or cold temperatures. No confirmed specimens of wild saguaros have been found anywhere in Nevada, New Mexico, Texas, Colorado, Utah, nor in the high deserts of northern Arizona. The northern limits of their range are the Hualapai Mountains in Arizona. They are the northernmost columnar cacti in the Americas. The range of the saguaro is strongly correlated with low minimum temperature stress and low minimum VPD.",
+        "Harming or vandalizing a saguaro in any manner, such as shooting them (sometimes known as \"cactus plugging\") is illegal by state law in Arizona. When houses or highways are built, special permits must be obtained to move or destroy any saguaro affected. Exceptions to this general understanding exist; for example, a private landowner whose property is 10 acres (4 hectares) or less, where the initial construction has already occurred, may remove a saguaro from the property. This is common when the cactus falls over in a storm, its location interferes with a house addition, or it becomes a potential hazard to humans.",
+        "In 1982, a man was killed after damaging a saguaro. David Grundman was shooting and poking at a saguaro cactus in an effort to make it fall. An arm of the cactus, weighing 230 kg (500 lb), fell onto him, crushing him and his car. The trunk of the cactus then also fell on him. He was under the arm, and was shooting it with his friend. The Austin Lounge Lizards wrote the song \"Saguaro\" about this death.",
+        "Contrary to published statements, no law mandates prison sentences of 25 years for cutting a cactus down; however, it is considered a class-four felony with a possible 3-year, 9-month maximum sentence."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Atlas",
+        "buttonLabel": "Full Habitat & Distribution guide for Saguaro",
+        "url": "https://atlas.plantipedia.org/species/saguaro",
+        "live": false,
+        "summary": "Native range maps, climate suitability zones, soil ecology, and global distribution history for Saguaro."
+      }
+    },
+    {
+      "id": "ecology",
+      "heading": "Ecology and reproduction",
+      "paragraphs": [
+        "The saguaro is a keystone species, and provides food, shelter, and protection to hundreds of other species. Every stage of the saguaro's life sustains a significant number of species, from seedling to after its death."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Origins",
+        "buttonLabel": "Explore Evolution & Ecology of Saguaro",
+        "url": "https://shahjahankabir22459-ship-it.github.io/plantipedia-origin/",
+        "live": true,
+        "summary": "Pollination relationships, ecological niches, and the deep evolutionary story connecting Saguaro to early plant lineages."
+      }
+    },
+    {
+      "id": "uses",
+      "heading": "Uses and importance",
+      "paragraphs": [
+        "The saguaro provides voluminous amounts of pollen, nectar, and fruits. The fruits are eaten by the white-winged dove and ants, so that seeds rarely escape to germinate. White-winged doves are important pollinators, visiting blooms more often than any other bird species. For desert white-winged doves, 60% or more of their diet is saguaro-based. Their breeding cycle coincides with that of the saguaro blooming.",
+        "Arizona made the saguaro blossom its territorial flower on March 13, 1901, and on March 16, 1931, it became the state flower."
+      ],
+      "bullets": [
+        "The saguaro is often used as an emblem in commercials and logos that attempt to convey a sense of the Southwest.",
+        "Notably, no naturally occurring saguaros are found within 400 kilometers (250 miles) of El Paso, Texas, but the silhouette is found on the label of Old El Paso brand products.",
+        "Though the geographic anomaly has lessened in recent years, Western films once enthusiastically placed saguaros in the Monument Valley of Arizona (north of their native range), as well as New Mexico, Utah, and Texas.",
+        "America West Airlines, and later U.S. Airways after their merger in 2007, used the call sign \"CACTUS\" for radio communication on flights.",
+        "America West was based in Phoenix, AZ, and \"cactus\" was chosen as a tribute to the saguaro cacti growing in the Phoenix area."
+      ],
+      "topicLink": {
+        "siteName": "Herbal & Uses",
+        "buttonLabel": "Full Uses & Ethnobotany article on Saguaro",
+        "url": "https://uses.plantipedia.org/species/saguaro",
+        "live": false,
+        "summary": "Cultural history, horticultural roles, documented traditional uses, and practical safety guidance for Saguaro."
+      }
+    },
+    {
+      "id": "facts",
+      "heading": "Interesting facts",
+      "paragraphs": [],
+      "bullets": [
+        "The genus name Carnegiea honors industrialist Andrew Carnegie (1835-1919), whose Carnegie Institution established the Desert Botanical Laboratory in Tucson in 1903.",
+        "The species epithet gigantea derives from the Greek root for giant, giga, due to the massive size of the cactus.",
+        "The O'odham peoples of the Northern Sonoran Desert know this species as Ha:san in their native language.",
+        "Stemming from this native origin, it is thought that the term \"Saguaro\" is a Hispanized version brought on later by Spanish settlers."
+      ]
+    }
+  ],
+  "relatedSlugs": [
+    "string-of-bananas",
+    "agave",
+    "echeveria"
+  ]
+}

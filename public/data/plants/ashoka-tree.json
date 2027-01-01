@@ -1,0 +1,115 @@
+{
+  "schemaVersion": "2.0",
+  "slug": "ashoka-tree",
+  "legacyId": 116,
+  "status": "published",
+  "inMyGarden": false,
+  "updatedAt": "2027-01-01",
+  "names": {
+    "common": "Ashoka Tree",
+    "scientific": "Saraca asoca",
+    "synonyms": [
+      "sorrowless tree",
+      "asoka"
+    ]
+  },
+  "classification": {
+    "Kingdom": "Plantae",
+    "Clade": "Eudicots",
+    "Order": "Fabales",
+    "Family": "Fabaceae",
+    "Genus": "Saraca",
+    "Species": "Saraca asoca"
+  },
+  "category": "Flowering Tree",
+  "groups": [
+    "flowering-plants",
+    "trees-palms"
+  ],
+  "featured": false,
+  "summary": "Saraca asoca, commonly known as the ashoka tree (lit. \"sorrow-less\"), is a plant belonging to the Detarioideae subfamily of the Fabaceae family of plants (also referred to as the legume, pea, or bean family).",
+  "theme": {
+    "accent": "#be123c",
+    "surface": "#fff1f3",
+    "ink": "#59081d"
+  },
+  "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/ASHOKa.jpg/960px-ASHOKa.jpg",
+  "images": [
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Dried_Ashoka_flower_%28Saraca_asoca%29.jpg/960px-Dried_Ashoka_flower_%28Saraca_asoca%29.jpg",
+      "alt": "Ashoka Tree (Saraca asoca) — Dried Ashoka flower (Saraca asoca)",
+      "caption": "Dried Ashoka flower (Saraca asoca)"
+    },
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/4/4a/Sita-Ashok_%28Saraca_asoca%29_leaves_%26_flowers_in_Kolkata_W_IMG_4175.jpg",
+      "alt": "Ashoka Tree (Saraca asoca) — Sita-Ashok (Saraca asoca) leaves & flowers in Kolkata W",
+      "caption": "Sita-Ashok (Saraca asoca) leaves & flowers in Kolkata W"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Fruit_of_Saraca_asoca.jpeg/960px-Fruit_of_Saraca_asoca.jpeg",
+      "alt": "Ashoka Tree (Saraca asoca) — Fruit of Saraca asoca",
+      "caption": "Fruit of Saraca asoca"
+    },
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/2/2f/Sita-Ashok_%28Saraca_asoca%29_flowers_in_Kolkata_W_IMG_4146.jpg",
+      "alt": "Ashoka Tree (Saraca asoca) — Sita-Ashok (Saraca asoca) flowers in Kolkata W",
+      "caption": "Sita-Ashok (Saraca asoca) flowers in Kolkata W"
+    }
+  ],
+  "quickFacts": {
+    "Family": "Fabaceae",
+    "Plant type": "Flowering tree",
+    "Native range": "Indian subcontinent, with its native range extending from Pak",
+    "Genus": "Saraca",
+    "Scientific name": "Saraca asoca",
+    "Known aliases": "sorrowless tree, asoka"
+  },
+  "sections": [
+    {
+      "id": "introduction",
+      "heading": "Introduction",
+      "paragraphs": [
+        "Saraca asoca, commonly known as the ashoka tree (lit. \"sorrow-less\"), is a plant belonging to the Detarioideae subfamily of the Fabaceae family of plants (also referred to as the legume, pea, or bean family).",
+        "The tree is native to the Indian subcontinent, with its native range extending from Pakistan to the west, through India and Bangladesh to Myanmar in the east, and from Bhutan and Nepal in the north to Sri Lanka in the south. Within its native range, it is primarily growing in seasonally dry tropical forests.",
+        "It is an important tree to multiple cultural traditions across the Indian subcontinent and beyond."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "description",
+      "heading": "Botanical description",
+      "paragraphs": [
+        "The ashoka is a rain-forest tree. Its original distribution was in the central areas of the Deccan Plateau, as well as the middle section of the Western Ghats in the western coastal zone of the Indian subcontinent.",
+        "It is a small, erect evergreen tree, with deep green leaves growing in dense clusters.",
+        "Its flowering season is around February to April. The ashoka flowers come in heavy bunches. They are bright orange-yellow in color, turning red before wilting.",
+        "As a wild tree, the ashoka is a vulnerable species. It is becoming rarer in its natural habitat, but isolated wild ashoka trees are still to be found in the foothills of the central and eastern Himalayas, in scattered locations of the northern plains of India as well as on the west coast of the subcontinent near Mumbai."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "classification",
+      "heading": "Scientific classification",
+      "paragraphs": [
+        "Ashoka Tree (Saraca asoca) belongs to the family Fabaceae in the order Fabales. Its scientific classification is listed below."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "facts",
+      "heading": "Interesting facts",
+      "paragraphs": [],
+      "bullets": [
+        "The ashoka tree is used as a traditional medicinal plant.",
+        "It is considered sacred throughout the Indian subcontinent, especially in India, Nepal and Sri Lanka.",
+        "This tree has many folklorical, religious and literary associations in the region.",
+        "Highly valued as well for its handsome appearance and the color and abundance of its flowers, the ashoka tree is often found in royal palace compounds and gardens as well as close to temples throughout India.",
+        "The ashoka tree is closely associated with the yakshi mythological beings."
+      ]
+    }
+  ],
+  "relatedSlugs": [
+    "freesia",
+    "larkspur",
+    "plumeria"
+  ]
+}

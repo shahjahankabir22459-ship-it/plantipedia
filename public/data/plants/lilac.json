@@ -1,0 +1,134 @@
+{
+  "schemaVersion": "2.0",
+  "slug": "lilac",
+  "legacyId": 177,
+  "status": "published",
+  "inMyGarden": false,
+  "updatedAt": "2027-01-01",
+  "names": {
+    "common": "Lilac",
+    "scientific": "Syringa vulgaris",
+    "synonyms": [
+      "common lilac"
+    ]
+  },
+  "classification": {
+    "Kingdom": "Plantae",
+    "Clade": "Eudicots",
+    "Order": "Lamiales",
+    "Family": "Oleaceae",
+    "Genus": "Syringa",
+    "Species": "Syringa vulgaris"
+  },
+  "category": "Flowering Shrub",
+  "groups": [
+    "flowering-plants",
+    "trees-palms"
+  ],
+  "featured": false,
+  "summary": "Syringa is a genus of 12 currently recognized species of flowering woody plants in the olive family known colloquially as lilacs. They are native to woodland and scrub from southeastern Europe to eastern Asia, and widely and commonly cultivated in temperate areas elsewhere.",
+  "theme": {
+    "accent": "#be123c",
+    "surface": "#fff1f3",
+    "ink": "#59081d"
+  },
+  "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Lilac_Flower%26Leaves%2C_SC%2C_Vic%2C_13.10.2007.jpg/960px-Lilac_Flower%26Leaves%2C_SC%2C_Vic%2C_13.10.2007.jpg",
+  "images": [
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Syringa.vulgaris%2801%29.jpg/960px-Syringa.vulgaris%2801%29.jpg",
+      "alt": "Lilac (Syringa vulgaris) — Syringa.vulgaris",
+      "caption": "Syringa.vulgaris"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/SyringaVulgarisCorondel1a.UME.jpg/960px-SyringaVulgarisCorondel1a.UME.jpg",
+      "alt": "Lilac (Syringa vulgaris) — Syringa Vulgaris Corondel1a.UME",
+      "caption": "Syringa Vulgaris Corondel1a.UME"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/SyringaVulgarisEtna2b.UME.jpg/960px-SyringaVulgarisEtna2b.UME.jpg",
+      "alt": "Lilac (Syringa vulgaris) — Syringa Vulgaris Etna2b.UME",
+      "caption": "Syringa Vulgaris Etna2b.UME"
+    },
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/3/35/SyringaVulgarisMarechalFock1a.UME.jpg",
+      "alt": "Lilac (Syringa vulgaris) — Syringa Vulgaris Marechal Fock1a.UME",
+      "caption": "Syringa Vulgaris Marechal Fock1a.UME"
+    }
+  ],
+  "quickFacts": {
+    "Family": "Oleaceae",
+    "Plant type": "Flowering shrub",
+    "Genus": "Syringa",
+    "Scientific name": "Syringa vulgaris",
+    "Known aliases": "common lilac"
+  },
+  "sections": [
+    {
+      "id": "introduction",
+      "heading": "Introduction",
+      "paragraphs": [
+        "Syringa is a genus of 12 currently recognized species of flowering woody plants in the olive family known colloquially as lilacs. They are native to woodland and scrub from southeastern Europe to eastern Asia, and widely and commonly cultivated in temperate areas elsewhere.",
+        "The genus is most closely related to Ligustrum (privet), classified with it in Oleaceae tribus Oleeae subtribus Ligustrinae.",
+        "Lilacs are used as food plants by the larvae of some moth species, including lilac leaf mining moth, privet hawk moth, copper underwing, scalloped oak and Svensson's copper underwing."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "description",
+      "heading": "Botanical description",
+      "paragraphs": [
+        "Lilacs are small trees, ranging in size from 2 to 10 metres (6+1⁄2 to 33 ft) tall, with stems up to 20 to 30 centimetres (8 to 12 in) diameter. The leaves are opposite (occasionally in whorls of three) in arrangement, and their shape is simple and heart-shaped to broad lanceolate in most species, but pinnate in a few species (e.g. S. protolaciniata and S. pinnatifolia).",
+        "The flowers are produced in spring, each flower being 5 to 10 millimetres (1⁄4 to 3⁄8 in) in diameter with a four-lobed corolla, the corolla tube narrow, 5 to 20 mm (1⁄4 to 3⁄4 in) long; lilacs have bisexual flowers, with fertile stamens and stigma in each flower. The usual flower colour is a shade of purple (often a light purple or \"lilac\"), but white, pale yellow and pink, and even a dark burgundy color are also found.",
+        "The flowers grow in large panicles, and in several species have a strong fragrance. Flowering varies between mid-spring to early summer, depending on the species. One particular cultivar, trademark Bloomerang, first blooms in spring and then again late summer through fall.",
+        "The fruit is a dry, brown capsule, splitting in two at maturity to release the two winged seeds."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "classification",
+      "heading": "Scientific classification",
+      "paragraphs": [
+        "Lilac (Syringa vulgaris) belongs to the family Oleaceae in the order Lamiales. Its scientific classification is listed below.",
+        "The genus Syringa was first formally described in 1753 by Carl Linnaeus and the description was published in Species Plantarum. The genus name Syringa is derived from Ancient Greek word syrinx meaning \"pipe\" or \"tube\" and refers to the hollow branches of S. vulgaris."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "uses",
+      "heading": "Uses and importance",
+      "paragraphs": [
+        "Lilacs are popular shrubs in parks and gardens throughout the temperate zone, and several hybrids and numerous cultivars have been developed. The term French lilac is often used to refer to modern double-flowered cultivars, thanks to the work of prolific breeder Victor Lemoine. Lilacs grow most successfully in well-drained soils, particularly those based on chalk. They flower on old wood, and produce more flowers if unpruned. If pruned, the plant responds by producing fast-growing young vegetative growth with no flowers, in an attempt to restore the removed branches. Lilac bushes can be prone to powdery mildew disease.",
+        "Lilac wood is not commonly used or commercially harvested due to the small size of the tree. It is a relatively hard wood, with an estimated Janka hardness of 2,350 lbf (10,440 N), and is reportedly good for woodturning. The sapwood is typically cream-coloured and the heartwood can have various streaks of brown and purple."
+      ],
+      "bullets": [
+        "Species have been historically used in various traditional medicines in Asia for treating ailments including cough, diarrhea, acute icteric hepatitis, vomiting, abdominal pain, and bronchitis.",
+        "Compounds isolated from species of Syringa include phenylpropanoids such as syringin and iridoids such as oleuropein.",
+        "Substituent compounds, such as iridoids, as well as crude extracts from Syringa plants have been shown to have effects including antitumor, antihypertensive, anti-inflammatory, antioxidant, and antifungal activities in pharmacological studies."
+      ],
+      "topicLink": {
+        "siteName": "Herbal & Uses",
+        "buttonLabel": "Full Uses & Ethnobotany article on Lilac",
+        "url": "https://uses.plantipedia.org/species/lilac",
+        "live": false,
+        "summary": "Cultural history, horticultural roles, documented traditional uses, and practical safety guidance for Lilac."
+      }
+    },
+    {
+      "id": "facts",
+      "heading": "Interesting facts",
+      "paragraphs": [],
+      "bullets": [
+        "Lilacs are often considered to symbolize first love.",
+        "In Greece, Macedonia, Lebanon, and Cyprus, the lilac is strongly associated with Easter time because it flowers around that time; it is consequently called paschalia.",
+        "In the poem When Lilacs Last in the Dooryard Bloom'd, by Walt Whitman, lilacs are a reference to Abraham Lincoln.",
+        "The music-hall song by Ivor Novello, We'll Gather Lilacs, first performed in 1945, speaks of the longing of two lovers to be reunited in a traditional English rural setting.",
+        "It has since been recorded and performed by numerous artists."
+      ]
+    }
+  ],
+  "relatedSlugs": [
+    "yellow-iris",
+    "alyssum",
+    "azalea"
+  ]
+}

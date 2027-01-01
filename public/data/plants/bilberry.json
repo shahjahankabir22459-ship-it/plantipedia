@@ -1,0 +1,163 @@
+{
+  "schemaVersion": "2.0",
+  "slug": "bilberry",
+  "legacyId": 224,
+  "status": "published",
+  "inMyGarden": false,
+  "updatedAt": "2027-01-01",
+  "names": {
+    "common": "Bilberry",
+    "scientific": "Vaccinium myrtillus",
+    "synonyms": [
+      "European blueberry",
+      "whortleberry"
+    ]
+  },
+  "classification": {
+    "Kingdom": "Plantae",
+    "Clade": "Eudicots",
+    "Order": "Ericales",
+    "Family": "Ericaceae",
+    "Genus": "Vaccinium",
+    "Species": "Vaccinium myrtillus"
+  },
+  "category": "Fruit Shrub",
+  "groups": [
+    "fruit-plants",
+    "herbs-shrubs"
+  ],
+  "featured": false,
+  "summary": "Bilberry, also known as European blueberry, is a Eurasian low-growing shrub in the genus Vaccinium of the flowering plant family Ericaceae. Vaccinium myrtillus L. is the species most commonly called bilberry, but other closely related Vaccinium species may also have this name.",
+  "theme": {
+    "accent": "#c26b0c",
+    "surface": "#fef5e8",
+    "ink": "#5c2f05"
+  },
+  "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Bilberry.jpg/960px-Bilberry.jpg",
+  "images": [
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/c/c5/Vaccinium_myrtillus1_ies.jpg",
+      "alt": "Bilberry (Vaccinium myrtillus) — Vaccinium myrtillus1 ies",
+      "caption": "Vaccinium myrtillus1 ies"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Vaccinium_myrtillus_in_the_Spandauer_Forst_06.jpg/960px-Vaccinium_myrtillus_in_the_Spandauer_Forst_06.jpg",
+      "alt": "Bilberry (Vaccinium myrtillus) — Vaccinium myrtillus in the Spandauer Forst",
+      "caption": "Vaccinium myrtillus in the Spandauer Forst"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Vaccinium_myrtillus_kz12.jpg/960px-Vaccinium_myrtillus_kz12.jpg",
+      "alt": "Bilberry (Vaccinium myrtillus) — Vaccinium myrtillus kz12",
+      "caption": "Vaccinium myrtillus kz12"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Vaccinium_myrtillus_Mustikka_IMG_1100_C-_cropped.jpg/960px-Vaccinium_myrtillus_Mustikka_IMG_1100_C-_cropped.jpg",
+      "alt": "Bilberry (Vaccinium myrtillus) — Vaccinium myrtillus Mustikka C- cropped",
+      "caption": "Vaccinium myrtillus Mustikka C- cropped"
+    }
+  ],
+  "quickFacts": {
+    "Family": "Ericaceae",
+    "Plant type": "Fruit-bearing shrub",
+    "Native range": "Europe, are different from North American bluebe",
+    "Genus": "Vaccinium",
+    "Scientific name": "Vaccinium myrtillus",
+    "Known aliases": "European blueberry, whortleberry"
+  },
+  "sections": [
+    {
+      "id": "introduction",
+      "heading": "Introduction",
+      "paragraphs": [
+        "Bilberry, also known as European blueberry, is a Eurasian low-growing shrub in the genus Vaccinium of the flowering plant family Ericaceae. Vaccinium myrtillus L. is the species most commonly called bilberry, but other closely related Vaccinium species may also have this name.",
+        "Bilberries, which are native to Europe, are different from North American blueberries, although the species are closely related and belong to the same genus, Vaccinium; they produce edible, dark blue berries. The dark blue colour of bilberries derives from the high content of anthocyanins.",
+        "Well known in folklore, bilberry extracts and dried powders are sold as dietary supplements promoted mainly for eye disorders, although there is no substantial clinical evidence that consuming bilberry fruit or its preparations provides any health benefits."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "description",
+      "heading": "Botanical description",
+      "paragraphs": [
+        "Bilberries are non-climacteric berries with a smooth, circular outline at the end opposite the stalk, whereas American blueberries retain persistent sepals there, leaving a rough, star-shaped pattern of five flaps. Bilberries grow singly or in pairs rather than in clusters, as American blueberries do, and American blueberries have more evergreen leaves. Bilberries are dark in colour, and often appear near black with a slight shade of purple.",
+        "A rare, naturally occurring white-fruited form of Vaccinium myrtillus has been documented in Finland. Unlike typical bilberries, which develop a dark blue or nearly black colour due to anthocyanin pigments, these berries remain white when ripe. The unusual colouration is associated with a hereditary alteration affecting anthocyanin production. The plants otherwise resemble ordinary bilberries, and the berries have been reported to have a similar taste.",
+        "White-fruited bilberries may form distinct patches through vegetative reproduction by underground rhizomes, with the shoots in a patch belonging to the same genetic individual."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "classification",
+      "heading": "Scientific classification",
+      "paragraphs": [
+        "Bilberry (Vaccinium myrtillus) belongs to the family Ericaceae in the order Ericales. Its scientific classification is listed below."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "ecology",
+      "heading": "Ecology and reproduction",
+      "paragraphs": [
+        "Bilberry plants can suffer from bilberry blight, caused by Phytophthora kernoviae. There have been severe outbreaks in Staffordshire, England.",
+        "Bilberry is used as a food plant by the larvae of some Lepidoptera species."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Origins",
+        "buttonLabel": "Explore Evolution & Ecology of Bilberry",
+        "url": "https://shahjahankabir22459-ship-it.github.io/plantipedia-origin/",
+        "live": true,
+        "summary": "Pollination relationships, ecological niches, and the deep evolutionary story connecting Bilberry to early plant lineages."
+      }
+    },
+    {
+      "id": "uses",
+      "heading": "Uses and importance",
+      "paragraphs": [
+        "Bilberries contain diverse polyphenols, including tannins, organic acids, phenolic acids, and anthocyanins, specifically anthocyanidins as delphinidin and cyanidin glycosides. V. myrtillus bilberry pulp is red or purple, and V. uliginosum bog bilberry pulp is pale-coloured. The high anthocyanin content of V. myrtillus may cause staining of the fingers, lips, and tongue. The anthocyanin content of bilberries and bilberry juice may exceed the levels seen in blueberries and blueberry juice.",
+        "The fruits are eaten fresh or made into jams, fools, juices, or pies. In France and Italy, they are used as a base for liqueurs and are a popular flavoring for sorbets and other desserts. In Brittany, they are often used as a flavoring for crêpes. In the Vosges and the Massif Central, bilberry tart (tarte aux myrtilles) is a traditional dessert. In Romania, they are used as a base for a liqueur called afinată – the name of the fruit in Romanian is afină."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Herbal & Uses",
+        "buttonLabel": "Full Uses & Ethnobotany article on Bilberry",
+        "url": "https://uses.plantipedia.org/species/bilberry",
+        "live": false,
+        "summary": "Cultural history, horticultural roles, documented traditional uses, and practical safety guidance for Bilberry."
+      }
+    },
+    {
+      "id": "cultivation",
+      "heading": "Cultivation and care",
+      "paragraphs": [
+        "Bilberries are found in acidic, nutrient-poor soils throughout the temperate and subarctic regions of the world. Because they are difficult to grow and the fruit is small, bilberries are seldom cultivated. Fruits are mostly collected from wild plants growing on publicly accessible lands throughout northern and central Europe where they are plentiful; for example, bilberries occur on about 17% of the land area of Sweden, where the berry is called blåbär (lit. \"blueberry\", which is a source of confusion with the North American blueberry). Bilberries can be picked by a berry-picking rake like lingonberries, but are more susceptible to damage.",
+        "In Iceland, bilberries grow predominantly in Westfjords and the surrounding area. In most of the country, the subtype bog blueberry occupies the same habitat. Both species are commonly found growing with dwarf birch and crowberries. Wild growth is vast compared to the population of Iceland and wild harvesting is legal, and a common activity in August when the berry season peaks."
+      ],
+      "bullets": [
+        "In Ireland, bilberries (known as fraochán) were traditionally gathered on the last Sunday in July, known as Bilberry Sunday, for the Celtic harvest festival of Lughnasadh, which marked the end of the hungry month of July."
+      ],
+      "topicLink": {
+        "siteName": "Plantipedia Grow",
+        "buttonLabel": "Full Cultivation & Care guide for Bilberry",
+        "url": "https://grow.plantipedia.org/species/bilberry",
+        "live": false,
+        "summary": "Detailed watering cadence, soil recipes, fertilizer schedules, pruning calendars, and propagation methods for Bilberry."
+      }
+    },
+    {
+      "id": "facts",
+      "heading": "Interesting facts",
+      "paragraphs": [],
+      "bullets": [
+        "The name \"bilberry\" appears to have a Scandinavian origin, possibly from as early as 1577, while the earliest known English use of the name \"blueberry\" dates back to 1594, appearing in the Acts of Parliament of Scotland.",
+        "The name \"bilberry\" is similar to the Danish word bølle for whortleberry with the addition of \"berry\".",
+        "In Scandinavian languages, terms for bilberries have names with the meaning \"blueberry\", such as blåbär in Swedish and blåbær in Danish and Norwegian.",
+        "The bilberry (especially Vaccinium myrtillus) may be called blaeberry in Scottish and Northern English regional dialects, whortleberry in southern England, and fraochán in Ireland."
+      ]
+    }
+  ],
+  "relatedSlugs": [
+    "grapefruit",
+    "jujube",
+    "longan"
+  ]
+}

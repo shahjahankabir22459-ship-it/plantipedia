@@ -1,0 +1,110 @@
+{
+  "schemaVersion": "2.0",
+  "slug": "hyssop",
+  "legacyId": 395,
+  "status": "published",
+  "inMyGarden": false,
+  "updatedAt": "2027-01-01",
+  "names": {
+    "common": "Hyssop",
+    "scientific": "Hyssopus officinalis",
+    "synonyms": [
+      "common hyssop"
+    ]
+  },
+  "classification": {
+    "Kingdom": "Plantae",
+    "Clade": "Eudicots",
+    "Order": "Lamiales",
+    "Family": "Lamiaceae",
+    "Genus": "Hyssopus",
+    "Species": "Hyssopus officinalis"
+  },
+  "category": "Medicinal Herb",
+  "groups": [
+    "herbs-shrubs"
+  ],
+  "featured": false,
+  "summary": "Hyssopus officinalis or hyssop is a shrub in the Lamiaceae or mint family native to Southern Europe, the Middle East, and the region surrounding the Caspian Sea.",
+  "theme": {
+    "accent": "#15803d",
+    "surface": "#eef9f1",
+    "ink": "#0b3d1e"
+  },
+  "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Hyssopus_officinalis_001.JPG/960px-Hyssopus_officinalis_001.JPG",
+  "images": [
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/d/d1/HyssopEssentialOil.png",
+      "alt": "Hyssop (Hyssopus officinalis) — Hyssop Essential Oil",
+      "caption": "Hyssop Essential Oil"
+    }
+  ],
+  "quickFacts": {
+    "Family": "Lamiaceae",
+    "Plant type": "Medicinal herb",
+    "Native range": "Southern Europe, the Middle East",
+    "Genus": "Hyssopus",
+    "Scientific name": "Hyssopus officinalis",
+    "Known aliases": "common hyssop"
+  },
+  "sections": [
+    {
+      "id": "introduction",
+      "heading": "Introduction",
+      "paragraphs": [
+        "Hyssopus officinalis or hyssop is a shrub in the Lamiaceae or mint family native to Southern Europe, the Middle East, and the region surrounding the Caspian Sea. Due to its purported properties as an antiseptic, cough reliever, and expectorant, it has been used in traditional herbal medicine."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "description",
+      "heading": "Botanical description",
+      "paragraphs": [
+        "Hyssop is a brightly coloured shrub or subshrub that ranges from 30 to 60 cm (12 to 24 in) in height. The stem is woody at the base, from which grow a number of upright branches. Its leaves are lanceolate, dark green, and from 2 to 2.5 cm (3⁄4 to 1 in) long.",
+        "During the summer, hyssop produces pink, blue (ssp. aristatus), or, more rarely, white fragrant (ssp. f. albus) flowers. These give rise to small oblong tetra-achenes."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "classification",
+      "heading": "Scientific classification",
+      "paragraphs": [
+        "Hyssop (Hyssopus officinalis) belongs to the family Lamiaceae in the order Lamiales. Its scientific classification is listed below."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "uses",
+      "heading": "Uses and importance",
+      "paragraphs": [
+        "The essential oil includes the chemicals thujone and phenol, which give it antiseptic properties. Its high concentrations of thujone and chemicals that stimulate the central nervous system, including pinocamphone and cineole, can provoke epileptic reactions. The oil of hyssop can cause seizures and even low doses (2–3 drops) can cause convulsions in children.",
+        "In herbal medicine hyssop is believed to have soothing, expectorant, and cough suppressant properties. Hyssop has been used for centuries in traditional medicine in order to increase circulation and to treat multiple conditions such as coughing and sore throats. Hyssop can stimulate the gastrointestinal system."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Herbal & Uses",
+        "buttonLabel": "Full Uses & Ethnobotany article on Hyssop",
+        "url": "https://uses.plantipedia.org/species/hyssop",
+        "live": false,
+        "summary": "Cultural history, horticultural roles, documented traditional uses, and practical safety guidance for Hyssop."
+      }
+    },
+    {
+      "id": "facts",
+      "heading": "Interesting facts",
+      "paragraphs": [],
+      "bullets": [
+        "A plant called hyssop has been in use since classical antiquity.",
+        "Its name is a direct adaptation from the Greek ὕσσωπος (hyssopos).",
+        "The Hebrew word אזוב (ezov, esov, or esob) and the Greek word ὕσσωπος probably share a common (but unknown) origin.",
+        "1 Kings 4:33 mentions that 'ezov' was a small plant and some scholars believe it was a wall plant.",
+        "Suggestions abound for the modern day correlation of biblical hyssop ranging from a wall plant like moss or fern, to widely used culinary herbs like thyme, rosemary or marjoram."
+      ]
+    }
+  ],
+  "relatedSlugs": [
+    "cabbage",
+    "chervil",
+    "crown-of-thorns"
+  ]
+}

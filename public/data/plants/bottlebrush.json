@@ -1,0 +1,177 @@
+{
+  "schemaVersion": "2.0",
+  "slug": "bottlebrush",
+  "legacyId": 126,
+  "status": "published",
+  "inMyGarden": false,
+  "updatedAt": "2027-01-01",
+  "names": {
+    "common": "Bottlebrush",
+    "scientific": "Callistemon citrinus",
+    "synonyms": [
+      "crimson bottlebrush"
+    ]
+  },
+  "classification": {
+    "Kingdom": "Plantae",
+    "Clade": "Eudicots",
+    "Order": "Myrtales",
+    "Family": "Myrtaceae",
+    "Genus": "Callistemon",
+    "Species": "Callistemon citrinus"
+  },
+  "category": "Flowering Shrub",
+  "groups": [
+    "flowering-plants",
+    "herbs-shrubs"
+  ],
+  "featured": false,
+  "summary": "Melaleuca citrina, the common red bottlebrush, crimson bottlebrush, or lemon bottlebrush, is a plant in the myrtle family Myrtaceae, and is endemic to eastern Australia. Some Australian state herbaria continue to use the name Callistemon citrinus.",
+  "theme": {
+    "accent": "#be123c",
+    "surface": "#fff1f3",
+    "ink": "#59081d"
+  },
+  "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Callistemon_citrinus-0878.jpg/960px-Callistemon_citrinus-0878.jpg",
+  "images": [
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/M.citrina_Leaf_venation_and_oil_glands.jpg/960px-M.citrina_Leaf_venation_and_oil_glands.jpg",
+      "alt": "Bottlebrush (Callistemon citrinus) — M.citrina Leaf venation and oil glands",
+      "caption": "M.citrina Leaf venation and oil glands"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/M.citrina_flower_formation.jpg/960px-M.citrina_flower_formation.jpg",
+      "alt": "Bottlebrush (Callistemon citrinus) — M.citrina flower formation",
+      "caption": "M.citrina flower formation"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/M.citrina_mature_trunk_and_bark.jpg/960px-M.citrina_mature_trunk_and_bark.jpg",
+      "alt": "Bottlebrush (Callistemon citrinus) — M.citrina mature trunk and bark",
+      "caption": "M.citrina mature trunk and bark"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/%28MHNT%29_Melaleuca_citrina%2C_immature_inflorescenses.jpg/960px-%28MHNT%29_Melaleuca_citrina%2C_immature_inflorescenses.jpg",
+      "alt": "Bottlebrush (Callistemon citrinus) — (MHNT) Melaleuca citrina, immature inflorescenses",
+      "caption": "(MHNT) Melaleuca citrina, immature inflorescenses"
+    }
+  ],
+  "quickFacts": {
+    "Family": "Myrtaceae",
+    "Plant type": "Flowering shrub",
+    "Native range": "Eastern Australia",
+    "Genus": "Callistemon",
+    "Scientific name": "Callistemon citrinus",
+    "Known aliases": "crimson bottlebrush"
+  },
+  "sections": [
+    {
+      "id": "introduction",
+      "heading": "Introduction",
+      "paragraphs": [
+        "Melaleuca citrina, the common red bottlebrush, crimson bottlebrush, or lemon bottlebrush, is a plant in the myrtle family Myrtaceae, and is endemic to eastern Australia. Some Australian state herbaria continue to use the name Callistemon citrinus. It is a hardy and adaptable species, common in its natural habitat. It is widely cultivated, not only in Australia. It was one of the first Australian plants to be grown outside the country, having been taken to England in 1770 by Joseph Banks. Its showy red flower spikes, present over most of the year in an ideal situation, account for its popularity."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "description",
+      "heading": "Botanical description",
+      "paragraphs": [
+        "Melaleuca citrina is a shrub that lives for approximately ten years and grows to 5 m (20 ft) tall but more usually in the range 1–3 m (3–10 ft) high and wide. It has hard, fibrous or papery bark and its young growth is usually covered with soft, silky hairs. Its leaves are arranged alternately and are 26–99 mm (1–4 in) long, 4–25 mm (0.2–1 in) wide, hard, flat, narrow egg-shaped with the narrower end near the base and with a pointed but not sharp end. There are between 7 and 26 branching veins clearly visible on both sides of the leaves and a large number of distinct oil glands visible on both surfaces of the leaves.",
+        "The flowers are red and arranged in spikes on the ends of branches that continue to grow after flowering and sometimes also in the upper leaf axils. The spikes are up to 45–70 mm (2–3 in) in diameter and 60–100 mm (2–4 in) long with up to 80 individual flowers. The petals are 3.9–5.8 mm (0.15–0.23 in) long and fall off as the flower ages. There are 30 to 45 stamens in each flower, with their \"stalks\" (the filaments) red and \"tips\" (the anthers) purple. Flowering occurs in most months of the year but mainly in November and December."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "classification",
+      "heading": "Scientific classification",
+      "paragraphs": [
+        "Bottlebrush (Callistemon citrinus) belongs to the family Myrtaceae in the order Myrtales. Its scientific classification is listed below."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "habitat",
+      "heading": "Habitat and distribution",
+      "paragraphs": [
+        "Melaleuca citrina occurs in near coastal areas of New South Wales, including the Blue Mountains and extends as far west as the Central Western Slopes. It also occurs in the east coast areas of Victoria and grows in swamps and along creeks and rivers."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Atlas",
+        "buttonLabel": "Full Habitat & Distribution guide for Bottlebrush",
+        "url": "https://atlas.plantipedia.org/species/bottlebrush",
+        "live": false,
+        "summary": "Native range maps, climate suitability zones, soil ecology, and global distribution history for Bottlebrush."
+      }
+    },
+    {
+      "id": "ecology",
+      "heading": "Ecology and reproduction",
+      "paragraphs": [
+        "Birds have been observed using the species as a source of food. Those seeking nectar from the flowers include eastern spinebills, New Holland honeyeaters, noisy miners, red wattlebirds and silvereyes, while crimson rosellas eat the seeds."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Origins",
+        "buttonLabel": "Explore Evolution & Ecology of Bottlebrush",
+        "url": "https://shahjahankabir22459-ship-it.github.io/plantipedia-origin/",
+        "live": true,
+        "summary": "Pollination relationships, ecological niches, and the deep evolutionary story connecting Bottlebrush to early plant lineages."
+      }
+    },
+    {
+      "id": "uses",
+      "heading": "Uses and importance",
+      "paragraphs": [
+        "Usefully, the plant blooms extendedly for most of the year, from March to October."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Herbal & Uses",
+        "buttonLabel": "Full Uses & Ethnobotany article on Bottlebrush",
+        "url": "https://uses.plantipedia.org/species/bottlebrush",
+        "live": false,
+        "summary": "Cultural history, horticultural roles, documented traditional uses, and practical safety guidance for Bottlebrush."
+      }
+    },
+    {
+      "id": "cultivation",
+      "heading": "Cultivation and care",
+      "paragraphs": [
+        "M. citrina, as Callistemon citrinus had become established in cultivation in England by 1794 when flowering plants that were more than five years old had been observed at both Kew Gardens and Syon House and younger plants had become available in nurseries. It is widely cultivated, often as Callistemon citrinus and sometimes as Callistemon lanceolatus. It is easily propagated from seed or cuttings and grows in most soils, preferring a sunny location. It is frost hardy and responds well to watering and the application of fertiliser but is tolerant of drought and frost.",
+        "A number of cultivars have been developed (as cultivars of Callistemon citrinus) including:"
+      ],
+      "bullets": [
+        "'Demesne Rowena' - A cross between 'Splendens' and 'White Anzac' growing to 1.5 x 1.5 metres.",
+        "The flowers are red upon opening, fading to deep pink.",
+        "'Firebrand', a seedling of uncertain origin first planted at Austraflora Nursery in 1973.",
+        "Plants are about 60 cm high and 2.5 metres wide and have deep crimson-pink flowers.",
+        "'Splendens', a form with a compact and rounded habit, growing to about 2 metres high and wide."
+      ],
+      "topicLink": {
+        "siteName": "Plantipedia Grow",
+        "buttonLabel": "Full Cultivation & Care guide for Bottlebrush",
+        "url": "https://grow.plantipedia.org/species/bottlebrush",
+        "live": false,
+        "summary": "Detailed watering cadence, soil recipes, fertilizer schedules, pruning calendars, and propagation methods for Bottlebrush."
+      }
+    },
+    {
+      "id": "facts",
+      "heading": "Interesting facts",
+      "paragraphs": [],
+      "bullets": [
+        "Melaleuca citrina was first formally described in 1802 by the French botanist Georges Louis Marie Dumont de Courset in Le Botaniste Cultivateur.",
+        "The species had previously been known as Metrosideros citrina, in turn named by William Curtis in the Botanical Magazine in 1794, based on a flowering plant growing at Lord Cremorne's estate.",
+        "That plant had grown from a root collected in 1770 at Botany Bay by Joseph Banks during the first voyage of James Cook to Australia.",
+        "Curtis noted that the leaves \"when bruised give forth an agreeable fragrance.\" The specific epithet (citrina) alludes to the similarity of the aromatic property of leaves of this species and those of citrus plants.",
+        "Callistemon citrinus is regarded as a synonym of Melaleuca citrina by Plants of the World Online."
+      ]
+    }
+  ],
+  "relatedSlugs": [
+    "protea",
+    "yellow-iris",
+    "calla-lily"
+  ]
+}

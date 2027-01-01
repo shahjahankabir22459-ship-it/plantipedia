@@ -1,0 +1,176 @@
+{
+  "schemaVersion": "2.0",
+  "slug": "peach",
+  "legacyId": 259,
+  "status": "published",
+  "inMyGarden": false,
+  "updatedAt": "2027-01-01",
+  "names": {
+    "common": "Peach",
+    "scientific": "Prunus persica",
+    "synonyms": [
+      "garden peach"
+    ]
+  },
+  "classification": {
+    "Kingdom": "Plantae",
+    "Clade": "Eudicots",
+    "Order": "Rosales",
+    "Family": "Rosaceae",
+    "Genus": "Prunus",
+    "Species": "Prunus persica"
+  },
+  "category": "Fruit Tree",
+  "groups": [
+    "fruit-plants",
+    "trees-palms"
+  ],
+  "featured": false,
+  "summary": "The peach (Prunus persica) is a deciduous tree that bears edible juicy fruits with various characteristics. Most are simply called peaches, while the glossy-skinned, non-fuzzy varieties are called nectarines.",
+  "theme": {
+    "accent": "#c26b0c",
+    "surface": "#fef5e8",
+    "ink": "#5c2f05"
+  },
+  "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/A_peach_orchard_in_spring.jpg/960px-A_peach_orchard_in_spring.jpg",
+  "images": [
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Autumn_Red_peaches.jpg/960px-Autumn_Red_peaches.jpg",
+      "alt": "Peach (Prunus persica) — Autumn Red peaches",
+      "caption": "Autumn Red peaches"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Bee_pollinating_peach_flower.jpg/960px-Bee_pollinating_peach_flower.jpg",
+      "alt": "Peach (Prunus persica) — Bee pollinating peach flower",
+      "caption": "Bee pollinating peach flower"
+    },
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/d/d7/Drying_Peaches_at_Isleta_%28NBY_6209%29.jpg",
+      "alt": "Peach (Prunus persica) — Drying Peaches at Isleta (NBY 6209)",
+      "caption": "Drying Peaches at Isleta (NBY 6209)"
+    },
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/f/f2/Peach_flowers.jpg",
+      "alt": "Peach (Prunus persica) — Peach flowers",
+      "caption": "Peach flowers"
+    }
+  ],
+  "quickFacts": {
+    "Family": "Rosaceae",
+    "Plant type": "Fruit-bearing tree",
+    "Genus": "Prunus",
+    "Scientific name": "Prunus persica",
+    "Known aliases": "garden peach"
+  },
+  "sections": [
+    {
+      "id": "introduction",
+      "heading": "Introduction",
+      "paragraphs": [
+        "The peach (Prunus persica) is a deciduous tree that bears edible juicy fruits with various characteristics. Most are simply called peaches, while the glossy-skinned, non-fuzzy varieties are called nectarines. Though from the same species, they are regarded commercially as different fruits.",
+        "In addition to being planted for its fruit, peaches are planted as ornamentals for their flowers. It is relatively short lived, usually not exceeding twenty years of age. Peaches were first domesticated and cultivated in China during the Neolithic period. The specific name persica refers to its widespread cultivation in Persia (modern-day Iran), from where it was transplanted to Europe. It belongs to the genus Prunus, which also includes the cherry, apricot, almond, and plum, and which is part of the rose family.",
+        "The peach is very popular; only the apple and pear have higher production amounts for temperate fruits. In 2023, China produced 65% of the world total of peaches and nectarines. Other leading countries, such as Spain, Turkey, Italy, the U.S., and Iran lag far behind China, with none producing more than 5% of the world total. The fruit is regarded as a symbol of longevity in China."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "description",
+      "heading": "Botanical description",
+      "paragraphs": [
+        "The peach is a deciduous tree or tree like shrub that may rarely grow to as much as 10 meters (33 ft) tall, but is more typically 3 m (10 ft) with large specimens reaching 4 m (13 ft). The spread of the crown is similar to the height, ranging from 3 to 4 m (9.8 to 13.1 ft). They do not produce suckers or have thorns. The root system is deep, with the roots continuing to grow during the winter season.",
+        "Unlike apples, the size of peach trees is not generally controlled by dwarfing rootstocks in commercial orchards. A great variety of growth habits have been selected including columnar, dwarf, spreading, and weeping. In order to have a single trunk, trees must be pruned and likewise the branches have a tendency to droop over time and must be trained to allow for access under the tree.",
+        "The bark on the trunk and branches is dark gray with horizontal lenticels. It becomes more scaly and rough as the tree becomes older. Twigs on peach trees have a smooth, hairless surface, the bark is usually red, but may be green on the sides not exposed to the sun. As they become older, branchlets weather to become gray in color. Twigs have true terminal buds at their ends.",
+        "Peach leaves are oblong to lanceolate, having sides nearly parallel until tapering at end and base or shaped like the head of a spear. The widest portion of the leaf is midway or further towards the leaf tip. Each leaf folds along the central rib of the leaf and is often curved, usually 7–15 centimeters (3–6 in) long and 2–4.5 cm (1–2 in) wide, though occasionally they may be shorter. The surface of the leaves is smooth and hairless, but the leaf stem sometimes has glands. The edges of the leaves have serrated edges with blunt teeth. The teeth have a reddish-brown gland at the tip. Leaves are attached to the twigs by petioles, leaf stems. They are strong and measure 1 to 2 cm. They can have one or more extrafloral nectaries."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "classification",
+      "heading": "Scientific classification",
+      "paragraphs": [
+        "Peach (Prunus persica) belongs to the family Rosaceae in the order Rosales. Its scientific classification is listed below.",
+        "The peach tree was given the name Amygdalus persica by Carl Linnaeus in 1753 in his book Species plantarum. The accepted combination Prunus persica was published by August Batsch in 1801, though this was far from settled until the 20th century with many different placements of the peach and even divisions of nectarines and flat peaches into different species. The botanist Ulysses Prentiss Hedrick argued persuasively in 1917 that these differences are merely simple mutations and not species or even varieties, beginning consensus towards the modern classification."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "habitat",
+      "heading": "Habitat and distribution",
+      "paragraphs": [
+        "The exact place of origin for the domestic peach is unknown. Based on archeology from the 2010s, East China near the Yangtze Delta has emerged as a likely candidate and contradicting the theory of domestication in Northwestern China. Many sources since the 1980s have listed North China as its likely place of origin. They are now naturalized in many other parts of Asia. It grows throughout eastern China and into Inner Mongolia.",
+        "In Europe, the peach trees are partly naturalized. In western Europe they are found in Portugal, Spain, France, Ireland, and the United Kingdom. In central Europe they are reported as escaped from cultivation in Germany, Hungary, and Switzerland and in Corsica, Sardinia, Italy, Cyprus, and Greece in the south. In the southeast they grow as introduced plants in Slovenia, Croatia, Romania, and Bulgaria. To the east they are found in parts of European Russia, Ukraine, and Crimea.",
+        "Peach trees have escaped from cultivation in the African nations of Libya, Ethiopia, Kenya, South Africa, and the Cape Verde Islands off the northeast coast. Specific areas of South Africa include the biogeographic areas of the Northern Provinces, Orange Free State, and KwaZulu-Natal.",
+        "In North America, in addition to cultivation, peach saplings are often found growing anywhere pits have been discarded. Most of these feral trees are short lived, but some have established naturalized populations. Such escapes are reported in the Canadian provinces of Ontario and Nova Scotia. Trees outside of cultivation have been found in all of the United States east of the Mississippi excluding Minnesota, Vermont, and New Hampshire. In the northwest, they are found in Oregon and Idaho."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Atlas",
+        "buttonLabel": "Full Habitat & Distribution guide for Peach",
+        "url": "https://atlas.plantipedia.org/species/peach",
+        "live": false,
+        "summary": "Native range maps, climate suitability zones, soil ecology, and global distribution history for Peach."
+      }
+    },
+    {
+      "id": "uses",
+      "heading": "Uses and importance",
+      "paragraphs": [
+        "In 2024, world production of peaches (combined with nectarines for reporting) was 28 million tonnes, led by China with 63% of the total; Spain, Turkey, and Italy were secondary producers (table).",
+        "Raw peach flesh is 88% water, 10% carbohydrates, 1% protein, and contains negligible fat. A medium-sized raw peach, weighing 100 grams (3.5 oz), supplies 46 calories, and contains no micronutrients having a significant percentage of the Daily Value (DV, table)."
+      ],
+      "bullets": [
+        "Sucrose accounts for 57% of the sweetness of a raw peach, with glucose and fructose accounting for the remainder of sugars (table).",
+        "The glycemic load of an average peach (120 grams) is 5, similar to other low-sugar fruits.",
+        "A raw nectarine has a similar low nutrient content.",
+        "Total polyphenols in mg per 100 g of fresh weight were 14–113 in white-flesh nectarines, 17–78 in yellow-flesh nectarines, 20–113 in white-flesh peaches, and 16–93 mg per 100 g in yellow-flesh peaches.",
+        "The major phenolic compounds identified in peach are chlorogenic acid, catechins and epicatechins, with other compounds, identified by HPLC, including gallic acid and ellagic acid."
+      ],
+      "topicLink": {
+        "siteName": "Herbal & Uses",
+        "buttonLabel": "Full Uses & Ethnobotany article on Peach",
+        "url": "https://uses.plantipedia.org/species/peach",
+        "live": false,
+        "summary": "Cultural history, horticultural roles, documented traditional uses, and practical safety guidance for Peach."
+      }
+    },
+    {
+      "id": "cultivation",
+      "heading": "Cultivation and care",
+      "paragraphs": [
+        "Peaches are easiest to grow in dry, continental or temperate climates, with conditions of high humidity greatly increasing diseases and pests in subtropics and tropics. In addition the trees have a chilling requirement. Most cultivars require 600 to 1,000 hours of chilling at temperatures between 4 and 10 °C (40 and 50 °F). During the chilling period, key chemical reactions occur, but the plant appears dormant. Temperatures under −1 °C (30 °F) are ineffective for fulfilling the chilling requirement.",
+        "The trees themselves can usually tolerate temperatures to around −26 to −30 °C (−15 to −22 °F), although the following season's flower buds are usually killed at these temperatures, preventing a crop that summer. Flower bud death begins to occur between −15 and −25 °C (5 and −13 °F), depending on the cultivar and on the timing of the cold, with the buds becoming less cold tolerant in late winter. Another climate constraint is spring frost. The trees flower fairly early and the blossom is damaged or killed if temperatures drop below about −1.1 °C (30.0 °F). If the flowers are not fully open, though, they can tolerate a few degrees colder. The flowers are vulnerable to temperatures higher than 22 to 25 °C (72 to 77 °F) during the day."
+      ],
+      "bullets": [
+        "Climates with significant winter rainfall at temperatures below 16 °C (61 °F) are unsuitable for peach cultivation, as the rain promotes peach leaf curl, which is the most serious fungal disease for peaches.",
+        "In practice, fungicides are extensively used for peach cultivation in such climates, with more than 1% of European peaches exceeding legal pesticide limits in 2013.",
+        "Peach trees are grown in well draining soils as they are vulnerable to disease in wet soils.",
+        "They are most productive in topsoils approximately 45 to 60 centimetres (18 to 24 in) with a sandy loam character.",
+        "Most peach trees sold by nurseries are cultivars budded or grafted onto a suitable rootstock."
+      ],
+      "topicLink": {
+        "siteName": "Plantipedia Grow",
+        "buttonLabel": "Full Cultivation & Care guide for Peach",
+        "url": "https://grow.plantipedia.org/species/peach",
+        "live": false,
+        "summary": "Detailed watering cadence, soil recipes, fertilizer schedules, pruning calendars, and propagation methods for Peach."
+      }
+    },
+    {
+      "id": "facts",
+      "heading": "Interesting facts",
+      "paragraphs": [],
+      "bullets": [
+        "Fossil endocarps with characteristics indistinguishable from those of modern peaches have been recovered from late Pliocene deposits in Kunming, dating to 2.6 million years ago.",
+        "In the absence of evidence that the plants were in other ways identical to the modern peach, the name Prunus kunmingensis has been assigned to these fossils.",
+        "Genetic evidence supports a very early emergence of edibility in the wild ancestors of the peach.",
+        "The genus name Prunus is from the Latin for plum.",
+        "The specific name persica was given by Linnaeus because European botanists of the 1700s and 1800s continued to believe the Roman accounts of peaches originating in Persia to be correct."
+      ]
+    }
+  ],
+  "relatedSlugs": [
+    "date-palm",
+    "grape",
+    "jamun"
+  ]
+}

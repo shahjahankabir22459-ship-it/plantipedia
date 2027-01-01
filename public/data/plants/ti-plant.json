@@ -1,0 +1,149 @@
+{
+  "schemaVersion": "2.0",
+  "slug": "ti-plant",
+  "legacyId": 498,
+  "status": "published",
+  "inMyGarden": false,
+  "updatedAt": "2027-01-01",
+  "names": {
+    "common": "Ti Plant",
+    "scientific": "Cordyline fruticosa",
+    "synonyms": [
+      "good luck plant"
+    ]
+  },
+  "classification": {
+    "Kingdom": "Plantae",
+    "Clade": "Monocots",
+    "Order": "Asparagales",
+    "Family": "Asparagaceae",
+    "Genus": "Cordyline",
+    "Species": "Cordyline fruticosa"
+  },
+  "category": "Indoor Plant",
+  "groups": [
+    "indoor-climbers",
+    "herbs-shrubs"
+  ],
+  "featured": false,
+  "summary": "Cordyline fruticosa is an evergreen flowering plant in the family Asparagaceae. It is known by a wide variety of common names, including ti plant, palm lily, and cabbage palm.",
+  "theme": {
+    "accent": "#0f766e",
+    "surface": "#effaf8",
+    "ink": "#073c38"
+  },
+  "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Cordyline_fruticosa%2C_flowering.jpg/960px-Cordyline_fruticosa%2C_flowering.jpg",
+  "images": [
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/2/2d/Cordyline_fruticosa_%2820262433874%29.jpg",
+      "alt": "Ti Plant (Cordyline fruticosa) — Cordyline fruticosa",
+      "caption": "Cordyline fruticosa"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Hawaiian_Ti_Plant_--_Cordyline_fruticosa.jpg/960px-Hawaiian_Ti_Plant_--_Cordyline_fruticosa.jpg",
+      "alt": "Ti Plant (Cordyline fruticosa) — Hawaiian Ti Plant -- Cordyline fruticosa",
+      "caption": "Hawaiian Ti Plant -- Cordyline fruticosa"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Starr-091020-8437-Cordyline_fruticosa-habit-Enchanting_Floral_Gardens_of_Kula-Maui_%2824359734213%29.jpg/960px-Starr-091020-8437-Cordyline_fruticosa-habit-Enchanting_Floral_Gardens_of_Kula-Maui_%2824359734213%29.jpg",
+      "alt": "Ti Plant (Cordyline fruticosa) — -Cordyline fruticosa-habit-Enchanting Floral Gardens of Kula-Maui",
+      "caption": "-Cordyline fruticosa-habit-Enchanting Floral Gardens of Kula-Maui"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Starr_030729-0114_Cordyline_fruticosa.jpg/960px-Starr_030729-0114_Cordyline_fruticosa.jpg",
+      "alt": "Ti Plant (Cordyline fruticosa) — Cordyline fruticosa",
+      "caption": "Cordyline fruticosa"
+    }
+  ],
+  "quickFacts": {
+    "Family": "Asparagaceae",
+    "Plant type": "Ornamental foliage plant",
+    "Genus": "Cordyline",
+    "Scientific name": "Cordyline fruticosa",
+    "Known aliases": "good luck plant"
+  },
+  "sections": [
+    {
+      "id": "introduction",
+      "heading": "Introduction",
+      "paragraphs": [
+        "Cordyline fruticosa is an evergreen flowering plant in the family Asparagaceae. It is known by a wide variety of common names, including ti plant, palm lily, and cabbage palm.",
+        "The plant has been cultivated in Asia and Oceania, with a number of uses including food and traditional medicine. It is of great cultural importance to the traditional inhabitants of the Pacific Islands and Maritime Southeast Asia."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "description",
+      "heading": "Botanical description",
+      "paragraphs": [
+        "It is a palm-like plant growing up to 4.5 metres (15 feet) tall with an attractive fan-like and spirally arranged cluster of broadly elongated leaves at the tip of the slender trunk. The leaves range from red to green and variegated forms. It is a woody plant with leaves 30–60 centimetres (12–24 inches) (rarely 75 cm or 30 in) long and 5–10 cm (2–4 in) wide at the top of a woody stem. It produces 40–60 cm (16–24 in) long panicles of small scented yellowish to red flowers that mature into red berries."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "classification",
+      "heading": "Scientific classification",
+      "paragraphs": [
+        "Ti Plant (Cordyline fruticosa) belongs to the family Asparagaceae in the order Asparagales. Its scientific classification is listed below.",
+        "Cordyline fruticosa was formerly listed as part of the families Agavaceae and Laxmanniaceae (now both subfamilies of the Asparagaceae in the APG III system)."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "uses",
+      "heading": "Uses and importance",
+      "paragraphs": [
+        "The roots and young leaves can be cooked and eaten as survival food. The leaves can make a rain cloak.",
+        "In the Philippines, the roots were used to flavor the traditional intus sugarcane wines of the Lumad people of Mindanao."
+      ],
+      "bullets": [
+        "In Hawaii, the roots mixed with water and fermented are also distilled into an alcoholic beverage known as okolehao.",
+        "The plants are widely used for traditional medicine, and ornamentation throughout Austronesia and New Guinea.",
+        "The flowers are a traditional treatment for asthma, and their anthocyanin content has been assessed to see if they might be commercial herbal remedy.",
+        "Ti is a popular ornamental plant, with numerous cultivars available, many of them selected for green or reddish or purple foliage."
+      ],
+      "topicLink": {
+        "siteName": "Herbal & Uses",
+        "buttonLabel": "Full Uses & Ethnobotany article on Ti Plant",
+        "url": "https://uses.plantipedia.org/species/ti-plant",
+        "live": false,
+        "summary": "Cultural history, horticultural roles, documented traditional uses, and practical safety guidance for Ti Plant."
+      }
+    },
+    {
+      "id": "cultivation",
+      "heading": "Cultivation and care",
+      "paragraphs": [
+        "Its original native distribution is unknown, but it is believed to be native to the region from Bangladesh, to Mainland Southeast Asia, South China, Taiwan, Maritime Southeast Asia, New Guinea, and Northern Australia. It has the highest morphological diversity in New Guinea and is believed to have been extensively cultivated there.",
+        "It was carried throughout Oceania by Austronesians, reaching as far as Hawaii, New Zealand, and Easter Island at their furthest extent. In New Zealand, it grew only in the far north and is now extinct there, except on the Kermadec Islands. A particularly important type of ti in eastern Polynesia is a large green-leafed cultivar grown for their enlarged edible rhizomes. Unlike the ti populations in Southeast Asia and Near Oceania, this cultivar is almost entirely sterile in the further islands of eastern Polynesia. It can be propagated only by cuttings from the stalks or the rhizomes."
+      ],
+      "bullets": [
+        "It was introduced to Europe as a houseplant in 1771."
+      ],
+      "topicLink": {
+        "siteName": "Plantipedia Grow",
+        "buttonLabel": "Full Cultivation & Care guide for Ti Plant",
+        "url": "https://grow.plantipedia.org/species/ti-plant",
+        "live": false,
+        "summary": "Detailed watering cadence, soil recipes, fertilizer schedules, pruning calendars, and propagation methods for Ti Plant."
+      }
+    },
+    {
+      "id": "facts",
+      "heading": "Interesting facts",
+      "paragraphs": [],
+      "bullets": [
+        "The reconstructed Proto-Malayo-Polynesian word for ti plant is *siRi.",
+        "Cognates include Malagasy síly; Palauan sis; Ere and Kuruti siy; Araki jihi; Arosi diri; Chuukese tii-n; Wuvulu si or ti; Tongan sī; Samoan, Tahitian, and Māori tī; and Hawaiian kī.",
+        "The names in some languages have also been applied to the botanically unrelated garden crotons (Codiaeum variegatum), which similarly have red or yellow leaves.",
+        "The cognates of Proto-Western-Malayo-Polynesian *sabaqaŋ, similarly, have been applied to both garden crotons and ti plants.",
+        "In the Philippines, they are also known by names derived from the Proto-Austronesian *kilala, \"to know\", due to its use in divination rituals."
+      ]
+    }
+  ],
+  "relatedSlugs": [
+    "chinese-evergreen",
+    "elephant-ear",
+    "kentia-palm"
+  ]
+}

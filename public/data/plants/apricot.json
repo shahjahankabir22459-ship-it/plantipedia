@@ -1,0 +1,156 @@
+{
+  "schemaVersion": "2.0",
+  "slug": "apricot",
+  "legacyId": 221,
+  "status": "published",
+  "inMyGarden": false,
+  "updatedAt": "2027-01-01",
+  "names": {
+    "common": "Apricot",
+    "scientific": "Prunus armeniaca",
+    "synonyms": [
+      "Armenian plum"
+    ]
+  },
+  "classification": {
+    "Kingdom": "Plantae",
+    "Clade": "Eudicots",
+    "Order": "Rosales",
+    "Family": "Rosaceae",
+    "Genus": "Prunus",
+    "Species": "Prunus armeniaca"
+  },
+  "category": "Fruit Tree",
+  "groups": [
+    "fruit-plants",
+    "trees-palms"
+  ],
+  "featured": false,
+  "summary": "An apricot (US:, UK: ) is a fruit, or the tree that bears the fruit, of several species in the genus Prunus. Usually an apricot is from the species Prunus armeniaca, but the fruits of the other species in Prunus sect.",
+  "theme": {
+    "accent": "#c26b0c",
+    "surface": "#fef5e8",
+    "ink": "#5c2f05"
+  },
+  "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Apricots.jpg/960px-Apricots.jpg",
+  "images": [
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Apricot_Blossom_Pollination_-_Picture_1%2C_cropped.jpg/960px-Apricot_Blossom_Pollination_-_Picture_1%2C_cropped.jpg",
+      "alt": "Apricot (Prunus armeniaca) — Apricot Blossom Pollination - Picture 1, cropped",
+      "caption": "Apricot Blossom Pollination - Picture 1, cropped"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Apricot_tree_flowers.jpg/960px-Apricot_tree_flowers.jpg",
+      "alt": "Apricot (Prunus armeniaca) — Apricot tree flowers",
+      "caption": "Apricot tree flowers"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Apricots_Drying_In_Cappadocia.JPG/960px-Apricots_Drying_In_Cappadocia.JPG",
+      "alt": "Apricot (Prunus armeniaca) — Apricots Drying In Cappadocia",
+      "caption": "Apricots Drying In Cappadocia"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/Packard_apricots.jpg/960px-Packard_apricots.jpg",
+      "alt": "Apricot (Prunus armeniaca) — Packard apricots",
+      "caption": "Packard apricots"
+    }
+  ],
+  "quickFacts": {
+    "Family": "Rosaceae",
+    "Plant type": "Fruit-bearing tree",
+    "Genus": "Prunus",
+    "Scientific name": "Prunus armeniaca",
+    "Known aliases": "Armenian plum"
+  },
+  "sections": [
+    {
+      "id": "introduction",
+      "heading": "Introduction",
+      "paragraphs": [
+        "An apricot (US:, UK: ) is a fruit, or the tree that bears the fruit, of several species in the genus Prunus. Usually an apricot is from the species Prunus armeniaca, but the fruits of the other species in Prunus sect. Armeniaca are also called apricots. In 2023, world production of apricots was 3.7 million tonnes, led by Turkey with 20% of the total.",
+        "Prunus armeniaca was domesticated in ancient times in Central Asia and China. Cultivation of the tree then spread across Eurasia and to North Africa and Japan. The fruit is consumed both fresh and dried. Apricots are used in dishes including cakes, tarts, and jam, and in savoury dishes, for example in stuffing. In Austria, they are the basis of Marillenknödel, sweet apricot dumplings."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "description",
+      "heading": "Botanical description",
+      "paragraphs": [
+        "The apricot is a small tree, up to 8 metres (26 ft) tall, with a round canopy and a spread similar to its height. The flowers are white or pinkish, about 2 centimetres (0.79 in) wide, appearing before the leaves early in the spring. The fruit is a succulent orange-yellow drupe (a stonefruit) tinged with red. The single seed (kernel or stone) is enclosed in a hard shell (exocarp).",
+        "Fresh apricots can be used in dishes such as cakes and tarts, or made into jam. Dried apricots can be used in similar ways, and included in stuffing for meat dishes, stews, granola, and muesli. In Austrian cuisine, Marillenknödel are dumplings stuffed with apricots, garnished with breadcrumbs fried in butter and dusted with sugar. In Mediterranean cuisine, a cooling drink is made by dissolving apricot paste in water. Barack is a Hungarian apricot brandy.",
+        "Apricot wood is used for the production of the duduk, an Armenian woodwind instrument."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "classification",
+      "heading": "Scientific classification",
+      "paragraphs": [
+        "Apricot (Prunus armeniaca) belongs to the family Rosaceae in the order Rosales. Its scientific classification is listed below.",
+        "Apricots are species belonging to Prunus sect. Armeniaca. The taxonomic position of P. brigantina is disputed. It is grouped with plum species according to chloroplast DNA sequences, but more closely related to apricot species according to nuclear DNA sequences."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "uses",
+      "heading": "Uses and importance",
+      "paragraphs": [
+        "In 2023, world production of apricots was 3.7 million tonnes, led by Turkey with 20% of the total (table). Other major producers (in descending order) were Uzbekistan, Iran, Italy, and Algeria.",
+        "Malatya is the center of Turkey's apricot industry."
+      ],
+      "bullets": [
+        "Apricot kernels (seeds) contain amygdalin, a poisonous compound.",
+        "On average, bitter apricot kernels contain about 5% amygdalin and sweet kernels about 0.9% amygdalin.",
+        "These values correspond to 0.3% and 0.05% of cyanide.",
+        "Since a typical apricot kernel weighs 600 mg, bitter and sweet varieties contain, respectively, 1.8 and 0.3 mg of cyanide.",
+        "A raw apricot is 86% water, 11% carbohydrates, 1% protein, and less than 1% fat (table)."
+      ],
+      "topicLink": {
+        "siteName": "Herbal & Uses",
+        "buttonLabel": "Full Uses & Ethnobotany article on Apricot",
+        "url": "https://uses.plantipedia.org/species/apricot",
+        "live": false,
+        "summary": "Cultural history, horticultural roles, documented traditional uses, and practical safety guidance for Apricot."
+      }
+    },
+    {
+      "id": "cultivation",
+      "heading": "Cultivation and care",
+      "paragraphs": [
+        "Apricot trees have a chilling requirement of 300 to 900 chilling units. A dry climate is good for fruit maturation. The tree is slightly more cold-hardy than the peach, tolerating winter temperatures as cold as −30 °C (−22 °F) or lower if healthy, with large differences between cultivars. They are hardy in USDA zones 5 through 8. A limiting factor in apricot culture is spring frosts: They tend to flower very early (in early March in western Europe), and spring frost can kill flowers or before flower buds in different stages of development.",
+        "Apricot cultivars are usually grafted onto plum or peach rootstocks. The cultivar scion provides the fruit characteristics, such as flavor and size, but the rootstock provides the growth characteristics of the plant. Some of the more popular US apricot cultivars are 'Blenheim', 'Wenatchee Moorpark', 'Tilton', and 'Perfection'. Some apricot cultivars are self-compatible, so do not require pollinizer trees; others are not: 'Moongold' and 'Sungold', for example, must be planted in pairs so they can pollinate each other."
+      ],
+      "bullets": [
+        "Plant breeders have created what is known as a \"black apricot\" or \"purple apricot\", (Prunus dasycarpa), a hybrid of an apricot and the cherry plum (Prunus cerasifera).",
+        "Other apricot–plum hybrids are variously called plumcots, apriplums, pluots, or apriums.",
+        "Diseases of apricots vary with climate.",
+        "In California's hot Central Valley, pit burn, a condition of soft and brown fruit around the pit, is common.",
+        "Bacterial diseases include bacterial spot and crown gall."
+      ],
+      "topicLink": {
+        "siteName": "Plantipedia Grow",
+        "buttonLabel": "Full Cultivation & Care guide for Apricot",
+        "url": "https://grow.plantipedia.org/species/apricot",
+        "live": false,
+        "summary": "Detailed watering cadence, soil recipes, fertilizer schedules, pruning calendars, and propagation methods for Apricot."
+      }
+    },
+    {
+      "id": "facts",
+      "heading": "Interesting facts",
+      "paragraphs": [],
+      "bullets": [
+        "The specific epithet armeniaca refers to the country of Armenia.",
+        "The apricot is the national fruit of Armenia, mostly growing in the Ararat plain.",
+        "The Chinese associate the apricot with education and medicine.",
+        "For instance, the classical word 杏 壇 (literally: \"apricot altar\") (xìng tán 杏坛) which means \"educational circle\", is still widely used in written language.",
+        "Zhuangzi, a Chinese philosopher in the fourth century BC, told a story that Confucius taught his students in a forum surrounded by the wood of apricot trees."
+      ]
+    }
+  ],
+  "relatedSlugs": [
+    "mulberry",
+    "persimmon",
+    "prickly-pear"
+  ]
+}

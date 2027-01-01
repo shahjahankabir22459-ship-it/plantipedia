@@ -1,0 +1,152 @@
+{
+  "schemaVersion": "2.0",
+  "slug": "cumin",
+  "legacyId": 381,
+  "status": "published",
+  "inMyGarden": false,
+  "updatedAt": "2027-01-01",
+  "names": {
+    "common": "Cumin",
+    "scientific": "Cuminum cyminum",
+    "synonyms": [
+      "jeera",
+      "jira"
+    ]
+  },
+  "classification": {
+    "Kingdom": "Plantae",
+    "Clade": "Eudicots",
+    "Order": "Apiales",
+    "Family": "Apiaceae",
+    "Genus": "Cuminum",
+    "Species": "Cuminum cyminum"
+  },
+  "category": "Herb",
+  "groups": [
+    "herbs-shrubs"
+  ],
+  "featured": false,
+  "summary": "Cumin (,; US also; Cuminum cyminum) is a flowering plant in the family Apiaceae, native to the Irano-Turanian Region. Its seeds – each one contained within a fruit, which is dried – are used in the cuisines of many cultures in both whole and ground form.",
+  "theme": {
+    "accent": "#15803d",
+    "surface": "#eef9f1",
+    "ink": "#0b3d1e"
+  },
+  "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/4622_-_Cumino_al_mercato_di_Ortigia%2C_Siracusa_-_Foto_Giovanni_Dall%27Orto%2C_20_marzo_2014.jpg/960px-4622_-_Cumino_al_mercato_di_Ortigia%2C_Siracusa_-_Foto_Giovanni_Dall%27Orto%2C_20_marzo_2014.jpg",
+  "images": [
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Black_Cumin.jpg/960px-Black_Cumin.jpg",
+      "alt": "Cumin (Cuminum cyminum) — Black Cumin",
+      "caption": "Black Cumin"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Sa_cumin.jpg/960px-Sa_cumin.jpg",
+      "alt": "Cumin (Cuminum cyminum) — Sa cumin",
+      "caption": "Sa cumin"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Cumin.JPG/960px-Cumin.JPG",
+      "alt": "Cumin (Cuminum cyminum) — Cumin",
+      "caption": "Cumin"
+    },
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/9/90/CuminEssOil.png",
+      "alt": "Cumin (Cuminum cyminum) — Cumin Ess Oil",
+      "caption": "Cumin Ess Oil"
+    }
+  ],
+  "quickFacts": {
+    "Family": "Apiaceae",
+    "Plant type": "Herbaceous plant",
+    "Native range": "Irano-Turanian Region",
+    "Genus": "Cuminum",
+    "Scientific name": "Cuminum cyminum",
+    "Known aliases": "jeera, jira"
+  },
+  "sections": [
+    {
+      "id": "introduction",
+      "heading": "Introduction",
+      "paragraphs": [
+        "Cumin (,; US also; Cuminum cyminum) is a flowering plant in the family Apiaceae, native to the Irano-Turanian Region. Its seeds – each one contained within a fruit, which is dried – are used in the cuisines of many cultures in both whole and ground form. Although cumin is used in traditional medicine, there is no high-quality evidence that it is safe or effective as a therapeutic agent."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "description",
+      "heading": "Botanical description",
+      "paragraphs": [
+        "Cumin is the dried seed of the herb Cuminum cyminum, a member of the parsley family. The cumin plant grows to 30–50 cm (12–20 in) tall and is harvested by hand. It is an annual herbaceous plant, with a slender, glabrous, branched stem that is 20–30 cm (8–12 in) tall and has a diameter of 3–5 cm (1+1⁄4–2 in). Each branch has two to three sub-branches. All the branches attain the same height, so the plant has a uniform canopy."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "classification",
+      "heading": "Scientific classification",
+      "paragraphs": [
+        "Cumin (Cuminum cyminum) belongs to the family Apiaceae in the order Apiales. Its scientific classification is listed below."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "uses",
+      "heading": "Uses and importance",
+      "paragraphs": [
+        "Cumin seed is used as a spice for its distinctive flavor and aroma. Cumin can be found in some cheeses, such as Leyden cheese, and in some traditional breads from France. Cumin can be an ingredient in chili powder (often Tex-Mex or Mexican-style) and is found in achiote blends, adobos, sofrito, garam masala, curry powder, and bahaarat, and is used to flavor numerous commercial food products. In North Indian/Pakistani cuisine, it is often combined with coriander seeds in a powdered mixture called dhana jeera.",
+        "Cumin can be used ground or as whole seeds. It imparts an earthy, warming and aromatic character to food, making it a staple in certain stews and soups, as well as spiced gravies such as curry and chili. It is also used as an ingredient in some pickles and pastries."
+      ],
+      "bullets": [
+        "Cuminaldehyde, cymene, and terpenoids are the major volatile components of cumin oil, which is used for a variety of flavors, perfumes, and essential oil.",
+        "Cumin oil may be used as an ingredient in some cosmetics.",
+        "Cumin seeds are 8% water, 18% protein, 22% fat, and 44% carbohydrates (table).",
+        "In a reference amount of 100 grams (3.5 oz), cumin seeds provide 375 calories of food energy and high amounts of the daily value for B vitamins, vitamin E, and several dietary minerals, especially iron, magnesium, and manganese (table)."
+      ],
+      "topicLink": {
+        "siteName": "Herbal & Uses",
+        "buttonLabel": "Full Uses & Ethnobotany article on Cumin",
+        "url": "https://uses.plantipedia.org/species/cumin",
+        "live": false,
+        "summary": "Cultural history, horticultural roles, documented traditional uses, and practical safety guidance for Cumin."
+      }
+    },
+    {
+      "id": "cultivation",
+      "heading": "Cultivation and care",
+      "paragraphs": [
+        "India is the world's largest producer of cumin, accounting for about 70%. The other major cumin-producing countries are Syria (13%), Turkey (5%), UAE (3%), and Iran. India produced 856,000 tons of cumin seed in the 2020–2021 fiscal year.",
+        "Cumin is grown from seed. The seeds need 2 to 5 °C (36 to 41 °F) for emergence, an optimum of 20–30 °C (68–86 °F) is suggested. Cumin is vulnerable to frost damage, especially at flowering and early seed formation stages. Methods to reduce frost damage are spraying with sulfuric acid (0.1%), irrigating the crop prior to frost incidence, setting up windbreaks, or creating an early-morning smoke cover. The seedlings of cumin are rather small and their vigor is low."
+      ],
+      "bullets": [
+        "Two sowing methods are used for cumin, broadcasting and line sowing.",
+        "For broadcast sowing, the field is divided into beds and the seeds are uniformly broadcast in this bed.",
+        "Afterwards, they are covered with soil using a rake.",
+        "For line sowing, shallow furrows are prepared with hooks at a distance of 20 to 25 cm (8 to 10 in).",
+        "The seeds are then placed in these furrows and covered with soil."
+      ],
+      "topicLink": {
+        "siteName": "Plantipedia Grow",
+        "buttonLabel": "Full Cultivation & Care guide for Cumin",
+        "url": "https://grow.plantipedia.org/species/cumin",
+        "live": false,
+        "summary": "Detailed watering cadence, soil recipes, fertilizer schedules, pruning calendars, and propagation methods for Cumin."
+      }
+    },
+    {
+      "id": "facts",
+      "heading": "Interesting facts",
+      "paragraphs": [],
+      "bullets": [
+        "The term comes via Middle English comyn, from Old English cymen (which is cognate with Old High German kumin) and Old French cummin, both from the Latin term cuminum.",
+        "This in turn comes from the Ancient Greek κύμινον (kúminon), a Semitic borrowing related to Hebrew כמון (kammōn) and Arabic كمون (kammūn).",
+        "They originate from the Akkadian 𒂵𒈬𒉡 (kamūnu), which in turn comes from the Sumerian 𒌑𒌁 (gamun)",
+        "The English word is traditionally pronounced (KUM-in), like coming with an ⟨n⟩ instead of ⟨ng⟩ /ŋ/.",
+        "American lexicographer Grant Barrett notes that this pronunciation now is rarely used in his country, replaced in the late 20th century by hyperforeignized (KYOO-min) and (KOO-min)."
+      ]
+    }
+  ],
+  "relatedSlugs": [
+    "shatavari",
+    "thyme",
+    "alfalfa"
+  ]
+}

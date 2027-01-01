@@ -1,0 +1,152 @@
+{
+  "schemaVersion": "2.0",
+  "slug": "yellow-iris",
+  "legacyId": 217,
+  "status": "published",
+  "inMyGarden": false,
+  "updatedAt": "2027-01-01",
+  "names": {
+    "common": "Yellow Iris",
+    "scientific": "Iris pseudacorus",
+    "synonyms": [
+      "yellow flag",
+      "water flag"
+    ]
+  },
+  "classification": {
+    "Kingdom": "Plantae",
+    "Clade": "Monocots",
+    "Order": "Asparagales",
+    "Family": "Iridaceae",
+    "Genus": "Iris",
+    "Species": "Iris pseudacorus"
+  },
+  "category": "Aquatic Plant",
+  "groups": [
+    "flowering-plants"
+  ],
+  "featured": false,
+  "summary": "Iris pseudacorus, the yellow flag, yellow iris, or water flag, is a species of flowering plant in the family Iridaceae. It is native to Europe, western Asia and northwest Africa.",
+  "theme": {
+    "accent": "#be123c",
+    "surface": "#fff1f3",
+    "ink": "#59081d"
+  },
+  "heroImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/20140504Iris_pseudacorus2.jpg/960px-20140504Iris_pseudacorus2.jpg",
+  "images": [
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Iris_pseudacorus_MHNT.BOT.2004.0.115a.JPG/960px-Iris_pseudacorus_MHNT.BOT.2004.0.115a.JPG",
+      "alt": "Yellow Iris (Iris pseudacorus) — Iris pseudacorus MHNT.BOT.2004.0.115a",
+      "caption": "Iris pseudacorus MHNT.BOT.2004.0.115a"
+    },
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/d/d0/Iris_pseudacorus_fruit.JPG",
+      "alt": "Yellow Iris (Iris pseudacorus) — Iris pseudacorus fruit",
+      "caption": "Iris pseudacorus fruit"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/Yellow_Iris%2C_N_Lagoon_Dr%2C_Vancouver%2C_BC%2C_CA_imported_from_iNaturalist_photo_509998191.jpg/960px-Yellow_Iris%2C_N_Lagoon_Dr%2C_Vancouver%2C_BC%2C_CA_imported_from_iNaturalist_photo_509998191.jpg",
+      "alt": "Yellow Iris (Iris pseudacorus) — Yellow Iris, N Lagoon Dr, Vancouver, BC, CA imported from i Naturalist phot…",
+      "caption": "Yellow Iris, N Lagoon Dr, Vancouver, BC, CA imported from i Naturalist phot…"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/Yellow_Iris_Iris_pseudacorus_Flower_1469px.jpg/960px-Yellow_Iris_Iris_pseudacorus_Flower_1469px.jpg",
+      "alt": "Yellow Iris (Iris pseudacorus) — Yellow Iris Iris pseudacorus Flower 1469px",
+      "caption": "Yellow Iris Iris pseudacorus Flower 1469px"
+    }
+  ],
+  "quickFacts": {
+    "Family": "Iridaceae",
+    "Plant type": "Aquatic flowering plant",
+    "Native range": "Europe, western Asia and northwest Africa",
+    "Genus": "Iris",
+    "Scientific name": "Iris pseudacorus",
+    "Known aliases": "yellow flag, water flag"
+  },
+  "sections": [
+    {
+      "id": "introduction",
+      "heading": "Introduction",
+      "paragraphs": [
+        "Iris pseudacorus, the yellow flag, yellow iris, or water flag, is a species of flowering plant in the family Iridaceae. It is native to Europe, western Asia and northwest Africa. Its specific epithet pseudacorus means \"false acorus\", referring to the similarity of its leaves to those of Acorus calamus (sweet flag), as they have a prominently veined mid-rib and sword-like shape. However, the two plants are not closely related."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "description",
+      "heading": "Botanical description",
+      "paragraphs": [
+        "This herbaceous flowering perennial plant grows to 100–150 cm (39–59 in), or a rare 2 m (6 ft 7 in) tall, with erect leaves up to 90 cm (35 in) long and 3 cm (1.2 in) broad. The flowers are bright yellow, 7–10 cm (2.8–3.9 in) across, with the typical iris form. The fruit is a dry capsule 4–7 cm (1.6–2.8 in) long, containing numerous pale brown seeds.",
+        "I. pseudacorus grows best in very wet conditions, and is common in wetlands, where it tolerates submersion, low pH, and anoxic soils. The plant spreads quickly, by both rhizome and water-dispersed seed. It fills a similar niche to that of Typha and often grows with it, though usually in shallower water. While it is primarily an aquatic or marginal plant, the rhizomes can survive prolonged dry conditions.",
+        "Large I. pseudacorus stands in western Scotland form a very important feeding and breeding habitat for the endangered corncrake.",
+        "I. pseudacorus is one of two iris species native to the United Kingdom, the other being Iris foetidissima (stinking iris)."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "classification",
+      "heading": "Scientific classification",
+      "paragraphs": [
+        "Yellow Iris (Iris pseudacorus) belongs to the family Iridaceae in the order Asparagales. Its scientific classification is listed below."
+      ],
+      "bullets": []
+    },
+    {
+      "id": "habitat",
+      "heading": "Habitat and distribution",
+      "paragraphs": [
+        "In some regions (including the US and South Africa) where it is not native, it has escaped from cultivation to establish itself as an invasive aquatic plant which can create dense, monotypic stands, outcompeting other plants in the ecosystem. Where it is invasive, it is tough to remove on a large scale. Even ploughing the rhizomes is often ineffective. It has been banned in some areas but is still widely sold in others for use in gardens.",
+        "Iris pseudacorus is reported as invasive in Connecticut, Delaware, Maryland, New Hampshire, New Jersey, North Carolina, Oregon, Tennessee, Virginia, Vermont, Washington, Wisconsin, and West Virginia."
+      ],
+      "bullets": [],
+      "topicLink": {
+        "siteName": "Plantipedia Atlas",
+        "buttonLabel": "Full Habitat & Distribution guide for Yellow Iris",
+        "url": "https://atlas.plantipedia.org/species/yellow-iris",
+        "live": false,
+        "summary": "Native range maps, climate suitability zones, soil ecology, and global distribution history for Yellow Iris."
+      }
+    },
+    {
+      "id": "uses",
+      "heading": "Uses and importance",
+      "paragraphs": [
+        "The plant was rated in second place for per day nectar production per flower in a UK plants survey conducted by the AgriLand project, which is supported by the UK Insect Pollinators Initiative. However, when number of flowers per floral unit, flower abundance, and phenology were taken into account, it dropped out of the top 10 for most nectar per unit cover per year, as did all plants that placed in the top ten, with the exception of common comfrey, Symphytum officinale.",
+        "This plant has been used as a form of water treatment since it can take up macronutrients (such as nitrogen and phosphorus) through its roots, and is featured in many AS Level Biology practicals as its ability to grow in low pH levels makes it a useful indicator."
+      ],
+      "bullets": [
+        "It can also withstand high salinity levels in the water."
+      ],
+      "topicLink": {
+        "siteName": "Herbal & Uses",
+        "buttonLabel": "Full Uses & Ethnobotany article on Yellow Iris",
+        "url": "https://uses.plantipedia.org/species/yellow-iris",
+        "live": false,
+        "summary": "Cultural history, horticultural roles, documented traditional uses, and practical safety guidance for Yellow Iris."
+      }
+    },
+    {
+      "id": "cultivation",
+      "heading": "Cultivation and care",
+      "paragraphs": [
+        "It is widely planted in temperate regions as an ornamental plant, with several cultivars selected for bog garden planting. The following cultivars have gained the Royal Horticultural Society's Award of Garden Merit:",
+        "'Variegata' (it has leaves that are edged with deep white stripes)"
+      ],
+      "bullets": [
+        "Other cultivars known include Alba (with pale cream flowers) and Golden Fleece (with dark yellow flowers)."
+      ],
+      "topicLink": {
+        "siteName": "Plantipedia Grow",
+        "buttonLabel": "Full Cultivation & Care guide for Yellow Iris",
+        "url": "https://grow.plantipedia.org/species/yellow-iris",
+        "live": false,
+        "summary": "Detailed watering cadence, soil recipes, fertilizer schedules, pruning calendars, and propagation methods for Yellow Iris."
+      }
+    }
+  ],
+  "relatedSlugs": [
+    "rangoon-creeper",
+    "african-violet",
+    "camellia"
+  ]
+}
