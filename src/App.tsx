@@ -124,11 +124,21 @@ function HomeView({
   }, [items, heroQuery]);
 
   const featuredItems = useMemo(() => {
-    const order = ['mango', 'hibiscus', 'lotus', 'marigold', 'ixora', 'rose'];
+    const order = [
+      'mango',
+      'hibiscus',
+      'lotus',
+      'marigold',
+      'ixora',
+      'rose',
+      'bougainvillea',
+      'crown-of-thorns',
+      'allamanda',
+    ];
     const ordered = order
       .map(slug => items.find(item => item.slug === slug))
       .filter((x): x is PlantIndexItem => Boolean(x));
-    return ordered.length > 0 ? ordered : items.filter(i => i.featured).slice(0, 6);
+    return ordered.length > 0 ? ordered : items.filter(i => i.featured).slice(0, 9);
   }, [items]);
 
   const popularItems = useMemo(() => {
@@ -167,13 +177,65 @@ function HomeView({
         </div>
 
         <div className="relative mx-auto flex max-w-[1160px] flex-col items-center px-6 py-24 text-center lg:py-32">
-          <p className="text-xs font-semibold uppercase tracking-[0.18em] text-[#a5ff9b]">
+          <p className="hero-kicker text-xs font-semibold uppercase tracking-[0.18em] text-[#a5ff9b]">
             Living Botanical Encyclopedia
           </p>
           <h1 className="mt-4 max-w-3xl font-serif text-[clamp(2.5rem,5.4vw,4.7rem)] font-medium leading-[1.04] tracking-tight text-[#f0fbf1]">
-            Every plant on Earth, one clear profile at a time
+            <span className="hero-word-mask">
+              <span className="hero-word" style={{ ['--hero-delay' as string]: '60ms' }}>
+                Every
+              </span>
+            </span>{' '}
+            <span className="hero-word-mask">
+              <span className="hero-word" style={{ ['--hero-delay' as string]: '120ms' }}>
+                plant
+              </span>
+            </span>{' '}
+            <span className="hero-word-mask">
+              <span className="hero-word" style={{ ['--hero-delay' as string]: '180ms' }}>
+                on
+              </span>
+            </span>{' '}
+            <span className="hero-word-mask">
+              <span className="hero-word" style={{ ['--hero-delay' as string]: '230ms' }}>
+                Earth,
+              </span>
+            </span>{' '}
+            <span className="hero-word-mask">
+              <span className="hero-word" style={{ ['--hero-delay' as string]: '300ms' }}>
+                one
+              </span>
+            </span>{' '}
+            <span className="hero-word-mask">
+              <span className="hero-word" style={{ ['--hero-delay' as string]: '350ms' }}>
+                clear
+              </span>
+            </span>{' '}
+            <span className="hero-word-mask">
+              <span className="hero-word" style={{ ['--hero-delay' as string]: '400ms' }}>
+                profile
+              </span>
+            </span>{' '}
+            <span className="hero-word-mask">
+              <span className="hero-word" style={{ ['--hero-delay' as string]: '450ms' }}>
+                at
+              </span>
+            </span>{' '}
+            <span className="hero-word-mask">
+              <span className="hero-word" style={{ ['--hero-delay' as string]: '490ms' }}>
+                a
+              </span>
+            </span>{' '}
+            <span className="hero-word-mask">
+              <span className="hero-word" style={{ ['--hero-delay' as string]: '530ms' }}>
+                time
+              </span>
+            </span>
           </h1>
-          <p className="mt-5 max-w-xl text-base leading-[1.7] text-[#d0e6d5]">
+          <p
+            className="hero-rise mt-5 max-w-xl text-base leading-[1.7] text-[#d0e6d5]"
+            style={{ ['--hero-delay' as string]: '360ms' }}
+          >
             Fast taxonomic facts and vivid botanical introductions here—then branch out to our
             sister websites for care routines, propagation, herbal research, and evolutionary
             origins.
@@ -183,7 +245,8 @@ function HomeView({
           <form
             ref={searchRef}
             onSubmit={handleHeroSearch}
-            className="relative z-30 mt-9 w-full max-w-xl text-left"
+            className="hero-rise relative z-30 mt-9 w-full max-w-xl text-left"
+            style={{ ['--hero-delay' as string]: '470ms' }}
           >
             <div className="flex items-center overflow-hidden rounded-2xl border border-rule bg-card p-1.5 shadow-lg transition-shadow focus-within:border-[#a5ff9b] focus-within:ring-2 focus-within:ring-[#a5ff9b]">
               <Search className="ml-3 h-4.5 w-4.5 shrink-0 text-ink-subtle" aria-hidden="true" />
@@ -246,7 +309,10 @@ function HomeView({
           </form>
 
           {/* Hero popular-term glass capsules with gloss, hover lift and focus ring */}
-          <div className="mt-6 flex flex-wrap items-center justify-center gap-2.5 text-xs text-[#cde4d2]">
+          <div
+            className="hero-rise relative z-10 mt-6 flex flex-wrap items-center justify-center gap-2.5 text-xs text-[#cde4d2]"
+            style={{ ['--hero-delay' as string]: '560ms' }}
+          >
             <span className="mr-0.5 font-medium">Popular:</span>
             {popularItems.map(item => (
               <Link key={item.slug} to={getPlantRoute(item)} className="hero-chip">
