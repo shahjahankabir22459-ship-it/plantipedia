@@ -135,5 +135,27 @@
     "marigold",
     "periwinkle",
     "sunflower"
+  ],
+  "images": [
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/New_shoots_of_tuberose.jpg/960px-New_shoots_of_tuberose.jpg",
+      "alt": "Tuberose (Agave amica) — New shoots of tuberose",
+      "caption": "New shoots of tuberose"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Tuberose_buds.jpg/960px-Tuberose_buds.jpg",
+      "alt": "Tuberose (Agave amica) — Tuberose buds",
+      "caption": "Tuberose buds"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Tuberose_bulbs.jpg/960px-Tuberose_bulbs.jpg",
+      "alt": "Tuberose (Agave amica) — Tuberose bulbs",
+      "caption": "Tuberose bulbs"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Tuberose_seeds.jpg/960px-Tuberose_seeds.jpg",
+      "alt": "Tuberose (Agave amica) — Tuberose seeds",
+      "caption": "Tuberose seeds"
+    }
   ]
 }

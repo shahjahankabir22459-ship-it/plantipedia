@@ -136,5 +136,27 @@
     "ixora",
     "rose",
     "hibiscus"
+  ],
+  "images": [
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Gardenia_jasminoides_fruit.jpg/960px-Gardenia_jasminoides_fruit.jpg",
+      "alt": "Gardenia (Gardenia jasminoides) — Gardenia jasminoides fruit",
+      "caption": "Gardenia jasminoides fruit"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Gardenia_jasminoides_in_Mount_Yagi_2008-06-13.jpg/960px-Gardenia_jasminoides_in_Mount_Yagi_2008-06-13.jpg",
+      "alt": "Gardenia (Gardenia jasminoides) — Gardenia jasminoides in Mount Yagi 2008-06-13",
+      "caption": "Gardenia jasminoides in Mount Yagi 2008-06-13"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/%E0%A6%A4%E0%A6%97%E0%A7%B0_%E0%A6%AB%E0%A7%81%E0%A6%B2_Gardenia_jasminoides.jpg/960px-%E0%A6%A4%E0%A6%97%E0%A7%B0_%E0%A6%AB%E0%A7%81%E0%A6%B2_Gardenia_jasminoides.jpg",
+      "alt": "Gardenia (Gardenia jasminoides) — তগৰ ফুল Gardenia jasminoides",
+      "caption": "তগৰ ফুল Gardenia jasminoides"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Gardenia_jasminoides_Blanco1.154.png/960px-Gardenia_jasminoides_Blanco1.154.png",
+      "alt": "Gardenia (Gardenia jasminoides) — Gardenia jasminoides Blanco1.154",
+      "caption": "Gardenia jasminoides Blanco1.154"
+    }
   ]
 }

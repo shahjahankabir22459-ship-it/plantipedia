@@ -136,5 +136,12 @@
     "lavender",
     "mint",
     "coriander"
+  ],
+  "images": [
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Chicken_satay_on_banana_leaf_in_Java.jpg/960px-Chicken_satay_on_banana_leaf_in_Java.jpg",
+      "alt": "Curry Leaf (Bergera koenigii) — Chicken satay on banana leaf in Java",
+      "caption": "Chicken satay on banana leaf in Java"
+    }
   ]
 }

@@ -135,5 +135,27 @@
     "marigold",
     "periwinkle",
     "sunflower"
+  ],
+  "images": [
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Narcissus_pseudonarcissus_MHNT.BOT.2009.13.31.jpg/960px-Narcissus_pseudonarcissus_MHNT.BOT.2009.13.31.jpg",
+      "alt": "Daffodil (Narcissus pseudonarcissus) — Narcissus pseudonarcissus MHNT.BOT.2009.13.31",
+      "caption": "Narcissus pseudonarcissus MHNT.BOT.2009.13.31"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Trompetnarcis-trumpet-narcissus_13-06-2025_%28d.j.b.%29.jpg/960px-Trompetnarcis-trumpet-narcissus_13-06-2025_%28d.j.b.%29.jpg",
+      "alt": "Daffodil (Narcissus pseudonarcissus) — Trompetnarcis-trumpet-narcissus 13-06-2025 (d.j.b.)",
+      "caption": "Trompetnarcis-trumpet-narcissus 13-06-2025 (d.j.b.)"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Trompetnarcis-trumpet-narcissus_16-03-2025_%28d.j.b.%29.jpg_02.jpg/960px-Trompetnarcis-trumpet-narcissus_16-03-2025_%28d.j.b.%29.jpg_02.jpg",
+      "alt": "Daffodil (Narcissus pseudonarcissus) — Trompetnarcis-trumpet-narcissus 16-03-2025 (d.j.b.).jpg",
+      "caption": "Trompetnarcis-trumpet-narcissus 16-03-2025 (d.j.b.).jpg"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/Hallerbos_%28DSC_2258%29.jpg/960px-Hallerbos_%28DSC_2258%29.jpg",
+      "alt": "Daffodil (Narcissus pseudonarcissus) — Hallerbos ()",
+      "caption": "Hallerbos ()"
+    }
   ]
 }

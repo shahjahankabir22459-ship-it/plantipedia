@@ -146,5 +146,27 @@
     "papaya",
     "banana",
     "watermelon"
+  ],
+  "images": [
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/A_pineapple_seller.jpg/960px-A_pineapple_seller.jpg",
+      "alt": "Pineapple (Ananas comosus) — A pineapple seller",
+      "caption": "A pineapple seller"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Ananas_bracteatus%2C_Dole_Pineapple_Plantation%2C_Oahu%2C_Hawaii%2C_USA2.jpg/960px-Ananas_bracteatus%2C_Dole_Pineapple_Plantation%2C_Oahu%2C_Hawaii%2C_USA2.jpg",
+      "alt": "Pineapple (Ananas comosus) — Ananas bracteatus, Dole Pineapple Plantation, Oahu, Hawaii, USA2",
+      "caption": "Ananas bracteatus, Dole Pineapple Plantation, Oahu, Hawaii, USA2"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Ananas_bracteatus_Striatus_0zz.jpg/960px-Ananas_bracteatus_Striatus_0zz.jpg",
+      "alt": "Pineapple (Ananas comosus) — Ananas bracteatus Striatus 0zz",
+      "caption": "Ananas bracteatus Striatus 0zz"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Ananas_comosus_Victoria_P1190459.jpg/960px-Ananas_comosus_Victoria_P1190459.jpg",
+      "alt": "Pineapple (Ananas comosus) — Ananas comosus Victoria P1190459",
+      "caption": "Ananas comosus Victoria P1190459"
+    }
   ]
 }

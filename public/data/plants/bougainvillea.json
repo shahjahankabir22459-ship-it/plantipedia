@@ -173,5 +173,27 @@
     "morning-glory",
     "passion-flower",
     "butterfly-pea"
+  ],
+  "images": [
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/BougainvilleaGlabraFlowers.jpg/960px-BougainvilleaGlabraFlowers.jpg",
+      "alt": "Bougainvillea (Bougainvillea glabra) — Bougainvillea Glabra Flowers",
+      "caption": "Bougainvillea Glabra Flowers"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/Bougainvillea_glabra_at_Kadavoor.jpg/960px-Bougainvillea_glabra_at_Kadavoor.jpg",
+      "alt": "Bougainvillea (Bougainvillea glabra) — Bougainvillea glabra at Kadavoor",
+      "caption": "Bougainvillea glabra at Kadavoor"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Bougainvillea_glabra_or_paperflower.jpg/960px-Bougainvillea_glabra_or_paperflower.jpg",
+      "alt": "Bougainvillea (Bougainvillea glabra) — Bougainvillea glabra or paperflower",
+      "caption": "Bougainvillea glabra or paperflower"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Paperflower_--_Bougainvillea_glabra.jpg/960px-Paperflower_--_Bougainvillea_glabra.jpg",
+      "alt": "Bougainvillea (Bougainvillea glabra) — Paperflower -- Bougainvillea glabra",
+      "caption": "Paperflower -- Bougainvillea glabra"
+    }
   ]
 }

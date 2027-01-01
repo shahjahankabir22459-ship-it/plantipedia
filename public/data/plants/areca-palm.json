@@ -133,5 +133,27 @@
   ],
   "relatedSlugs": [
     "coconut"
+  ],
+  "images": [
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Dypsis_lutescens%2C_AJT_Johnsingh.jpg/960px-Dypsis_lutescens%2C_AJT_Johnsingh.jpg",
+      "alt": "Areca Palm (Dypsis lutescens) — Dypsis lutescens, AJT Johnsingh",
+      "caption": "Dypsis lutescens, AJT Johnsingh"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Dypsis_lutescens_03.jpg/960px-Dypsis_lutescens_03.jpg",
+      "alt": "Areca Palm (Dypsis lutescens) — Dypsis lutescens",
+      "caption": "Dypsis lutescens"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/%E6%95%A3%E5%B0%BE%E8%91%B5Dypsis_lutescens_20210511145013_03.jpg/960px-%E6%95%A3%E5%B0%BE%E8%91%B5Dypsis_lutescens_20210511145013_03.jpg",
+      "alt": "Areca Palm (Dypsis lutescens) — 散尾葵Dypsis lutescens 20210511145013",
+      "caption": "散尾葵Dypsis lutescens 20210511145013"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Chrysalidocarpus_lutescens_1zz.jpg/960px-Chrysalidocarpus_lutescens_1zz.jpg",
+      "alt": "Areca Palm (Dypsis lutescens) — Chrysalidocarpus lutescens 1zz",
+      "caption": "Chrysalidocarpus lutescens 1zz"
+    }
   ]
 }

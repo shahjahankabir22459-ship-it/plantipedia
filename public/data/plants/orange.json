@@ -148,5 +148,27 @@
     "mango",
     "jackfruit",
     "guava"
+  ],
+  "images": [
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Apfelsinenbaum--Orange_tree.jpg/960px-Apfelsinenbaum--Orange_tree.jpg",
+      "alt": "Orange (Citrus × sinensis) — Apfelsinenbaum--Orange tree",
+      "caption": "Apfelsinenbaum--Orange tree"
+    },
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/b/b0/OrangeBloss_wb.jpg",
+      "alt": "Orange (Citrus × sinensis) — Orange Bloss wb",
+      "caption": "Orange Bloss wb"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Orange_flowers_-_Portakal_%C3%A7i%C3%A7ekleri_03.jpg/960px-Orange_flowers_-_Portakal_%C3%A7i%C3%A7ekleri_03.jpg",
+      "alt": "Orange (Citrus × sinensis) — Orange flowers - Portakal çiçekleri",
+      "caption": "Orange flowers - Portakal çiçekleri"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Oranges_-_whole-halved-segment.jpg/960px-Oranges_-_whole-halved-segment.jpg",
+      "alt": "Orange (Citrus × sinensis) — Oranges - whole-halved-segment",
+      "caption": "Oranges - whole-halved-segment"
+    }
   ]
 }

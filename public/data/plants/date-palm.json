@@ -148,5 +148,27 @@
     "mango",
     "hibiscus",
     "ixora"
+  ],
+  "images": [
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Dates005.jpg/960px-Dates005.jpg",
+      "alt": "Date Palm (Phoenix dactylifera) — Dates005",
+      "caption": "Dates005"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Date-seller.jpg/960px-Date-seller.jpg",
+      "alt": "Date Palm (Phoenix dactylifera) — Date-seller",
+      "caption": "Date-seller"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Date_forks_in_lizard_stand.jpg/960px-Date_forks_in_lizard_stand.jpg",
+      "alt": "Date Palm (Phoenix dactylifera) — Date forks in lizard stand",
+      "caption": "Date forks in lizard stand"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Mazafati_dates_-_whole%2C_halved_and_seed.jpg/960px-Mazafati_dates_-_whole%2C_halved_and_seed.jpg",
+      "alt": "Date Palm (Phoenix dactylifera) — Mazafati dates - whole, halved and seed",
+      "caption": "Mazafati dates - whole, halved and seed"
+    }
   ]
 }

@@ -178,5 +178,27 @@
     "marigold",
     "sunflower",
     "dahlia"
+  ],
+  "images": [
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/A_Catharanthus_Roseus_bush_in_Hyderabad%2C_Pakistan.jpg/960px-A_Catharanthus_Roseus_bush_in_Hyderabad%2C_Pakistan.jpg",
+      "alt": "Periwinkle (Catharanthus roseus) — A Catharanthus Roseus bush in Hyderabad, Pakistan",
+      "caption": "A Catharanthus Roseus bush in Hyderabad, Pakistan"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/A_white_colored%2C_Catharanthus_Roseus_flower.jpg/960px-A_white_colored%2C_Catharanthus_Roseus_flower.jpg",
+      "alt": "Periwinkle (Catharanthus roseus) — A white colored, Catharanthus Roseus flower",
+      "caption": "A white colored, Catharanthus Roseus flower"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Catharanthus_in_Rajshahi%2C_Bangladesh.jpg/960px-Catharanthus_in_Rajshahi%2C_Bangladesh.jpg",
+      "alt": "Periwinkle (Catharanthus roseus) — Catharanthus in Rajshahi, Bangladesh",
+      "caption": "Catharanthus in Rajshahi, Bangladesh"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Catharanthus_roseus-Red_flowers_of_Madagascar_Periwinkle_2.JPG/960px-Catharanthus_roseus-Red_flowers_of_Madagascar_Periwinkle_2.JPG",
+      "alt": "Periwinkle (Catharanthus roseus) — Catharanthus roseus-Red flowers of Madagascar Periwinkle",
+      "caption": "Catharanthus roseus-Red flowers of Madagascar Periwinkle"
+    }
   ]
 }

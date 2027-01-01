@@ -148,5 +148,27 @@
     "mango",
     "hibiscus",
     "ixora"
+  ],
+  "images": [
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Dragonfruit_Chiayi_market.jpg/960px-Dragonfruit_Chiayi_market.jpg",
+      "alt": "Dragon Fruit (Selenicereus undatus) — Dragonfruit Chiayi market",
+      "caption": "Dragonfruit Chiayi market"
+    },
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/0/07/Dragonfruit_plant.jpg",
+      "alt": "Dragon Fruit (Selenicereus undatus) — Dragonfruit plant",
+      "caption": "Dragonfruit plant"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/HPIM0069.JPG/960px-HPIM0069.JPG",
+      "alt": "Dragon Fruit (Selenicereus undatus) — HPIM0069",
+      "caption": "HPIM0069"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Hylocereus_undatus%2C_jard%C3%ADn_bot%C3%A1nico_de_Tallinn%2C_Estonia%2C_2012-08-13%2C_DD_01.JPG/960px-Hylocereus_undatus%2C_jard%C3%ADn_bot%C3%A1nico_de_Tallinn%2C_Estonia%2C_2012-08-13%2C_DD_01.JPG",
+      "alt": "Dragon Fruit (Selenicereus undatus) — Hylocereus undatus, jardín botánico de Tallinn, Estonia, 2012-08-13, DD",
+      "caption": "Hylocereus undatus, jardín botánico de Tallinn, Estonia, 2012-08-13, DD"
+    }
   ]
 }

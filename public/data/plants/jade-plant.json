@@ -135,5 +135,27 @@
     "kalanchoe",
     "portulaca",
     "echeveria"
+  ],
+  "images": [
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/a/a6/Crassula_ovata4_ies.jpg",
+      "alt": "Jade Plant (Crassula ovata) — Crassula ovata4 ies",
+      "caption": "Crassula ovata4 ies"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Crassula_portulacea_var_cristata.jpg/960px-Crassula_portulacea_var_cristata.jpg",
+      "alt": "Jade Plant (Crassula ovata) — Crassula portulacea var cristata",
+      "caption": "Crassula portulacea var cristata"
+    },
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/2/27/Crassula_bonsai.jpg",
+      "alt": "Jade Plant (Crassula ovata) — Crassula bonsai",
+      "caption": "Crassula bonsai"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Crassula_ovata_cv_Tricolor.jpg/960px-Crassula_ovata_cv_Tricolor.jpg",
+      "alt": "Jade Plant (Crassula ovata) — Crassula ovata cv Tricolor",
+      "caption": "Crassula ovata cv Tricolor"
+    }
   ]
 }

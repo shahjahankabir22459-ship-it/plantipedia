@@ -134,5 +134,27 @@
   ],
   "relatedSlugs": [
     "desert-rose"
+  ],
+  "images": [
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/EUPHORBIAMILII.jpg/960px-EUPHORBIAMILII.jpg",
+      "alt": "Crown of Thorns (Euphorbia milii) — EUPHORBIAMILII",
+      "caption": "EUPHORBIAMILII"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Euphorbia_milii_bd3.jpg/960px-Euphorbia_milii_bd3.jpg",
+      "alt": "Crown of Thorns (Euphorbia milii) — Euphorbia milii bd3",
+      "caption": "Euphorbia milii bd3"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/Euphorbia_milii_buds.jpg/960px-Euphorbia_milii_buds.jpg",
+      "alt": "Crown of Thorns (Euphorbia milii) — Euphorbia milii buds",
+      "caption": "Euphorbia milii buds"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Euphorbiamilli.jpg/960px-Euphorbiamilli.jpg",
+      "alt": "Crown of Thorns (Euphorbia milii) — Euphorbiamilli",
+      "caption": "Euphorbiamilli"
+    }
   ]
 }

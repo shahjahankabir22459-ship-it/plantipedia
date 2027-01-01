@@ -146,5 +146,27 @@
     "marigold",
     "periwinkle",
     "sunflower"
+  ],
+  "images": [
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Papaver_rhoeas_Lincolnshire_2026.jpg/960px-Papaver_rhoeas_Lincolnshire_2026.jpg",
+      "alt": "Poppy (Papaver rhoeas) — Papaver rhoeas Lincolnshire 2026",
+      "caption": "Papaver rhoeas Lincolnshire 2026"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Claude_Monet_-_L%27%C3%A9t%C3%A9_-_Champ_de_coquelicots.JPG/960px-Claude_Monet_-_L%27%C3%A9t%C3%A9_-_Champ_de_coquelicots.JPG",
+      "alt": "Poppy (Papaver rhoeas) — Claude Monet - L'été - Champ de coquelicots",
+      "caption": "Claude Monet - L'été - Champ de coquelicots"
+    },
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/9/96/200_lei._Romania%2C_2006_a.jpg",
+      "alt": "Poppy (Papaver rhoeas) — 200 lei. Romania, 2006 a",
+      "caption": "200 lei. Romania, 2006 a"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/A_bright_red_poppy_flower.jpg/960px-A_bright_red_poppy_flower.jpg",
+      "alt": "Poppy (Papaver rhoeas) — A bright red poppy flower",
+      "caption": "A bright red poppy flower"
+    }
   ]
 }

@@ -134,5 +134,27 @@
   ],
   "relatedSlugs": [
     "plumeria"
+  ],
+  "images": [
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/2017-09-01_15_21_27_A_Southern_Magnolia_blossom_along_Centreville_Road_%28Virginia_State_Route_657%29_between_Lees_Corner_Road_and_Franklin_Farm_Road_in_the_Franklin_Farm_section_of_Oak_Hill%2C_Fairfax_County%2C_Virginia.jpg/960px-thumbnail.jpg",
+      "alt": "Magnolia (Magnolia grandiflora) — 15 21 27 A Southern Magnolia blossom along Centreville Road (Virginia State…",
+      "caption": "15 21 27 A Southern Magnolia blossom along Centreville Road (Virginia State…"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Magnolia_Hedge_Dallas.jpg/960px-Magnolia_Hedge_Dallas.jpg",
+      "alt": "Magnolia (Magnolia grandiflora) — Magnolia Hedge Dallas",
+      "caption": "Magnolia Hedge Dallas"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Magnolia_flower_Duke_campus.jpg/960px-Magnolia_flower_Duke_campus.jpg",
+      "alt": "Magnolia (Magnolia grandiflora) — Magnolia flower Duke campus",
+      "caption": "Magnolia flower Duke campus"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Magnolia_grandiflora%2C_Montenegro.jpg/960px-Magnolia_grandiflora%2C_Montenegro.jpg",
+      "alt": "Magnolia (Magnolia grandiflora) — Magnolia grandiflora, Montenegro",
+      "caption": "Magnolia grandiflora, Montenegro"
+    }
   ]
 }

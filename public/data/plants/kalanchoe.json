@@ -135,5 +135,27 @@
     "portulaca",
     "jade-plant",
     "echeveria"
+  ],
+  "images": [
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Kalanchoe_blossfeldiana_%28Korallvir%C3%A1g%29_%289%29.jpg/960px-Kalanchoe_blossfeldiana_%28Korallvir%C3%A1g%29_%289%29.jpg",
+      "alt": "Kalanchoe (Kalanchoe blossfeldiana) — Kalanchoe blossfeldiana (Korallvirág)",
+      "caption": "Kalanchoe blossfeldiana (Korallvirág)"
+    },
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/a/a8/Kalanchoe_blossfeldiana_-_flower_view_01.jpg",
+      "alt": "Kalanchoe (Kalanchoe blossfeldiana) — Kalanchoe blossfeldiana - flower view",
+      "caption": "Kalanchoe blossfeldiana - flower view"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Kalanchoe_blossfeldiana_plant.jpg/960px-Kalanchoe_blossfeldiana_plant.jpg",
+      "alt": "Kalanchoe (Kalanchoe blossfeldiana) — Kalanchoe blossfeldiana plant",
+      "caption": "Kalanchoe blossfeldiana plant"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Kalanchoe_blossfeldiana_var._Calandiva_%282%29.jpg/960px-Kalanchoe_blossfeldiana_var._Calandiva_%282%29.jpg",
+      "alt": "Kalanchoe (Kalanchoe blossfeldiana) — Kalanchoe blossfeldiana var. Calandiva",
+      "caption": "Kalanchoe blossfeldiana var. Calandiva"
+    }
   ]
 }

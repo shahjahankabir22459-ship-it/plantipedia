@@ -136,5 +136,27 @@
     "mango",
     "jackfruit",
     "guava"
+  ],
+  "images": [
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Starr-120627-7637-Tamarindus_indica-seedpods-Hawea_Pl_Olinda-Maui_%2824817904879%29.jpg/960px-Starr-120627-7637-Tamarindus_indica-seedpods-Hawea_Pl_Olinda-Maui_%2824817904879%29.jpg",
+      "alt": "Tamarind (Tamarindus indica) — -Tamarindus indica-seedpods-Hawea Pl Olinda-Maui",
+      "caption": "-Tamarindus indica-seedpods-Hawea Pl Olinda-Maui"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/TAMARIND_FLOWER.jpg/960px-TAMARIND_FLOWER.jpg",
+      "alt": "Tamarind (Tamarindus indica) — TAMARIND FLOWER",
+      "caption": "TAMARIND FLOWER"
+    },
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/c/c0/Tamarind_ball.jpg",
+      "alt": "Tamarind (Tamarindus indica) — Tamarind ball",
+      "caption": "Tamarind ball"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Tamarind_clara.jpg/960px-Tamarind_clara.jpg",
+      "alt": "Tamarind (Tamarindus indica) — Tamarind clara",
+      "caption": "Tamarind clara"
+    }
   ]
 }

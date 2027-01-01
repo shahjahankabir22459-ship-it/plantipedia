@@ -134,5 +134,27 @@
   "relatedSlugs": [
     "indian-gooseberry",
     "drumstick-tree"
+  ],
+  "images": [
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/b/bf/Azadirachta-indica-2019-5-3_14-14-55-01.jpg",
+      "alt": "Neem (Azadirachta indica) — Azadirachta-indica-2019-5-3 14-14-55-01",
+      "caption": "Azadirachta-indica-2019-5-3 14-14-55-01"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Azadirachta_indica_July_2025.jpg/960px-Azadirachta_indica_July_2025.jpg",
+      "alt": "Neem (Azadirachta indica) — Azadirachta indica July 2025",
+      "caption": "Azadirachta indica July 2025"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Ineem_seeds_.jpg/960px-Ineem_seeds_.jpg",
+      "alt": "Neem (Azadirachta indica) — Ineem seeds",
+      "caption": "Ineem seeds"
+    },
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/2/20/Neem_%28Azadirachta_indica%29_in_Hyderabad_W_IMG_6976.jpg",
+      "alt": "Neem (Azadirachta indica) — Neem (Azadirachta indica) in Hyderabad W",
+      "caption": "Neem (Azadirachta indica) in Hyderabad W"
+    }
   ]
 }

@@ -147,5 +147,27 @@
     "mango",
     "guava",
     "litchi"
+  ],
+  "images": [
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Artocarpus_heterophyllus.jpg/960px-Artocarpus_heterophyllus.jpg",
+      "alt": "Jackfruit (Artocarpus heterophyllus) — Artocarpus heterophyllus",
+      "caption": "Artocarpus heterophyllus"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Baby_Jackfruit_masala.JPG/960px-Baby_Jackfruit_masala.JPG",
+      "alt": "Jackfruit (Artocarpus heterophyllus) — Baby Jackfruit masala",
+      "caption": "Baby Jackfruit masala"
+    },
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/5/5e/JackfruitArils%26Seeds.jpg",
+      "alt": "Jackfruit (Artocarpus heterophyllus) — Jackfruit Arils&Seeds",
+      "caption": "Jackfruit Arils&Seeds"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/JackfruitNYC.jpg/960px-JackfruitNYC.jpg",
+      "alt": "Jackfruit (Artocarpus heterophyllus) — Jackfruit NYC",
+      "caption": "Jackfruit NYC"
+    }
   ]
 }

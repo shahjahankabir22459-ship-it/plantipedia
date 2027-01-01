@@ -134,5 +134,27 @@
     "marigold",
     "periwinkle",
     "sunflower"
+  ],
+  "images": [
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/4/42/Freesia.jpg",
+      "alt": "Freesia (Freesia refracta) — Freesia",
+      "caption": "Freesia"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/FreesiaRefracta2.jpg/960px-FreesiaRefracta2.jpg",
+      "alt": "Freesia (Freesia refracta) — Freesia Refracta2",
+      "caption": "Freesia Refracta2"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Freesia_caryophyllacea_1DS-II_1-8705.jpg/960px-Freesia_caryophyllacea_1DS-II_1-8705.jpg",
+      "alt": "Freesia (Freesia refracta) — Freesia caryophyllacea 1DS-II 1-8705",
+      "caption": "Freesia caryophyllacea 1DS-II 1-8705"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Freesia_refracta_%28Jacq.%29_Klatt_%28AM_AK333551-2%29.jpg/960px-Freesia_refracta_%28Jacq.%29_Klatt_%28AM_AK333551-2%29.jpg",
+      "alt": "Freesia (Freesia refracta) — Freesia refracta (Jacq.) Klatt (AM AK333551-2)",
+      "caption": "Freesia refracta (Jacq.) Klatt (AM AK333551-2)"
+    }
   ]
 }

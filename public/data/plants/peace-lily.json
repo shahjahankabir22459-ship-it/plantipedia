@@ -135,5 +135,22 @@
     "snake-plant",
     "zz-plant",
     "money-plant"
+  ],
+  "images": [
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Lepelplant_16.JPG/960px-Lepelplant_16.JPG",
+      "alt": "Peace Lily (Spathiphyllum wallisii) — Lepelplant",
+      "caption": "Lepelplant"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Spathiphyllum_cochlearispathum_RTBG.jpg/960px-Spathiphyllum_cochlearispathum_RTBG.jpg",
+      "alt": "Peace Lily (Spathiphyllum wallisii) — Spathiphyllum cochlearispathum RTBG",
+      "caption": "Spathiphyllum cochlearispathum RTBG"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/Tab_1_%26_2_Vol_3_Annales_Musei_Botanici_Lugduno-Batavi.jpg/960px-Tab_1_%26_2_Vol_3_Annales_Musei_Botanici_Lugduno-Batavi.jpg",
+      "alt": "Peace Lily (Spathiphyllum wallisii) — Tab 1 & 2 Vol 3 Annales Musei Botanici Lugduno-Batavi",
+      "caption": "Tab 1 & 2 Vol 3 Annales Musei Botanici Lugduno-Batavi"
+    }
   ]
 }

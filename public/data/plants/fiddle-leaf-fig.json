@@ -135,5 +135,27 @@
     "peace-lily",
     "snake-plant",
     "zz-plant"
+  ],
+  "images": [
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Ficus_lyrata_-_fruit_%28Gardenology.org%29.jpg/960px-Ficus_lyrata_-_fruit_%28Gardenology.org%29.jpg",
+      "alt": "Fiddle-leaf Fig (Ficus lyrata) — Ficus lyrata - fruit (Gardenology.org)",
+      "caption": "Ficus lyrata - fruit (Gardenology.org)"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Ficus_lyrata_393081768.jpg/960px-Ficus_lyrata_393081768.jpg",
+      "alt": "Fiddle-leaf Fig (Ficus lyrata) — Ficus lyrata 393081768",
+      "caption": "Ficus lyrata 393081768"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Morus_alba_fruits_and_leaves.jpg/960px-Morus_alba_fruits_and_leaves.jpg",
+      "alt": "Fiddle-leaf Fig (Ficus lyrata) — Morus alba fruits and leaves",
+      "caption": "Morus alba fruits and leaves"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Ficus_lyrata_348073320.jpg/960px-Ficus_lyrata_348073320.jpg",
+      "alt": "Fiddle-leaf Fig (Ficus lyrata) — Ficus lyrata 348073320",
+      "caption": "Ficus lyrata 348073320"
+    }
   ]
 }

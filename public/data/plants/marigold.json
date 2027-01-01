@@ -144,5 +144,27 @@
     "periwinkle",
     "sunflower",
     "dahlia"
+  ],
+  "images": [
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Marigold.jpg/960px-Marigold.jpg",
+      "alt": "Marigold (Tagetes) — Marigold",
+      "caption": "Marigold"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Marigold_2.jpg/960px-Marigold_2.jpg",
+      "alt": "Marigold (Tagetes) — Marigold",
+      "caption": "Marigold"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Marigold_at_lingaraj_temple.jpg/960px-Marigold_at_lingaraj_temple.jpg",
+      "alt": "Marigold (Tagetes) — Marigold at lingaraj temple",
+      "caption": "Marigold at lingaraj temple"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Marigoldjf.JPG/960px-Marigoldjf.JPG",
+      "alt": "Marigold (Tagetes) — Marigoldjf",
+      "caption": "Marigoldjf"
+    }
   ]
 }

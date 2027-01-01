@@ -173,5 +173,27 @@
     "ixora",
     "rose",
     "jasmine"
+  ],
+  "images": [
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/3935_-_Chinesischer_Roseneibisch_%28Hibiscus_rosa-sinensis%29.JPG/960px-3935_-_Chinesischer_Roseneibisch_%28Hibiscus_rosa-sinensis%29.JPG",
+      "alt": "Hibiscus (Hibiscus rosa-sinensis) — 3935 - Chinesischer Roseneibisch (Hibiscus rosa-sinensis)",
+      "caption": "3935 - Chinesischer Roseneibisch (Hibiscus rosa-sinensis)"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Cayena_%28Hibiscus_rosa-sinensis%29%2C_jard%C3%ADn_del_molino%2C_Sierra_de_San_Felipe%2C_Set%C3%BAbal%2C_Portugal%2C_2012-05-11%2C_DD_02.JPG/960px-Cayena_%28Hibiscus_rosa-sinensis%29%2C_jard%C3%ADn_del_molino%2C_Sierra_de_San_Felipe%2C_Set%C3%BAbal%2C_Portugal%2C_2012-05-11%2C_DD_02.JPG",
+      "alt": "Hibiscus (Hibiscus rosa-sinensis) — Cayena (Hibiscus rosa-sinensis), jardín del molino, Sierra de San Felipe, S…",
+      "caption": "Cayena (Hibiscus rosa-sinensis), jardín del molino, Sierra de San Felipe, S…"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Hibiscus_A.JPG/960px-Hibiscus_A.JPG",
+      "alt": "Hibiscus (Hibiscus rosa-sinensis) — Hibiscus",
+      "caption": "Hibiscus"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Hibiscus_At_Kerala.jpg/960px-Hibiscus_At_Kerala.jpg",
+      "alt": "Hibiscus (Hibiscus rosa-sinensis) — Hibiscus At Kerala",
+      "caption": "Hibiscus At Kerala"
+    }
   ]
 }

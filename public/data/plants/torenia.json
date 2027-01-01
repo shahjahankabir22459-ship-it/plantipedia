@@ -135,5 +135,27 @@
     "marigold",
     "periwinkle",
     "sunflower"
+  ],
+  "images": [
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Torenia_fournieri_Linden_DSC_4551.jpg/960px-Torenia_fournieri_Linden_DSC_4551.jpg",
+      "alt": "Torenia (Torenia fournieri) — Torenia fournieri Linden",
+      "caption": "Torenia fournieri Linden"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Torenia_fournieri_in_Shaoxing_02_2012-07.JPG/960px-Torenia_fournieri_in_Shaoxing_02_2012-07.JPG",
+      "alt": "Torenia (Torenia fournieri) — Torenia fournieri in Shaoxing 02 2012-07",
+      "caption": "Torenia fournieri in Shaoxing 02 2012-07"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Torenia_fournieri-bunga-Raflinoer32.jpg/960px-Torenia_fournieri-bunga-Raflinoer32.jpg",
+      "alt": "Torenia (Torenia fournieri) — Torenia fournieri-bunga-Raflinoer32",
+      "caption": "Torenia fournieri-bunga-Raflinoer32"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Kakkappoo_from_kerala.jpg/960px-Kakkappoo_from_kerala.jpg",
+      "alt": "Torenia (Torenia fournieri) — Kakkappoo from kerala",
+      "caption": "Kakkappoo from kerala"
+    }
   ]
 }

@@ -171,5 +171,27 @@
     "rose",
     "hibiscus",
     "jasmine"
+  ],
+  "images": [
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/IXORA_IN_PARTIAL_BLOOM.JPG/960px-IXORA_IN_PARTIAL_BLOOM.JPG",
+      "alt": "Ixora (Ixora coccinea) — IXORA IN PARTIAL BLOOM",
+      "caption": "IXORA IN PARTIAL BLOOM"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/IxoraCoccineaMiami.JPG/960px-IxoraCoccineaMiami.JPG",
+      "alt": "Ixora (Ixora coccinea) — Ixora Coccinea Miami",
+      "caption": "Ixora Coccinea Miami"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Ixora_coccinea-_jungle_geranium.JPG/960px-Ixora_coccinea-_jungle_geranium.JPG",
+      "alt": "Ixora (Ixora coccinea) — Ixora coccinea- jungle geranium",
+      "caption": "Ixora coccinea- jungle geranium"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Ixora_coccinea.jpg/960px-Ixora_coccinea.jpg",
+      "alt": "Ixora (Ixora coccinea) — Ixora coccinea",
+      "caption": "Ixora coccinea"
+    }
   ]
 }

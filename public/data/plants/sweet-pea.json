@@ -136,5 +136,27 @@
     "bougainvillea",
     "morning-glory",
     "passion-flower"
+  ],
+  "images": [
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Sweet_Pea-1.jpg/960px-Sweet_Pea-1.jpg",
+      "alt": "Sweet Pea (Lathyrus odoratus) — Sweet Pea-1",
+      "caption": "Sweet Pea-1"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Sweet_Pea-3.jpg/960px-Sweet_Pea-3.jpg",
+      "alt": "Sweet Pea (Lathyrus odoratus) — Sweet Pea-3",
+      "caption": "Sweet Pea-3"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Sweet_Pea-5.jpg/960px-Sweet_Pea-5.jpg",
+      "alt": "Sweet Pea (Lathyrus odoratus) — Sweet Pea-5",
+      "caption": "Sweet Pea-5"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Sweet_Pea-6.jpg/960px-Sweet_Pea-6.jpg",
+      "alt": "Sweet Pea (Lathyrus odoratus) — Sweet Pea-6",
+      "caption": "Sweet Pea-6"
+    }
   ]
 }

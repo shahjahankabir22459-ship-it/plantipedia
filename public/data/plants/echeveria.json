@@ -135,5 +135,27 @@
     "kalanchoe",
     "portulaca",
     "jade-plant"
+  ],
+  "images": [
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/8/85/Echeveria_elegans_-_1.jpg",
+      "alt": "Echeveria (Echeveria elegans) — Echeveria elegans -",
+      "caption": "Echeveria elegans -"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Flowering_Echeveria_Elegans.jpg/960px-Flowering_Echeveria_Elegans.jpg",
+      "alt": "Echeveria (Echeveria elegans) — Flowering Echeveria Elegans",
+      "caption": "Flowering Echeveria Elegans"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/%28MHNT%29_Echeveria_secunda.jpg/960px-%28MHNT%29_Echeveria_secunda.jpg",
+      "alt": "Echeveria (Echeveria elegans) — (MHNT) Echeveria secunda",
+      "caption": "(MHNT) Echeveria secunda"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Echeveria_A7CR_02866-90_zsp.jpg/960px-Echeveria_A7CR_02866-90_zsp.jpg",
+      "alt": "Echeveria (Echeveria elegans) — Echeveria A7CR 02866-90 zsp",
+      "caption": "Echeveria A7CR 02866-90 zsp"
+    }
   ]
 }

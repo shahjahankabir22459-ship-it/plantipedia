@@ -147,5 +147,27 @@
     "papaya",
     "banana",
     "pineapple"
+  ],
+  "images": [
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Citrullus_lanatus.jpg/960px-Citrullus_lanatus.jpg",
+      "alt": "Watermelon (Citrullus lanatus) — Citrullus lanatus",
+      "caption": "Citrullus lanatus"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Male_and_female_watermelon_1458.JPG/960px-Male_and_female_watermelon_1458.JPG",
+      "alt": "Watermelon (Citrullus lanatus) — Male and female watermelon 1458",
+      "caption": "Male and female watermelon 1458"
+    },
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/8/86/WatermelonBaller.JPG",
+      "alt": "Watermelon (Citrullus lanatus) — Watermelon Baller",
+      "caption": "Watermelon Baller"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Watermelon_cross_BNC.jpg/960px-Watermelon_cross_BNC.jpg",
+      "alt": "Watermelon (Citrullus lanatus) — Watermelon cross BNC",
+      "caption": "Watermelon cross BNC"
+    }
   ]
 }

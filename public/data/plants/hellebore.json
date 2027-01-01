@@ -135,5 +135,27 @@
     "marigold",
     "periwinkle",
     "sunflower"
+  ],
+  "images": [
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Black_Hellebore_root_001.jpg/960px-Black_Hellebore_root_001.jpg",
+      "alt": "Hellebore (Helleborus niger) — Black Hellebore root 001",
+      "caption": "Black Hellebore root 001"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Helleborus_%28three_stages%29.jpg/960px-Helleborus_%28three_stages%29.jpg",
+      "alt": "Hellebore (Helleborus niger) — Helleborus (three stages)",
+      "caption": "Helleborus (three stages)"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Helleborus_niger_volunteer_seedling_02.JPG/960px-Helleborus_niger_volunteer_seedling_02.JPG",
+      "alt": "Hellebore (Helleborus niger) — Helleborus niger volunteer seedling",
+      "caption": "Helleborus niger volunteer seedling"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/Christmas_Rose_%282023-12-28%29.JPG/960px-Christmas_Rose_%282023-12-28%29.JPG",
+      "alt": "Hellebore (Helleborus niger) — Christmas Rose (2023-12-28)",
+      "caption": "Christmas Rose (2023-12-28)"
+    }
   ]
 }

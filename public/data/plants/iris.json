@@ -135,5 +135,27 @@
     "marigold",
     "periwinkle",
     "sunflower"
+  ],
+  "images": [
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Clonal_colony_of_Iris_germanica.jpg/960px-Clonal_colony_of_Iris_germanica.jpg",
+      "alt": "Iris (Iris germanica) — Clonal colony of Iris germanica",
+      "caption": "Clonal colony of Iris germanica"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Deutsche_Schwertlilie_%28Iris_%C3%97_germanica%29_im_Garten.jpg/960px-Deutsche_Schwertlilie_%28Iris_%C3%97_germanica%29_im_Garten.jpg",
+      "alt": "Iris (Iris germanica) — Deutsche Schwertlilie (Iris × germanica) im Garten",
+      "caption": "Deutsche Schwertlilie (Iris × germanica) im Garten"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Iris_Fabian.jpg/960px-Iris_Fabian.jpg",
+      "alt": "Iris (Iris germanica) — Iris Fabian",
+      "caption": "Iris Fabian"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/VanGogh-Irises_3.jpg/960px-VanGogh-Irises_3.jpg",
+      "alt": "Iris (Iris germanica) — Van Gogh-Irises",
+      "caption": "Van Gogh-Irises"
+    }
   ]
 }

@@ -135,5 +135,27 @@
     "peace-lily",
     "snake-plant",
     "zz-plant"
+  ],
+  "images": [
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Costela-de-ad%C3%A3o%2C_Monstera_deliciosa%2C_em_Bag%C3%A9-RS%2C_Brasil_-_55401301647.jpg/960px-Costela-de-ad%C3%A3o%2C_Monstera_deliciosa%2C_em_Bag%C3%A9-RS%2C_Brasil_-_55401301647.jpg",
+      "alt": "Monstera (Monstera deliciosa) — Costela-de-adão, Monstera deliciosa, em Bagé-RS, Brasil - 55401301647",
+      "caption": "Costela-de-adão, Monstera deliciosa, em Bagé-RS, Brasil - 55401301647"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/Monstera_deliciosa_fruit.JPG/960px-Monstera_deliciosa_fruit.JPG",
+      "alt": "Monstera (Monstera deliciosa) — Monstera deliciosa fruit",
+      "caption": "Monstera deliciosa fruit"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Dried_Monstera_Deliciosa_Leaf.jpg/960px-Dried_Monstera_Deliciosa_Leaf.jpg",
+      "alt": "Monstera (Monstera deliciosa) — Dried Monstera Deliciosa Leaf",
+      "caption": "Dried Monstera Deliciosa Leaf"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Monstera_Deliciosa_at_Cox%E2%80%99s_Bazar.jpg/960px-Monstera_Deliciosa_at_Cox%E2%80%99s_Bazar.jpg",
+      "alt": "Monstera (Monstera deliciosa) — Monstera Deliciosa at Cox’s Bazar",
+      "caption": "Monstera Deliciosa at Cox’s Bazar"
+    }
   ]
 }

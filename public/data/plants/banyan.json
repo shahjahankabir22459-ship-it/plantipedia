@@ -133,5 +133,27 @@
   ],
   "relatedSlugs": [
     "peepal"
+  ],
+  "images": [
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Banyan_fruit_Ficusbenghalensis_IGZoopark_Visakhapatnam.JPG/960px-Banyan_fruit_Ficusbenghalensis_IGZoopark_Visakhapatnam.JPG",
+      "alt": "Banyan (Ficus benghalensis) — Banyan fruit Ficusbenghalensis IGZoopark Visakhapatnam",
+      "caption": "Banyan fruit Ficusbenghalensis IGZoopark Visakhapatnam"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Banyantree.jpg/960px-Banyantree.jpg",
+      "alt": "Banyan (Ficus benghalensis) — Banyantree",
+      "caption": "Banyantree"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Fruits_of_Indian_banyan_Suhrawardi_Udyan_Dhaka_.jpg/960px-Fruits_of_Indian_banyan_Suhrawardi_Udyan_Dhaka_.jpg",
+      "alt": "Banyan (Ficus benghalensis) — Fruits of Indian banyan Suhrawardi Udyan Dhaka",
+      "caption": "Fruits of Indian banyan Suhrawardi Udyan Dhaka"
+    },
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/2/2a/Sarkaradevi_Temple_Ficus_Tree.jpg",
+      "alt": "Banyan (Ficus benghalensis) — Sarkaradevi Temple Ficus Tree",
+      "caption": "Sarkaradevi Temple Ficus Tree"
+    }
   ]
 }

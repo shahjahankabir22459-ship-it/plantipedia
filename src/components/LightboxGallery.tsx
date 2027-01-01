@@ -9,16 +9,25 @@ interface LightboxGalleryProps {
 
 export function LightboxGallery({ images, plantName }: LightboxGalleryProps) {
   const [activeIndex, setActiveIndex] = useState<number | null>(null);
+  const [failedUrls, setFailedUrls] = useState<Record<string, boolean>>({});
   const lastThumbRef = useRef<HTMLButtonElement | null>(null);
   const dialogRef = useRef<HTMLDivElement>(null);
 
-  // Only render when the plant has more than one image
   const resolved = images
     .map(img => ({
       ...img,
       url: resolvePublicAssetUrl(img.src),
     }))
-    .filter((img): img is PlantGalleryImage & { url: string } => Boolean(img.url));
+    .filter(
+      (img): img is PlantGalleryImage & { url: string } =>
+        Boolean(img.url) && !failedUrls[img.url!],
+    )
+    .slice(0, 5);
+
+  useEffect(() => {
+    setFailedUrls({});
+    setActiveIndex(null);
+  }, [plantName]);
 
   useEffect(() => {
     if (activeIndex === null) return;
@@ -64,40 +73,76 @@ export function LightboxGallery({ images, plantName }: LightboxGalleryProps) {
     };
   }, [activeIndex, resolved.length]);
 
+  // Only render gallery when more than one image is available
   if (resolved.length <= 1) return null;
 
-  const active = activeIndex !== null ? resolved[activeIndex] : null;
+  const safeIndex = activeIndex !== null ? Math.min(activeIndex, resolved.length - 1) : null;
+  const active = safeIndex !== null ? resolved[safeIndex] : null;
+
+  const gridCols =
+    resolved.length === 2
+      ? 'grid-cols-2'
+      : resolved.length === 4
+        ? 'grid-cols-2 sm:grid-cols-4'
+        : 'grid-cols-2 sm:grid-cols-3';
 
   return (
     <>
-      <div className="mt-8" aria-label={`${plantName} image gallery`}>
-        <p className="mb-3 text-[11px] font-semibold uppercase tracking-[0.14em] text-ink-subtle">
-          Gallery · {resolved.length} photos
-        </p>
-        <div className="grid grid-cols-3 gap-3 sm:grid-cols-4">
+      <section aria-label={`${plantName} photo gallery`} className="mt-8">
+        <div className="mb-3.5 flex items-center justify-between gap-2">
+          <p className="text-[11px] font-semibold uppercase tracking-[0.14em] text-leaf">
+            Photo Gallery
+          </p>
+          <span className="font-mono text-xs tabular-nums text-ink-subtle">
+            {resolved.length} photos
+          </span>
+        </div>
+
+        <div className={`grid gap-3.5 ${gridCols}`}>
           {resolved.map((img, idx) => (
-            <button
+            <figure
               key={`${img.url}-${idx}`}
-              type="button"
-              onClick={e => {
-                lastThumbRef.current = e.currentTarget;
-                setActiveIndex(idx);
-              }}
-              aria-label={`Open photo ${idx + 1} of ${resolved.length}: ${img.alt || plantName}`}
-              className="group overflow-hidden rounded-xl border border-rule bg-card focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-leaf"
+              className={`group overflow-hidden rounded-xl border border-rule bg-card shadow-xs ${
+                resolved.length === 5 && idx === 0 ? 'col-span-2 sm:col-span-2 sm:row-span-2' : ''
+              }`}
             >
-              <img
-                src={img.url}
-                alt={img.alt || `${plantName} photo ${idx + 1}`}
-                loading="lazy"
-                className="aspect-[4/3] w-full object-cover transition-transform duration-300 group-hover:scale-105"
-              />
-            </button>
+              <button
+                type="button"
+                onClick={e => {
+                  lastThumbRef.current = e.currentTarget;
+                  setActiveIndex(idx);
+                }}
+                aria-label={`Open photo ${idx + 1} of ${resolved.length}: ${img.caption || img.alt || plantName}`}
+                className="block h-full w-full text-left focus-visible:outline-2 focus-visible:outline-offset-[-2px] focus-visible:outline-leaf"
+              >
+                <div
+                  className={`relative overflow-hidden bg-surface ${
+                    resolved.length === 5 && idx === 0
+                      ? 'aspect-[16/10] sm:h-full sm:min-h-[220px] sm:aspect-auto'
+                      : 'aspect-[4/3]'
+                  }`}
+                >
+                  <img
+                    src={img.url}
+                    alt={img.alt || `${plantName} photo ${idx + 1}`}
+                    loading="lazy"
+                    referrerPolicy="no-referrer"
+                    onError={() => setFailedUrls(prev => ({ ...prev, [img.url]: true }))}
+                    className="h-full w-full object-cover transition-transform duration-300 group-hover:scale-105"
+                  />
+                </div>
+                {img.caption && resolved.length !== 5 && (
+                  <figcaption className="line-clamp-1 px-3 py-2 text-[11.5px] font-medium text-ink-muted">
+                    {img.caption}
+                  </figcaption>
+                )}
+              </button>
+            </figure>
           ))}
         </div>
-      </div>
+      </section>
 
-      {active && activeIndex !== null && (
+      {active && safeIndex !== null && (
         <div
           ref={dialogRef}
           role="dialog"
@@ -113,9 +158,9 @@ export function LightboxGallery({ images, plantName }: LightboxGalleryProps) {
             className="relative flex w-full max-w-4xl flex-col items-center"
             onClick={e => e.stopPropagation()}
           >
-            <div className="mb-3 flex w-full items-center justify-between text-xs font-semibold text-white/85">
+            <div className="mb-3 flex w-full items-center justify-between text-xs font-semibold text-white/90">
               <span className="tabular-nums">
-                {activeIndex + 1} / {resolved.length}
+                {safeIndex + 1} / {resolved.length}
               </span>
               <button
                 type="button"
@@ -130,17 +175,18 @@ export function LightboxGallery({ images, plantName }: LightboxGalleryProps) {
               </button>
             </div>
 
-            <div className="relative w-full overflow-hidden rounded-2xl border border-white/15 bg-black/40">
+            <div className="relative w-full overflow-hidden rounded-2xl border border-white/15 bg-black/45">
               <img
                 src={active.url}
-                alt={active.alt || `${plantName} photo ${activeIndex + 1}`}
+                alt={active.alt || `${plantName} photo ${safeIndex + 1}`}
+                referrerPolicy="no-referrer"
                 className="max-h-[70vh] w-full object-contain"
               />
               <button
                 type="button"
                 aria-label="Previous photo"
                 onClick={() =>
-                  setActiveIndex((activeIndex - 1 + resolved.length) % resolved.length)
+                  setActiveIndex((safeIndex - 1 + resolved.length) % resolved.length)
                 }
                 className="hero-icon-btn absolute left-3 top-1/2 -translate-y-1/2"
               >
@@ -149,7 +195,7 @@ export function LightboxGallery({ images, plantName }: LightboxGalleryProps) {
               <button
                 type="button"
                 aria-label="Next photo"
-                onClick={() => setActiveIndex((activeIndex + 1) % resolved.length)}
+                onClick={() => setActiveIndex((safeIndex + 1) % resolved.length)}
                 className="hero-icon-btn absolute right-3 top-1/2 -translate-y-1/2"
               >
                 <ChevronRight className="h-4 w-4" aria-hidden="true" />
@@ -157,7 +203,7 @@ export function LightboxGallery({ images, plantName }: LightboxGalleryProps) {
             </div>
 
             {active.caption && (
-              <p className="mt-3 max-w-2xl text-center text-sm text-white/80">{active.caption}</p>
+              <p className="mt-3 max-w-2xl text-center text-sm text-white/85">{active.caption}</p>
             )}
 
             <div className="mt-4 flex flex-wrap justify-center gap-2">
@@ -166,15 +212,20 @@ export function LightboxGallery({ images, plantName }: LightboxGalleryProps) {
                   key={`lb-${thumb.url}-${idx}`}
                   type="button"
                   aria-label={`View photo ${idx + 1}`}
-                  aria-current={idx === activeIndex ? 'true' : undefined}
+                  aria-current={idx === safeIndex ? 'true' : undefined}
                   onClick={() => setActiveIndex(idx)}
                   className={`h-14 w-16 overflow-hidden rounded-lg border-2 transition-all ${
-                    idx === activeIndex
+                    idx === safeIndex
                       ? 'border-[#a5ff9b] opacity-100'
                       : 'border-white/20 opacity-60 hover:opacity-95'
                   }`}
                 >
-                  <img src={thumb.url} alt="" className="h-full w-full object-cover" />
+                  <img
+                    src={thumb.url}
+                    alt=""
+                    referrerPolicy="no-referrer"
+                    className="h-full w-full object-cover"
+                  />
                 </button>
               ))}
             </div>

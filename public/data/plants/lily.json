@@ -151,5 +151,27 @@
     "marigold",
     "periwinkle",
     "sunflower"
+  ],
+  "images": [
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Lilium_candidum_1.jpg/960px-Lilium_candidum_1.jpg",
+      "alt": "Lily (Lilium candidum) — Lilium candidum",
+      "caption": "Lilium candidum"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Lilium_candidum_MHNT.BOT.2011.18.27.jpg/960px-Lilium_candidum_MHNT.BOT.2011.18.27.jpg",
+      "alt": "Lily (Lilium candidum) — Lilium candidum MHNT.BOT.2011.18.27",
+      "caption": "Lilium candidum MHNT.BOT.2011.18.27"
+    },
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/6/62/Northern_Italian_School_-_The_Madonna_and_Child_with_Saint_Nicholas_of_Tolentino_and_Saint_Anthony_of_Padua_-_NG3094_-_National_Gallery.jpg",
+      "alt": "Lily (Lilium candidum) — Northern Italian School - The Madonna and Child with Saint Nicholas of Tole…",
+      "caption": "Northern Italian School - The Madonna and Child with Saint Nicholas of Tole…"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Shoshan-Zachi-Evenor-6975.jpg/960px-Shoshan-Zachi-Evenor-6975.jpg",
+      "alt": "Lily (Lilium candidum) — Shoshan-Zachi-Evenor-6975",
+      "caption": "Shoshan-Zachi-Evenor-6975"
+    }
   ]
 }

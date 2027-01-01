@@ -135,5 +135,27 @@
     "marigold",
     "periwinkle",
     "sunflower"
+  ],
+  "images": [
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/AsterNovi-belgii-flower-1mb.jpg/960px-AsterNovi-belgii-flower-1mb.jpg",
+      "alt": "Aster (Symphyotrichum novi-belgii) — Aster Novi-belgii-flower-1mb",
+      "caption": "Aster Novi-belgii-flower-1mb"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/New_York_Aster_%28Symphyotrichum_novi-belgii%29_-_Gros_Morne_National_Park%2C_Newfoundland_2019-08-17_%2802%29.jpg/960px-New_York_Aster_%28Symphyotrichum_novi-belgii%29_-_Gros_Morne_National_Park%2C_Newfoundland_2019-08-17_%2802%29.jpg",
+      "alt": "Aster (Symphyotrichum novi-belgii) — New York Aster (Symphyotrichum novi-belgii) - Gros Morne National Park, New…",
+      "caption": "New York Aster (Symphyotrichum novi-belgii) - Gros Morne National Park, New…"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Symphyotrichum_novi-belgii_98305653.jpg/960px-Symphyotrichum_novi-belgii_98305653.jpg",
+      "alt": "Aster (Symphyotrichum novi-belgii) — Symphyotrichum novi-belgii",
+      "caption": "Symphyotrichum novi-belgii"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/New_York_Aster_%28Symphyotrichum_novi-belgii%29_-_Gros_Morne_National_Park%2C_Newfoundland_2019-08-17_%2801%29.jpg/960px-New_York_Aster_%28Symphyotrichum_novi-belgii%29_-_Gros_Morne_National_Park%2C_Newfoundland_2019-08-17_%2801%29.jpg",
+      "alt": "Aster (Symphyotrichum novi-belgii) — New York Aster (Symphyotrichum novi-belgii) - Gros Morne National Park, New…",
+      "caption": "New York Aster (Symphyotrichum novi-belgii) - Gros Morne National Park, New…"
+    }
   ]
 }

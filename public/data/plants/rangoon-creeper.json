@@ -136,5 +136,27 @@
     "bougainvillea",
     "morning-glory",
     "passion-flower"
+  ],
+  "images": [
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Buds_and_flowers_of_Combretum_indicum_%28Rangoon_creepe%29.jpg/960px-Buds_and_flowers_of_Combretum_indicum_%28Rangoon_creepe%29.jpg",
+      "alt": "Rangoon Creeper (Combretum indicum) — Buds and flowers of Combretum indicum (Rangoon creepe)",
+      "caption": "Buds and flowers of Combretum indicum (Rangoon creepe)"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Flowers_of_Combretum_indicum_in_West_Bengal%2C_India.jpg/960px-Flowers_of_Combretum_indicum_in_West_Bengal%2C_India.jpg",
+      "alt": "Rangoon Creeper (Combretum indicum) — Flowers of Combretum indicum in West Bengal, India",
+      "caption": "Flowers of Combretum indicum in West Bengal, India"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/%E4%BD%BF%E5%90%9B%E5%AD%90Combretum_indicum_20210523080843_01.jpg/960px-%E4%BD%BF%E5%90%9B%E5%AD%90Combretum_indicum_20210523080843_01.jpg",
+      "alt": "Rangoon Creeper (Combretum indicum) — 使君子Combretum indicum 20210523080843",
+      "caption": "使君子Combretum indicum 20210523080843"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/%E4%BD%BF%E5%90%9B%E5%AD%90Combretum_indicum_20210523080843_32.jpg/960px-%E4%BD%BF%E5%90%9B%E5%AD%90Combretum_indicum_20210523080843_32.jpg",
+      "alt": "Rangoon Creeper (Combretum indicum) — 使君子Combretum indicum 20210523080843",
+      "caption": "使君子Combretum indicum 20210523080843"
+    }
   ]
 }

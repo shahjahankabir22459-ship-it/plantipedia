@@ -149,5 +149,17 @@
   ],
   "relatedSlugs": [
     "lotus"
+  ],
+  "images": [
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/8/84/Detail_of_Nymphaea_%C3%97_daubenyana_W.T.Baxter_ex_Daubeny_flower.jpg",
+      "alt": "Water Lily (Nymphaea nouchali) — Detail of Nymphaea × daubenyana W.T.Baxter ex Daubeny flower",
+      "caption": "Detail of Nymphaea × daubenyana W.T.Baxter ex Daubeny flower"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/South_Vietnam%27s_Water_Lily.JPG/960px-South_Vietnam%27s_Water_Lily.JPG",
+      "alt": "Water Lily (Nymphaea nouchali) — South Vietnam's Water Lily",
+      "caption": "South Vietnam's Water Lily"
+    }
   ]
 }

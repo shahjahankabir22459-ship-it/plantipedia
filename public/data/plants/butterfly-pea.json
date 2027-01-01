@@ -137,5 +137,27 @@
     "bougainvillea",
     "morning-glory",
     "passion-flower"
+  ],
+  "images": [
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Butterfly_Pea_Double_Flower_%28_Clitoria_Ternatea_%29.JPG/960px-Butterfly_Pea_Double_Flower_%28_Clitoria_Ternatea_%29.JPG",
+      "alt": "Butterfly Pea (Clitoria ternatea) — Butterfly Pea Double Flower ( Clitoria Ternatea )",
+      "caption": "Butterfly Pea Double Flower ( Clitoria Ternatea )"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Butterfly_pea_flower_Vietnam.jpg/960px-Butterfly_pea_flower_Vietnam.jpg",
+      "alt": "Butterfly Pea (Clitoria ternatea) — Butterfly pea flower Vietnam",
+      "caption": "Butterfly pea flower Vietnam"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Clitoria_ternatea_beans.jpg/960px-Clitoria_ternatea_beans.jpg",
+      "alt": "Butterfly Pea (Clitoria ternatea) — Clitoria ternatea beans",
+      "caption": "Clitoria ternatea beans"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Flower_of_Asian_pigeonwings_%28Clitoria_ternatea%29_in_West_Bengal%2C_India.jpg/960px-Flower_of_Asian_pigeonwings_%28Clitoria_ternatea%29_in_West_Bengal%2C_India.jpg",
+      "alt": "Butterfly Pea (Clitoria ternatea) — Flower of Asian pigeonwings (Clitoria ternatea) in West Bengal, India",
+      "caption": "Flower of Asian pigeonwings (Clitoria ternatea) in West Bengal, India"
+    }
   ]
 }

@@ -130,13 +130,13 @@ function escapeXml(str) {
 }
 
 function main() {
-  // Prefer existing public/data/species/ as source on migration; fall back to public/data/plants/ if species/ is ever removed
-  const sourceFiles = fs.existsSync(SPECIES_DIR)
-    ? walkJsonFiles(SPECIES_DIR)
-    : walkJsonFiles(PLANTS_DIR);
+  // Prefer public/data/plants/ as the single source of truth; fall back to public/data/species/ if plants/ is empty
+  const existingPlants = walkJsonFiles(PLANTS_DIR);
+  const sourceFiles = existingPlants.length > 0 ? existingPlants : walkJsonFiles(SPECIES_DIR);
+  const migratingFromSpecies = existingPlants.length === 0;
 
   if (sourceFiles.length === 0) {
-    throw new Error('No species JSON source files found in public/data/species/ or public/data/plants/.');
+    throw new Error('No species JSON source files found in public/data/plants/ or public/data/species/.');
   }
 
   fs.mkdirSync(PLANTS_DIR, { recursive: true });
@@ -153,11 +153,10 @@ function main() {
     rawBySlug.set(slug, raw);
   }
 
-  // Write public/data/plants/{slug}.json verbatim (no content modifications)
-  for (const [slug, raw] of rawBySlug.entries()) {
-    const dest = path.join(PLANTS_DIR, `${slug}.json`);
-    if (fs.existsSync(SPECIES_DIR)) {
-      fs.writeFileSync(dest, raw, 'utf8');
+  // Only copy files when migrating initially from public/data/species/
+  if (migratingFromSpecies) {
+    for (const [slug, raw] of rawBySlug.entries()) {
+      fs.writeFileSync(path.join(PLANTS_DIR, `${slug}.json`), raw, 'utf8');
     }
   }
 
@@ -229,7 +228,7 @@ function main() {
   const urls = [
     `${SITE_ORIGIN}/`,
     `${SITE_ORIGIN}/explore`,
-    ...categories.map(c => `${SITE_ORIGIN}/explore?group=${encodeURIComponent(c.slug)}`),
+    ...categories.map(c => `${SITE_ORIGIN}/explore?category=${encodeURIComponent(c.slug)}`),
     ...index.map(p => `${SITE_ORIGIN}/${encodeURIComponent(p.categorySlug)}/${encodeURIComponent(p.slug)}`),
   ];
 

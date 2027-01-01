@@ -136,5 +136,27 @@
     "kalanchoe",
     "jade-plant",
     "echeveria"
+  ],
+  "images": [
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Portulaca.jpg/960px-Portulaca.jpg",
+      "alt": "Portulaca (Portulaca grandiflora) — Portulaca",
+      "caption": "Portulaca"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Portulaca_grandiflora_26032014.jpg/960px-Portulaca_grandiflora_26032014.jpg",
+      "alt": "Portulaca (Portulaca grandiflora) — Portulaca grandiflora",
+      "caption": "Portulaca grandiflora"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Portulaca_grandiflora_at_Kadavoor.jpg/960px-Portulaca_grandiflora_at_Kadavoor.jpg",
+      "alt": "Portulaca (Portulaca grandiflora) — Portulaca grandiflora at Kadavoor",
+      "caption": "Portulaca grandiflora at Kadavoor"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Portulaca_in_Kadavoor.jpg/960px-Portulaca_in_Kadavoor.jpg",
+      "alt": "Portulaca (Portulaca grandiflora) — Portulaca in Kadavoor",
+      "caption": "Portulaca in Kadavoor"
+    }
   ]
 }

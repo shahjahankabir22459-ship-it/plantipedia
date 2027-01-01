@@ -135,5 +135,27 @@
     "peace-lily",
     "snake-plant",
     "zz-plant"
+  ],
+  "images": [
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Ficus_elastica.jpg/960px-Ficus_elastica.jpg",
+      "alt": "Rubber Plant (Ficus elastica) — Ficus elastica",
+      "caption": "Ficus elastica"
+    },
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/e/e5/Ficus_elastica_figs.jpg",
+      "alt": "Rubber Plant (Ficus elastica) — Ficus elastica figs",
+      "caption": "Ficus elastica figs"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Ficus10.jpg/960px-Ficus10.jpg",
+      "alt": "Rubber Plant (Ficus elastica) — Ficus10",
+      "caption": "Ficus10"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Ficus_elastica.Ghana.jpg/960px-Ficus_elastica.Ghana.jpg",
+      "alt": "Rubber Plant (Ficus elastica) — Ficus elastica.Ghana",
+      "caption": "Ficus elastica.Ghana"
+    }
   ]
 }

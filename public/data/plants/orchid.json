@@ -150,5 +150,27 @@
     "marigold",
     "periwinkle",
     "sunflower"
+  ],
+  "images": [
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Phalaenopsis_amabilis_Orchi_198.jpg/960px-Phalaenopsis_amabilis_Orchi_198.jpg",
+      "alt": "Orchid (Phalaenopsis amabilis) — Phalaenopsis amabilis Orchi 198",
+      "caption": "Phalaenopsis amabilis Orchi 198"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Plant_Orchid_Cymbidium_aloifolium_P1110661_05_-_cropped.jpg/960px-Plant_Orchid_Cymbidium_aloifolium_P1110661_05_-_cropped.jpg",
+      "alt": "Orchid (Phalaenopsis amabilis) — Plant Orchid Cymbidium aloifolium P1110661 05 - cropped",
+      "caption": "Plant Orchid Cymbidium aloifolium P1110661 05 - cropped"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Little_orchid_D1306_keiki_before_cutting.jpg/960px-Little_orchid_D1306_keiki_before_cutting.jpg",
+      "alt": "Orchid (Phalaenopsis amabilis) — Little orchid D1306 keiki before cutting",
+      "caption": "Little orchid D1306 keiki before cutting"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Orchid_Bee_Sleeping_on_Leaf.jpg/960px-Orchid_Bee_Sleeping_on_Leaf.jpg",
+      "alt": "Orchid (Phalaenopsis amabilis) — Orchid Bee Sleeping on Leaf",
+      "caption": "Orchid Bee Sleeping on Leaf"
+    }
   ]
 }

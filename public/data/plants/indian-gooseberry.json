@@ -134,5 +134,27 @@
   "relatedSlugs": [
     "neem",
     "drumstick-tree"
+  ],
+  "images": [
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/1/11/Indian_gooseberry_%28Phyllanthus_emblica_syn_Emblica_officinalis%29_at_Jayanti%2C_Duars%2C_West_Bengal_W_Picture_045.jpg",
+      "alt": "Indian Gooseberry (Phyllanthus emblica) — Indian gooseberry (Phyllanthus emblica syn Emblica officinalis) at Jayanti,…",
+      "caption": "Indian gooseberry (Phyllanthus emblica syn Emblica officinalis) at Jayanti,…"
+    },
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/b/bb/Indian_gooseberry_%28Phyllanthus_emblica_syn_Emblica_officinalis%29_new_leaves_at_Jayanti%2C_Duars%2C_West_Bengal_W_Picture_039.jpg",
+      "alt": "Indian Gooseberry (Phyllanthus emblica) — Indian gooseberry (Phyllanthus emblica syn Emblica officinalis) new leaves…",
+      "caption": "Indian gooseberry (Phyllanthus emblica syn Emblica officinalis) new leaves…"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Indian_gooseberry_bark.jpg/960px-Indian_gooseberry_bark.jpg",
+      "alt": "Indian Gooseberry (Phyllanthus emblica) — Indian gooseberry bark",
+      "caption": "Indian gooseberry bark"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Indian_Gooseberry.jpg/960px-Indian_Gooseberry.jpg",
+      "alt": "Indian Gooseberry (Phyllanthus emblica) — Indian Gooseberry",
+      "caption": "Indian Gooseberry"
+    }
   ]
 }

@@ -135,5 +135,27 @@
     "marigold",
     "periwinkle",
     "sunflower"
+  ],
+  "images": [
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Gladiolus_dalenii_bud_Ooty_Jul25_A7CR_06162-81_zsp.jpg/960px-Gladiolus_dalenii_bud_Ooty_Jul25_A7CR_06162-81_zsp.jpg",
+      "alt": "Gladiolus (Gladiolus dalenii) — Gladiolus dalenii bud Ooty Jul25 A7CR 06162-81 zsp",
+      "caption": "Gladiolus dalenii bud Ooty Jul25 A7CR 06162-81 zsp"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Gladiolus_dalenii_flower_Ooty_Jul25_A7CR_06187-224_zsp.jpg/960px-Gladiolus_dalenii_flower_Ooty_Jul25_A7CR_06187-224_zsp.jpg",
+      "alt": "Gladiolus (Gladiolus dalenii) — Gladiolus dalenii flower Ooty Jul25 A7CR 06187-224 zsp",
+      "caption": "Gladiolus dalenii flower Ooty Jul25 A7CR 06187-224 zsp"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Gladiolus_dalenii_in_dune_landscape_%2814861628721%29.jpg/960px-Gladiolus_dalenii_in_dune_landscape_%2814861628721%29.jpg",
+      "alt": "Gladiolus (Gladiolus dalenii) — Gladiolus dalenii in dune landscape",
+      "caption": "Gladiolus dalenii in dune landscape"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Gladiolus_dalenii_Plant_Ooty_Jul25_A7CR_06318.jpg/960px-Gladiolus_dalenii_Plant_Ooty_Jul25_A7CR_06318.jpg",
+      "alt": "Gladiolus (Gladiolus dalenii) — Gladiolus dalenii Plant Ooty Jul25 A7CR 06318",
+      "caption": "Gladiolus dalenii Plant Ooty Jul25 A7CR 06318"
+    }
   ]
 }

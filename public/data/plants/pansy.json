@@ -146,5 +146,27 @@
     "marigold",
     "periwinkle",
     "sunflower"
+  ],
+  "images": [
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/CentreOrticoleDeRungis_-_Viola_3_by_Line1.JPG/960px-CentreOrticoleDeRungis_-_Viola_3_by_Line1.JPG",
+      "alt": "Pansy (Viola × wittrockiana) — Centre Orticole De Rungis - Viola 3 by Line1",
+      "caption": "Centre Orticole De Rungis - Viola 3 by Line1"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Pansy-5.jpg/960px-Pansy-5.jpg",
+      "alt": "Pansy (Viola × wittrockiana) — Pansy-5",
+      "caption": "Pansy-5"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Pansy-6.jpg/960px-Pansy-6.jpg",
+      "alt": "Pansy (Viola × wittrockiana) — Pansy-6",
+      "caption": "Pansy-6"
+    },
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/7/7d/Pansy_Flower.jpg",
+      "alt": "Pansy (Viola × wittrockiana) — Pansy Flower",
+      "caption": "Pansy Flower"
+    }
   ]
 }

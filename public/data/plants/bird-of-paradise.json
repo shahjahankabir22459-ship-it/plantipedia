@@ -135,5 +135,27 @@
     "marigold",
     "periwinkle",
     "sunflower"
+  ],
+  "images": [
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Bird_of_paradise_--_Strelitzia.jpg/960px-Bird_of_paradise_--_Strelitzia.jpg",
+      "alt": "Bird of Paradise (Strelitzia reginae) — Bird of paradise -- Strelitzia",
+      "caption": "Bird of paradise -- Strelitzia"
+    },
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/f/f6/StrelitziaReginaePlant.jpg",
+      "alt": "Bird of Paradise (Strelitzia reginae) — Strelitzia Reginae Plant",
+      "caption": "Strelitzia Reginae Plant"
+    },
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/1/19/Strelitzia_reginae0.jpg",
+      "alt": "Bird of Paradise (Strelitzia reginae) — Strelitzia reginae0",
+      "caption": "Strelitzia reginae0"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Strelitzia_reginae_-_Mandela%27s_gold.jpg/960px-Strelitzia_reginae_-_Mandela%27s_gold.jpg",
+      "alt": "Bird of Paradise (Strelitzia reginae) — Strelitzia reginae - Mandela's gold",
+      "caption": "Strelitzia reginae - Mandela's gold"
+    }
   ]
 }

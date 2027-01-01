@@ -170,5 +170,27 @@
     "marigold",
     "periwinkle",
     "sunflower"
+  ],
+  "images": [
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Borboletas_em_Mini-D%C3%A1lias.JPG/960px-Borboletas_em_Mini-D%C3%A1lias.JPG",
+      "alt": "Dahlia (Dahlia pinnata) — Borboletas em Mini-Dálias",
+      "caption": "Borboletas em Mini-Dálias"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Dahlia_x_hybrida.jpg/960px-Dahlia_x_hybrida.jpg",
+      "alt": "Dahlia (Dahlia pinnata) — Dahlia x hybrida",
+      "caption": "Dahlia x hybrida"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Close_up_of_a_Dahlia_x_cultorum_Thorsrud_%26_Reisaeter.jpg/960px-Close_up_of_a_Dahlia_x_cultorum_Thorsrud_%26_Reisaeter.jpg",
+      "alt": "Dahlia (Dahlia pinnata) — Close up of a Dahlia x cultorum Thorsrud & Reisaeter",
+      "caption": "Close up of a Dahlia x cultorum Thorsrud & Reisaeter"
+    },
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/c/ca/Collarette_Dahlia_-_%22Apple_Blossom%22_cultivar.jpg",
+      "alt": "Dahlia (Dahlia pinnata) — Collarette Dahlia - \"Apple Blossom\" cultivar",
+      "caption": "Collarette Dahlia - \"Apple Blossom\" cultivar"
+    }
   ]
 }

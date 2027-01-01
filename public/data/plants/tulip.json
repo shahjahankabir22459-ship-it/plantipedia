@@ -149,5 +149,27 @@
     "marigold",
     "periwinkle",
     "sunflower"
+  ],
+  "images": [
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Tulipe_des_jardins_%28Tulipa_gesneriana%29_ouverte_vers_midijpg.jpg/960px-Tulipe_des_jardins_%28Tulipa_gesneriana%29_ouverte_vers_midijpg.jpg",
+      "alt": "Tulip (Tulipa gesneriana) — Tulipe des jardins (Tulipa gesneriana) ouverte vers midijpg",
+      "caption": "Tulipe des jardins (Tulipa gesneriana) ouverte vers midijpg"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Tulipe_des_jardins_-_Tulipa_gesneriana.jpg/960px-Tulipe_des_jardins_-_Tulipa_gesneriana.jpg",
+      "alt": "Tulip (Tulipa gesneriana) — Tulipe des jardins - Tulipa gesneriana",
+      "caption": "Tulipe des jardins - Tulipa gesneriana"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/A_tulipa_inside.jpg/960px-A_tulipa_inside.jpg",
+      "alt": "Tulip (Tulipa gesneriana) — A tulipa inside",
+      "caption": "A tulipa inside"
+    },
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/e/e8/Holland_tulips.jpg",
+      "alt": "Tulip (Tulipa gesneriana) — Holland tulips",
+      "caption": "Holland tulips"
+    }
   ]
 }

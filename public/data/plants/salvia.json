@@ -135,5 +135,27 @@
     "marigold",
     "periwinkle",
     "sunflower"
+  ],
+  "images": [
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Salvia_vanhouttei_001.JPG/960px-Salvia_vanhouttei_001.JPG",
+      "alt": "Salvia (Salvia splendens) — Salvia vanhouttei 001",
+      "caption": "Salvia vanhouttei 001"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Alegria-de-jardim%2C_s%C3%A1lvia_%28Salvia_splendens%29_01.jpg/960px-Alegria-de-jardim%2C_s%C3%A1lvia_%28Salvia_splendens%29_01.jpg",
+      "alt": "Salvia (Salvia splendens) — Alegria-de-jardim, sálvia (Salvia splendens)",
+      "caption": "Alegria-de-jardim, sálvia (Salvia splendens)"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Alegria-de-jardim%2C_s%C3%A1lvia_%28Salvia_splendens%29_02.jpg/960px-Alegria-de-jardim%2C_s%C3%A1lvia_%28Salvia_splendens%29_02.jpg",
+      "alt": "Salvia (Salvia splendens) — Alegria-de-jardim, sálvia (Salvia splendens)",
+      "caption": "Alegria-de-jardim, sálvia (Salvia splendens)"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/%E5%8F%B0%E4%B8%AD%E8%8A%B1%E6%AF%AF%E7%AF%80_20201219205051_04.jpg/960px-%E5%8F%B0%E4%B8%AD%E8%8A%B1%E6%AF%AF%E7%AF%80_20201219205051_04.jpg",
+      "alt": "Salvia (Salvia splendens) — 台中花毯節 20201219205051",
+      "caption": "台中花毯節 20201219205051"
+    }
   ]
 }

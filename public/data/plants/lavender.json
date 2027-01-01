@@ -160,5 +160,27 @@
     "curry-leaf",
     "mint",
     "coriander"
+  ],
+  "images": [
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Lavandula_angustifolia_lavender_Lavendel_02.jpg/960px-Lavandula_angustifolia_lavender_Lavendel_02.jpg",
+      "alt": "Lavender (Lavandula angustifolia) — Lavandula angustifolia lavender Lavendel",
+      "caption": "Lavandula angustifolia lavender Lavendel"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Lavandula_angustifolia_lavender_Lavendel_03.jpg/960px-Lavandula_angustifolia_lavender_Lavendel_03.jpg",
+      "alt": "Lavender (Lavandula angustifolia) — Lavandula angustifolia lavender Lavendel",
+      "caption": "Lavandula angustifolia lavender Lavendel"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Lavandula_angustifolia_lavender_Lavendel_04.jpg/960px-Lavandula_angustifolia_lavender_Lavendel_04.jpg",
+      "alt": "Lavender (Lavandula angustifolia) — Lavandula angustifolia lavender Lavendel",
+      "caption": "Lavandula angustifolia lavender Lavendel"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Lavandula_angustifolia_lavender_Lavendel_05.jpg/960px-Lavandula_angustifolia_lavender_Lavendel_05.jpg",
+      "alt": "Lavender (Lavandula angustifolia) — Lavandula angustifolia lavender Lavendel",
+      "caption": "Lavandula angustifolia lavender Lavendel"
+    }
   ]
 }

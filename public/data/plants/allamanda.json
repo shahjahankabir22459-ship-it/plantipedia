@@ -136,5 +136,27 @@
     "bougainvillea",
     "morning-glory",
     "passion-flower"
+  ],
+  "images": [
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Allamanda_cathartica_MHNT.jpg/960px-Allamanda_cathartica_MHNT.jpg",
+      "alt": "Allamanda (Allamanda cathartica) — Allamanda cathartica MHNT",
+      "caption": "Allamanda cathartica MHNT"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Allamanda_cathartica_pic001.jpg/960px-Allamanda_cathartica_pic001.jpg",
+      "alt": "Allamanda (Allamanda cathartica) — Allamanda cathartica pic001",
+      "caption": "Allamanda cathartica pic001"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Alstonia_venenata.jpg/960px-Alstonia_venenata.jpg",
+      "alt": "Allamanda (Allamanda cathartica) — Alstonia venenata",
+      "caption": "Alstonia venenata"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Golden_trumpet.jpg/960px-Golden_trumpet.jpg",
+      "alt": "Allamanda (Allamanda cathartica) — Golden trumpet",
+      "caption": "Golden trumpet"
+    }
   ]
 }

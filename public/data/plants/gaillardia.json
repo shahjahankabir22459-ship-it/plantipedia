@@ -135,5 +135,27 @@
     "marigold",
     "periwinkle",
     "sunflower"
+  ],
+  "images": [
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Firewheel_or_Indian_Blanket_--_Gaillardia_pulchella.jpg/960px-Firewheel_or_Indian_Blanket_--_Gaillardia_pulchella.jpg",
+      "alt": "Gaillardia (Gaillardia pulchella) — Firewheel or Indian Blanket -- Gaillardia pulchella",
+      "caption": "Firewheel or Indian Blanket -- Gaillardia pulchella"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Gaillardia_in_Aspen_%2891285%29_%28cropped%29.jpg/960px-Gaillardia_in_Aspen_%2891285%29_%28cropped%29.jpg",
+      "alt": "Gaillardia (Gaillardia pulchella) — Gaillardia in Aspen (cropped)",
+      "caption": "Gaillardia in Aspen (cropped)"
+    },
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/8/8c/Gaillardia_pulchella_%27Torch_Yellow%27.jpg",
+      "alt": "Gaillardia (Gaillardia pulchella) — Gaillardia pulchella 'Torch Yellow'",
+      "caption": "Gaillardia pulchella 'Torch Yellow'"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Gaillardia_pulchella_3.JPG/960px-Gaillardia_pulchella_3.JPG",
+      "alt": "Gaillardia (Gaillardia pulchella) — Gaillardia pulchella",
+      "caption": "Gaillardia pulchella"
+    }
   ]
 }

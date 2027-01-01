@@ -135,5 +135,27 @@
     "marigold",
     "periwinkle",
     "sunflower"
+  ],
+  "images": [
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Aanthurium.JPG/960px-Aanthurium.JPG",
+      "alt": "Anthurium (Anthurium andraeanum) — Aanthurium",
+      "caption": "Aanthurium"
+    },
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/c/cb/Anthurium_andraeanum_%285%29_1200.jpg",
+      "alt": "Anthurium (Anthurium andraeanum) — Anthurium andraeanum 1200",
+      "caption": "Anthurium andraeanum 1200"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Anthurium_andraeanum_2024.jpg/960px-Anthurium_andraeanum_2024.jpg",
+      "alt": "Anthurium (Anthurium andraeanum) — Anthurium andraeanum 2024",
+      "caption": "Anthurium andraeanum 2024"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Anthurium_at_lalbagh_7096.JPG/960px-Anthurium_at_lalbagh_7096.JPG",
+      "alt": "Anthurium (Anthurium andraeanum) — Anthurium at lalbagh 7096",
+      "caption": "Anthurium at lalbagh 7096"
+    }
   ]
 }

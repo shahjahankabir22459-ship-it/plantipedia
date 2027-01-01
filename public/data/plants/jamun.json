@@ -137,5 +137,27 @@
     "mango",
     "jackfruit",
     "guava"
+  ],
+  "images": [
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Flower_of_Jamblang_%28Syzygium_cumini%29_01.JPG/960px-Flower_of_Jamblang_%28Syzygium_cumini%29_01.JPG",
+      "alt": "Jamun (Syzygium cumini) — Flower of Jamblang (Syzygium cumini)",
+      "caption": "Flower of Jamblang (Syzygium cumini)"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Jamun_ripe_fruits_sprinkled_with_crystal_salt_JEG9149.jpg/960px-Jamun_ripe_fruits_sprinkled_with_crystal_salt_JEG9149.jpg",
+      "alt": "Jamun (Syzygium cumini) — Jamun ripe fruits sprinkled with crystal salt JEG9149",
+      "caption": "Jamun ripe fruits sprinkled with crystal salt JEG9149"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Java_plum_%28Syzygium_cumini%29_seeds.jpg/960px-Java_plum_%28Syzygium_cumini%29_seeds.jpg",
+      "alt": "Jamun (Syzygium cumini) — Java plum (Syzygium cumini) seeds",
+      "caption": "Java plum (Syzygium cumini) seeds"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Ripe_jamun_fruits.jpg/960px-Ripe_jamun_fruits.jpg",
+      "alt": "Jamun (Syzygium cumini) — Ripe jamun fruits",
+      "caption": "Ripe jamun fruits"
+    }
   ]
 }

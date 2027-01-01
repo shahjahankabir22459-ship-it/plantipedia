@@ -176,5 +176,27 @@
     "marigold",
     "periwinkle",
     "dahlia"
+  ],
+  "images": [
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Asteraceae_Helianthus_annuus._1.jpg/960px-Asteraceae_Helianthus_annuus._1.jpg",
+      "alt": "Sunflower (Helianthus annuus) — Asteraceae Helianthus annuus.",
+      "caption": "Asteraceae Helianthus annuus."
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Helianthus_annuus_%28cultivar%29_02.jpg/960px-Helianthus_annuus_%28cultivar%29_02.jpg",
+      "alt": "Sunflower (Helianthus annuus) — Helianthus annuus (cultivar)",
+      "caption": "Helianthus annuus (cultivar)"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Helianthus_annuus_pollen_1.jpg/960px-Helianthus_annuus_pollen_1.jpg",
+      "alt": "Sunflower (Helianthus annuus) — Helianthus annuus pollen",
+      "caption": "Helianthus annuus pollen"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Helianthus_annuus_prado_red.jpg/960px-Helianthus_annuus_prado_red.jpg",
+      "alt": "Sunflower (Helianthus annuus) — Helianthus annuus prado red",
+      "caption": "Helianthus annuus prado red"
+    }
   ]
 }

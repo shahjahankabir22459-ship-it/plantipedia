@@ -136,5 +136,27 @@
     "peace-lily",
     "snake-plant",
     "zz-plant"
+  ],
+  "images": [
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Money_Plant_%28Epipremnum_aureum_%27N%27_Joy%27%29_%28cropped%29.jpg/960px-Money_Plant_%28Epipremnum_aureum_%27N%27_Joy%27%29_%28cropped%29.jpg",
+      "alt": "Money Plant (Epipremnum aureum) — Money Plant (Epipremnum aureum 'N' Joy') (cropped)",
+      "caption": "Money Plant (Epipremnum aureum 'N' Joy') (cropped)"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Money_Plant_%28Epipremnum_aureum_%27N%27_Joy%27%29_1.jpg/960px-Money_Plant_%28Epipremnum_aureum_%27N%27_Joy%27%29_1.jpg",
+      "alt": "Money Plant (Epipremnum aureum) — Money Plant (Epipremnum aureum 'N' Joy')",
+      "caption": "Money Plant (Epipremnum aureum 'N' Joy')"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Epipremnum_aureum_as_Pothos_aureus.jpg/960px-Epipremnum_aureum_as_Pothos_aureus.jpg",
+      "alt": "Money Plant (Epipremnum aureum) — Epipremnum aureum as Pothos aureus",
+      "caption": "Epipremnum aureum as Pothos aureus"
+    },
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/d/de/Epipremnum_aureum_in_Udawattakele.jpg",
+      "alt": "Money Plant (Epipremnum aureum) — Epipremnum aureum in Udawattakele",
+      "caption": "Epipremnum aureum in Udawattakele"
+    }
   ]
 }

@@ -136,5 +136,27 @@
     "mango",
     "hibiscus",
     "ixora"
+  ],
+  "images": [
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Amaranth%28Edibles%29_Flower.jpg/960px-Amaranth%28Edibles%29_Flower.jpg",
+      "alt": "Amaranth (Amaranthus tricolor) — Amaranth(Edibles) Flower",
+      "caption": "Amaranth(Edibles) Flower"
+    },
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/5/58/Bireum-namul.jpg",
+      "alt": "Amaranth (Amaranthus tricolor) — Bireum-namul",
+      "caption": "Bireum-namul"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Amaranth_Grain.jpg/960px-Amaranth_Grain.jpg",
+      "alt": "Amaranth (Amaranthus tricolor) — Amaranth Grain",
+      "caption": "Amaranth Grain"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Amaranth_muesli.jpg/960px-Amaranth_muesli.jpg",
+      "alt": "Amaranth (Amaranthus tricolor) — Amaranth muesli",
+      "caption": "Amaranth muesli"
+    }
   ]
 }

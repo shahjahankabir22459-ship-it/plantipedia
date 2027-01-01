@@ -149,5 +149,27 @@
   ],
   "relatedSlugs": [
     "water-lily"
+  ],
+  "images": [
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Sacred_lotus_Nelumbo_nucifera.jpg/960px-Sacred_lotus_Nelumbo_nucifera.jpg",
+      "alt": "Lotus (Nelumbo nucifera) — Sacred lotus Nelumbo nucifera",
+      "caption": "Sacred lotus Nelumbo nucifera"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/IMG_lotus-thread.JPG/960px-IMG_lotus-thread.JPG",
+      "alt": "Lotus (Nelumbo nucifera) — IMG lotus-thread",
+      "caption": "IMG lotus-thread"
+    },
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/5/54/JaRenkonLotus11R.jpg",
+      "alt": "Lotus (Nelumbo nucifera) — Ja Renkon Lotus11R",
+      "caption": "Ja Renkon Lotus11R"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Lotus%2C_a_typical_Hindu_temple_motive%2C_in_red_sandstone%2C_Qutb_complex.jpg/960px-Lotus%2C_a_typical_Hindu_temple_motive%2C_in_red_sandstone%2C_Qutb_complex.jpg",
+      "alt": "Lotus (Nelumbo nucifera) — Lotus, a typical Hindu temple motive, in red sandstone, Qutb complex",
+      "caption": "Lotus, a typical Hindu temple motive, in red sandstone, Qutb complex"
+    }
   ]
 }

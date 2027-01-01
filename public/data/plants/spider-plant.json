@@ -135,5 +135,27 @@
     "peace-lily",
     "snake-plant",
     "zz-plant"
+  ],
+  "images": [
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/2006-12-09Chlorophytum07-03.jpg/960px-2006-12-09Chlorophytum07-03.jpg",
+      "alt": "Spider Plant (Chlorophytum comosum) — Chlorophytum07-03",
+      "caption": "Chlorophytum07-03"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Chlorophytum_comosum_01.jpg/960px-Chlorophytum_comosum_01.jpg",
+      "alt": "Spider Plant (Chlorophytum comosum) — Chlorophytum comosum",
+      "caption": "Chlorophytum comosum"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/SpiderPlantPlantlets.jpg/960px-SpiderPlantPlantlets.jpg",
+      "alt": "Spider Plant (Chlorophytum comosum) — Spider Plant Plantlets",
+      "caption": "Spider Plant Plantlets"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/2007-06-24Chlorophytum_comosum04.jpg/960px-2007-06-24Chlorophytum_comosum04.jpg",
+      "alt": "Spider Plant (Chlorophytum comosum) — Chlorophytum comosum04",
+      "caption": "Chlorophytum comosum04"
+    }
   ]
 }

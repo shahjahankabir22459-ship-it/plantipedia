@@ -147,5 +147,27 @@
     "mango",
     "jackfruit",
     "litchi"
+  ],
+  "images": [
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/3/3a/Psidium_guajava_fruit.jpg",
+      "alt": "Guava (Psidium guajava) — Psidium guajava fruit",
+      "caption": "Psidium guajava fruit"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Folhas_de_goiabeira_%28em_tupi_arasag%C3%BBasu%2C_%27ara%C3%A7%C3%A1_grande%29%2C_Psidium_guajava.jpg/960px-Folhas_de_goiabeira_%28em_tupi_arasag%C3%BBasu%2C_%27ara%C3%A7%C3%A1_grande%29%2C_Psidium_guajava.jpg",
+      "alt": "Guava (Psidium guajava) — Folhas de goiabeira (em tupi arasagûasu, 'araçá grande), Psidium guajava",
+      "caption": "Folhas de goiabeira (em tupi arasagûasu, 'araçá grande), Psidium guajava"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Honey_bee_on_a_Guava_flower_3.jpg/960px-Honey_bee_on_a_Guava_flower_3.jpg",
+      "alt": "Guava (Psidium guajava) — Honey bee on a Guava flower",
+      "caption": "Honey bee on a Guava flower"
+    },
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/d/d7/ARS_HPSI47.jpg",
+      "alt": "Guava (Psidium guajava) — ARS HPSI47",
+      "caption": "ARS HPSI47"
+    }
   ]
 }

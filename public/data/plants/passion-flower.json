@@ -147,5 +147,27 @@
     "bougainvillea",
     "morning-glory",
     "butterfly-pea"
+  ],
+  "images": [
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Passiflora_incarnata_%27S1%27.jpg/960px-Passiflora_incarnata_%27S1%27.jpg",
+      "alt": "Passion Flower (Passiflora incarnata) — Passiflora incarnata 'S1'",
+      "caption": "Passiflora incarnata 'S1'"
+    },
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/9/93/Passiflora_incarnata_fruit.jpg",
+      "alt": "Passion Flower (Passiflora incarnata) — Passiflora incarnata fruit",
+      "caption": "Passiflora incarnata fruit"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Maypop_immature_flower.jpg/960px-Maypop_immature_flower.jpg",
+      "alt": "Passion Flower (Passiflora incarnata) — Maypop immature flower",
+      "caption": "Maypop immature flower"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Maypop_sprouted_cutting.jpg/960px-Maypop_sprouted_cutting.jpg",
+      "alt": "Passion Flower (Passiflora incarnata) — Maypop sprouted cutting",
+      "caption": "Maypop sprouted cutting"
+    }
   ]
 }

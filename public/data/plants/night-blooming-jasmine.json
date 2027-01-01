@@ -137,5 +137,27 @@
     "ixora",
     "rose",
     "hibiscus"
+  ],
+  "images": [
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Cestrum_nocturnum_Madagascar_1.jpg/960px-Cestrum_nocturnum_Madagascar_1.jpg",
+      "alt": "Night-blooming Jasmine (Cestrum nocturnum) — Cestrum nocturnum Madagascar",
+      "caption": "Cestrum nocturnum Madagascar"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Cestrum_nocturnum_fruits_01.jpg/960px-Cestrum_nocturnum_fruits_01.jpg",
+      "alt": "Night-blooming Jasmine (Cestrum nocturnum) — Cestrum nocturnum fruits",
+      "caption": "Cestrum nocturnum fruits"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Cestrum_nocturnum_on_bush.jpg/960px-Cestrum_nocturnum_on_bush.jpg",
+      "alt": "Night-blooming Jasmine (Cestrum nocturnum) — Cestrum nocturnum on bush",
+      "caption": "Cestrum nocturnum on bush"
+    },
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/7/7f/Night-blooming_jasmine.jpg",
+      "alt": "Night-blooming Jasmine (Cestrum nocturnum) — Night-blooming jasmine",
+      "caption": "Night-blooming jasmine"
+    }
   ]
 }

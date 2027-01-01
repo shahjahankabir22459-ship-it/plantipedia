@@ -143,6 +143,18 @@ function cleanFact(val: string | undefined): string | null {
   return trimmed;
 }
 
+function isLightAccent(hex: string): boolean {
+  const clean = hex.replace('#', '');
+  if (clean.length !== 6) return false;
+  const r = parseInt(clean.slice(0, 2), 16) / 255;
+  const g = parseInt(clean.slice(2, 4), 16) / 255;
+  const b = parseInt(clean.slice(4, 6), 16) / 255;
+  const lum = (c: number) => (c <= 0.03928 ? c / 12.92 : ((c + 0.055) / 1.055) ** 2.4);
+  const L = 0.2126 * lum(r) + 0.7152 * lum(g) + 0.0722 * lum(b);
+  // White contrast is (1.05) / (L + 0.05); use dark ink when white contrast < 4.5:1
+  return 1.05 / (L + 0.05) < 4.5;
+}
+
 export function SpeciesTemplatePage({ allItems, catalogLoaded }: SpeciesTemplatePageProps) {
   const { categorySlug, plantSlug } = useParams();
   const slug = plantSlug || '';
@@ -887,6 +899,11 @@ export function SpeciesTemplatePage({ allItems, catalogLoaded }: SpeciesTemplate
                         </span>
                       </div>
                     )}
+
+                    {/* 2–5 plant photos right inside the article after the opening section */}
+                    {idx === 0 && (
+                      <LightboxGallery images={galleryImages} plantName={record.names.common} />
+                    )}
                   </section>
                 );
               })}
@@ -934,58 +951,67 @@ export function SpeciesTemplatePage({ allItems, catalogLoaded }: SpeciesTemplate
               )}
             </div>
 
-            {/* Optional Lightbox Gallery (only renders if plant has > 1 image) */}
-            <LightboxGallery images={galleryImages} plantName={record.names.common} />
           </div>
 
-          {/* Right Botanical Profile Sidebar (frosted glass with gradient border) */}
-          <aside className="glass-gradient-card sticky top-24 overflow-hidden rounded-2xl">
-            <div
-              className="px-5 py-4 text-white"
-              style={{
-                background: `linear-gradient(135deg, ${record.theme.accent} 0%, #082619 100%)`,
-              }}
-            >
-              <p className="text-[10.5px] font-semibold uppercase tracking-[0.14em] text-white/85">
-                Botanical Profile
-              </p>
-              <p className="mt-1 font-serif text-xl font-medium leading-tight">
-                {record.names.common}
-              </p>
-              <p className="mt-0.5 text-xs italic text-white/85">
-                {record.names.scientific}
-              </p>
-            </div>
-
-            <dl className="divide-y divide-rule/70 px-5 py-2 text-sm">
-              {Object.entries(record.quickFacts).map(([label, val]) => (
-                <div key={label} className="py-3">
-                  <dt className="text-[10.5px] font-semibold uppercase tracking-[0.1em] text-ink-subtle">
-                    {label}
-                  </dt>
-                  <dd className="mt-0.5 font-medium text-ink">{val}</dd>
-                </div>
-              ))}
-            </dl>
-
-            {record.inMyGarden && (
-              <div className="border-t border-rule/70 bg-surface/55 p-4">
-                <p className="text-xs font-medium text-ink">
-                  Featured in the author’s personal garden collection.
-                </p>
-                <a
-                  href="https://shahjahankabir22459-ship-it.github.io/my-garden/"
-                  target="_blank"
-                  rel="noreferrer"
-                  className="mt-2 inline-flex items-center gap-1.5 text-xs font-semibold text-leaf hover:underline"
+          {/* Right Botanical Profile Infobox — matches original website */}
+          {(() => {
+            const darkHeaderText = isLightAccent(record.theme.accent);
+            return (
+              <aside className="sticky top-24 overflow-hidden rounded-2xl border border-rule bg-card shadow-xs">
+                <div
+                  className={`px-5 py-4 ${darkHeaderText ? 'text-[#1a1204]' : 'text-white'}`}
+                  style={{ backgroundColor: record.theme.accent }}
                 >
-                  Open My Garden
-                  <ArrowUpRight className="h-3.5 w-3.5" aria-hidden="true" />
-                  <span className="sr-only"> (opens in a new tab)</span>
-                </a>
-              </div>
-            )}
-          </aside>
+                  <p
+                    className={`text-[10.5px] font-semibold uppercase tracking-[0.14em] ${
+                      darkHeaderText ? 'text-[#1a1204]/80' : 'text-white/85'
+                    }`}
+                  >
+                    Botanical Profile
+                  </p>
+                  <p className="mt-1 font-serif text-xl font-medium leading-tight">
+                    {record.names.common}
+                  </p>
+                  <p
+                    className={`mt-0.5 text-xs italic ${
+                      darkHeaderText ? 'text-[#1a1204]/80' : 'text-white/85'
+                    }`}
+                  >
+                    {record.names.scientific}
+                  </p>
+                </div>
+
+                <dl className="divide-y divide-rule px-5 py-2 text-sm">
+                  {Object.entries(record.quickFacts).map(([label, val]) => (
+                    <div key={label} className="py-3">
+                      <dt className="text-[10.5px] font-semibold uppercase tracking-[0.1em] text-ink-subtle">
+                        {label}
+                      </dt>
+                      <dd className="mt-0.5 font-medium text-ink">{val}</dd>
+                    </div>
+                  ))}
+                </dl>
+
+                {record.inMyGarden && (
+                  <div className="border-t border-rule bg-surface/80 p-4">
+                    <p className="text-xs font-medium text-ink">
+                      Featured in the author’s personal garden collection.
+                    </p>
+                    <a
+                      href="https://shahjahankabir22459-ship-it.github.io/my-garden/"
+                      target="_blank"
+                      rel="noreferrer"
+                      className="mt-2 inline-flex items-center gap-1.5 text-xs font-semibold text-leaf hover:underline"
+                    >
+                      Open My Garden
+                      <ArrowUpRight className="h-3.5 w-3.5" aria-hidden="true" />
+                      <span className="sr-only"> (opens in a new tab)</span>
+                    </a>
+                  </div>
+                )}
+              </aside>
+            );
+          })()}
         </div>
 
         {/* Related Plants (full-width 3–4 cards from the same category, excluding this plant) */}

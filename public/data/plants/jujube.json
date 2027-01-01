@@ -137,5 +137,27 @@
     "mango",
     "jackfruit",
     "guava"
+  ],
+  "images": [
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/TaoTa_ZiziphusMauritiana.JPG/960px-TaoTa_ZiziphusMauritiana.JPG",
+      "alt": "Jujube (Ziziphus mauritiana) — Tao Ta Ziziphus Mauritiana",
+      "caption": "Tao Ta Ziziphus Mauritiana"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Ziziphus_mauritiana_%28fruits_sale%29.jpg/960px-Ziziphus_mauritiana_%28fruits_sale%29.jpg",
+      "alt": "Jujube (Ziziphus mauritiana) — Ziziphus mauritiana (fruits sale)",
+      "caption": "Ziziphus mauritiana (fruits sale)"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Ziziphus_mauritiana_fruit.jpg/960px-Ziziphus_mauritiana_fruit.jpg",
+      "alt": "Jujube (Ziziphus mauritiana) — Ziziphus mauritiana fruit",
+      "caption": "Ziziphus mauritiana fruit"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Ponsigue_%28Ziziphus_mauritiana%29_en_Punto_fijo%2C_Falc%C3%B3n%2C_Venezuela.jpg/960px-Ponsigue_%28Ziziphus_mauritiana%29_en_Punto_fijo%2C_Falc%C3%B3n%2C_Venezuela.jpg",
+      "alt": "Jujube (Ziziphus mauritiana) — Ponsigue (Ziziphus mauritiana) en Punto fijo, Falcón, Venezuela",
+      "caption": "Ponsigue (Ziziphus mauritiana) en Punto fijo, Falcón, Venezuela"
+    }
   ]
 }

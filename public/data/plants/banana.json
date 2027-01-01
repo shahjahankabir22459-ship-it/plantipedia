@@ -146,5 +146,27 @@
     "papaya",
     "pineapple",
     "watermelon"
+  ],
+  "images": [
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Banana-Single.jpg/960px-Banana-Single.jpg",
+      "alt": "Banana (Musa acuminata) — Banana-Single",
+      "caption": "Banana-Single"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Green_raw_bananas.jpg/960px-Green_raw_bananas.jpg",
+      "alt": "Banana (Musa acuminata) — Green raw bananas",
+      "caption": "Green raw bananas"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Musa_acuminata%2C_Burdwan%2C_West_Bengal%2C_India_29_09_2012.JPG/960px-Musa_acuminata%2C_Burdwan%2C_West_Bengal%2C_India_29_09_2012.JPG",
+      "alt": "Banana (Musa acuminata) — Musa acuminata, Burdwan, West Bengal, India 29 09 2012",
+      "caption": "Musa acuminata, Burdwan, West Bengal, India 29 09 2012"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Musa_acuminata_in_india01.jpg/960px-Musa_acuminata_in_india01.jpg",
+      "alt": "Banana (Musa acuminata) — Musa acuminata in india01",
+      "caption": "Musa acuminata in india01"
+    }
   ]
 }

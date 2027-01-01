@@ -159,5 +159,27 @@
     "marigold",
     "periwinkle",
     "sunflower"
+  ],
+  "images": [
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/African_Sunset_petunias.jpg/960px-African_Sunset_petunias.jpg",
+      "alt": "Petunia (Petunia × atkinsiana) — African Sunset petunias",
+      "caption": "African Sunset petunias"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Floral_arrangement_of_petunias_in_Columbus%2C_Ohio.JPG/960px-Floral_arrangement_of_petunias_in_Columbus%2C_Ohio.JPG",
+      "alt": "Petunia (Petunia × atkinsiana) — Floral arrangement of petunias in Columbus, Ohio",
+      "caption": "Floral arrangement of petunias in Columbus, Ohio"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Petunia-10.jpg/960px-Petunia-10.jpg",
+      "alt": "Petunia (Petunia × atkinsiana) — Petunia-10",
+      "caption": "Petunia-10"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Petunia-2.jpg/960px-Petunia-2.jpg",
+      "alt": "Petunia (Petunia × atkinsiana) — Petunia-2",
+      "caption": "Petunia-2"
+    }
   ]
 }

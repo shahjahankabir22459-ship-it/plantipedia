@@ -146,5 +146,27 @@
     "marigold",
     "periwinkle",
     "sunflower"
+  ],
+  "images": [
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/6/62/Antirrhinum_majus1.jpg",
+      "alt": "Snapdragon (Antirrhinum majus) — Antirrhinum majus1",
+      "caption": "Antirrhinum majus1"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Antirrhinum_majus_ssp_linkianum_b.jpg/960px-Antirrhinum_majus_ssp_linkianum_b.jpg",
+      "alt": "Snapdragon (Antirrhinum majus) — Antirrhinum majus ssp linkianum b",
+      "caption": "Antirrhinum majus ssp linkianum b"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Antirrhinum_majus-Flower_03.jpg/960px-Antirrhinum_majus-Flower_03.jpg",
+      "alt": "Snapdragon (Antirrhinum majus) — Antirrhinum majus-Flower",
+      "caption": "Antirrhinum majus-Flower"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Antirrhinum_majus-Flower_04.jpg/960px-Antirrhinum_majus-Flower_04.jpg",
+      "alt": "Snapdragon (Antirrhinum majus) — Antirrhinum majus-Flower",
+      "caption": "Antirrhinum majus-Flower"
+    }
   ]
 }

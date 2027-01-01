@@ -136,5 +136,27 @@
     "lavender",
     "curry-leaf",
     "mint"
+  ],
+  "images": [
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/A_scene_of_Coriander_leaves.JPG/960px-A_scene_of_Coriander_leaves.JPG",
+      "alt": "Coriander (Coriandrum sativum) — A scene of Coriander leaves",
+      "caption": "A scene of Coriander leaves"
+    },
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/8/84/Coriander_roots.JPG",
+      "alt": "Coriander (Coriandrum sativum) — Coriander roots",
+      "caption": "Coriander roots"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Coriandrum_sativum_003.JPG/960px-Coriandrum_sativum_003.JPG",
+      "alt": "Coriander (Coriandrum sativum) — Coriandrum sativum 003",
+      "caption": "Coriandrum sativum 003"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Onion_Corriander_Paratha.JPG/960px-Onion_Corriander_Paratha.JPG",
+      "alt": "Coriander (Coriandrum sativum) — Onion Corriander Paratha",
+      "caption": "Onion Corriander Paratha"
+    }
   ]
 }

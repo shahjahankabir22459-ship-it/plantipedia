@@ -134,5 +134,27 @@
   ],
   "relatedSlugs": [
     "banyan"
+  ],
+  "images": [
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/%E8%8F%A9%E6%8F%90%E6%A8%B9_Ficus_religiosa_20201218181050_01.jpg/960px-%E8%8F%A9%E6%8F%90%E6%A8%B9_Ficus_religiosa_20201218181050_01.jpg",
+      "alt": "Peepal (Ficus religiosa) — 菩提樹 Ficus religiosa 20201218181050",
+      "caption": "菩提樹 Ficus religiosa 20201218181050"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Flooded_building_and_tree_trunk_in_the_muddy_water_of_the_Mekong_in_Si_Phan_Don%2C_Laos%2C_September_2019.jpg/960px-Flooded_building_and_tree_trunk_in_the_muddy_water_of_the_Mekong_in_Si_Phan_Don%2C_Laos%2C_September_2019.jpg",
+      "alt": "Peepal (Ficus religiosa) — Flooded building and tree trunk in the muddy water of the Mekong in Si Phan…",
+      "caption": "Flooded building and tree trunk in the muddy water of the Mekong in Si Phan…"
+    },
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/d/d6/Maha_Bodhi_tree_2.jpg",
+      "alt": "Peepal (Ficus religiosa) — Maha Bodhi tree",
+      "caption": "Maha Bodhi tree"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Peepul_Tree_In_Wall.jpg/960px-Peepul_Tree_In_Wall.jpg",
+      "alt": "Peepal (Ficus religiosa) — Peepul Tree In Wall",
+      "caption": "Peepul Tree In Wall"
+    }
   ]
 }

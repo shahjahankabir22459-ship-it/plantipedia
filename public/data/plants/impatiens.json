@@ -135,5 +135,27 @@
     "marigold",
     "periwinkle",
     "sunflower"
+  ],
+  "images": [
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Starr_070906-8884_Impatiens_walleriana.jpg/960px-Starr_070906-8884_Impatiens_walleriana.jpg",
+      "alt": "Impatiens (Impatiens walleriana) — Impatiens walleriana",
+      "caption": "Impatiens walleriana"
+    },
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/b/b3/Double_impatiens.jpg",
+      "alt": "Impatiens (Impatiens walleriana) — Double impatiens",
+      "caption": "Double impatiens"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Impatiens.niamniamensis.7082.jpg/960px-Impatiens.niamniamensis.7082.jpg",
+      "alt": "Impatiens (Impatiens walleriana) — Impatiens.niamniamensis.7082",
+      "caption": "Impatiens.niamniamensis.7082"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/Impatiens_balfourii95905799.jpg/960px-Impatiens_balfourii95905799.jpg",
+      "alt": "Impatiens (Impatiens walleriana) — Impatiens balfourii95905799",
+      "caption": "Impatiens balfourii95905799"
+    }
   ]
 }

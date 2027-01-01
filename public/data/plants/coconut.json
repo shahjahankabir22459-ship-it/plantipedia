@@ -144,5 +144,27 @@
   ],
   "relatedSlugs": [
     "areca-palm"
+  ],
+  "images": [
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Brokencoconut.jpg/960px-Brokencoconut.jpg",
+      "alt": "Coconut (Cocos nucifera) — Brokencoconut",
+      "caption": "Brokencoconut"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Coconut_4.jpg/960px-Coconut_4.jpg",
+      "alt": "Coconut (Cocos nucifera) — Coconut",
+      "caption": "Coconut"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Coconut_tree_leave.jpeg/960px-Coconut_tree_leave.jpeg",
+      "alt": "Coconut (Cocos nucifera) — Coconut tree leave",
+      "caption": "Coconut tree leave"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Coconuts_-_single_and_cracked_open.jpg/960px-Coconuts_-_single_and_cracked_open.jpg",
+      "alt": "Coconut (Cocos nucifera) — Coconuts - single and cracked open",
+      "caption": "Coconuts - single and cracked open"
+    }
   ]
 }

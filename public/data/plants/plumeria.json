@@ -135,5 +135,27 @@
   ],
   "relatedSlugs": [
     "magnolia"
+  ],
+  "images": [
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Flowers_of_Plumeria_rubra_in_West_Bengal%2C_India.jpg/960px-Flowers_of_Plumeria_rubra_in_West_Bengal%2C_India.jpg",
+      "alt": "Plumeria (Plumeria rubra) — Flowers of Plumeria rubra in West Bengal, India",
+      "caption": "Flowers of Plumeria rubra in West Bengal, India"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Plumeria--Bahai-Gardens-Akko-IZE-0031.jpg/960px-Plumeria--Bahai-Gardens-Akko-IZE-0031.jpg",
+      "alt": "Plumeria (Plumeria rubra) — Plumeria--Bahai-Gardens-Akko-IZE-0031",
+      "caption": "Plumeria--Bahai-Gardens-Akko-IZE-0031"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Plumeria-Bahai-Gardens-Akko-IZE-0041.jpg/960px-Plumeria-Bahai-Gardens-Akko-IZE-0041.jpg",
+      "alt": "Plumeria (Plumeria rubra) — Plumeria-Bahai-Gardens-Akko-IZE-0041",
+      "caption": "Plumeria-Bahai-Gardens-Akko-IZE-0041"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Plumeria_5469.JPG/960px-Plumeria_5469.JPG",
+      "alt": "Plumeria (Plumeria rubra) — Plumeria 5469",
+      "caption": "Plumeria 5469"
+    }
   ]
 }

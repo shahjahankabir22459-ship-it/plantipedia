@@ -160,5 +160,27 @@
     "marigold",
     "periwinkle",
     "sunflower"
+  ],
+  "images": [
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Staande_geranium_Pelargonium_zonale_wit._20-06-2025._%28actm.%29_02.jpg/960px-Staande_geranium_Pelargonium_zonale_wit._20-06-2025._%28actm.%29_02.jpg",
+      "alt": "Geranium (Pelargonium zonale) — Staande geranium Pelargonium zonale wit. 20-06-2025. (actm.)",
+      "caption": "Staande geranium Pelargonium zonale wit. 20-06-2025. (actm.)"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Pelargonium_colors.jpg/960px-Pelargonium_colors.jpg",
+      "alt": "Geranium (Pelargonium zonale) — Pelargonium colors",
+      "caption": "Pelargonium colors"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Pelargonium_zonale_umbel.jpg/960px-Pelargonium_zonale_umbel.jpg",
+      "alt": "Geranium (Pelargonium zonale) — Pelargonium zonale umbel",
+      "caption": "Pelargonium zonale umbel"
+    },
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/e/ee/Geranium-robertianum%28Samen%29.jpg",
+      "alt": "Geranium (Pelargonium zonale) — Geranium-robertianum(Samen)",
+      "caption": "Geranium-robertianum(Samen)"
+    }
   ]
 }

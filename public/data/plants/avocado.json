@@ -147,5 +147,27 @@
     "mango",
     "jackfruit",
     "guava"
+  ],
+  "images": [
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Avocado_Hass_-_single_and_halved.jpg/960px-Avocado_Hass_-_single_and_halved.jpg",
+      "alt": "Avocado (Persea americana) — Avocado Hass - single and halved",
+      "caption": "Avocado Hass - single and halved"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Green_avocado_foliage_%28Persea_americana%29.jpg/960px-Green_avocado_foliage_%28Persea_americana%29.jpg",
+      "alt": "Avocado (Persea americana) — Green avocado foliage (Persea americana)",
+      "caption": "Green avocado foliage (Persea americana)"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/GrowingAvocadoFromSeed.JPG/960px-GrowingAvocadoFromSeed.JPG",
+      "alt": "Avocado (Persea americana) — Growing Avocado From Seed",
+      "caption": "Growing Avocado From Seed"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Hass_avocado_-white_background.jpg/960px-Hass_avocado_-white_background.jpg",
+      "alt": "Avocado (Persea americana) — Hass avocado -white background",
+      "caption": "Hass avocado -white background"
+    }
   ]
 }

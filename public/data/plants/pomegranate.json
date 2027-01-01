@@ -147,5 +147,27 @@
     "mango",
     "hibiscus",
     "ixora"
+  ],
+  "images": [
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Flower_of_Pomegranate.jpg/960px-Flower_of_Pomegranate.jpg",
+      "alt": "Pomegranate (Punica granatum) — Flower of Pomegranate",
+      "caption": "Flower of Pomegranate"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Pomegranate_Fruit_Setting.jpg/960px-Pomegranate_Fruit_Setting.jpg",
+      "alt": "Pomegranate (Punica granatum) — Pomegranate Fruit Setting",
+      "caption": "Pomegranate Fruit Setting"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Pomegranate_LACMA_M.81.61.5.jpg/960px-Pomegranate_LACMA_M.81.61.5.jpg",
+      "alt": "Pomegranate (Punica granatum) — Pomegranate LACMA M.81.61.5",
+      "caption": "Pomegranate LACMA M.81.61.5"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Pomegranate_fruit_-_whole_and_piece_with_arils.jpg/960px-Pomegranate_fruit_-_whole_and_piece_with_arils.jpg",
+      "alt": "Pomegranate (Punica granatum) — Pomegranate fruit - whole and piece with arils",
+      "caption": "Pomegranate fruit - whole and piece with arils"
+    }
   ]
 }

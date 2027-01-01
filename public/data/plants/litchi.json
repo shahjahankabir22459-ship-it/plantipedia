@@ -136,5 +136,27 @@
     "mango",
     "jackfruit",
     "guava"
+  ],
+  "images": [
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Litchi_chinensis_Luc_Viatour.jpg/960px-Litchi_chinensis_Luc_Viatour.jpg",
+      "alt": "Litchi (Litchi chinensis) — Litchi chinensis Luc Viatour",
+      "caption": "Litchi chinensis Luc Viatour"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Litchi_chinensis_fruits.JPG/960px-Litchi_chinensis_fruits.JPG",
+      "alt": "Litchi (Litchi chinensis) — Litchi chinensis fruits",
+      "caption": "Litchi chinensis fruits"
+    },
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/f/f0/Litchi_root.jpg",
+      "alt": "Litchi (Litchi chinensis) — Litchi root",
+      "caption": "Litchi root"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Lichubagan3.JPG/960px-Lichubagan3.JPG",
+      "alt": "Litchi (Litchi chinensis) — Lichubagan3",
+      "caption": "Lichubagan3"
+    }
   ]
 }

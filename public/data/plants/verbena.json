@@ -135,5 +135,27 @@
     "marigold",
     "periwinkle",
     "sunflower"
+  ],
+  "images": [
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/c/c5/Verbena_bonariensis2.jpg",
+      "alt": "Verbena (Verbena × hybrida) — Verbena bonariensis2",
+      "caption": "Verbena bonariensis2"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Verbena_canadensis_Homestead_Purple_5zz.jpg/960px-Verbena_canadensis_Homestead_Purple_5zz.jpg",
+      "alt": "Verbena (Verbena × hybrida) — Verbena canadensis Homestead Purple 5zz",
+      "caption": "Verbena canadensis Homestead Purple 5zz"
+    },
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/2/21/Verbena_rigida0.jpg",
+      "alt": "Verbena (Verbena × hybrida) — Verbena rigida0",
+      "caption": "Verbena rigida0"
+    },
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/b/b3/Verbena_speciosa1.jpg",
+      "alt": "Verbena (Verbena × hybrida) — Verbena speciosa1",
+      "caption": "Verbena speciosa1"
+    }
   ]
 }

@@ -147,5 +147,27 @@
     "mango",
     "jackfruit",
     "guava"
+  ],
+  "images": [
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/A_Lemon_Meringue_Tart.jpg/960px-A_Lemon_Meringue_Tart.jpg",
+      "alt": "Lemon (Citrus limon) — A Lemon Meringue Tart",
+      "caption": "A Lemon Meringue Tart"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Lemon_by_Arshile_Gorky_1930s.jpg/960px-Lemon_by_Arshile_Gorky_1930s.jpg",
+      "alt": "Lemon (Citrus limon) — Lemon by Arshile Gorky 1930s",
+      "caption": "Lemon by Arshile Gorky 1930s"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Oysters_served_on_ice%2C_with_lemon_and_parsley.jpg/960px-Oysters_served_on_ice%2C_with_lemon_and_parsley.jpg",
+      "alt": "Lemon (Citrus limon) — Oysters served on ice, with lemon and parsley",
+      "caption": "Oysters served on ice, with lemon and parsley"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Tenglong_Chinese_Restaurant_Lemon_Chicken_%2837577556406%29.jpg/960px-Tenglong_Chinese_Restaurant_Lemon_Chicken_%2837577556406%29.jpg",
+      "alt": "Lemon (Citrus limon) — Tenglong Chinese Restaurant Lemon Chicken",
+      "caption": "Tenglong Chinese Restaurant Lemon Chicken"
+    }
   ]
 }

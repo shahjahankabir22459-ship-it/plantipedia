@@ -135,5 +135,27 @@
     "marigold",
     "periwinkle",
     "sunflower"
+  ],
+  "images": [
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Begonia_cucullata_var._hookeri.jpg/960px-Begonia_cucullata_var._hookeri.jpg",
+      "alt": "Begonia (Begonia semperflorens) — Begonia cucullata var. hookeri",
+      "caption": "Begonia cucullata var. hookeri"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/Begonia_semperflorens-bunga-Raflinoer32.jpg/960px-Begonia_semperflorens-bunga-Raflinoer32.jpg",
+      "alt": "Begonia (Begonia semperflorens) — Begonia semperflorens-bunga-Raflinoer32",
+      "caption": "Begonia semperflorens-bunga-Raflinoer32"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Gardenology.org-IMG_1132_rbgs10dec.jpg/960px-Gardenology.org-IMG_1132_rbgs10dec.jpg",
+      "alt": "Begonia (Begonia semperflorens) — Gardenology.org- rbgs10dec",
+      "caption": "Gardenology.org- rbgs10dec"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Gardenology.org-IMG_1133_rbgs10dec.jpg/960px-Gardenology.org-IMG_1133_rbgs10dec.jpg",
+      "alt": "Begonia (Begonia semperflorens) — Gardenology.org- rbgs10dec",
+      "caption": "Gardenology.org- rbgs10dec"
+    }
   ]
 }

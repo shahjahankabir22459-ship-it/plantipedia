@@ -146,5 +146,27 @@
     "banana",
     "pineapple",
     "watermelon"
+  ],
+  "images": [
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Carica_Papaya_Thoran_DSC_4459.jpg/960px-Carica_Papaya_Thoran_DSC_4459.jpg",
+      "alt": "Papaya (Carica papaya) — Carica Papaya Thoran",
+      "caption": "Carica Papaya Thoran"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Carica_papaya_005.JPG/960px-Carica_papaya_005.JPG",
+      "alt": "Papaya (Carica papaya) — Carica papaya 005",
+      "caption": "Carica papaya 005"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Carica_papaya_at_Kadavoor.jpg/960px-Carica_papaya_at_Kadavoor.jpg",
+      "alt": "Papaya (Carica papaya) — Carica papaya at Kadavoor",
+      "caption": "Carica papaya at Kadavoor"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Carica_papaya_leaf_14_07_2012.jpg/960px-Carica_papaya_leaf_14_07_2012.jpg",
+      "alt": "Papaya (Carica papaya) — Carica papaya leaf 14 07 2012",
+      "caption": "Carica papaya leaf 14 07 2012"
+    }
   ]
 }

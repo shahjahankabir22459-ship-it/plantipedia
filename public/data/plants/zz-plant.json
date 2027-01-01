@@ -135,5 +135,22 @@
     "peace-lily",
     "snake-plant",
     "money-plant"
+  ],
+  "images": [
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Raven_ZZ_Zamioculcas_Dowon_1.jpg/960px-Raven_ZZ_Zamioculcas_Dowon_1.jpg",
+      "alt": "ZZ Plant (Zamioculcas zamiifolia) — Raven ZZ Zamioculcas Dowon",
+      "caption": "Raven ZZ Zamioculcas Dowon"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Zamioculcas_zamiifolia_Chameleon_1.jpg/960px-Zamioculcas_zamiifolia_Chameleon_1.jpg",
+      "alt": "ZZ Plant (Zamioculcas zamiifolia) — Zamioculcas zamiifolia Chameleon",
+      "caption": "Zamioculcas zamiifolia Chameleon"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Zamioculcas_zamiifolia_bluete1.jpg/960px-Zamioculcas_zamiifolia_bluete1.jpg",
+      "alt": "ZZ Plant (Zamioculcas zamiifolia) — Zamioculcas zamiifolia bluete1",
+      "caption": "Zamioculcas zamiifolia bluete1"
+    }
   ]
 }

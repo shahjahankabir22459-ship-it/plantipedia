@@ -135,5 +135,17 @@
     "peace-lily",
     "zz-plant",
     "money-plant"
+  ],
+  "images": [
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Bird%27s_Nest_Sansevieria2013.JPG/960px-Bird%27s_Nest_Sansevieria2013.JPG",
+      "alt": "Snake Plant (Dracaena trifasciata) — Bird's Nest Sansevieria2013",
+      "caption": "Bird's Nest Sansevieria2013"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Fully_opened_flower_cluster.jpg/960px-Fully_opened_flower_cluster.jpg",
+      "alt": "Snake Plant (Dracaena trifasciata) — Fully opened flower cluster",
+      "caption": "Fully opened flower cluster"
+    }
   ]
 }

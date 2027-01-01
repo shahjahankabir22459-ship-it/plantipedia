@@ -135,5 +135,27 @@
     "kalanchoe",
     "portulaca",
     "jade-plant"
+  ],
+  "images": [
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Echinopsis_eyriesii_2020-02-08_7825.jpg/960px-Echinopsis_eyriesii_2020-02-08_7825.jpg",
+      "alt": "Cactus (Echinopsis oxygona) — Echinopsis eyriesii 2020-02-08 7825",
+      "caption": "Echinopsis eyriesii 2020-02-08 7825"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Echinopsis_oxygona_flowers_bloom_01.jpg/960px-Echinopsis_oxygona_flowers_bloom_01.jpg",
+      "alt": "Cactus (Echinopsis oxygona) — Echinopsis oxygona flowers bloom",
+      "caption": "Echinopsis oxygona flowers bloom"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Echinopsis_oxygona_flowers_bloom_02.jpg/960px-Echinopsis_oxygona_flowers_bloom_02.jpg",
+      "alt": "Cactus (Echinopsis oxygona) — Echinopsis oxygona flowers bloom",
+      "caption": "Echinopsis oxygona flowers bloom"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Echinopsis_oxygona_flowers_bloom_03.jpg/960px-Echinopsis_oxygona_flowers_bloom_03.jpg",
+      "alt": "Cactus (Echinopsis oxygona) — Echinopsis oxygona flowers bloom",
+      "caption": "Echinopsis oxygona flowers bloom"
+    }
   ]
 }

@@ -172,5 +172,27 @@
     "marigold",
     "periwinkle",
     "sunflower"
+  ],
+  "images": [
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Chrysanthemum.JPG/960px-Chrysanthemum.JPG",
+      "alt": "Chrysanthemum (Chrysanthemum × morifolium) — Chrysanthemum",
+      "caption": "Chrysanthemum"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/ChrysanthemumMorifolium4.jpg/960px-ChrysanthemumMorifolium4.jpg",
+      "alt": "Chrysanthemum (Chrysanthemum × morifolium) — Chrysanthemum Morifolium4",
+      "caption": "Chrysanthemum Morifolium4"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Chrysanthemum_morifolium_%282%29.JPG/960px-Chrysanthemum_morifolium_%282%29.JPG",
+      "alt": "Chrysanthemum (Chrysanthemum × morifolium) — Chrysanthemum morifolium",
+      "caption": "Chrysanthemum morifolium"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/Chrysanthemum_morifolium_08NOV.jpg/960px-Chrysanthemum_morifolium_08NOV.jpg",
+      "alt": "Chrysanthemum (Chrysanthemum × morifolium) — Chrysanthemum morifolium 08NOV",
+      "caption": "Chrysanthemum morifolium 08NOV"
+    }
   ]
 }

@@ -136,5 +136,27 @@
     "ixora",
     "rose",
     "hibiscus"
+  ],
+  "images": [
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/c/c3/0-Camellia_japonica_Mt.NIshigatake_.Tambasasayama%2C%E8%A5%BF%E3%83%B6%E5%B6%BD%E8%90%BD%E3%81%A1%E6%A4%BF_22724.jpg",
+      "alt": "Camellia (Camellia japonica) — 0-Camellia japonica Mt.NIshigatake .Tambasasayama,西ヶ嶽落ち椿 22724",
+      "caption": "0-Camellia japonica Mt.NIshigatake .Tambasasayama,西ヶ嶽落ち椿 22724"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/CAMELLIA_japonica_%27White_by_the_Gate%27.jpg/960px-CAMELLIA_japonica_%27White_by_the_Gate%27.jpg",
+      "alt": "Camellia (Camellia japonica) — CAMELLIA japonica 'White by the Gate'",
+      "caption": "CAMELLIA japonica 'White by the Gate'"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Camellia.japonica.cv.Ashiya.7166.jpg/960px-Camellia.japonica.cv.Ashiya.7166.jpg",
+      "alt": "Camellia (Camellia japonica) — Camellia.japonica.cv.Ashiya.7166",
+      "caption": "Camellia.japonica.cv.Ashiya.7166"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Camellia.japonica.cv.Chandlers.Elegance.7167.jpg/960px-Camellia.japonica.cv.Chandlers.Elegance.7167.jpg",
+      "alt": "Camellia (Camellia japonica) — Camellia.japonica.cv.Chandlers.Elegance.7167",
+      "caption": "Camellia.japonica.cv.Chandlers.Elegance.7167"
+    }
   ]
 }

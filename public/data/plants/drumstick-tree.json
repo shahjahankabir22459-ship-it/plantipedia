@@ -135,5 +135,27 @@
   "relatedSlugs": [
     "neem",
     "indian-gooseberry"
+  ],
+  "images": [
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/0/02/2011.06-382-550%2C551_Drumstick_tree%28Moringa_oleifera%29%2Clf%2Ce-s_greenhouse_Radix_Serre%40Wageningen_University%2CNL_fri24jun2011.jpg",
+      "alt": "Drumstick Tree (Moringa oleifera) — 2011.06-382-550,551 Drumstick tree(Moringa oleifera),lf,e-s greenhouse Radi…",
+      "caption": "2011.06-382-550,551 Drumstick tree(Moringa oleifera),lf,e-s greenhouse Radi…"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Drumstick_flowers_of_Moringa_oleifera.jpg/960px-Drumstick_flowers_of_Moringa_oleifera.jpg",
+      "alt": "Drumstick Tree (Moringa oleifera) — Drumstick flowers of Moringa oleifera",
+      "caption": "Drumstick flowers of Moringa oleifera"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Kalamunggay_%28Moringa_oleifera%29%2C_Philippines.jpg/960px-Kalamunggay_%28Moringa_oleifera%29%2C_Philippines.jpg",
+      "alt": "Drumstick Tree (Moringa oleifera) — Kalamunggay (Moringa oleifera), Philippines",
+      "caption": "Kalamunggay (Moringa oleifera), Philippines"
+    },
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/b/bb/Moringa_bread.jpg",
+      "alt": "Drumstick Tree (Moringa oleifera) — Moringa bread",
+      "caption": "Moringa bread"
+    }
   ]
 }

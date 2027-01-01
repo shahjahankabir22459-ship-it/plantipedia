@@ -135,5 +135,27 @@
     "marigold",
     "periwinkle",
     "sunflower"
+  ],
+  "images": [
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Celosia.JPG/960px-Celosia.JPG",
+      "alt": "Celosia (Celosia argentea) — Celosia",
+      "caption": "Celosia"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Celosia_argentea_in_Philippines.jpg/960px-Celosia_argentea_in_Philippines.jpg",
+      "alt": "Celosia (Celosia argentea) — Celosia argentea in Philippines",
+      "caption": "Celosia argentea in Philippines"
+    },
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/e/ea/Silver_cockscomb_%28Celosia_argentea%29_in_Hyderabad%2C_AP_W_IMG_7949.jpg",
+      "alt": "Celosia (Celosia argentea) — Silver cockscomb (Celosia argentea) in Hyderabad, AP W",
+      "caption": "Silver cockscomb (Celosia argentea) in Hyderabad, AP W"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Celosia_argentea_in_Serbia.jpg/960px-Celosia_argentea_in_Serbia.jpg",
+      "alt": "Celosia (Celosia argentea) — Celosia argentea in Serbia",
+      "caption": "Celosia argentea in Serbia"
+    }
   ]
 }

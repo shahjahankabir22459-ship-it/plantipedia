@@ -160,5 +160,27 @@
     "marigold",
     "periwinkle",
     "sunflower"
+  ],
+  "images": [
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Cosmos_bipinnatus7.jpg/960px-Cosmos_bipinnatus7.jpg",
+      "alt": "Cosmos (Cosmos bipinnatus) — Cosmos bipinnatus7",
+      "caption": "Cosmos bipinnatus7"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Cosmos_bipinnatus_%27Double_Click%27_Leaves_1600px.jpg/960px-Cosmos_bipinnatus_%27Double_Click%27_Leaves_1600px.jpg",
+      "alt": "Cosmos (Cosmos bipinnatus) — Cosmos bipinnatus 'Double Click' Leaves 1600px",
+      "caption": "Cosmos bipinnatus 'Double Click' Leaves 1600px"
+    },
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/3/3f/Cosmos_bipinnatus_%285%29.jpg",
+      "alt": "Cosmos (Cosmos bipinnatus) — Cosmos bipinnatus",
+      "caption": "Cosmos bipinnatus"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Cosmos_bipinnatus_%28Asteraceae%29_with_an_Andrena_sp._bee.jpg/960px-Cosmos_bipinnatus_%28Asteraceae%29_with_an_Andrena_sp._bee.jpg",
+      "alt": "Cosmos (Cosmos bipinnatus) — Cosmos bipinnatus (Asteraceae) with an Andrena sp. bee",
+      "caption": "Cosmos bipinnatus (Asteraceae) with an Andrena sp. bee"
+    }
   ]
 }

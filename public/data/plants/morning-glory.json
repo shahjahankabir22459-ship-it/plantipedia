@@ -147,5 +147,27 @@
     "bougainvillea",
     "passion-flower",
     "butterfly-pea"
+  ],
+  "images": [
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Ipomoea_purpurea%2C_2021-08-31%2C_Beechview%2C_05.jpg/960px-Ipomoea_purpurea%2C_2021-08-31%2C_Beechview%2C_05.jpg",
+      "alt": "Morning Glory (Ipomoea purpurea) — Ipomoea purpurea, 2021-08-31, Beechview,",
+      "caption": "Ipomoea purpurea, 2021-08-31, Beechview,"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Ipomoea_purpurea_pollen.jpg/960px-Ipomoea_purpurea_pollen.jpg",
+      "alt": "Morning Glory (Ipomoea purpurea) — Ipomoea purpurea pollen",
+      "caption": "Ipomoea purpurea pollen"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/MorningGlories-Tonsofem.jpg/960px-MorningGlories-Tonsofem.jpg",
+      "alt": "Morning Glory (Ipomoea purpurea) — Morning Glories-Tonsofem",
+      "caption": "Morning Glories-Tonsofem"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/MorningGlory-Pink-1.jpg/960px-MorningGlory-Pink-1.jpg",
+      "alt": "Morning Glory (Ipomoea purpurea) — Morning Glory-Pink-1",
+      "caption": "Morning Glory-Pink-1"
+    }
   ]
 }

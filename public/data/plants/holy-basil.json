@@ -135,5 +135,27 @@
     "mango",
     "hibiscus",
     "ixora"
+  ],
+  "images": [
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Ocimum_tenuiflorum_inflorescence_closeup.jpg/960px-Ocimum_tenuiflorum_inflorescence_closeup.jpg",
+      "alt": "Holy Basil (Ocimum tenuiflorum) — Ocimum tenuiflorum inflorescence closeup",
+      "caption": "Ocimum tenuiflorum inflorescence closeup"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Ocimum_tenuiflorum_flower.jpg/960px-Ocimum_tenuiflorum_flower.jpg",
+      "alt": "Holy Basil (Ocimum tenuiflorum) — Ocimum tenuiflorum flower",
+      "caption": "Ocimum tenuiflorum flower"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Gulai_kapalo_lauak.jpg/960px-Gulai_kapalo_lauak.jpg",
+      "alt": "Holy Basil (Ocimum tenuiflorum) — Gulai kapalo lauak",
+      "caption": "Gulai kapalo lauak"
+    },
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/2/20/Japa_mala_%28prayer_beads%29_of_Tulasi_wood_with_108_beads_-_20040101-01.jpg",
+      "alt": "Holy Basil (Ocimum tenuiflorum) — Japa mala (prayer beads) of Tulasi wood with 108 beads --01",
+      "caption": "Japa mala (prayer beads) of Tulasi wood with 108 beads --01"
+    }
   ]
 }

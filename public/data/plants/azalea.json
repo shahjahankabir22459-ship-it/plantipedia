@@ -136,5 +136,27 @@
     "ixora",
     "rose",
     "hibiscus"
+  ],
+  "images": [
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/2014-05-17_10_24_50_Pink-purple-flowered_and_red-flowered_Azaleas_in_front_of_an_old_house_on_Spruce_Street_%28Mercer_County_Route_613%29_in_Ewing%2C_New_Jersey.JPG/960px-2014-05-17_10_24_50_Pink-purple-flowered_and_red-flowered_Azaleas_in_front_of_an_old_house_on_Spruce_Street_%28Mercer_County_Route_613%29_in_Ewing%2C_New_Jersey.JPG",
+      "alt": "Azalea (Rhododendron simsii) — 10 24 50 Pink-purple-flowered and red-flowered Azaleas in front of an old h…",
+      "caption": "10 24 50 Pink-purple-flowered and red-flowered Azaleas in front of an old h…"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Azalea%2C_a_member_of_the_genus_Rhododendron.jpg/960px-Azalea%2C_a_member_of_the_genus_Rhododendron.jpg",
+      "alt": "Azalea (Rhododendron simsii) — Azalea, a member of the genus Rhododendron",
+      "caption": "Azalea, a member of the genus Rhododendron"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/AzaleaFestivalNezuJinja.jpg/960px-AzaleaFestivalNezuJinja.jpg",
+      "alt": "Azalea (Rhododendron simsii) — Azalea Festival Nezu Jinja",
+      "caption": "Azalea Festival Nezu Jinja"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/George_Taber_azalea.jpg/960px-George_Taber_azalea.jpg",
+      "alt": "Azalea (Rhododendron simsii) — George Taber azalea",
+      "caption": "George Taber azalea"
+    }
   ]
 }

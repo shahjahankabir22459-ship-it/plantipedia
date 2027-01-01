@@ -134,5 +134,27 @@
   ],
   "relatedSlugs": [
     "crown-of-thorns"
+  ],
+  "images": [
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Adenium_Obesum_Flower_Side_Macro_Mar22_D72_23052-58_ZS_P.jpg/960px-Adenium_Obesum_Flower_Side_Macro_Mar22_D72_23052-58_ZS_P.jpg",
+      "alt": "Desert Rose (Adenium obesum) — Adenium Obesum Flower Side Macro Mar22 D72 23052-58 ZS",
+      "caption": "Adenium Obesum Flower Side Macro Mar22 D72 23052-58 ZS"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Adenium_Seed_1cm_Macro_Uthandi_Sep21_D72_20923-929_ZP.jpg/960px-Adenium_Seed_1cm_Macro_Uthandi_Sep21_D72_20923-929_ZP.jpg",
+      "alt": "Desert Rose (Adenium obesum) — Adenium Seed 1cm Macro Uthandi Sep21 D72 20923-929 ZP",
+      "caption": "Adenium Seed 1cm Macro Uthandi Sep21 D72 20923-929 ZP"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Adenium_Seed_Pappus_Black_Uthandi_Aug21_D72_20862.jpg/960px-Adenium_Seed_Pappus_Black_Uthandi_Aug21_D72_20862.jpg",
+      "alt": "Desert Rose (Adenium obesum) — Adenium Seed Pappus Black Uthandi Aug21 D72 20862",
+      "caption": "Adenium Seed Pappus Black Uthandi Aug21 D72 20862"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Adenium_obesum_at_the_campus_of_Ramakrishna_Mission_Vivekananda_Educational_and_Research_Institute_in_Belur_Math%2C_Howrah.jpg/960px-Adenium_obesum_at_the_campus_of_Ramakrishna_Mission_Vivekananda_Educational_and_Research_Institute_in_Belur_Math%2C_Howrah.jpg",
+      "alt": "Desert Rose (Adenium obesum) — Adenium obesum at the campus of Ramakrishna Mission Vivekananda Educational…",
+      "caption": "Adenium obesum at the campus of Ramakrishna Mission Vivekananda Educational…"
+    }
   ]
 }

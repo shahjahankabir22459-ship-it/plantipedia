@@ -136,5 +136,27 @@
     "ixora",
     "rose",
     "hibiscus"
+  ],
+  "images": [
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Flowers_of_Nerium_oleander_in_West_Bengal%2C_India.jpg/960px-Flowers_of_Nerium_oleander_in_West_Bengal%2C_India.jpg",
+      "alt": "Oleander (Nerium oleander) — Flowers of Nerium oleander in West Bengal, India",
+      "caption": "Flowers of Nerium oleander in West Bengal, India"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Nerium_oleander_Ouarzazate_wild1.jpg/960px-Nerium_oleander_Ouarzazate_wild1.jpg",
+      "alt": "Oleander (Nerium oleander) — Nerium oleander Ouarzazate wild1",
+      "caption": "Nerium oleander Ouarzazate wild1"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Nerium_oleander_peach.jpg/960px-Nerium_oleander_peach.jpg",
+      "alt": "Oleander (Nerium oleander) — Nerium oleander peach",
+      "caption": "Nerium oleander peach"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Nerium_oleander_pink.jpg/960px-Nerium_oleander_pink.jpg",
+      "alt": "Oleander (Nerium oleander) — Nerium oleander pink",
+      "caption": "Nerium oleander pink"
+    }
   ]
 }

@@ -135,5 +135,27 @@
     "mango",
     "hibiscus",
     "ixora"
+  ],
+  "images": [
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Bambusa_vulgaris_Schrad._ex_J.C.Wendl.jpg/960px-Bambusa_vulgaris_Schrad._ex_J.C.Wendl.jpg",
+      "alt": "Bamboo (Bambusa vulgaris) — Bambusa vulgaris Schrad. ex J.C.Wendl",
+      "caption": "Bambusa vulgaris Schrad. ex J.C.Wendl"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Bambusa_vulgaris_at_veluppadam.JPG/960px-Bambusa_vulgaris_at_veluppadam.JPG",
+      "alt": "Bamboo (Bambusa vulgaris) — Bambusa vulgaris at veluppadam",
+      "caption": "Bambusa vulgaris at veluppadam"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/%E9%87%91%E7%B5%B2%E7%AB%B9Bambusa_vulgaris_20210428210317_03.jpg/960px-%E9%87%91%E7%B5%B2%E7%AB%B9Bambusa_vulgaris_20210428210317_03.jpg",
+      "alt": "Bamboo (Bambusa vulgaris) — 金絲竹Bambusa vulgaris 20210428210317",
+      "caption": "金絲竹Bambusa vulgaris 20210428210317"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/20200704_Bamboo_barrier.jpg/960px-20200704_Bamboo_barrier.jpg",
+      "alt": "Bamboo (Bambusa vulgaris) — 20200704 Bamboo barrier",
+      "caption": "20200704 Bamboo barrier"
+    }
   ]
 }

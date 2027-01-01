@@ -179,5 +179,27 @@
     "ixora",
     "hibiscus",
     "jasmine"
+  ],
+  "images": [
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/A_close-up_of_climbing_roses.jpg/960px-A_close-up_of_climbing_roses.jpg",
+      "alt": "Rose (Rosa) — A close-up of climbing roses",
+      "caption": "A close-up of climbing roses"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Bouquet_de_roses_roses.jpg/960px-Bouquet_de_roses_roses.jpg",
+      "alt": "Rose (Rosa) — Bouquet de roses roses",
+      "caption": "Bouquet de roses roses"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Plucking_the_Red_and_White_Roses%2C_by_Henry_Payne.jpg/960px-Plucking_the_Red_and_White_Roses%2C_by_Henry_Payne.jpg",
+      "alt": "Rose (Rosa) — Plucking the Red and White Roses, by Henry Payne",
+      "caption": "Plucking the Red and White Roses, by Henry Payne"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Rosa_Precious_platinum.jpg/960px-Rosa_Precious_platinum.jpg",
+      "alt": "Rose (Rosa) — Rosa Precious platinum",
+      "caption": "Rosa Precious platinum"
+    }
   ]
 }

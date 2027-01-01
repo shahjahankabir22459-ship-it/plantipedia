@@ -174,5 +174,27 @@
     "ixora",
     "rose",
     "hibiscus"
+  ],
+  "images": [
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/Jasmine_lifecycle.jpg/960px-Jasmine_lifecycle.jpg",
+      "alt": "Jasmine (Jasminum sambac) — Jasmine lifecycle",
+      "caption": "Jasmine lifecycle"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Jasminum_sambac_Maid_of_Orleans_0zz.jpg/960px-Jasminum_sambac_Maid_of_Orleans_0zz.jpg",
+      "alt": "Jasmine (Jasminum sambac) — Jasminum sambac Maid of Orleans 0zz",
+      "caption": "Jasminum sambac Maid of Orleans 0zz"
+    },
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/e/ec/Jasminum_sambac.jpg",
+      "alt": "Jasmine (Jasminum sambac) — Jasminum sambac",
+      "caption": "Jasminum sambac"
+    },
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/a/ab/Jasminum_sambac_%27Grand_Duke_of_Tuscany%27.jpg",
+      "alt": "Jasmine (Jasminum sambac) — Jasminum sambac 'Grand Duke of Tuscany'",
+      "caption": "Jasminum sambac 'Grand Duke of Tuscany'"
+    }
   ]
 }

@@ -136,5 +136,27 @@
     "mango",
     "hibiscus",
     "ixora"
+  ],
+  "images": [
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/Aloe_Vera.jpg/960px-Aloe_Vera.jpg",
+      "alt": "Aloe Vera (Aloe vera) — Aloe Vera",
+      "caption": "Aloe Vera"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Aloe_Vera_houseplant.jpg/960px-Aloe_Vera_houseplant.jpg",
+      "alt": "Aloe Vera (Aloe vera) — Aloe Vera houseplant",
+      "caption": "Aloe Vera houseplant"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Aloe_vera_A.jpg/960px-Aloe_vera_A.jpg",
+      "alt": "Aloe Vera (Aloe vera) — Aloe vera",
+      "caption": "Aloe vera"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Aloe_vera_Turmeric_Stained_-_PMG.jpg/960px-Aloe_vera_Turmeric_Stained_-_PMG.jpg",
+      "alt": "Aloe Vera (Aloe vera) — Aloe vera Turmeric Stained - PMG",
+      "caption": "Aloe vera Turmeric Stained - PMG"
+    }
   ]
 }

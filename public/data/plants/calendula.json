@@ -135,5 +135,27 @@
     "marigold",
     "periwinkle",
     "sunflower"
+  ],
+  "images": [
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Calendula_officinalis_004.JPG/960px-Calendula_officinalis_004.JPG",
+      "alt": "Calendula (Calendula officinalis) — Calendula officinalis 004",
+      "caption": "Calendula officinalis 004"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Calendula_officinalis_003.JPG/960px-Calendula_officinalis_003.JPG",
+      "alt": "Calendula (Calendula officinalis) — Calendula officinalis 003",
+      "caption": "Calendula officinalis 003"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Flower_July_2013-2.jpg/960px-Flower_July_2013-2.jpg",
+      "alt": "Calendula (Calendula officinalis) — Flower July 2013-2",
+      "caption": "Flower July 2013-2"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Indoor_Asian_breed.jpg/960px-Indoor_Asian_breed.jpg",
+      "alt": "Calendula (Calendula officinalis) — Indoor Asian breed",
+      "caption": "Indoor Asian breed"
+    }
   ]
 }

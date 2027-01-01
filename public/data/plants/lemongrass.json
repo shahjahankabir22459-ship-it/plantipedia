@@ -135,5 +135,27 @@
     "lavender",
     "curry-leaf",
     "mint"
+  ],
+  "images": [
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Lemon_Grass_%28Cymbopogon_citratus%29.jpg/960px-Lemon_Grass_%28Cymbopogon_citratus%29.jpg",
+      "alt": "Lemongrass (Cymbopogon citratus) — Lemon Grass (Cymbopogon citratus)",
+      "caption": "Lemon Grass (Cymbopogon citratus)"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Tom_yam_kai_ingredients.jpg/960px-Tom_yam_kai_ingredients.jpg",
+      "alt": "Lemongrass (Cymbopogon citratus) — Tom yam kai ingredients",
+      "caption": "Tom yam kai ingredients"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Cymbopogon_citratus_leaves.jpg/960px-Cymbopogon_citratus_leaves.jpg",
+      "alt": "Lemongrass (Cymbopogon citratus) — Cymbopogon citratus leaves",
+      "caption": "Cymbopogon citratus leaves"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Dinuguan_made_with_choice_pork_cuts_and_spiced_with_lemongrass.jpg/960px-Dinuguan_made_with_choice_pork_cuts_and_spiced_with_lemongrass.jpg",
+      "alt": "Lemongrass (Cymbopogon citratus) — Dinuguan made with choice pork cuts and spiced with lemongrass",
+      "caption": "Dinuguan made with choice pork cuts and spiced with lemongrass"
+    }
   ]
 }

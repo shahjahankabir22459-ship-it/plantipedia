@@ -136,5 +136,27 @@
     "ixora",
     "rose",
     "hibiscus"
+  ],
+  "images": [
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/%28Natural%29_Hydrangea_macrophylla%2C_Iwafune%2C_Isumi%2C_Chiba%2C_Japan_2.jpg/960px-%28Natural%29_Hydrangea_macrophylla%2C_Iwafune%2C_Isumi%2C_Chiba%2C_Japan_2.jpg",
+      "alt": "Hydrangea (Hydrangea macrophylla) — (Natural) Hydrangea macrophylla, Iwafune, Isumi, Chiba, Japan",
+      "caption": "(Natural) Hydrangea macrophylla, Iwafune, Isumi, Chiba, Japan"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Bigleaf_Hydrangea_Hydrangea_macrophylla_%27Tokyo_Delight%27_Pink_3008px.jpg/960px-Bigleaf_Hydrangea_Hydrangea_macrophylla_%27Tokyo_Delight%27_Pink_3008px.jpg",
+      "alt": "Hydrangea (Hydrangea macrophylla) — Bigleaf Hydrangea Hydrangea macrophylla 'Tokyo Delight' Pink 3008px",
+      "caption": "Bigleaf Hydrangea Hydrangea macrophylla 'Tokyo Delight' Pink 3008px"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Hydrangea_MacrophyllaTaube.JPG/960px-Hydrangea_MacrophyllaTaube.JPG",
+      "alt": "Hydrangea (Hydrangea macrophylla) — Hydrangea Macrophylla Taube",
+      "caption": "Hydrangea Macrophylla Taube"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Hydrangea_macrophylla_-_Pia.JPG/960px-Hydrangea_macrophylla_-_Pia.JPG",
+      "alt": "Hydrangea (Hydrangea macrophylla) — Hydrangea macrophylla - Pia",
+      "caption": "Hydrangea macrophylla - Pia"
+    }
   ]
 }

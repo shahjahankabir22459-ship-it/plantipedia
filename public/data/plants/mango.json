@@ -180,5 +180,27 @@
     "jackfruit",
     "guava",
     "litchi"
+  ],
+  "images": [
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/Carabao_mangoes_%28Philippines%29.jpg/960px-Carabao_mangoes_%28Philippines%29.jpg",
+      "alt": "Mango (Mangifera indica) — Carabao mangoes (Philippines)",
+      "caption": "Carabao mangoes (Philippines)"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Mangifera_indica_2z_.jpg/960px-Mangifera_indica_2z_.jpg",
+      "alt": "Mango (Mangifera indica) — Mangifera indica 2z",
+      "caption": "Mangifera indica 2z"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Mangifera_indica_inflorescence.jpg/960px-Mangifera_indica_inflorescence.jpg",
+      "alt": "Mango (Mangifera indica) — Mangifera indica inflorescence",
+      "caption": "Mangifera indica inflorescence"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Mango_tree_-_Dadaga.jpg/960px-Mango_tree_-_Dadaga.jpg",
+      "alt": "Mango (Mangifera indica) — Mango tree - Dadaga",
+      "caption": "Mango tree - Dadaga"
+    }
   ]
 }

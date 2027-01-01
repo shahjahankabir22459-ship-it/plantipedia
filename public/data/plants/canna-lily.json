@@ -135,5 +135,27 @@
     "marigold",
     "periwinkle",
     "sunflower"
+  ],
+  "images": [
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Canna_Indica_Leafs.jpg/960px-Canna_Indica_Leafs.jpg",
+      "alt": "Canna Lily (Canna indica) — Canna Indica Leafs",
+      "caption": "Canna Indica Leafs"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Canna_indica_%28wild_species%29_seeds.JPG/960px-Canna_indica_%28wild_species%29_seeds.JPG",
+      "alt": "Canna Lily (Canna indica) — Canna indica (wild species) seeds",
+      "caption": "Canna indica (wild species) seeds"
+    },
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/0/0d/Canna_indica_var._flava_%2811%29.jpg",
+      "alt": "Canna Lily (Canna indica) — Canna indica var. flava",
+      "caption": "Canna indica var. flava"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Canna_edulis%2C_Glasgow_Botanic_Gardens.jpg/960px-Canna_edulis%2C_Glasgow_Botanic_Gardens.jpg",
+      "alt": "Canna Lily (Canna indica) — Canna edulis, Glasgow Botanic Gardens",
+      "caption": "Canna edulis, Glasgow Botanic Gardens"
+    }
   ]
 }

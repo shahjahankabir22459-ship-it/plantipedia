@@ -135,5 +135,27 @@
     "marigold",
     "periwinkle",
     "sunflower"
+  ],
+  "images": [
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Carnation_buds.JPG/960px-Carnation_buds.JPG",
+      "alt": "Dianthus (Dianthus caryophyllus) — Carnation buds",
+      "caption": "Carnation buds"
+    },
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/2/26/E_preciso_salvar_Abril_Henrique_Matos.jpg",
+      "alt": "Dianthus (Dianthus caryophyllus) — E preciso salvar Abril Henrique Matos",
+      "caption": "E preciso salvar Abril Henrique Matos"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Moondust-carnation.JPG/960px-Moondust-carnation.JPG",
+      "alt": "Dianthus (Dianthus caryophyllus) — Moondust-carnation",
+      "caption": "Moondust-carnation"
+    },
+    {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Photo_Women_collecting_carnations_1962_-_Touring_Club_Italiano_1.2410.jpg/960px-Photo_Women_collecting_carnations_1962_-_Touring_Club_Italiano_1.2410.jpg",
+      "alt": "Dianthus (Dianthus caryophyllus) — Photo Women collecting carnations 1962 - Touring Club Italiano 1.2410",
+      "caption": "Photo Women collecting carnations 1962 - Touring Club Italiano 1.2410"
+    }
   ]
 }
